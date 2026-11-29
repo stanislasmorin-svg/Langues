@@ -18075,5 +18075,444 @@
     "quote_en": "Most applications are for Serres: 738."
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Πώς μπαίνεις στο Άγιον Όρος",
+  "title_fr": "Comment entrer au mont Athos",
+  "title_en": "How to get into Mount Athos",
+  "source": {
+   "name": "Τα Νέα",
+   "url": "https://www.tanea.gr/2026/11/27/greece/agion-oros-pos-ekdidetai-to-diamonitirio-kai-poso-kostizei-sto-mikroskopio-to-kykloma-me-ta-xrysa-touristika-paketa/"
+  },
+  "paragraphs": [
+   "Το Άγιον Όρος είναι ένα **βουνό** (mountain) στη Χαλκιδική, με πολλά **μοναστήρια** (monasteries). Πολλοί **επισκέπτες** (visitors) θέλουν να **μπουν** (enter) εκεί. Για να μπουν, **χρειάζονται** (need) ένα **χαρτί** (paper): το διαμονητήριο.",
+   "Το χαρτί **κοστίζει** (costs) από 25 έως 35 ευρώ και **ισχύει** (is valid) για τέσσερις **μέρες** (days) και τρεις **νύχτες** (nights). Ο **ύπνος** (sleep) και το **φαγητό** (food) στα μοναστήρια είναι **δωρεάν** (free).",
+   "Πρώτα, **κλείνεις** (book) θέση **νωρίς** (early) σε ένα **γραφείο** (office) στη Θεσσαλονίκη. Εκεί **δίνεις** (give) το **όνομα** (name), το όνομα του **πατέρα** (father) και τη **χρονιά** (year) που **γεννήθηκες** (you were born). Λες ποια μέρα θα **πας** (go). Την ίδια μέρα **παίρνεις** (pick up) το χαρτί στην Ουρανούπολη και **πληρώνεις** (pay). Πρέπει να **δείξεις** (show) την **ταυτότητα** (ID card) ή το **διαβατήριο** (passport).",
+   "Τώρα η **αστυνομία** (police) **ψάχνει** (is investigating) μια **ομάδα** (group) ανθρώπων. Ίσως αυτοί **πουλούσαν** (were selling) **πακέτα** (packages) για το Άγιον Όρος, για 300 έως 700 ευρώ! Δούλευαν με **ταξιδιωτικά** (travel) γραφεία, κυρίως από τη Ρουμανία. Οι προσκυνητές πήγαιναν εκεί με μικρά **λεωφορεία** (buses). Οι άνθρωποι της ομάδας **λένε** (say) ότι δεν έκαναν **τίποτα** (nothing) κακό."
+  ],
+  "paragraphs_en": [
+   "Mount Athos is a mountain in Halkidiki, with many monasteries. Many visitors want to go in there. To go in, they need a paper: the diamonitirio.",
+   "The paper costs from 25 to 35 euros and is valid for four days and three nights. Sleeping and food in the monasteries are free.",
+   "First, you book a place early with an office in Thessaloniki. There, you give your name, your father's name and the year you were born. You say which day you will go. On that same day, you pick up the paper in Ouranoupoli and you pay. You must show your ID card or your passport.",
+   "Now the police are investigating a group of people. Maybe they were selling packages for Mount Athos, for 300 to 700 euros! They worked with travel agencies, mainly from Romania. The pilgrims went there in small buses. The people in the group say they did nothing wrong."
+  ],
+  "fr": {
+   "βουνό": "montagne",
+   "μοναστήρια": "monastères",
+   "επισκέπτες": "visiteurs",
+   "μπουν": "entrer",
+   "χρειάζονται": "ont besoin",
+   "χαρτί": "papier",
+   "κοστίζει": "coûte",
+   "ισχύει": "est valable",
+   "μέρες": "jours",
+   "νύχτες": "nuits",
+   "ύπνος": "sommeil",
+   "φαγητό": "nourriture, repas",
+   "δωρεάν": "gratuit",
+   "κλείνεις": "tu réserves",
+   "νωρίς": "tôt",
+   "γραφείο": "bureau",
+   "δίνεις": "tu donnes",
+   "όνομα": "nom",
+   "πατέρα": "père",
+   "χρονιά": "année",
+   "γεννήθηκες": "tu es né",
+   "πας": "tu vas",
+   "παίρνεις": "tu prends, tu retires",
+   "πληρώνεις": "tu paies",
+   "δείξεις": "montrer",
+   "ταυτότητα": "carte d'identité",
+   "διαβατήριο": "passeport",
+   "αστυνομία": "police",
+   "ψάχνει": "enquête sur, cherche",
+   "ομάδα": "groupe",
+   "πουλούσαν": "vendaient",
+   "πακέτα": "forfaits",
+   "ταξιδιωτικά": "de voyage",
+   "λεωφορεία": "bus",
+   "λένε": "disent",
+   "τίποτα": "rien"
+  },
+  "lemma": {
+   "μπουν": "μπαίνω",
+   "χρειάζονται": "χρειάζομαι",
+   "κλείνεις": "κλείνω",
+   "δίνεις": "δίνω",
+   "πας": "πηγαίνω",
+   "παίρνεις": "παίρνω",
+   "πληρώνεις": "πληρώνω",
+   "δείξεις": "δείχνω",
+   "ψάχνει": "ψάχνω",
+   "πουλούσαν": "πουλάω",
+   "λένε": "λέω"
+  },
+  "examples": {
+   "βουνό": [
+    [
+     "Το σπίτι μας είναι κοντά στο βουνό.",
+     "Our house is close to the mountain.",
+     "Notre maison est près de la montagne."
+    ],
+    [
+     "Το Σάββατο πάμε στο βουνό.",
+     "On Saturday we're going to the mountain.",
+     "Samedi, on va à la montagne."
+    ]
+   ],
+   "μπουν": [
+    [
+     "Τα παιδιά δεν μπορούν να μπουν μέσα.",
+     "The kids can't go inside.",
+     "Les enfants ne peuvent pas entrer."
+    ],
+    [
+     "Κάθε πρωί μπαίνω στο μετρό.",
+     "Every morning I get on the metro.",
+     "Chaque matin, je prends le métro."
+    ]
+   ],
+   "χρειάζονται": [
+    [
+     "Τα λουλούδια χρειάζονται νερό.",
+     "The flowers need water.",
+     "Les fleurs ont besoin d'eau."
+    ],
+    [
+     "Τώρα χρειάζομαι έναν καφέ.",
+     "I need a coffee now.",
+     "J'ai besoin d'un café maintenant."
+    ]
+   ],
+   "χαρτί": [
+    [
+     "Δεν έχω χαρτί για να γράψω.",
+     "I don't have paper to write on.",
+     "Je n'ai pas de papier pour écrire."
+    ],
+    [
+     "Δώσε μου ένα χαρτί, παρακαλώ.",
+     "Give me a piece of paper, please.",
+     "Donne-moi une feuille, s'il te plaît."
+    ]
+   ],
+   "μέρες": [
+    [
+     "Σε δύο μέρες έχω γενέθλια.",
+     "In two days it's my birthday.",
+     "Dans deux jours, c'est mon anniversaire."
+    ],
+    [
+     "Οι μέρες είναι κρύες τώρα.",
+     "The days are cold now.",
+     "Les journées sont froides maintenant."
+    ]
+   ],
+   "νύχτες": [
+    [
+     "Οι νύχτες είναι μεγάλες τον χειμώνα.",
+     "The nights are long in winter.",
+     "Les nuits sont longues en hiver."
+    ],
+    [
+     "Δύο νύχτες στο ξενοδοχείο φτάνουν.",
+     "Two nights at the hotel are enough.",
+     "Deux nuits à l'hôtel, ça suffit."
+    ]
+   ],
+   "ύπνος": [
+    [
+     "Ο ύπνος είναι πολύ σημαντικός.",
+     "Sleep is very important.",
+     "Le sommeil est très important."
+    ],
+    [
+     "Μετά το φαγητό, έρχεται ο ύπνος.",
+     "After the meal comes sleep.",
+     "Après le repas, vient le sommeil."
+    ]
+   ],
+   "φαγητό": [
+    [
+     "Το φαγητό είναι έτοιμο!",
+     "The food is ready!",
+     "Le repas est prêt !"
+    ],
+    [
+     "Αυτή η ταβέρνα έχει ωραίο φαγητό.",
+     "This tavern has nice food.",
+     "Cette taverne a de la bonne cuisine."
+    ]
+   ],
+   "δωρεάν": [
+    [
+     "Το μουσείο είναι δωρεάν την Κυριακή.",
+     "The museum is free on Sunday.",
+     "Le musée est gratuit le dimanche."
+    ],
+    [
+     "Το νερό εδώ είναι δωρεάν.",
+     "The water here is free.",
+     "L'eau ici est gratuite."
+    ]
+   ],
+   "κλείνεις": [
+    [
+     "Εσύ κλείνεις τραπέζι για απόψε;",
+     "Are you booking a table for tonight?",
+     "Tu réserves une table pour ce soir ?"
+    ],
+    [
+     "Πάντα κλείνω εισιτήρια από το κινητό.",
+     "I always book tickets on my phone.",
+     "Je réserve toujours les billets sur mon portable."
+    ]
+   ],
+   "νωρίς": [
+    [
+     "Ξυπνάω νωρίς για τη δουλειά.",
+     "I wake up early for work.",
+     "Je me lève tôt pour le travail."
+    ],
+    [
+     "Έλα νωρίς, πριν από τις οκτώ.",
+     "Come early, before eight.",
+     "Viens tôt, avant huit heures."
+    ]
+   ],
+   "γραφείο": [
+    [
+     "Το γραφείο μου είναι στον τρίτο όροφο.",
+     "My office is on the third floor.",
+     "Mon bureau est au troisième étage."
+    ],
+    [
+     "Πάω στο γραφείο με το μετρό.",
+     "I go to the office by metro.",
+     "Je vais au bureau en métro."
+    ]
+   ],
+   "δίνεις": [
+    [
+     "Μου δίνεις το αλάτι, σε παρακαλώ;",
+     "Can you pass me the salt, please?",
+     "Tu me passes le sel, s'il te plaît ?"
+    ],
+    [
+     "Κάθε πρωί δίνω νερό στη γάτα.",
+     "I give the cat water every morning.",
+     "Je donne de l'eau au chat chaque matin."
+    ]
+   ],
+   "όνομα": [
+    [
+     "Ποιο είναι το όνομα του σκύλου;",
+     "What is the dog's name?",
+     "Quel est le nom du chien ?"
+    ],
+    [
+     "Γράψε το όνομα εδώ, παρακαλώ.",
+     "Write the name here, please.",
+     "Écris le nom ici, s'il te plaît."
+    ]
+   ],
+   "πατέρα": [
+    [
+     "Τηλεφωνώ στον πατέρα μου κάθε βράδυ.",
+     "I call my father every evening.",
+     "J'appelle mon père tous les soirs."
+    ],
+    [
+     "Ο Νίκος μοιάζει στον πατέρα του.",
+     "Nikos looks like his father.",
+     "Nikos ressemble à son père."
+    ]
+   ],
+   "πας": [
+    [
+     "Πού πας τόσο νωρίς;",
+     "Where are you going so early?",
+     "Où vas-tu si tôt ?"
+    ],
+    [
+     "Το Σάββατο πηγαίνω στη λαϊκή.",
+     "On Saturday I go to the street market.",
+     "Le samedi, je vais au marché."
+    ]
+   ],
+   "παίρνεις": [
+    [
+     "Εσύ παίρνεις το λεωφορείο για τη δουλειά;",
+     "Do you take the bus to work?",
+     "Tu prends le bus pour aller au travail ?"
+    ],
+    [
+     "Κάθε πρωί παίρνω ψωμί από τον φούρνο.",
+     "Every morning I get bread from the bakery.",
+     "Chaque matin, je prends du pain à la boulangerie."
+    ]
+   ],
+   "πληρώνεις": [
+    [
+     "Εσύ πληρώνεις με κάρτα ή μετρητά;",
+     "Are you paying by card or cash?",
+     "Tu paies par carte ou en liquide ?"
+    ],
+    [
+     "Σήμερα πληρώνω εγώ τον καφέ.",
+     "Today I'm paying for the coffee.",
+     "Aujourd'hui, c'est moi qui paie le café."
+    ]
+   ],
+   "δείξεις": [
+    [
+     "Μπορείς να μου δείξεις τον δρόμο;",
+     "Can you show me the way?",
+     "Tu peux me montrer le chemin ?"
+    ],
+    [
+     "Συχνά δείχνω στους φίλους τη γειτονιά μου.",
+     "I often show my friends my neighbourhood.",
+     "Je montre souvent mon quartier à mes amis."
+    ]
+   ],
+   "ταυτότητα": [
+    [
+     "Ξέχασα την ταυτότητα στο σπίτι.",
+     "I forgot my ID card at home.",
+     "J'ai oublié ma carte d'identité à la maison."
+    ],
+    [
+     "Η ταυτότητα είναι στην τσάντα μου.",
+     "The ID card is in my bag.",
+     "La carte d'identité est dans mon sac."
+    ]
+   ],
+   "ψάχνει": [
+    [
+     "Η Μαρία ψάχνει τα κλειδιά της.",
+     "Maria is looking for her keys.",
+     "Maria cherche ses clés."
+    ],
+    [
+     "Κι εγώ ψάχνω ένα φτηνό διαμέρισμα στην Αθήνα.",
+     "I'm also looking for a cheap flat in Athens.",
+     "Moi aussi, je cherche un appartement pas cher à Athènes."
+    ]
+   ],
+   "ομάδα": [
+    [
+     "Η ομάδα μας παίζει απόψε.",
+     "Our team is playing tonight.",
+     "Notre équipe joue ce soir."
+    ],
+    [
+     "Πάμε εκδρομή με μια ομάδα φίλων.",
+     "We're going on a trip with a group of friends.",
+     "On part en excursion avec un groupe d'amis."
+    ]
+   ],
+   "πουλούσαν": [
+    [
+     "Εδώ πουλούσαν φρέσκα ψάρια.",
+     "They used to sell fresh fish here.",
+     "Ici, on vendait du poisson frais."
+    ],
+    [
+     "Στη λαϊκή πουλάω ντομάτες.",
+     "At the street market I sell tomatoes.",
+     "Au marché, je vends des tomates."
+    ]
+   ],
+   "λένε": [
+    [
+     "Οι γείτονες λένε καλημέρα.",
+     "The neighbours say good morning.",
+     "Les voisins disent bonjour."
+    ],
+    [
+     "Πάντα λέω ευχαριστώ στον οδηγό.",
+     "I always say thank you to the driver.",
+     "Je dis toujours merci au chauffeur."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "μπουν",
+    "gr": "μπαίνω",
+    "en": "to enter, to go in",
+    "fr": "entrer"
+   },
+   {
+    "word": "πληρώνεις",
+    "gr": "πληρώνω",
+    "en": "to pay",
+    "fr": "payer"
+   },
+   {
+    "word": "δείξεις",
+    "gr": "δείχνω",
+    "en": "to show",
+    "fr": "montrer"
+   },
+   {
+    "word": "ψάχνει",
+    "gr": "ψάχνω",
+    "en": "to look for, to search",
+    "fr": "chercher"
+   },
+   {
+    "word": "ταυτότητα",
+    "gr": "ταυτότητα",
+    "en": "ID card",
+    "fr": "carte d'identité"
+   },
+   {
+    "word": "δωρεάν",
+    "gr": "δωρεάν",
+    "en": "free (of charge)",
+    "fr": "gratuit"
+   },
+   {
+    "word": "ομάδα",
+    "gr": "ομάδα",
+    "en": "group, team",
+    "fr": "groupe, équipe"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο κοστίζει το χαρτί;",
+    "choices": [
+     "Από 25 έως 35 ευρώ",
+     "Ένα κουλούρι",
+     "Ένα εκατομμύριο ευρώ"
+    ],
+    "quote": "Το χαρτί κοστίζει από 25 έως 35 ευρώ και ισχύει για τέσσερις μέρες και τρεις νύχτες.",
+    "quote_en": "The paper costs from 25 to 35 euros and is valid for four days and three nights."
+   },
+   {
+    "q": "Πού παίρνεις το χαρτί;",
+    "choices": [
+     "Στην Ουρανούπολη",
+     "Στο φεγγάρι",
+     "Στο σούπερ μάρκετ"
+    ],
+    "quote": "Την ίδια μέρα παίρνεις το χαρτί στην Ουρανούπολη και πληρώνεις.",
+    "quote_en": "On that same day, you pick up the paper in Ouranoupoli and you pay."
+   },
+   {
+    "q": "Από πού είναι κυρίως τα ταξιδιωτικά γραφεία;",
+    "choices": [
+     "Από τη Ρουμανία",
+     "Από την Ανταρκτική",
+     "Από τον Άρη"
+    ],
+    "quote": "Δούλευαν με ταξιδιωτικά γραφεία, κυρίως από τη Ρουμανία.",
+    "quote_en": "They worked with travel agencies, mainly from Romania."
+   }
+  ]
  }
 ]

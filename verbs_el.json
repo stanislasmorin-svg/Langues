@@ -391,6 +391,10 @@
   "fr": "payer",
   "en": "to pay"
  },
+ "πουλάω": {
+  "fr": "vendre",
+  "en": "to sell"
+ },
  "πουλιέμαι": {
   "fr": "se vendre",
   "en": "to be sold"
@@ -546,6 +550,10 @@
  "χωράω": {
   "fr": "tenir (dans), contenir",
   "en": "to fit, to hold"
+ },
+ "ψάχνω": {
+  "fr": "chercher",
+  "en": "to look for"
  },
  "ψηφίζω": {
   "fr": "voter",

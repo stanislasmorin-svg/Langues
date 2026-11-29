@@ -10111,5 +10111,446 @@
     "quote_en": "In 2022 the forest police discovered the works."
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Di chi è la torre di Pasolini?",
+  "title_fr": "À qui appartient la tour de Pasolini ?",
+  "title_en": "Who owns Pasolini's tower?",
+  "source": {
+   "name": "Il Post",
+   "url": "https://www.ilpost.it/2026/11/27/causa-torre-pasolini-usi-civici-medioevali/"
+  },
+  "paragraphs": [
+   "Vicino a Viterbo, nel Lazio, c'è un **piccolo** (small) **paese** (village): Chia. Qui c'è una **torre** (tower) molto **alta** (tall), di 40 metri. È parte di un **vecchio** (old) **castello** (castle) del Medioevo.",
+   "Nel 1970 lo **scrittore** (writer) Pier Paolo Pasolini **compra** (buys) la torre. Lui **costruisce** (builds) una **casa** (house) lì **accanto** (next to it). Qui **lavora** (works) a un **romanzo** (novel), «Petrolio».",
+   "Nel 2021 una **cugina** (cousin) di Pasolini **vende** (sells) la torre a un **attore** (actor), Gabriele Gallinari. Lui **paga** (pays) 775.000 euro. Poi **sistema** (fixes up) la casa.",
+   "Ma nel 2025 un **giudice** (judge) dice di no. Per lui, la **terra** (land) è di tutte le **famiglie** (families) di Chia. Ci sono **diritti** (rights) molto **antichi** (ancient), del Medioevo. Per esempio, la gente può **portare** (take) gli **animali** (animals) sui **prati** (meadows) o **raccogliere** (collect) la **legna** (firewood). Allora la torre non si **poteva** (could) vendere.",
+   "Oggi l'attore **vive** (lives) ancora nella casa. Ha **speso** (spent) circa 1,1 milioni di euro. Ma forse **dovrà** (will have to) **lasciare** (leave) la casa. Il nuovo **processo** (trial) è nel 2028. Più di 40.000 **persone** (people) hanno **firmato** (signed) per lui."
+  ],
+  "paragraphs_en": [
+   "Near Viterbo, in Lazio, there is a small village: Chia. Here there is a very tall tower, 40 metres high. It is part of an old castle from the Middle Ages.",
+   "In 1970 the writer Pier Paolo Pasolini buys the tower. He builds a house right next to it. Here he works on a novel, \"Petrolio\".",
+   "In 2021 a cousin of Pasolini sells the tower to an actor, Gabriele Gallinari. He pays 775,000 euros. Then he fixes up the house.",
+   "But in 2025 a judge says no. For him, the land belongs to all the families of Chia. There are very old rights, from the Middle Ages. For example, people can take their animals to the meadows or collect firewood. So the tower could not be sold.",
+   "Today the actor still lives in the house. He has spent about 1.1 million euros. But maybe he will have to leave the house. The new trial is in 2028. More than 40,000 people have signed for him."
+  ],
+  "fr": {
+   "piccolo": "petit",
+   "paese": "village",
+   "torre": "tour",
+   "alta": "haute",
+   "vecchio": "vieux",
+   "castello": "château",
+   "scrittore": "écrivain",
+   "compra": "achète",
+   "costruisce": "construit",
+   "casa": "maison",
+   "accanto": "à côté",
+   "lavora": "travaille",
+   "romanzo": "roman",
+   "cugina": "cousine",
+   "vende": "vend",
+   "attore": "acteur",
+   "paga": "paie",
+   "sistema": "rénove, arrange",
+   "giudice": "juge",
+   "terra": "terre",
+   "famiglie": "familles",
+   "diritti": "droits",
+   "antichi": "anciens",
+   "portare": "emmener, porter",
+   "animali": "animaux",
+   "prati": "prés",
+   "raccogliere": "ramasser",
+   "legna": "bois (de chauffage)",
+   "poteva": "pouvait",
+   "vive": "vit",
+   "speso": "dépensé",
+   "dovrà": "devra",
+   "lasciare": "quitter, laisser",
+   "processo": "procès",
+   "persone": "personnes",
+   "firmato": "signé"
+  },
+  "lemma": {
+   "compra": "comprare",
+   "costruisce": "costruire",
+   "lavora": "lavorare",
+   "vende": "vendere",
+   "paga": "pagare",
+   "sistema": "sistemare",
+   "portare": "portare",
+   "raccogliere": "raccogliere",
+   "vive": "vivere",
+   "lasciare": "lasciare",
+   "firmato": "firmare"
+  },
+  "examples": {
+   "piccolo": [
+    [
+     "Abito in un piccolo appartamento.",
+     "I live in a small flat.",
+     "J'habite dans un petit appartement."
+    ],
+    [
+     "Vorrei un caffè piccolo, per favore.",
+     "I'd like a small coffee, please.",
+     "Je voudrais un petit café, s'il vous plaît."
+    ]
+   ],
+   "paese": [
+    [
+     "Mia nonna vive in un paese di montagna.",
+     "My grandmother lives in a mountain village.",
+     "Ma grand-mère vit dans un village de montagne."
+    ],
+    [
+     "Il paese è vicino al mare.",
+     "The village is near the sea.",
+     "Le village est près de la mer."
+    ]
+   ],
+   "torre": [
+    [
+     "Dalla torre si vede tutta la città.",
+     "From the tower you can see the whole city.",
+     "De la tour, on voit toute la ville."
+    ],
+    [
+     "La torre è aperta fino alle sei.",
+     "The tower is open until six.",
+     "La tour est ouverte jusqu'à six heures."
+    ]
+   ],
+   "alta": [
+    [
+     "La mia vicina è molto alta.",
+     "My neighbour is very tall.",
+     "Ma voisine est très grande."
+    ],
+    [
+     "La musica è troppo alta!",
+     "The music is too loud!",
+     "La musique est trop forte !"
+    ]
+   ],
+   "vecchio": [
+    [
+     "Ho un vecchio telefono.",
+     "I have an old phone.",
+     "J'ai un vieux téléphone."
+    ],
+    [
+     "Questo cappotto è vecchio ma caldo.",
+     "This coat is old but warm.",
+     "Ce manteau est vieux mais chaud."
+    ]
+   ],
+   "compra": [
+    [
+     "Marco compra il pane ogni mattina.",
+     "Marco buys bread every morning.",
+     "Marco achète du pain chaque matin."
+    ],
+    [
+     "Oggi compro la frutta al mercato.",
+     "Today I'm buying fruit at the market.",
+     "Aujourd'hui, j'achète des fruits au marché."
+    ]
+   ],
+   "costruisce": [
+    [
+     "Mio padre costruisce un tavolo in giardino.",
+     "My father is building a table in the garden.",
+     "Mon père construit une table dans le jardin."
+    ],
+    [
+     "Con mio figlio costruisco una casetta per gli uccelli.",
+     "With my son I'm building a birdhouse.",
+     "Avec mon fils, je construis un nichoir."
+    ]
+   ],
+   "casa": [
+    [
+     "Torno a casa alle sette.",
+     "I get home at seven.",
+     "Je rentre à la maison à sept heures."
+    ],
+    [
+     "La casa di Anna è grande.",
+     "Anna's house is big.",
+     "La maison d'Anna est grande."
+    ]
+   ],
+   "accanto": [
+    [
+     "Il bar è accanto alla farmacia.",
+     "The bar is next to the pharmacy.",
+     "Le café est à côté de la pharmacie."
+    ],
+    [
+     "Siediti accanto a me.",
+     "Sit next to me.",
+     "Assieds-toi à côté de moi."
+    ]
+   ],
+   "lavora": [
+    [
+     "Mia sorella lavora in un ospedale.",
+     "My sister works in a hospital.",
+     "Ma sœur travaille dans un hôpital."
+    ],
+    [
+     "Io lavoro da casa il venerdì.",
+     "I work from home on Fridays.",
+     "Je travaille à la maison le vendredi."
+    ]
+   ],
+   "vende": [
+    [
+     "Il signore vende castagne in piazza.",
+     "The man sells chestnuts in the square.",
+     "Le monsieur vend des châtaignes sur la place."
+    ],
+    [
+     "Io vendo la mia vecchia bici.",
+     "I'm selling my old bike.",
+     "Je vends mon vieux vélo."
+    ]
+   ],
+   "paga": [
+    [
+     "Chi paga il conto stasera?",
+     "Who's paying the bill tonight?",
+     "Qui paie l'addition ce soir ?"
+    ],
+    [
+     "Oggi pago io il caffè.",
+     "Today I'm paying for the coffee.",
+     "Aujourd'hui, c'est moi qui paie le café."
+    ]
+   ],
+   "sistema": [
+    [
+     "Luca sistema la cucina dopo cena.",
+     "Luca tidies up the kitchen after dinner.",
+     "Luca range la cuisine après le dîner."
+    ],
+    [
+     "La domenica sistemo il mio armadio.",
+     "On Sundays I sort out my wardrobe.",
+     "Le dimanche, je range mon armoire."
+    ]
+   ],
+   "giudice": [
+    [
+     "Il giudice entra in aula.",
+     "The judge enters the courtroom.",
+     "Le juge entre dans la salle."
+    ],
+    [
+     "Mio zio fa il giudice a Roma.",
+     "My uncle is a judge in Rome.",
+     "Mon oncle est juge à Rome."
+    ]
+   ],
+   "terra": [
+    [
+     "La terra del giardino è bagnata.",
+     "The soil in the garden is wet.",
+     "La terre du jardin est mouillée."
+    ],
+    [
+     "Il bambino gioca con la terra.",
+     "The child is playing with the soil.",
+     "L'enfant joue avec la terre."
+    ]
+   ],
+   "portare": [
+    [
+     "Puoi portare il vino stasera?",
+     "Can you bring the wine tonight?",
+     "Tu peux apporter le vin ce soir ?"
+    ],
+    [
+     "Ogni sera porto il cane al parco.",
+     "Every evening I take the dog to the park.",
+     "Chaque soir, j'emmène le chien au parc."
+    ]
+   ],
+   "animali": [
+    [
+     "In questa casa non entrano animali.",
+     "No animals allowed in this house.",
+     "Les animaux n'entrent pas dans cette maison."
+    ],
+    [
+     "Ai bambini piacciono gli animali.",
+     "Children like animals.",
+     "Les enfants aiment les animaux."
+    ]
+   ],
+   "raccogliere": [
+    [
+     "Andiamo a raccogliere le olive.",
+     "Let's go and pick olives.",
+     "Allons cueillir les olives."
+    ],
+    [
+     "In autunno raccolgo le castagne nel bosco.",
+     "In autumn I gather chestnuts in the woods.",
+     "En automne, je ramasse des châtaignes dans le bois."
+    ]
+   ],
+   "legna": [
+    [
+     "Serve legna per il camino.",
+     "We need wood for the fireplace.",
+     "Il faut du bois pour la cheminée."
+    ],
+    [
+     "La legna è vicino alla porta.",
+     "The firewood is near the door.",
+     "Le bois est près de la porte."
+    ]
+   ],
+   "vive": [
+    [
+     "Mio fratello vive a Milano.",
+     "My brother lives in Milan.",
+     "Mon frère vit à Milan."
+    ],
+    [
+     "Io vivo vicino alla stazione.",
+     "I live near the station.",
+     "Je vis près de la gare."
+    ]
+   ],
+   "lasciare": [
+    [
+     "Posso lasciare la borsa qui?",
+     "Can I leave my bag here?",
+     "Je peux laisser mon sac ici ?"
+    ],
+    [
+     "Lascio sempre le chiavi sul tavolo.",
+     "I always leave the keys on the table.",
+     "Je laisse toujours les clés sur la table."
+    ]
+   ],
+   "persone": [
+    [
+     "Al bar ci sono tante persone.",
+     "There are lots of people at the bar.",
+     "Il y a beaucoup de monde au café."
+    ],
+    [
+     "Il tavolo è per quattro persone.",
+     "The table is for four people.",
+     "La table est pour quatre personnes."
+    ]
+   ],
+   "famiglie": [
+    [
+     "Molte famiglie vanno al mare ad agosto.",
+     "Many families go to the seaside in August.",
+     "Beaucoup de familles vont à la mer en août."
+    ],
+    [
+     "Nel palazzo abitano dieci famiglie.",
+     "Ten families live in the building.",
+     "Dix familles habitent dans l'immeuble."
+    ]
+   ],
+   "firmato": [
+    [
+     "Ho firmato il contratto ieri.",
+     "I signed the contract yesterday.",
+     "J'ai signé le contrat hier."
+    ],
+    [
+     "Firmo qui, in basso?",
+     "Do I sign here, at the bottom?",
+     "Je signe ici, en bas ?"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "costruisce",
+    "gr": "costruire",
+    "en": "to build",
+    "fr": "construire"
+   },
+   {
+    "word": "vende",
+    "gr": "vendere",
+    "en": "to sell",
+    "fr": "vendre"
+   },
+   {
+    "word": "raccogliere",
+    "gr": "raccogliere",
+    "en": "to collect, to pick",
+    "fr": "ramasser, cueillir"
+   },
+   {
+    "word": "lasciare",
+    "gr": "lasciare",
+    "en": "to leave",
+    "fr": "quitter, laisser"
+   },
+   {
+    "word": "legna",
+    "gr": "legna",
+    "en": "firewood",
+    "fr": "bois (de chauffage)"
+   },
+   {
+    "word": "giudice",
+    "gr": "giudice",
+    "en": "judge",
+    "fr": "juge"
+   },
+   {
+    "word": "accanto",
+    "gr": "accanto",
+    "en": "next to",
+    "fr": "à côté"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanto è alta la torre?",
+    "choices": [
+     "40 metri",
+     "3 centimetri",
+     "10 chilometri"
+    ],
+    "quote": "Qui c'è una torre molto alta, di 40 metri.",
+    "quote_en": "Here there is a very tall tower, 40 metres high."
+   },
+   {
+    "q": "Quanto paga l'attore per la torre?",
+    "choices": [
+     "775.000 euro",
+     "Due caffè",
+     "Un euro"
+    ],
+    "quote": "Lui paga 775.000 euro.",
+    "quote_en": "He pays 775,000 euros."
+   },
+   {
+    "q": "Quando è il nuovo processo?",
+    "choices": [
+     "Nel 2028",
+     "Nell'anno 1200",
+     "Ieri sera"
+    ],
+    "quote": "Il nuovo processo è nel 2028.",
+    "quote_en": "The new trial is in 2028."
+   }
+  ]
  }
 ]

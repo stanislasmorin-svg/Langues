@@ -279,6 +279,10 @@
   "fr": "essayer",
   "en": "to try"
  },
+ "raccogliere": {
+  "fr": "ramasser, cueillir",
+  "en": "to collect, to pick"
+ },
  "raccontare": {
   "fr": "raconter",
   "en": "to tell"
@@ -371,6 +375,10 @@
   "fr": "signifier",
   "en": "to mean"
  },
+ "sistemare": {
+  "fr": "arranger, ranger",
+  "en": "to fix up, to tidy"
+ },
  "spendere": {
   "fr": "dépenser",
   "en": "to spend"
@@ -442,6 +450,10 @@
  "vedere": {
   "fr": "voir",
   "en": "to see"
+ },
+ "vendere": {
+  "fr": "vendre",
+  "en": "to sell"
  },
  "viaggiare": {
   "fr": "voyager",
