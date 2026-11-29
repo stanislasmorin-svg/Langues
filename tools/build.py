@@ -795,6 +795,28 @@ def challenge_page(s, L):
 </head><body style="font-family:'Times New Roman',serif;padding:24px"><p><a href="{lesson}">{html.escape(s["title"])}</a></p></body></html>"""
 
 
+def feed_xml(lessons, L, outdir):
+    """RSS feed of the latest lessons (read by Brevo to send the daily email)."""
+    import email.utils, datetime
+    e = lambda t: html.escape(t or "", quote=True)
+    items = []
+    for s in lessons[:10]:
+        url = f'{BASE}{L["out"]}cours/{s["date"]}.html?utm_source=newsletter&utm_medium=email&utm_campaign=daily_lesson'
+        d = datetime.datetime.strptime(s["date"], "%Y-%m-%d").replace(hour=5, minute=15, tzinfo=datetime.timezone.utc)
+        en = s.get("title_en") or s.get("title_fr", "")
+        img = os.path.join(outdir, "og", s["date"] + ".png")
+        enc = (f'<enclosure url="{BASE}{L["out"]}og/{s["date"]}.png" length="{os.path.getsize(img)}" type="image/png"/>'
+               if os.path.exists(img) else "")
+        items.append(f'<item><title>{e(s["title"])}</title><link>{e(url)}</link>'
+                     f'<guid isPermaLink="false">masimera-{L["out"].strip("/")}-{s["date"]}</guid>'
+                     f'<pubDate>{email.utils.format_datetime(d)}</pubDate>'
+                     f'<description>{e(en)}</description>{enc}</item>')
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f'<title>Masimera · {e(L["title"])}</title><link>{BASE}{L["out"]}</link>'
+            f'<description>{e(L["tagline"])}</description><language>en</language>'
+            + "".join(items) + "</channel></rss>\n")
+
+
 def build(lang, L):
     path = os.path.join(ROOT, L["file"])
     lessons = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
@@ -823,6 +845,7 @@ def build(lang, L):
         open(os.path.join(outdir, "cours", s["date"] + ".html"), "w", encoding="utf-8").write(lesson_page(s, prev, nxt, lang, L, outdir, bool(items)))
     open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(index_page(lessons, lang, L))
     open(os.path.join(outdir, "mots.html"), "w", encoding="utf-8").write(gloss_page(lessons, lang, L))
+    open(os.path.join(outdir, "feed.xml"), "w", encoding="utf-8").write(feed_xml(lessons, L, outdir))
     print(f"{lang}: built {len(lessons)} lesson(s)")
 
 def moved(target):
