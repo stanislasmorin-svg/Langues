@@ -440,15 +440,12 @@ def signup_box(L):
     opts = "".join(f'<option{" selected" if o == L["name"] else ""}>{o}</option>' for o in ("Greek", "Italian", "Greek and Italian"))
     return f"""<section class="signup"><h2>Want a new lesson and quiz every morning?</h2>
 <p>A real news story in simple {L["name"]}, with audio and the hard words translated. Free, one email a day.</p>
-<form action="{FORM_ACTION}" method="POST">
-<input type="hidden" name="_subject" value="Masimera sign-up">
-<input type="hidden" name="_next" value="https://masimera.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
+<form class="bsub" action="{FORM_ACTION}" method="POST">
+{form_hidden(L["name"])}
+<input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
 <select name="language" aria-label="Language">{opts}</select>
 <button class="play" type="submit">Sign up</button>
-</form></section>"""
+</form></section>{SIGNUP_JS}"""
 
 def nq_txt(items):
     nq = sum(1 for x in items if x.get("kind") == "q")
@@ -610,19 +607,16 @@ def index_page(lessons, lang, L):
 <li><b>4</b><div><strong>Come back tomorrow</strong><span>A new lesson in your mailbox every morning. All the words you've met stay in <a href="mots.html">All words</a>.</span></div></li>
 </ol></section>
 <section class="join" id="join"><h2 style="margin:0">Get it every morning</h2>
-<p>The lesson arrives in your inbox at 6 am, with one button to open it.</p>
-<form action="{FORM_ACTION}" method="POST">
-<input type="hidden" name="_subject" value="Masimera sign-up">
-<input type="hidden" name="_next" value="https://masimera.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p>The lesson arrives in your inbox around 6:30 am (Paris time), with one button to open it.</p>
+<form class="bsub" action="{FORM_ACTION}" method="POST">
+{form_hidden(L["name"])}
 <label class="small" for="em">Your email</label>
-<input id="em" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+<input id="em" type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email">
 <label class="small" for="lg">Language</label>
 <select id="lg" name="language">{opts}</select>
 <button class="play" type="submit">Sign up</button>
-<p class="small">Free. One email a day. Reply "stop" to any email to unsubscribe.</p>
-</form></section>
+<p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
+</form></section>{SIGNUP_JS}
 <p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a> · <a href="../{o["out"]}">{o["title"]}</a></p>
 {FOOTER}
 </div></body></html>"""
@@ -863,9 +857,28 @@ def redirect(target):
             f'<meta name="robots" content="noindex"><link rel="canonical" href="{t}"><title>Redirecting</title></head><body><p><a href="{t}">This lesson has moved: click here</a></p>'
             f'<script>location.replace({json.dumps(target)} + location.hash)</script></body></html>')
 
-# Formulaire d'inscription : FormSubmit envoie chaque inscription par e-mail (objet « Masimera sign-up »),
-# et la tâche du matin ajoute les nouvelles adresses à abonnes.txt.
-FORM_ACTION = "https://formsubmit.co/stanislas.morin@gmail.com"
+# Formulaire d'inscription : formulaire Brevo « Masimera sign-up » (double confirmation par e-mail).
+# Les inscrits arrivent directement dans les listes Brevo « Masimera - Greek » (id 4) et « Masimera - Italian » (id 3).
+FORM_ACTION = ("https://33b37a50.sibforms.com/serve/MUIFAO2c8dv0jOnLkL3-on-MvbpextsCIbJxKcY7yEgOdEohVtWHrneQlkNn59KnOsyUvWNvNcuY_4sNz2nTneG4JnSZastrHhWI84RQfBJ3u5C8YkWEPlzSM0A34pX0ik2oPdRg93dYbSjlVcCLtfUT3CUBtDGQx_A_2ux6P39s7y6YMngTzu8SqIPAnjvGv01NnZdwKp6AumZG8Q==")
+BREVO_LISTS = {"Greek": ["4"], "Italian": ["3"], "Greek and Italian": ["4", "3"]}
+
+def form_hidden(default):
+    """Champs cachés du formulaire Brevo. Sans JavaScript, l'inscription va dans la liste de la page ;
+    avec JavaScript (cas normal), SIGNUP_JS envoie la ou les listes choisies dans le menu."""
+    lists = "".join(f'<input type="hidden" name="lists_28[]" value="{i}">' for i in BREVO_LISTS.get(default, ["4"]))
+    return ('<input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            '<input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' + lists)
+
+SIGNUP_JS = ("<script>(function(){var L=" + json.dumps(BREVO_LISTS) + ";"
+  "document.querySelectorAll('form.bsub').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();"
+  "var b=f.querySelector('button'),s=f.querySelector('select'),d=new URLSearchParams();"
+  "d.append('EMAIL',f.querySelector('input[name=EMAIL]').value.trim());"
+  "(L[s?s.value:'Greek']||['4']).forEach(function(x){d.append('lists_28[]',x)});"
+  "d.append('email_address_check','');d.append('locale','en');d.append('html_type','simple');"
+  "b.disabled=true;b.textContent='Sending…';"
+  "fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){"
+  "try{gtag('event','sign_up',{method:'brevo'})}catch(_){}location.href='/confirm.html'})"
+  ".catch(function(){b.disabled=false;b.textContent='Sign up';f.submit()})})})})();</script>")
 
 HOME_CSS = """
 .brand{font-family:var(--text);font-weight:600;font-size:clamp(40px,12vw,64px);line-height:1;margin:6px 0 4px;letter-spacing:-.01em}
@@ -934,19 +947,16 @@ def home_page():
 <li><b>4</b><div><strong>Come back tomorrow</strong><span>A new lesson in your mailbox every morning. All the words you've met stay in your glossary.</span></div></li>
 </ol></section>
 <section class="join" id="join"><h2 style="margin:0">Get it every morning</h2>
-<p>The lesson arrives in your inbox at 6 am, with one button to open it.</p>
-<form action="{FORM_ACTION}" method="POST">
-<input type="hidden" name="_subject" value="Masimera sign-up">
-<input type="hidden" name="_next" value="https://masimera.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p>The lesson arrives in your inbox around 6:30 am (Paris time), with one button to open it.</p>
+<form class="bsub" action="{FORM_ACTION}" method="POST">
+{form_hidden("Greek")}
 <label class="small" for="em">Your email</label>
-<input id="em" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+<input id="em" type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email">
 <label class="small" for="lg">Language</label>
 <select id="lg" name="language"><option>Greek</option><option>Italian</option><option>Greek and Italian</option></select>
 <button class="play" type="submit">Sign up</button>
-<p class="small">Free. One email a day. Reply "stop" to any email to unsubscribe.</p>
-</form></section>
+<p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
+</form></section>{SIGNUP_JS}
 {FOOTER}
 </div></body></html>"""
 
@@ -1131,7 +1141,16 @@ def thanks_page():
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thank you · Masimera</title><meta name="robots" content="noindex">{FONTS}<style>{CSS}</style></head><body><div class="wrap">
 <header><span class="eyebrow">Masimera</span><h1>You're in!</h1>
-<p class="sub">Your first lesson arrives tomorrow morning, around 6 am (Paris time). If you don't see it, check your spam folder.</p></header>
+<p class="sub">Your subscription is confirmed. Your first lesson arrives tomorrow morning, around 6:30 am (Paris time). If you don't see it, check your spam folder.</p></header>
+<p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
+{FOOTER}
+</div></body></html>"""
+
+def confirm_page():
+    return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check your inbox · Masimera</title><meta name="robots" content="noindex">{FONTS}<style>{CSS}</style></head><body><div class="wrap">
+<header><span class="eyebrow">Masimera</span><h1>Almost done!</h1>
+<p class="sub">We've sent you an email. Click the link inside to confirm your subscription. If you don't see it within a few minutes, check your spam folder.</p></header>
 <p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
 {FOOTER}
 </div></body></html>"""
@@ -1145,6 +1164,7 @@ def main():
         build(lang, L)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home_page())
     open(os.path.join(ROOT, "thanks.html"), "w", encoding="utf-8").write(thanks_page())
+    open(os.path.join(ROOT, "confirm.html"), "w", encoding="utf-8").write(confirm_page())
     open(os.path.join(ROOT, "method.html"), "w", encoding="utf-8").write(method_page())
     # anciennes adresses du grec (avant le dossier grec/) → redirection
     for lang, L in LANGS.items():

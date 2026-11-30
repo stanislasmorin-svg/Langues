@@ -27,7 +27,7 @@ def main():
     for lang, L in s.LANGS.items():
         if s.norm(L["list"]) not in lists:
             continue
-        expected = f"Masimera {L['label']} {today}" + (" (test)" if s.MODE == "test" else "")
+        expected = s.campaign_name(L, today)
         if expected not in names:
             missing.append(L["label"])
     if not missing:

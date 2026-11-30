@@ -6,7 +6,7 @@ For each language whose latest lesson is dated today (Paris time):
   1. wait until the lesson page is really online on masimera.com,
   2. skip it if today's campaign already exists in Brevo (no double email),
   3. create the campaign: sent at once if it is past SEND_AT (Paris time), otherwise scheduled for SEND_AT.
-MODE = "test" sends only to the Brevo list "Masimera - Test"; "live" sends to the subscribers' lists.
+Before LIVE_FROM, emails go only to the Brevo list "Masimera - Test"; from LIVE_FROM, to the subscribers' lists.
 """
 import datetime
 import html
@@ -18,7 +18,7 @@ import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
 
-MODE = "test"          # "test" → list "Masimera - Test" only; "live" → subscribers
+LIVE_FROM = "2026-12-01"  # from this day (Paris), emails go to the subscribers' lists; before, to "Masimera - Test"
 SEND_AT = (6, 30)      # not before 6:30 Paris time; sent as soon as the lesson is online after that
 API = "https://api.brevo.com/v3"
 SITE = "https://masimera.com"
@@ -34,6 +34,15 @@ LANGS = {
            "list": "Masimera - Italian", "button": "LA LEZIONE DEL GIORNO"},
 }
 TEST_LIST = "Masimera - Test"
+
+
+def mode(today):
+    """'live' from LIVE_FROM on (subscribers), 'test' before (list Masimera - Test only)."""
+    return "live" if today >= LIVE_FROM else "test"
+
+
+def campaign_name(L, today):
+    return f"Masimera {L['label']} {today}" + (" (test)" if mode(today) == "test" else "")
 
 
 def api(method, path, body=None):
@@ -117,7 +126,7 @@ def main():
         if not lesson or lesson["date"] != today:
             print(f"{lang}: pas de cours daté du {today}.")
             continue
-        name = f"Masimera {L['label']} {today}" + (" (test)" if MODE == "test" else "")
+        name = campaign_name(L, today)
         if names is None:
             names = existing_campaign_names()
         if name in names:
@@ -129,7 +138,7 @@ def main():
             continue
         if lists is None:
             lists = list_ids()
-        target = TEST_LIST if MODE == "test" else L["list"]
+        target = TEST_LIST if mode(today) == "test" else L["list"]
         if norm(target) not in lists:
             raise SystemExit(f"Liste Brevo « {target} » introuvable.")
         link = page + "?utm_source=newsletter&utm_medium=email&utm_campaign=daily_lesson"
