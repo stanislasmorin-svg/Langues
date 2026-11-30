@@ -10552,5 +10552,441 @@
     "quote_en": "The new trial is in 2028."
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Il mare sulle colline",
+  "title_fr": "La mer sur les collines",
+  "title_en": "The sea in the hills",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/museo-geologico-castell-arquato-riapre-fossili/610818/"
+  },
+  "paragraphs": [
+   "Castell'Arquato è un **borgo** (village) **medievale** (medieval) vicino a Piacenza. Si trova sulle **colline** (hills) dell'Emilia. Ma tanto **tempo** (time) fa, qui c'era il **mare** (sea)!",
+   "Nel borgo c'è un museo con la **storia** (story) di questo mare. Il museo era **chiuso** (closed) da due **anni** (years). Domenica 22 novembre ha **aperto** (opened) di nuovo. I **lavori** (works) sul **tetto** (roof) sono **costati** (cost) **circa** (about) 138.000 euro.",
+   "Fino a un milione di anni fa, il mare **arrivava** (reached) dall'Adriatico fino alle Alpi. Nel museo ci sono più di mille **conchiglie** (shells) di **pietra** (stone). Ci sono anche coralli, **ricci** (urchins) di mare e **denti** (teeth) di **squalo** (shark).",
+   "La cosa più **bella** (beautiful) è lo **scheletro** (skeleton) di una **balena** (whale). Ha circa 2,2 milioni di anni! Il museo **porta** (bears) il **nome** (name) di Giuseppe Cortesi. Nel 1793 lui **trovò** (found) il **cranio** (skull) di un **delfino** (dolphin).",
+   "Il museo è in un **vecchio** (old) **edificio** (building). Una volta qui **riposavano** (rested) i **pellegrini** (pilgrims) in **viaggio** (on a journey). Dentro c'è un **soffitto** (ceiling) di **legno** (wood) del Cinquecento. Dalla loggia si **vede** (can see) il **fiume** (river) Po."
+  ],
+  "paragraphs_en": [
+   "Castell'Arquato is a medieval village near Piacenza. It sits in the hills of Emilia. But a long time ago, there was sea here!",
+   "In the village there is a museum with the story of this sea. The museum had been closed for two years. On Sunday 22 November it opened again. The work on the roof cost about 138,000 euros.",
+   "Until a million years ago, the sea reached from the Adriatic all the way to the Alps. In the museum there are more than a thousand shells made of stone. There are also corals, sea urchins and shark teeth.",
+   "The most beautiful thing is the skeleton of a whale. It is about 2.2 million years old! The museum bears the name of Giuseppe Cortesi. In 1793 he found the skull of a dolphin.",
+   "The museum is in an old building. Long ago, pilgrims on their journey rested here. Inside there is a wooden ceiling from the 1500s. From the loggia you can see the river Po."
+  ],
+  "fr": {
+   "borgo": "village",
+   "medievale": "médiéval",
+   "colline": "collines",
+   "tempo": "temps",
+   "mare": "mer",
+   "storia": "histoire",
+   "chiuso": "fermé",
+   "anni": "ans",
+   "aperto": "ouvert",
+   "lavori": "travaux",
+   "tetto": "toit",
+   "costati": "coûté",
+   "circa": "environ",
+   "arrivava": "arrivait",
+   "conchiglie": "coquillages",
+   "pietra": "pierre",
+   "ricci": "oursins",
+   "denti": "dents",
+   "squalo": "requin",
+   "bella": "belle",
+   "scheletro": "squelette",
+   "balena": "baleine",
+   "porta": "porte",
+   "nome": "nom",
+   "trovò": "trouva",
+   "cranio": "crâne",
+   "delfino": "dauphin",
+   "vecchio": "vieux",
+   "edificio": "bâtiment",
+   "riposavano": "se reposaient",
+   "pellegrini": "pèlerins",
+   "viaggio": "voyage",
+   "soffitto": "plafond",
+   "legno": "bois",
+   "vede": "voit",
+   "fiume": "fleuve"
+  },
+  "lemma": {
+   "aperto": "aprire",
+   "costati": "costare",
+   "arrivava": "arrivare",
+   "porta": "portare",
+   "trovò": "trovare",
+   "vede": "vedere"
+  },
+  "examples": {
+   "borgo": [
+    [
+     "Il borgo è piccolo e tranquillo.",
+     "The village is small and quiet.",
+     "Le village est petit et tranquille."
+    ],
+    [
+     "Domenica andiamo in un borgo vicino.",
+     "On Sunday we're going to a nearby village.",
+     "Dimanche, on va dans un village voisin."
+    ]
+   ],
+   "colline": [
+    [
+     "Le colline sono verdi in primavera.",
+     "The hills are green in spring.",
+     "Les collines sont vertes au printemps."
+    ],
+    [
+     "Abitiamo tra le colline.",
+     "We live among the hills.",
+     "Nous habitons dans les collines."
+    ]
+   ],
+   "tempo": [
+    [
+     "Non ho tempo oggi.",
+     "I don't have time today.",
+     "Je n'ai pas le temps aujourd'hui."
+    ],
+    [
+     "Che tempo fa a Roma?",
+     "What's the weather like in Rome?",
+     "Quel temps fait-il à Rome ?"
+    ]
+   ],
+   "mare": [
+    [
+     "D'estate andiamo al mare.",
+     "In summer we go to the sea.",
+     "L'été, on va à la mer."
+    ],
+    [
+     "Il mare oggi è calmo.",
+     "The sea is calm today.",
+     "La mer est calme aujourd'hui."
+    ]
+   ],
+   "storia": [
+    [
+     "Il nonno racconta una storia.",
+     "Grandpa is telling a story.",
+     "Grand-père raconte une histoire."
+    ],
+    [
+     "Questa storia è vera.",
+     "This story is true.",
+     "Cette histoire est vraie."
+    ]
+   ],
+   "chiuso": [
+    [
+     "Il negozio è chiuso il lunedì.",
+     "The shop is closed on Mondays.",
+     "Le magasin est fermé le lundi."
+    ],
+    [
+     "Il bar è chiuso per ferie.",
+     "The bar is closed for the holidays.",
+     "Le bar est fermé pour congés."
+    ]
+   ],
+   "anni": [
+    [
+     "Mia figlia ha sei anni.",
+     "My daughter is six years old.",
+     "Ma fille a six ans."
+    ],
+    [
+     "Vivo qui da dieci anni.",
+     "I've lived here for ten years.",
+     "J'habite ici depuis dix ans."
+    ]
+   ],
+   "aperto": [
+    [
+     "Ho aperto la finestra.",
+     "I opened the window.",
+     "J'ai ouvert la fenêtre."
+    ],
+    [
+     "Apro il negozio alle nove.",
+     "I open the shop at nine.",
+     "J'ouvre le magasin à neuf heures."
+    ]
+   ],
+   "lavori": [
+    [
+     "Ci sono lavori sulla strada.",
+     "There are roadworks on the street.",
+     "Il y a des travaux dans la rue."
+    ],
+    [
+     "I lavori in casa finiscono domani.",
+     "The work on the house ends tomorrow.",
+     "Les travaux à la maison finissent demain."
+    ]
+   ],
+   "tetto": [
+    [
+     "Il gatto dorme sul tetto.",
+     "The cat is sleeping on the roof.",
+     "Le chat dort sur le toit."
+    ],
+    [
+     "Il tetto della casa è rosso.",
+     "The roof of the house is red.",
+     "Le toit de la maison est rouge."
+    ]
+   ],
+   "costati": [
+    [
+     "I biglietti sono costati venti euro.",
+     "The tickets cost twenty euros.",
+     "Les billets ont coûté vingt euros."
+    ],
+    [
+     "Quanto costa un caffè qui?",
+     "How much does a coffee cost here?",
+     "Combien coûte un café ici ?"
+    ]
+   ],
+   "arrivava": [
+    [
+     "Il treno arrivava sempre in ritardo.",
+     "The train always arrived late.",
+     "Le train arrivait toujours en retard."
+    ],
+    [
+     "Io arrivo a casa alle sei.",
+     "I get home at six.",
+     "J'arrive à la maison à six heures."
+    ]
+   ],
+   "conchiglie": [
+    [
+     "I bambini cercano conchiglie in spiaggia.",
+     "The kids are looking for shells on the beach.",
+     "Les enfants cherchent des coquillages sur la plage."
+    ],
+    [
+     "Ho tre conchiglie sul tavolo.",
+     "I have three shells on the table.",
+     "J'ai trois coquillages sur la table."
+    ]
+   ],
+   "denti": [
+    [
+     "Lavati i denti prima di dormire.",
+     "Brush your teeth before sleeping.",
+     "Brosse-toi les dents avant de dormir."
+    ],
+    [
+     "Mi fanno male i denti.",
+     "My teeth hurt.",
+     "J'ai mal aux dents."
+    ]
+   ],
+   "bella": [
+    [
+     "Che bella giornata!",
+     "What a beautiful day!",
+     "Quelle belle journée !"
+    ],
+    [
+     "La piazza è molto bella.",
+     "The square is very beautiful.",
+     "La place est très belle."
+    ]
+   ],
+   "nome": [
+    [
+     "Come si chiama? Non ricordo il nome.",
+     "What's it called? I don't remember the name.",
+     "Comment ça s'appelle ? Je ne me souviens pas du nom."
+    ],
+    [
+     "Scrivi il nome sul foglio.",
+     "Write the name on the sheet.",
+     "Écris le nom sur la feuille."
+    ]
+   ],
+   "trovò": [
+    [
+     "Mio padre trovò lavoro a Milano.",
+     "My father found work in Milan.",
+     "Mon père trouva du travail à Milan."
+    ],
+    [
+     "Non trovo le chiavi di casa.",
+     "I can't find my house keys.",
+     "Je ne trouve pas les clés de la maison."
+    ]
+   ],
+   "vecchio": [
+    [
+     "Il mio telefono è vecchio.",
+     "My phone is old.",
+     "Mon téléphone est vieux."
+    ],
+    [
+     "Abitiamo in un vecchio palazzo.",
+     "We live in an old building.",
+     "Nous habitons dans un vieil immeuble."
+    ]
+   ],
+   "edificio": [
+    [
+     "L'edificio ha cinque piani.",
+     "The building has five floors.",
+     "Le bâtiment a cinq étages."
+    ],
+    [
+     "La scuola è in un edificio nuovo.",
+     "The school is in a new building.",
+     "L'école est dans un bâtiment neuf."
+    ]
+   ],
+   "legno": [
+    [
+     "Il tavolo è di legno.",
+     "The table is made of wood.",
+     "La table est en bois."
+    ],
+    [
+     "Mi piace l'odore del legno.",
+     "I like the smell of wood.",
+     "J'aime l'odeur du bois."
+    ]
+   ],
+   "vede": [
+    [
+     "Da qui si vede il mare.",
+     "You can see the sea from here.",
+     "D'ici, on voit la mer."
+    ],
+    [
+     "Io vedo i miei amici stasera.",
+     "I'm seeing my friends tonight.",
+     "Je vois mes amis ce soir."
+    ]
+   ],
+   "fiume": [
+    [
+     "Il fiume passa in mezzo alla città.",
+     "The river runs through the middle of the city.",
+     "Le fleuve traverse le centre de la ville."
+    ],
+    [
+     "Camminiamo lungo il fiume.",
+     "We walk along the river.",
+     "Nous marchons le long du fleuve."
+    ]
+   ],
+   "viaggio": [
+    [
+     "Buon viaggio!",
+     "Have a good trip!",
+     "Bon voyage !"
+    ],
+    [
+     "Il viaggio in treno dura due ore.",
+     "The train journey lasts two hours.",
+     "Le voyage en train dure deux heures."
+    ]
+   ],
+   "porta": [
+    [
+     "Il bar porta il nome del nonno.",
+     "The bar bears grandpa's name.",
+     "Le bar porte le nom du grand-père."
+    ],
+    [
+     "Io porto il pane a casa.",
+     "I bring the bread home.",
+     "J'apporte le pain à la maison."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "trovò",
+    "gr": "trovare",
+    "en": "to find",
+    "fr": "trouver"
+   },
+   {
+    "word": "arrivava",
+    "gr": "arrivare",
+    "en": "to arrive, to reach",
+    "fr": "arriver"
+   },
+   {
+    "word": "costati",
+    "gr": "costare",
+    "en": "to cost",
+    "fr": "coûter"
+   },
+   {
+    "word": "porta",
+    "gr": "portare",
+    "en": "to bring, to carry, to bear",
+    "fr": "porter, apporter"
+   },
+   {
+    "word": "colline",
+    "gr": "colline",
+    "en": "hills",
+    "fr": "collines"
+   },
+   {
+    "word": "conchiglie",
+    "gr": "conchiglie",
+    "en": "shells",
+    "fr": "coquillages"
+   },
+   {
+    "word": "legno",
+    "gr": "legno",
+    "en": "wood",
+    "fr": "bois"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quando ha aperto di nuovo il museo?",
+    "choices": [
+     "Domenica 22 novembre",
+     "Il 31 febbraio",
+     "Fra mille anni"
+    ],
+    "quote": "Domenica 22 novembre ha aperto di nuovo.",
+    "quote_en": "On Sunday 22 November it opened again."
+   },
+   {
+    "q": "Quanto sono costati i lavori sul tetto?",
+    "choices": [
+     "Circa 138.000 euro",
+     "Due caffè",
+     "Un miliardo di euro"
+    ],
+    "quote": "I lavori sul tetto sono costati circa 138.000 euro.",
+    "quote_en": "The work on the roof cost about 138,000 euros."
+   },
+   {
+    "q": "Che cosa trovò Giuseppe Cortesi nel 1793?",
+    "choices": [
+     "Il cranio di un delfino",
+     "Un telefono",
+     "Una pizza"
+    ],
+    "quote": "Nel 1793 lui trovò il cranio di un delfino.",
+    "quote_en": "In 1793 he found the skull of a dolphin."
+   }
+  ]
  }
 ]

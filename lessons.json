@@ -18514,5 +18514,443 @@
     "quote_en": "They worked with travel agencies, mainly from Romania."
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Ένα παλιό σπίτι στην Κυψέλη",
+  "title_fr": "Une vieille maison à Kypseli",
+  "title_en": "An old house in Kypseli",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/culture/design/ena-spiti-opoy-ezisan-apo-biomihanoi-mehri-maestroi"
+  },
+  "paragraphs": [
+   "Η Κυψέλη είναι μια παλιά **γειτονιά** (neighborhood) της Αθήνας. Εκεί υπάρχει ένα **κτίριο** (building) από το 1920. Τα **ταβάνια** (ceilings) του είναι πολύ **ψηλά** (high), περίπου πέντε **μέτρα** (meters)!",
+   "Σε ένα **διαμέρισμα** (apartment) του κτιρίου **έζησαν** (lived) πολλοί άνθρωποι. Πρώτα έζησαν **πλούσιοι** (rich) άνθρωποι με **εργοστάσια** (factories). Μετά έζησε εκεί ο Αλέξανδρος Μυράτ, ένας **μαέστρος** (conductor), με τη **γυναίκα** (wife) του.",
+   "Σήμερα εδώ **μένει** (lives) ο Νίκος Παλαιολόγος. Αυτός **σχεδιάζει** (designs) τα δικά του **έπιπλα** (furniture). Μένει εδώ έξι **χρόνια** (years).",
+   "Ο Νίκος **κράτησε** (kept) τα παλιά **παντζούρια** (shutters) και τις παλιές **πόρτες** (doors). Το **πάτωμα** (floor) όμως είναι **καινούργιο** (new). Η **κουζίνα** (kitchen) είναι τώρα σε άλλο **σημείο** (spot).",
+   "Στο σπίτι υπάρχουν μάσκες, **κεραμικά** (ceramics) και πολλή **τέχνη** (art). Σε ένα δωμάτιο για **διάβασμα** (reading), η **ταπετσαρία** (wallpaper) έχει **ζωγραφιές** (drawings) με μπλε **στυλό** (pen)!",
+   "Κάθε **Κυριακή** (Sunday) ο Νίκος **χρησιμοποιεί** (uses) ένα **θυμιατό** (incense burner) από το σπίτι των **γονιών** (parents) του. Κάνει και **πάρτι** (parties). Ένα πάρτι είχε **θέμα** (theme) τη Μαρία Κάλλας και τον Ωνάση. Ο Νίκος **λέει** (says): «Κάθε σπίτι σου λέει την **ιστορία** (story) του.»"
+  ],
+  "paragraphs_en": [
+   "Kypseli is an old neighborhood of Athens. There is a building there from 1920. Its ceilings are very high, about five meters!",
+   "Many people lived in an apartment in this building. First, rich people with factories lived there. Then Alexandros Myrat, a conductor, lived there with his wife.",
+   "Today Nikos Palaiologos lives here. He designs his own furniture. He has lived here for six years.",
+   "Nikos kept the old shutters and the old doors. But the floor is new. The kitchen is now in a different spot.",
+   "In the house there are masks, ceramics and a lot of art. In a reading room, the wallpaper has drawings in blue pen!",
+   "Every Sunday, Nikos uses an incense burner from his parents' home. He also throws parties. One party had Maria Callas and Onassis as its theme. Nikos says: \"Every house tells you its story.\""
+  ],
+  "fr": {
+   "γειτονιά": "quartier",
+   "κτίριο": "immeuble",
+   "ταβάνια": "plafonds",
+   "ψηλά": "hauts",
+   "μέτρα": "mètres",
+   "διαμέρισμα": "appartement",
+   "έζησαν": "ont vécu",
+   "πλούσιοι": "riches",
+   "εργοστάσια": "usines",
+   "μαέστρος": "chef d'orchestre",
+   "γυναίκα": "femme, épouse",
+   "μένει": "habite",
+   "σχεδιάζει": "dessine, conçoit",
+   "έπιπλα": "meubles",
+   "χρόνια": "ans",
+   "κράτησε": "a gardé",
+   "παντζούρια": "volets",
+   "πόρτες": "portes",
+   "πάτωμα": "sol, parquet",
+   "καινούργιο": "neuf",
+   "κουζίνα": "cuisine",
+   "σημείο": "endroit",
+   "κεραμικά": "céramiques",
+   "τέχνη": "art",
+   "διάβασμα": "lecture",
+   "ταπετσαρία": "papier peint",
+   "ζωγραφιές": "dessins",
+   "στυλό": "stylo",
+   "Κυριακή": "dimanche",
+   "χρησιμοποιεί": "utilise",
+   "θυμιατό": "encensoir",
+   "γονιών": "parents",
+   "πάρτι": "fêtes",
+   "θέμα": "thème",
+   "λέει": "dit",
+   "ιστορία": "histoire"
+  },
+  "lemma": {
+   "έζησαν": "ζω",
+   "μένει": "μένω",
+   "σχεδιάζει": "σχεδιάζω",
+   "κράτησε": "κρατάω",
+   "χρησιμοποιεί": "χρησιμοποιώ",
+   "λέει": "λέω"
+  },
+  "examples": {
+   "γειτονιά": [
+    [
+     "Η γειτονιά μας είναι ήσυχη.",
+     "Our neighborhood is quiet.",
+     "Notre quartier est calme."
+    ],
+    [
+     "Στη γειτονιά υπάρχει ένας φούρνος.",
+     "There is a bakery in the neighborhood.",
+     "Il y a une boulangerie dans le quartier."
+    ]
+   ],
+   "κτίριο": [
+    [
+     "Το κτίριο έχει πέντε ορόφους.",
+     "The building has five floors.",
+     "L'immeuble a cinq étages."
+    ],
+    [
+     "Μένω σε ένα παλιό κτίριο.",
+     "I live in an old building.",
+     "J'habite dans un vieil immeuble."
+    ]
+   ],
+   "ψηλά": [
+    [
+     "Τα δέντρα εδώ είναι ψηλά.",
+     "The trees here are tall.",
+     "Les arbres ici sont hauts."
+    ],
+    [
+     "Τα ράφια είναι πολύ ψηλά.",
+     "The shelves are very high.",
+     "Les étagères sont très hautes."
+    ]
+   ],
+   "διαμέρισμα": [
+    [
+     "Το διαμέρισμα έχει δύο δωμάτια.",
+     "The apartment has two rooms.",
+     "L'appartement a deux pièces."
+    ],
+    [
+     "Ψάχνω διαμέρισμα κοντά στο μετρό.",
+     "I'm looking for an apartment near the metro.",
+     "Je cherche un appartement près du métro."
+    ]
+   ],
+   "έζησαν": [
+    [
+     "Οι παππούδες μου έζησαν στη Θεσσαλονίκη.",
+     "My grandparents lived in Thessaloniki.",
+     "Mes grands-parents ont vécu à Thessalonique."
+    ],
+    [
+     "Τώρα ζω στην Αθήνα με την οικογένειά μου.",
+     "Now I live in Athens with my family.",
+     "Maintenant je vis à Athènes avec ma famille."
+    ]
+   ],
+   "πλούσιοι": [
+    [
+     "Οι γείτονές μας είναι πλούσιοι.",
+     "Our neighbors are rich.",
+     "Nos voisins sont riches."
+    ],
+    [
+     "Δεν είμαστε πλούσιοι, αλλά είμαστε χαρούμενοι.",
+     "We're not rich, but we're happy.",
+     "Nous ne sommes pas riches, mais nous sommes heureux."
+    ]
+   ],
+   "γυναίκα": [
+    [
+     "Η γυναίκα του είναι γιατρός.",
+     "His wife is a doctor.",
+     "Sa femme est médecin."
+    ],
+    [
+     "Μια γυναίκα περιμένει το λεωφορείο.",
+     "A woman is waiting for the bus.",
+     "Une femme attend le bus."
+    ]
+   ],
+   "μένει": [
+    [
+     "Η αδερφή μου μένει στο Παγκράτι.",
+     "My sister lives in Pangrati.",
+     "Ma sœur habite à Pangrati."
+    ],
+    [
+     "Εγώ μένω στον τρίτο όροφο.",
+     "I live on the third floor.",
+     "Moi, j'habite au troisième étage."
+    ]
+   ],
+   "σχεδιάζει": [
+    [
+     "Η Μαρία σχεδιάζει ρούχα.",
+     "Maria designs clothes.",
+     "Maria dessine des vêtements."
+    ],
+    [
+     "Φέτος σχεδιάζω ένα ταξίδι στην Κρήτη.",
+     "This year I'm planning a trip to Crete.",
+     "Cette année, je prépare un voyage en Crète."
+    ]
+   ],
+   "έπιπλα": [
+    [
+     "Τα έπιπλα είναι από ξύλο.",
+     "The furniture is made of wood.",
+     "Les meubles sont en bois."
+    ],
+    [
+     "Αγοράσαμε καινούργια έπιπλα για το σαλόνι.",
+     "We bought new furniture for the living room.",
+     "Nous avons acheté de nouveaux meubles pour le salon."
+    ]
+   ],
+   "χρόνια": [
+    [
+     "Δουλεύω εδώ δέκα χρόνια.",
+     "I've been working here for ten years.",
+     "Je travaille ici depuis dix ans."
+    ],
+    [
+     "Πριν από χρόνια, εδώ ήταν ένα σινεμά.",
+     "Years ago, there was a cinema here.",
+     "Il y a des années, il y avait un cinéma ici."
+    ]
+   ],
+   "κράτησε": [
+    [
+     "Η γιαγιά κράτησε όλα τα γράμματα.",
+     "Grandma kept all the letters.",
+     "Grand-mère a gardé toutes les lettres."
+    ],
+    [
+     "Εγώ κρατάω την ομπρέλα σου.",
+     "I'm holding your umbrella.",
+     "Moi, je tiens ton parapluie."
+    ]
+   ],
+   "πόρτες": [
+    [
+     "Οι πόρτες του μετρό ανοίγουν.",
+     "The metro doors are opening.",
+     "Les portes du métro s'ouvrent."
+    ],
+    [
+     "Κλείσε τις πόρτες, κάνει κρύο.",
+     "Close the doors, it's cold.",
+     "Ferme les portes, il fait froid."
+    ]
+   ],
+   "πάτωμα": [
+    [
+     "Το πάτωμα είναι βρεγμένο.",
+     "The floor is wet.",
+     "Le sol est mouillé."
+    ],
+    [
+     "Το παιδί παίζει στο πάτωμα.",
+     "The child is playing on the floor.",
+     "L'enfant joue par terre."
+    ]
+   ],
+   "καινούργιο": [
+    [
+     "Έχω καινούργιο κινητό.",
+     "I have a new phone.",
+     "J'ai un nouveau portable."
+    ],
+    [
+     "Το αυτοκίνητό τους είναι καινούργιο.",
+     "Their car is new.",
+     "Leur voiture est neuve."
+    ]
+   ],
+   "κουζίνα": [
+    [
+     "Η μαμά είναι στην κουζίνα.",
+     "Mom is in the kitchen.",
+     "Maman est dans la cuisine."
+    ],
+    [
+     "Η κουζίνα μας είναι μικρή.",
+     "Our kitchen is small.",
+     "Notre cuisine est petite."
+    ]
+   ],
+   "τέχνη": [
+    [
+     "Μου αρέσει πολύ η τέχνη.",
+     "I really like art.",
+     "J'aime beaucoup l'art."
+    ],
+    [
+     "Το μουσείο έχει μοντέρνα τέχνη.",
+     "The museum has modern art.",
+     "Le musée a de l'art moderne."
+    ]
+   ],
+   "ζωγραφιές": [
+    [
+     "Τα παιδιά κάνουν ζωγραφιές.",
+     "The kids are making drawings.",
+     "Les enfants font des dessins."
+    ],
+    [
+     "Στον τοίχο έχω δύο ζωγραφιές.",
+     "I have two drawings on the wall.",
+     "J'ai deux dessins au mur."
+    ]
+   ],
+   "Κυριακή": [
+    [
+     "Την Κυριακή τρώμε με τους παππούδες.",
+     "On Sunday we eat with the grandparents.",
+     "Le dimanche, on mange avec les grands-parents."
+    ],
+    [
+     "Η λαϊκή δεν είναι ανοιχτή την Κυριακή.",
+     "The street market isn't open on Sunday.",
+     "Le marché n'est pas ouvert le dimanche."
+    ]
+   ],
+   "χρησιμοποιεί": [
+    [
+     "Ο μπαμπάς χρησιμοποιεί το λεωφορείο.",
+     "Dad uses the bus.",
+     "Papa prend le bus."
+    ],
+    [
+     "Συχνά χρησιμοποιώ το κινητό για χάρτη.",
+     "I often use my phone as a map.",
+     "J'utilise souvent mon portable comme carte."
+    ]
+   ],
+   "γονιών": [
+    [
+     "Πάω στο σπίτι των γονιών μου.",
+     "I'm going to my parents' house.",
+     "Je vais chez mes parents."
+    ],
+    [
+     "Το αυτοκίνητο των γονιών μου είναι παλιό.",
+     "My parents' car is old.",
+     "La voiture de mes parents est vieille."
+    ]
+   ],
+   "θέμα": [
+    [
+     "Ποιο είναι το θέμα της συνάντησης;",
+     "What is the topic of the meeting?",
+     "Quel est le sujet de la réunion ?"
+    ],
+    [
+     "Δεν υπάρχει θέμα, έλα αύριο.",
+     "No problem, come tomorrow.",
+     "Pas de souci, viens demain."
+    ]
+   ],
+   "λέει": [
+    [
+     "Ο οδηγός λέει ότι αργούμε.",
+     "The driver says we're late.",
+     "Le chauffeur dit qu'on est en retard."
+    ],
+    [
+     "Πάντα λέω καλημέρα στον γείτονα.",
+     "I always say good morning to the neighbor.",
+     "Je dis toujours bonjour au voisin."
+    ]
+   ],
+   "ιστορία": [
+    [
+     "Η γιαγιά λέει μια ιστορία.",
+     "Grandma is telling a story.",
+     "Grand-mère raconte une histoire."
+    ],
+    [
+     "Αυτή η ιστορία είναι αληθινή.",
+     "This story is true.",
+     "Cette histoire est vraie."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "κράτησε",
+    "gr": "κρατάω",
+    "en": "to keep, to hold",
+    "fr": "garder, tenir"
+   },
+   {
+    "word": "σχεδιάζει",
+    "gr": "σχεδιάζω",
+    "en": "to design, to plan",
+    "fr": "concevoir, prévoir"
+   },
+   {
+    "word": "χρησιμοποιεί",
+    "gr": "χρησιμοποιώ",
+    "en": "to use",
+    "fr": "utiliser"
+   },
+   {
+    "word": "μένει",
+    "gr": "μένω",
+    "en": "to live, to stay",
+    "fr": "habiter, rester"
+   },
+   {
+    "word": "γειτονιά",
+    "gr": "γειτονιά",
+    "en": "neighborhood",
+    "fr": "quartier"
+   },
+   {
+    "word": "πάτωμα",
+    "gr": "πάτωμα",
+    "en": "floor",
+    "fr": "sol"
+   },
+   {
+    "word": "ζωγραφιές",
+    "gr": "ζωγραφιές",
+    "en": "drawings",
+    "fr": "dessins"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο ψηλά είναι τα ταβάνια;",
+    "choices": [
+     "Περίπου πέντε μέτρα",
+     "Δέκα εκατοστά",
+     "Ένα χιλιόμετρο"
+    ],
+    "quote": "Τα ταβάνια του είναι πολύ ψηλά, περίπου πέντε μέτρα!",
+    "quote_en": "Its ceilings are very high, about five meters!"
+   },
+   {
+    "q": "Πόσα χρόνια μένει εδώ ο Νίκος;",
+    "choices": [
+     "Έξι χρόνια",
+     "Πέντε λεπτά",
+     "Τριακόσια χρόνια"
+    ],
+    "quote": "Μένει εδώ έξι χρόνια.",
+    "quote_en": "He has lived here for six years."
+   },
+   {
+    "q": "Με τι είναι οι ζωγραφιές στην ταπετσαρία;",
+    "choices": [
+     "Με μπλε στυλό",
+     "Με σοκολάτα",
+     "Με κέτσαπ"
+    ],
+    "quote": "Σε ένα δωμάτιο για διάβασμα, η ταπετσαρία έχει ζωγραφιές με μπλε στυλό!",
+    "quote_en": "In a reading room, the wallpaper has drawings in blue pen!"
+   }
+  ]
  }
 ]
