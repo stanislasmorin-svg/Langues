@@ -107,15 +107,12 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 <section id="rev" style="text-align:left;margin-top:12px" hidden><h2>Words to review</h2><ul class="miss" id="miss"></ul></section>
 <section class="signup"><h2>Want a new lesson and quiz every morning?</h2>
 <p>A real news story in simple Greek, with audio and the hard words translated. Free, one email a day.</p>
-<form action="https://formsubmit.co/stanislas.morin@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Masimera sign-up">
-<input type="hidden" name="_next" value="https://masimera.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
+<form class="bsub" action="https://33b37a50.sibforms.com/serve/MUIFAO2c8dv0jOnLkL3-on-MvbpextsCIbJxKcY7yEgOdEohVtWHrneQlkNn59KnOsyUvWNvNcuY_4sNz2nTneG4JnSZastrHhWI84RQfBJ3u5C8YkWEPlzSM0A34pX0ik2oPdRg93dYbSjlVcCLtfUT3CUBtDGQx_A_2ux6P39s7y6YMngTzu8SqIPAnjvGv01NnZdwKp6AumZG8Q==" method="POST">
+<input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><input type="hidden" name="lists_28[]" value="4">
+<input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
 <select name="language" aria-label="Language"><option selected>Greek</option><option>Italian</option><option>Greek and Italian</option></select>
 <button class="play" type="submit">Sign up</button>
-</form></section>
+</form></section><script>(function(){var L={"Greek": ["4"], "Italian": ["3"], "Greek and Italian": ["4", "3"]};document.querySelectorAll('form.bsub').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button'),s=f.querySelector('select'),d=new URLSearchParams();d.append('EMAIL',f.querySelector('input[name=EMAIL]').value.trim());(L[s?s.value:'Greek']||['4']).forEach(function(x){d.append('lists_28[]',x)});d.append('email_address_check','');d.append('locale','en');d.append('html_type','simple');b.disabled=true;b.textContent='Sending…';fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){try{gtag('event','sign_up',{method:'brevo'})}catch(_){}location.href='/confirm.html'}).catch(function(){b.disabled=false;b.textContent='Sign up';f.submit()})})})})();</script>
 <p class="row"><a href="../cours/2026-11-11.html">← Back to the lesson</a> · <a href="../mots.html">All words</a></p>
 </div>
 <footer class="sitefoot"><a href="/method.html">The Masimera method</a><span>·</span><a href="/">Home</a></footer>

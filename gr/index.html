@@ -86,19 +86,16 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 <li><b>4</b><div><strong>Come back tomorrow</strong><span>A new lesson in your mailbox every morning. All the words you've met stay in <a href="mots.html">All words</a>.</span></div></li>
 </ol></section>
 <section class="join" id="join"><h2 style="margin:0">Get it every morning</h2>
-<p>The lesson arrives in your inbox at 6 am, with one button to open it.</p>
-<form action="https://formsubmit.co/stanislas.morin@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Masimera sign-up">
-<input type="hidden" name="_next" value="https://masimera.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p>The lesson arrives in your inbox around 6:30 am (Paris time), with one button to open it.</p>
+<form class="bsub" action="https://33b37a50.sibforms.com/serve/MUIFAO2c8dv0jOnLkL3-on-MvbpextsCIbJxKcY7yEgOdEohVtWHrneQlkNn59KnOsyUvWNvNcuY_4sNz2nTneG4JnSZastrHhWI84RQfBJ3u5C8YkWEPlzSM0A34pX0ik2oPdRg93dYbSjlVcCLtfUT3CUBtDGQx_A_2ux6P39s7y6YMngTzu8SqIPAnjvGv01NnZdwKp6AumZG8Q==" method="POST">
+<input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><input type="hidden" name="lists_28[]" value="4">
 <label class="small" for="em">Your email</label>
-<input id="em" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+<input id="em" type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email">
 <label class="small" for="lg">Language</label>
 <select id="lg" name="language"><option selected>Greek</option><option>Italian</option><option>Greek and Italian</option></select>
 <button class="play" type="submit">Sign up</button>
-<p class="small">Free. One email a day. Reply "stop" to any email to unsubscribe.</p>
-</form></section>
+<p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
+</form></section><script>(function(){var L={"Greek": ["4"], "Italian": ["3"], "Greek and Italian": ["4", "3"]};document.querySelectorAll('form.bsub').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button'),s=f.querySelector('select'),d=new URLSearchParams();d.append('EMAIL',f.querySelector('input[name=EMAIL]').value.trim());(L[s?s.value:'Greek']||['4']).forEach(function(x){d.append('lists_28[]',x)});d.append('email_address_check','');d.append('locale','en');d.append('html_type','simple');b.disabled=true;b.textContent='Sending…';fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){try{gtag('event','sign_up',{method:'brevo'})}catch(_){}location.href='/confirm.html'}).catch(function(){b.disabled=false;b.textContent='Sign up';f.submit()})})})})();</script>
 <p class="row"><a href="mots.html">All words (FR · EN · ΕΛ)</a> · <a href="../it/">Italian of the day</a></p>
 <footer class="sitefoot"><a href="/method.html">The Masimera method</a><span>·</span><a href="/">Home</a></footer>
 </div></body></html>
