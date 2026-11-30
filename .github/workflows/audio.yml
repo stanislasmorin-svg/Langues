@@ -49,6 +49,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      - name: Envoyer l'e-mail du jour (Brevo)
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python3 tools/send_brevo.py
       - name: Prévenir Bing (IndexNow)
         if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: |
