@@ -1,0 +1,1006 @@
+{
+ "el": [
+  {
+   "sujet": "Achille",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Agamemnon",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Alexandre le Grand",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Aliki Vougiouklaki",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Anticythère, la machine",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Antigone",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Aphrodite",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Apollon",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Archimède",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Aristophane",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Aristote",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Aristote Onassis",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Artémis",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Athéna",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "L'Atlantide",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Bataille de Marathon",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Bataille de Navarin",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Bataille de Salamine",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Bouboulina",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Canal de Corinthe, sa construction",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Catastrophe d'Asie Mineure (1922)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Cavafy",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Cheval de Troie",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Chute de Constantinople (1453)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Le cyclope Polyphème",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Dédale et Icare",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Déméter",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Diogène",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Dionysios Solomos et l'hymne national",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Dionysos",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "El Greco",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Elytis",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Eschyle",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Ésope et ses fables",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Euclide",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Euripide",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Euro 2004, la Grèce championne",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Famine d'Athènes (1941-1942)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Fondation de Constantinople",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Giannis Antetokounmpo",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Hadès et Perséphone",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Hadjidakis (Manos)",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Hélène de Troie",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Héraclès et ses douze travaux",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Hermès",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Hérodote",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Hippocrate",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Homère",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Hypatie",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Irène Papas",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Jason et la Toison d'or",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Jeux olympiques antiques",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Jeux olympiques d'Athènes 2004",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Jeux olympiques de 1896",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Justinien et Sainte-Sophie",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Kapodistrias",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Kazantzakis",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Knossos, la découverte",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Kolokotronis",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Léonidas et les Thermopyles",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Lord Byron et Missolonghi",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Maria Callas",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Markos Vamvakaris et le rebetiko",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Médée",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Mélina Mercouri",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Minotaure et Thésée",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Nana Mouskouri",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Narcisse",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Non du 28 octobre 1940 (Ochi)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Œdipe",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Oracle de Delphes",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Orphée et Eurydice",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Pandore",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Parthénon, sa construction",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Pénélope",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Périclès",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Persée et Méduse",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Phidias",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Platon",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Polytechnique, 17 novembre 1973",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Poséidon",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Prométhée",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Pythagore",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Révolution grecque de 1821",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Santorin, l'éruption minoenne",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Sappho",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Schliemann et l'or de Mycènes",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Seferis",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Sisyphe",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Socrate",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Sophocle",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Spyridon Louis",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Théodorakis",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Thucydide",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Ulysse et l'Odyssée",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Vangelis",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Venizélos",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Vénus de Milo, la découverte",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Yannis Ritsos",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Zeus",
+   "type": "mythe",
+   "fait": null
+  }
+ ],
+ "it": [
+  {
+   "sujet": "Alessandro Manzoni",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Alessandro Volta",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Amerigo Vespucci",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Anna Magnani",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Antonio Meucci et le téléphone",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Arlequin et la commedia dell'arte",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Artemisia Gentileschi",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Auguste, premier empereur",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Bataille de Lépante",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "La Befana",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Le Bernin",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Boccace",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Botticelli",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Brunelleschi et la coupole de Florence",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Caravage",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Carnaval de Venise",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Casanova",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Cavour",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Christophe Colomb",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Cicéron",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Colisée, sa construction",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Collodi et Pinocchio",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Coupe du monde 1982",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Dante",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Domenico Modugno et Volare",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Donatello",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Énée",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "L'enlèvement des Sabines",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Enrico Caruso",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Enrico Fermi",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Enzo Ferrari",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Éruption du Vésuve et Pompéi",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Expédition des Mille (Garibaldi)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Falcone et Borsellino",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Fausto Coppi",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Fellini",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Fiat 500, sa naissance",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "François d'Assise",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Galilée",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Giacomo Leopardi",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Gianni Rodari",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Gina Lollobrigida",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Giorgio Armani",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Giotto",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Giro d'Italia, le premier (1909)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Hadrien",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Hannibal traverse les Alpes",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Inondation de Florence (1966)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Italo Calvino",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Jules César",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Laurent de Médicis",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Léonard de Vinci",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Libération du 25 avril 1945",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Lucio Dalla",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Lucrèce Borgia",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Machiavel",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Marc Aurèle",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Marcello Mastroianni",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "La marche sur Rome (1922)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Marco Polo",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Marconi",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Maria Montessori",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Michel-Ange",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Mina",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Modigliani",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Morricone",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Naissance de la République (1946)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Néron",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Nutella, son invention",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Les oies du Capitole",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Ovide",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Palio de Sienne",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Panthéon de Rome",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Pavarotti",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Pétrarque",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Pirandello",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Pizza Margherita, sa naissance",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Primo Levi",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Puccini",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Raphaël",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Rita Levi-Montalcini",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Roberto Benigni",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Rome devient capitale (1871)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Romulus et Rémus",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Rossini",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "La Sibylle de Cumes",
+   "type": "mythe",
+   "fait": null
+  },
+  {
+   "sujet": "Sophia Loren",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Spartacus",
+   "type": "personnage",
+   "fait": null
+  },
+  {
+   "sujet": "Stradivarius",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Titien",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Totò",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Tour de Pise, sa construction",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Umberto Eco",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Unification de l'Italie (1861)",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Valentino Rossi",
+   "type": "célébrité",
+   "fait": null
+  },
+  {
+   "sujet": "Venise, la naissance",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Verdi",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Vespa, son invention",
+   "type": "événement",
+   "fait": null
+  },
+  {
+   "sujet": "Virgile",
+   "type": "artiste",
+   "fait": null
+  },
+  {
+   "sujet": "Vivaldi",
+   "type": "artiste",
+   "fait": null
+  }
+ ]
+}
