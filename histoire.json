@@ -3,1004 +3,1970 @@
   {
    "sujet": "Achille",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "greek-language.gr (« Πόροι για τα Ομηρικά έπη »)",
+    "extraits du Wikipédia grec (talon, Styx, tendon)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Agamemnon",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Alexandre le Grand",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Aliki Vougiouklaki",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Anticythère, la machine",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Antigone",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Aphrodite",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Apollon",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Archimède",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Aristophane",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Aristote",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Aristote Onassis",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Artémis",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Athéna",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "L'Atlantide",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Bataille de Marathon",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Bataille de Navarin",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Bataille de Salamine",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Bouboulina",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Canal de Corinthe, sa construction",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Catastrophe d'Asie Mineure (1922)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Cavafy",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Cheval de Troie",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Chute de Constantinople (1453)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Le cyclope Polyphème",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Dédale et Icare",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Déméter",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Diogène",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Dionysios Solomos et l'hymne national",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Dionysos",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "El Greco",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Elytis",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Eschyle",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Ésope et ses fables",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Euclide",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Euripide",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Euro 2004, la Grèce championne",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Famine d'Athènes (1941-1942)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Fondation de Constantinople",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Giannis Antetokounmpo",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Hadès et Perséphone",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hadjidakis (Manos)",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hélène de Troie",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Héraclès et ses douze travaux",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hermès",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hérodote",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hippocrate",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Homère",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Hypatie",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Irène Papas",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Jason et la Toison d'or",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Jeux olympiques antiques",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Jeux olympiques d'Athènes 2004",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Jeux olympiques de 1896",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Justinien et Sainte-Sophie",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Kapodistrias",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Kazantzakis",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Knossos, la découverte",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Kolokotronis",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Léonidas et les Thermopyles",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Lord Byron et Missolonghi",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Maria Callas",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Markos Vamvakaris et le rebetiko",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Médée",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Mélina Mercouri",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Minotaure et Thésée",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Nana Mouskouri",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Narcisse",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Non du 28 octobre 1940 (Ochi)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Œdipe",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Oracle de Delphes",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Orphée et Eurydice",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Pandore",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Parthénon, sa construction",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Pénélope",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Périclès",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Persée et Méduse",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Phidias",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "pas de biographie sur sansimera.gr : utiliser les pages sur le Parthénon (sansimera.gr) + extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Platon",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Polytechnique, 17 novembre 1973",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Poséidon",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Prométhée",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Pythagore",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Révolution grecque de 1821",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Santorin, l'éruption minoenne",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Sappho",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Schliemann et l'or de Mycènes",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Seferis",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Sisyphe",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Socrate",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr (anecdotes et citations)"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Sophocle",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Spyridon Louis",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": true
   },
   {
    "sujet": "Théodorakis",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Thucydide",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (« Αρχαία Ελληνική Γραμματολογία » et anthologie)",
+    "sansimera.gr",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Ulysse et l'Odyssée",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Vangelis",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Venizélos",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Vénus de Milo, la découverte",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Yannis Ritsos",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "sansimera.gr",
+    "presse grecque",
+    "extraits du Wikipédia grec"
+   ],
+   "verifie": false
   },
   {
    "sujet": "Zeus",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
+    "extraits du Wikipédia grec (résultats de recherche)"
+   ],
+   "verifie": false
   }
  ],
  "it": [
   {
    "sujet": "Alessandro Manzoni",
    "type": "artiste",
-   "fait": "2026-12-01"
+   "fait": "2026-12-01",
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Alessandro Volta",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Amerigo Vespucci",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Anna Magnani",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Antonio Meucci et le téléphone",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Arlequin et la commedia dell'arte",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Artemisia Gentileschi",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Auguste, premier empereur",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Bataille de Lépante",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "La Befana",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Le Bernin",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Boccace",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Botticelli",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Brunelleschi et la coupole de Florence",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Caravage",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Carnaval de Venise",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Casanova",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Cavour",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Christophe Colomb",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Cicéron",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Colisée, sa construction",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Collodi et Pinocchio",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Coupe du monde 1982",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Dante",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Domenico Modugno et Volare",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Donatello",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Énée",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "L'enlèvement des Sabines",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Enrico Caruso",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Enrico Fermi",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Enzo Ferrari",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Éruption du Vésuve et Pompéi",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Expédition des Mille (Garibaldi)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Falcone et Borsellino",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Fausto Coppi",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Fellini",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Fiat 500, sa naissance",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "François d'Assise",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Galilée",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Giacomo Leopardi",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Gianni Rodari",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Gina Lollobrigida",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Giorgio Armani",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Giotto",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Giro d'Italia, le premier (1909)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Hadrien",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Hannibal traverse les Alpes",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Inondation de Florence (1966)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Italo Calvino",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Jules César",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Laurent de Médicis",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Léonard de Vinci",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Libération du 25 avril 1945",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Lucio Dalla",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Lucrèce Borgia",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Machiavel",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Marc Aurèle",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Marcello Mastroianni",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "La marche sur Rome (1922)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Marco Polo",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Marconi",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Maria Montessori",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Michel-Ange",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Mina",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Modigliani",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Morricone",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Naissance de la République (1946)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Néron",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Nutella, son invention",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Les oies du Capitole",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Ovide",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Palio de Sienne",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Panthéon de Rome",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Pavarotti",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Pétrarque",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Pirandello",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Pizza Margherita, sa naissance",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Primo Levi",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Puccini",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Raphaël",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Rita Levi-Montalcini",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Roberto Benigni",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Rome devient capitale (1871)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Romulus et Rémus",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Rossini",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "La Sibylle de Cumes",
    "type": "mythe",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Sophia Loren",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Spartacus",
    "type": "personnage",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Stradivarius",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Titien",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Totò",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Tour de Pise, sa construction",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Umberto Eco",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Unification de l'Italie (1861)",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Valentino Rossi",
    "type": "célébrité",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Venise, la naissance",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Verdi",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Vespa, son invention",
    "type": "événement",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Virgile",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   },
   {
    "sujet": "Vivaldi",
    "type": "artiste",
-   "fait": null
+   "fait": null,
+   "sources": [
+    "it.wikipedia.org",
+    "treccani.it (dont « Enciclopedia dei ragazzi »)"
+   ]
   }
  ]
 }
