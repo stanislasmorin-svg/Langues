@@ -11,6 +11,10 @@
   "fr": "concourir, s'affronter",
   "en": "to compete"
  },
+ "ακολουθώ": {
+  "fr": "suivre",
+  "en": "to follow"
+ },
  "ακούω": {
   "fr": "écouter, entendre",
   "en": "to listen, to hear"
@@ -510,6 +514,10 @@
  "φεύγω": {
   "fr": "partir",
   "en": "to leave"
+ },
+ "φοβάμαι": {
+  "fr": "avoir peur",
+  "en": "to be afraid"
  },
  "φτάνω": {
   "fr": "arriver, suffire",

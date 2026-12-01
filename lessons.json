@@ -18952,5 +18952,444 @@
     "quote_en": "In a reading room, the wallpaper has drawings in blue pen!"
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Μια ταινία για τον Νίκο Ξυλούρη",
+  "title_fr": "Un film sur Nikos Xylouris",
+  "title_en": "A film about Nikos Xylouris",
+  "source": {
+   "name": "To Vima",
+   "url": "https://www.tovima.gr/2026/11/30/culture/ksasteria-ksekinisan-ta-gyrismata-tis-neas-paragogis-tis-tanweer-gia-ti-zoi-tou-nikou-ksylouri"
+  },
+  "paragraphs": [
+   "Ο Νίκος Ξυλούρης ήταν ένας πολύ αγαπημένος **τραγουδιστής** (singer) από την Κρήτη. Οι **άνθρωποι** (people) τον **λένε** (call) «ο Αρχάγγελος της Κρήτης». Τώρα **ξεκίνησαν** (started) τα **γυρίσματα** (filming) μιας **ταινίας** (film) για τη **ζωή** (life) του. Η ταινία **λέγεται** (is called) «Ξαστεριά».",
+   "Τις **πρώτες** (first) **μέρες** (days) η ομάδα **δούλεψε** (worked) στην Κρήτη. Εκεί **γεννήθηκε** (was born) ο Νίκος. Οι **σκηνές** (scenes) δείχνουν τα **παιδικά** (childhood) του **χρόνια** (years) στο **χωριό** (village) του, στα Ανώγεια. **Σύντομα** (soon) τα γυρίσματα θα **πάνε** (will go) στην Αθήνα.",
+   "Η ταινία **ακολουθεί** (follows) τον Νίκο από την Κρήτη στην Αθήνα. Είναι τα χρόνια της **δικτατορίας** (dictatorship). Εκεί η **φωνή** (voice) του γίνεται **σύμβολο** (symbol) για την **ελευθερία** (freedom). Μετά **έρχεται** (comes) μια **αρρώστια** (illness). Ο Νίκος **φοβάται** (is afraid) ότι θα **χάσει** (will lose) τη φωνή του.",
+   "Η **γυναίκα** (wife) του, η Ουρανία, και η **κόρη** (daughter) του, η Ρηνιώ, **βοήθησαν** (helped) με τις **ιστορίες** (stories) τους. Ο **σκηνοθέτης** (director) είναι ο Άγγελος Φραντζής. Τον Νίκο **παίζει** (plays) ο **ηθοποιός** (actor) Μάρκος Παπαδοκωνσταντάκης. Η ταινία θα **βγει** (will come out) στους **κινηματογράφους** (cinemas) το 2027. Τη φτιάχνουν μαζί με το Netflix."
+  ],
+  "paragraphs_en": [
+   "Nikos Xylouris was a much-loved singer from Crete. People call him \"the Archangel of Crete\". Now filming has started on a film about his life. The film is called \"Xasteria\".",
+   "For the first days the team worked in Crete. That is where Nikos was born. The scenes show his childhood years in his village, Anogia. Soon the filming will move to Athens.",
+   "The film follows Nikos from Crete to Athens. These are the years of the dictatorship. There his voice becomes a symbol of freedom. Then an illness comes. Nikos is afraid that he will lose his voice.",
+   "His wife, Ourania, and his daughter, Rinio, helped with their stories. The director is Angelos Frantzis. The actor Markos Papadokonstantakis plays Nikos. The film will come out in cinemas in 2027. It is being made together with Netflix."
+  ],
+  "fr": {
+   "τραγουδιστής": "chanteur",
+   "άνθρωποι": "les gens",
+   "λένε": "appellent",
+   "ξεκίνησαν": "ont commencé",
+   "γυρίσματα": "tournage",
+   "ταινίας": "film",
+   "ζωή": "vie",
+   "λέγεται": "s'appelle",
+   "πρώτες": "premiers",
+   "μέρες": "jours",
+   "δούλεψε": "a travaillé",
+   "γεννήθηκε": "est né",
+   "σκηνές": "scènes",
+   "παιδικά": "d'enfance",
+   "χρόνια": "années",
+   "χωριό": "village",
+   "Σύντομα": "bientôt",
+   "πάνε": "iront",
+   "ακολουθεί": "suit",
+   "δικτατορίας": "dictature",
+   "φωνή": "voix",
+   "σύμβολο": "symbole",
+   "ελευθερία": "liberté",
+   "έρχεται": "vient",
+   "αρρώστια": "maladie",
+   "φοβάται": "a peur",
+   "χάσει": "perdra",
+   "γυναίκα": "femme, épouse",
+   "κόρη": "fille",
+   "βοήθησαν": "ont aidé",
+   "ιστορίες": "histoires",
+   "σκηνοθέτης": "réalisateur",
+   "παίζει": "joue",
+   "ηθοποιός": "acteur",
+   "βγει": "sortira",
+   "κινηματογράφους": "cinémas"
+  },
+  "lemma": {
+   "λένε": "λέω",
+   "ξεκίνησαν": "ξεκινάω",
+   "δούλεψε": "δουλεύω",
+   "πάνε": "πηγαίνω",
+   "ακολουθεί": "ακολουθώ",
+   "έρχεται": "έρχομαι",
+   "φοβάται": "φοβάμαι",
+   "χάσει": "χάνω",
+   "βοήθησαν": "βοηθάω",
+   "παίζει": "παίζω",
+   "βγει": "βγαίνω"
+  },
+  "examples": {
+   "τραγουδιστής": [
+    [
+     "Ο τραγουδιστής είναι πολύ καλός.",
+     "The singer is very good.",
+     "Le chanteur est très bon."
+    ],
+    [
+     "Ο αδερφός μου είναι τραγουδιστής.",
+     "My brother is a singer.",
+     "Mon frère est chanteur."
+    ]
+   ],
+   "λένε": [
+    [
+     "Πώς σε λένε;",
+     "What's your name?",
+     "Comment tu t'appelles ?"
+    ],
+    [
+     "Δεν λέω ψέματα.",
+     "I don't tell lies.",
+     "Je ne dis pas de mensonges."
+    ]
+   ],
+   "ξεκίνησαν": [
+    [
+     "Τα μαθήματα ξεκίνησαν χθες.",
+     "The lessons started yesterday.",
+     "Les cours ont commencé hier."
+    ],
+    [
+     "Κάθε πρωί ξεκινάω με καφέ.",
+     "Every morning I start with coffee.",
+     "Chaque matin, je commence par un café."
+    ]
+   ],
+   "ταινίας": [
+    [
+     "Το τέλος της ταινίας είναι ωραίο.",
+     "The end of the film is nice.",
+     "La fin du film est belle."
+    ],
+    [
+     "Ξέρεις τον τίτλο της ταινίας;",
+     "Do you know the film's title?",
+     "Tu connais le titre du film ?"
+    ]
+   ],
+   "ζωή": [
+    [
+     "Η ζωή στην Αθήνα είναι ακριβή.",
+     "Life in Athens is expensive.",
+     "La vie à Athènes est chère."
+    ],
+    [
+     "Αγαπώ τη ζωή στο νησί.",
+     "I love life on the island.",
+     "J'aime la vie sur l'île."
+    ]
+   ],
+   "μέρες": [
+    [
+     "Θα μείνω τρεις μέρες.",
+     "I will stay three days.",
+     "Je resterai trois jours."
+    ],
+    [
+     "Οι μέρες είναι κρύες τώρα.",
+     "The days are cold now.",
+     "Les jours sont froids maintenant."
+    ]
+   ],
+   "δούλεψε": [
+    [
+     "Ο Γιάννης δούλεψε όλη μέρα.",
+     "Yannis worked all day.",
+     "Yannis a travaillé toute la journée."
+    ],
+    [
+     "Εγώ δουλεύω σε ένα γραφείο.",
+     "I work in an office.",
+     "Je travaille dans un bureau."
+    ]
+   ],
+   "χρόνια": [
+    [
+     "Μένω εδώ δέκα χρόνια.",
+     "I've lived here for ten years.",
+     "J'habite ici depuis dix ans."
+    ],
+    [
+     "Πόσα χρόνια είσαι στην Αθήνα;",
+     "How many years have you been in Athens?",
+     "Depuis combien d'années es-tu à Athènes ?"
+    ]
+   ],
+   "χωριό": [
+    [
+     "Το χωριό είναι πολύ ήσυχο.",
+     "The village is very quiet.",
+     "Le village est très calme."
+    ],
+    [
+     "Πάμε στο χωριό το Πάσχα.",
+     "We go to the village at Easter.",
+     "Nous allons au village à Pâques."
+    ]
+   ],
+   "Σύντομα": [
+    [
+     "Σύντομα έρχεται το λεωφορείο.",
+     "The bus is coming soon.",
+     "Le bus arrive bientôt."
+    ],
+    [
+     "Σύντομα θα φάμε.",
+     "We will eat soon.",
+     "Nous allons bientôt manger."
+    ]
+   ],
+   "πάνε": [
+    [
+     "Τα παιδιά θα πάνε σινεμά.",
+     "The children will go to the cinema.",
+     "Les enfants iront au cinéma."
+    ],
+    [
+     "Κάθε μέρα πηγαίνω στη δουλειά με το μετρό.",
+     "Every day I go to work by metro.",
+     "Chaque jour, je vais au travail en métro."
+    ]
+   ],
+   "ακολουθεί": [
+    [
+     "Ο σκύλος ακολουθεί τον Γιώργο.",
+     "The dog follows Giorgos.",
+     "Le chien suit Giorgos."
+    ],
+    [
+     "Εγώ ακολουθώ τον χάρτη στο κινητό.",
+     "I follow the map on my phone.",
+     "Je suis la carte sur mon téléphone."
+    ]
+   ],
+   "φωνή": [
+    [
+     "Έχεις πολύ ωραία φωνή.",
+     "You have a very nice voice.",
+     "Tu as une très belle voix."
+    ],
+    [
+     "Μίλα με χαμηλή φωνή, παρακαλώ.",
+     "Speak in a low voice, please.",
+     "Parle à voix basse, s'il te plaît."
+    ]
+   ],
+   "έρχεται": [
+    [
+     "Το λεωφορείο έρχεται σε πέντε λεπτά.",
+     "The bus comes in five minutes.",
+     "Le bus arrive dans cinq minutes."
+    ],
+    [
+     "Περίμενε, έρχομαι αμέσως!",
+     "Wait, I'm coming right away!",
+     "Attends, j'arrive tout de suite !"
+    ]
+   ],
+   "αρρώστια": [
+    [
+     "Η αρρώστια του δεν είναι σοβαρή.",
+     "His illness is not serious.",
+     "Sa maladie n'est pas grave."
+    ],
+    [
+     "Μετά την αρρώστια είμαι κουρασμένος.",
+     "After the illness I'm tired.",
+     "Après la maladie, je suis fatigué."
+    ]
+   ],
+   "φοβάται": [
+    [
+     "Η γάτα φοβάται τη βροχή.",
+     "The cat is afraid of the rain.",
+     "Le chat a peur de la pluie."
+    ],
+    [
+     "Δεν φοβάμαι το σκοτάδι.",
+     "I'm not afraid of the dark.",
+     "Je n'ai pas peur du noir."
+    ]
+   ],
+   "χάσει": [
+    [
+     "Ο Νίκος θα χάσει το τρένο.",
+     "Nikos will miss the train.",
+     "Nikos va rater le train."
+    ],
+    [
+     "Συχνά χάνω τα κλειδιά μου.",
+     "I often lose my keys.",
+     "Je perds souvent mes clés."
+    ]
+   ],
+   "γυναίκα": [
+    [
+     "Η γυναίκα μου μαγειρεύει πολύ καλά.",
+     "My wife cooks very well.",
+     "Ma femme cuisine très bien."
+    ],
+    [
+     "Μια γυναίκα περιμένει στη στάση.",
+     "A woman is waiting at the stop.",
+     "Une femme attend à l'arrêt."
+    ]
+   ],
+   "κόρη": [
+    [
+     "Η κόρη μου πάει σχολείο.",
+     "My daughter goes to school.",
+     "Ma fille va à l'école."
+    ],
+    [
+     "Έχετε γιο ή κόρη;",
+     "Do you have a son or a daughter?",
+     "Vous avez un fils ou une fille ?"
+    ]
+   ],
+   "βοήθησαν": [
+    [
+     "Οι φίλοι μου με βοήθησαν πολύ.",
+     "My friends helped me a lot.",
+     "Mes amis m'ont beaucoup aidé."
+    ],
+    [
+     "Πάντα βοηθάω τη μαμά μου.",
+     "I always help my mum.",
+     "J'aide toujours ma maman."
+    ]
+   ],
+   "ιστορίες": [
+    [
+     "Ο παππούς λέει ωραίες ιστορίες.",
+     "Grandpa tells nice stories.",
+     "Grand-père raconte de belles histoires."
+    ],
+    [
+     "Τα παιδιά αγαπούν τις ιστορίες.",
+     "Children love stories.",
+     "Les enfants adorent les histoires."
+    ]
+   ],
+   "παίζει": [
+    [
+     "Το παιδί παίζει στο πάρκο.",
+     "The child is playing in the park.",
+     "L'enfant joue au parc."
+    ],
+    [
+     "Το Σάββατο παίζω τάβλι.",
+     "On Saturday I play backgammon.",
+     "Le samedi, je joue au tavli."
+    ]
+   ],
+   "ηθοποιός": [
+    [
+     "Ο ηθοποιός είναι πολύ γνωστός.",
+     "The actor is very well known.",
+     "L'acteur est très connu."
+    ],
+    [
+     "Η φίλη μου είναι ηθοποιός.",
+     "My friend is an actress.",
+     "Mon amie est actrice."
+    ]
+   ],
+   "βγει": [
+    [
+     "Ο ήλιος θα βγει σε λίγο.",
+     "The sun will come out soon.",
+     "Le soleil va bientôt sortir."
+    ],
+    [
+     "Κάθε βράδυ βγαίνω με φίλους.",
+     "Every evening I go out with friends.",
+     "Chaque soir, je sors avec des amis."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "φοβάται",
+    "gr": "φοβάμαι",
+    "en": "to be afraid",
+    "fr": "avoir peur"
+   },
+   {
+    "word": "χάσει",
+    "gr": "χάνω",
+    "en": "to lose",
+    "fr": "perdre"
+   },
+   {
+    "word": "ακολουθεί",
+    "gr": "ακολουθώ",
+    "en": "to follow",
+    "fr": "suivre"
+   },
+   {
+    "word": "βγει",
+    "gr": "βγαίνω",
+    "en": "to go out, to come out",
+    "fr": "sortir"
+   },
+   {
+    "word": "αρρώστια",
+    "gr": "αρρώστια",
+    "en": "illness",
+    "fr": "maladie"
+   },
+   {
+    "word": "κόρη",
+    "gr": "κόρη",
+    "en": "daughter",
+    "fr": "fille"
+   },
+   {
+    "word": "χωριό",
+    "gr": "χωριό",
+    "en": "village",
+    "fr": "village"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πού δούλεψε η ομάδα τις πρώτες μέρες;",
+    "choices": [
+     "Στην Κρήτη",
+     "Στον Βόρειο Πόλο",
+     "Σε μια πισίνα"
+    ],
+    "quote": "Τις πρώτες μέρες η ομάδα δούλεψε στην Κρήτη.",
+    "quote_en": "For the first days the team worked in Crete."
+   },
+   {
+    "q": "Ποιος παίζει τον Νίκο στην ταινία;",
+    "choices": [
+     "Ο Μάρκος Παπαδοκωνσταντάκης",
+     "Ένας παπαγάλος",
+     "Ο Άγιος Βασίλης"
+    ],
+    "quote": "Τον Νίκο παίζει ο ηθοποιός Μάρκος Παπαδοκωνσταντάκης.",
+    "quote_en": "The actor Markos Papadokonstantakis plays Nikos."
+   },
+   {
+    "q": "Πότε θα βγει η ταινία στους κινηματογράφους;",
+    "choices": [
+     "Το 2027",
+     "Το 1850",
+     "Σε δέκα λεπτά"
+    ],
+    "quote": "Η ταινία θα βγει στους κινηματογράφους το 2027.",
+    "quote_en": "The film will come out in cinemas in 2027."
+   }
+  ]
  }
 ]

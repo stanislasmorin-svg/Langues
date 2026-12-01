@@ -10988,5 +10988,447 @@
     "quote_en": "In 1793 he found the skull of a dolphin."
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Alessandro Manzoni, lo scrittore di Milano",
+  "title_fr": "Alessandro Manzoni, l'écrivain de Milan",
+  "title_en": "Alessandro Manzoni, the writer from Milan",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Manzoniano"
+  },
+  "paragraphs": [
+   "Alessandro Manzoni è uno **scrittore** (writer) molto **famoso** (famous). **Nacque** (was born) a Milano il 7 marzo 1785. Sua **madre** (mother) si chiamava Giulia. Il **nonno** (grandfather) era Cesare Beccaria, un uomo **importante** (important). Alessandro lo **vide** (saw) una **volta** (time) sola.",
+   "Da **giovane** (young) Alessandro **giocava** (gambled) d'azzardo al Teatro alla Scala. Un **poeta** (poet), Vincenzo Monti, lo **sgridò** (scolded). Allora lui **smise** (stopped). Nel 1808 **sposò** (married) Enrichetta Blondel. **Ebbero** (they had) dieci **figli** (children).",
+   "Manzoni stava spesso male. Aveva **paura** (fear) degli **spazi** (spaces) aperti. Nel 1821 **lesse** (read) sul **giornale** (newspaper) della **morte** (death) di Napoleone. In tre **giorni** (days) **scrisse** (wrote) una **poesia** (poem): «Il cinque maggio».",
+   "Il suo **libro** (book) più famoso è «I promessi sposi». **Uscì** (came out) nel 1827. Poi Manzoni **andò** (went) a Firenze per **cambiare** (to change) la **lingua** (language) del libro. La **versione** (version) **finale** (final) uscì nel 1840.",
+   "**Visse** (he lived) a Milano nella sua **casa** (house) di via Morone. **Morì** (he died) il 22 maggio 1873. Un anno dopo, Giuseppe Verdi **diresse** (conducted) per lui una **grande** (great) Messa da Requiem."
+  ],
+  "paragraphs_en": [
+   "Alessandro Manzoni is a very famous writer. He was born in Milan on 7 March 1785. His mother was called Giulia. His grandfather was Cesare Beccaria, an important man. Alessandro saw him only once.",
+   "As a young man, Alessandro gambled at the Teatro alla Scala. A poet, Vincenzo Monti, scolded him. So he stopped. In 1808 he married Enrichetta Blondel. They had ten children.",
+   "Manzoni was often unwell. He was afraid of open spaces. In 1821 he read in the newspaper about Napoleon's death. In three days he wrote a poem: \"Il cinque maggio\" (\"The Fifth of May\").",
+   "His most famous book is \"The Betrothed\". It came out in 1827. Then Manzoni went to Florence to change the language of the book. The final version came out in 1840.",
+   "He lived in Milan in his house on via Morone. He died on 22 May 1873. A year later, Giuseppe Verdi conducted a great Requiem Mass for him."
+  ],
+  "fr": {
+   "scrittore": "écrivain",
+   "famoso": "célèbre",
+   "Nacque": "naquit",
+   "madre": "mère",
+   "nonno": "grand-père",
+   "importante": "important",
+   "vide": "vit",
+   "volta": "fois",
+   "giovane": "jeune",
+   "giocava": "jouait (de l'argent)",
+   "poeta": "poète",
+   "sgridò": "gronda",
+   "smise": "arrêta",
+   "sposò": "épousa",
+   "Ebbero": "eurent",
+   "figli": "enfants",
+   "paura": "peur",
+   "spazi": "espaces",
+   "lesse": "lut",
+   "giornale": "journal",
+   "morte": "mort",
+   "giorni": "jours",
+   "scrisse": "écrivit",
+   "poesia": "poème",
+   "libro": "livre",
+   "Uscì": "sortit",
+   "andò": "alla",
+   "cambiare": "changer",
+   "lingua": "langue",
+   "versione": "version",
+   "finale": "finale",
+   "Visse": "vécut",
+   "casa": "maison",
+   "Morì": "mourut",
+   "diresse": "dirigea",
+   "grande": "grande"
+  },
+  "lemma": {
+   "Nacque": "nascere",
+   "vide": "vedere",
+   "giocava": "giocare",
+   "smise": "smettere",
+   "sposò": "sposare",
+   "lesse": "leggere",
+   "scrisse": "scrivere",
+   "Uscì": "uscire",
+   "andò": "andare",
+   "cambiare": "cambiare",
+   "Visse": "vivere",
+   "Morì": "morire"
+  },
+  "examples": {
+   "scrittore": [
+    [
+     "Mio zio è uno scrittore.",
+     "My uncle is a writer.",
+     "Mon oncle est écrivain."
+    ],
+    [
+     "Questo scrittore vive a Roma.",
+     "This writer lives in Rome.",
+     "Cet écrivain vit à Rome."
+    ]
+   ],
+   "Nacque": [
+    [
+     "Nacque in un piccolo paese.",
+     "He was born in a small town.",
+     "Il naquit dans un petit village."
+    ],
+    [
+     "Ogni primavera nasce un vitellino.",
+     "Every spring a little calf is born.",
+     "Chaque printemps, un petit veau naît."
+    ]
+   ],
+   "madre": [
+    [
+     "Mia madre fa una torta.",
+     "My mother is making a cake.",
+     "Ma mère fait un gâteau."
+    ],
+    [
+     "Chiamo mia madre ogni sera.",
+     "I call my mother every evening.",
+     "J'appelle ma mère chaque soir."
+    ]
+   ],
+   "nonno": [
+    [
+     "Il nonno legge il giornale.",
+     "Grandpa is reading the newspaper.",
+     "Grand-père lit le journal."
+    ],
+    [
+     "Domenica pranziamo dal nonno.",
+     "On Sunday we have lunch at Grandpa's.",
+     "Dimanche, nous déjeunons chez grand-père."
+    ]
+   ],
+   "vide": [
+    [
+     "Lei vide il mare per la prima volta.",
+     "She saw the sea for the first time.",
+     "Elle vit la mer pour la première fois."
+    ],
+    [
+     "Dalla finestra vedo il parco.",
+     "From the window I see the park.",
+     "De la fenêtre, je vois le parc."
+    ]
+   ],
+   "volta": [
+    [
+     "Vado in palestra una volta a settimana.",
+     "I go to the gym once a week.",
+     "Je vais à la salle une fois par semaine."
+    ],
+    [
+     "Questa volta pago io.",
+     "This time I'm paying.",
+     "Cette fois, c'est moi qui paie."
+    ]
+   ],
+   "giocava": [
+    [
+     "Da bambino giocava sempre a calcio.",
+     "As a child he always played football.",
+     "Enfant, il jouait toujours au foot."
+    ],
+    [
+     "Il sabato gioco a carte con mio padre.",
+     "On Saturday I play cards with my father.",
+     "Le samedi, je joue aux cartes avec mon père."
+    ]
+   ],
+   "smise": [
+    [
+     "Mio padre smise di fumare.",
+     "My father stopped smoking.",
+     "Mon père arrêta de fumer."
+    ],
+    [
+     "Smetto di lavorare alle sei.",
+     "I stop working at six.",
+     "J'arrête de travailler à six heures."
+    ]
+   ],
+   "sposò": [
+    [
+     "Mia nonna si sposò a vent'anni.",
+     "My grandmother got married at twenty.",
+     "Ma grand-mère se maria à vingt ans."
+    ],
+    [
+     "Il prete sposa due ragazzi oggi.",
+     "The priest marries two young people today.",
+     "Le prêtre marie deux jeunes aujourd'hui."
+    ]
+   ],
+   "figli": [
+    [
+     "Hai figli?",
+     "Do you have children?",
+     "Tu as des enfants ?"
+    ],
+    [
+     "I miei figli vanno a scuola.",
+     "My children go to school.",
+     "Mes enfants vont à l'école."
+    ]
+   ],
+   "paura": [
+    [
+     "Ho paura dei cani.",
+     "I'm afraid of dogs.",
+     "J'ai peur des chiens."
+    ],
+    [
+     "Non avere paura, è tutto ok.",
+     "Don't be afraid, everything's fine.",
+     "N'aie pas peur, tout va bien."
+    ]
+   ],
+   "lesse": [
+    [
+     "Lei lesse la lettera in silenzio.",
+     "She read the letter in silence.",
+     "Elle lut la lettre en silence."
+    ],
+    [
+     "La sera leggo un libro a letto.",
+     "In the evening I read a book in bed.",
+     "Le soir, je lis un livre au lit."
+    ]
+   ],
+   "giornale": [
+    [
+     "Compro il giornale al bar.",
+     "I buy the newspaper at the café.",
+     "J'achète le journal au café."
+    ],
+    [
+     "Il giornale è sul tavolo.",
+     "The newspaper is on the table.",
+     "Le journal est sur la table."
+    ]
+   ],
+   "morte": [
+    [
+     "La morte del gatto è triste.",
+     "The cat's death is sad.",
+     "La mort du chat est triste."
+    ],
+    [
+     "Dopo la morte del nonno, vendono la casa.",
+     "After Grandpa's death, they're selling the house.",
+     "Après la mort de grand-père, ils vendent la maison."
+    ]
+   ],
+   "giorni": [
+    [
+     "Resto a Napoli tre giorni.",
+     "I'm staying in Naples three days.",
+     "Je reste trois jours à Naples."
+    ],
+    [
+     "I giorni passano in fretta.",
+     "The days go by quickly.",
+     "Les jours passent vite."
+    ]
+   ],
+   "scrisse": [
+    [
+     "Mi scrisse una cartolina da Roma.",
+     "He wrote me a postcard from Rome.",
+     "Il m'écrivit une carte postale de Rome."
+    ],
+    [
+     "Scrivo un messaggio a Marco.",
+     "I'm writing a message to Marco.",
+     "J'écris un message à Marco."
+    ]
+   ],
+   "libro": [
+    [
+     "Questo libro è molto bello.",
+     "This book is very nice.",
+     "Ce livre est très beau."
+    ],
+    [
+     "Ho lasciato il libro sul treno.",
+     "I left the book on the train.",
+     "J'ai laissé le livre dans le train."
+    ]
+   ],
+   "Uscì": [
+    [
+     "Uscì di casa senza ombrello.",
+     "He left home without an umbrella.",
+     "Il sortit de chez lui sans parapluie."
+    ],
+    [
+     "Esco con gli amici stasera.",
+     "I'm going out with friends tonight.",
+     "Je sors avec des amis ce soir."
+    ]
+   ],
+   "andò": [
+    [
+     "Ieri Luca andò al mercato.",
+     "Yesterday Luca went to the market.",
+     "Hier, Luca alla au marché."
+    ],
+    [
+     "Vado al lavoro in autobus.",
+     "I go to work by bus.",
+     "Je vais au travail en bus."
+    ]
+   ],
+   "cambiare": [
+    [
+     "Devo cambiare treno a Bologna.",
+     "I have to change trains in Bologna.",
+     "Je dois changer de train à Bologne."
+    ],
+    [
+     "Oggi cambio le lenzuola.",
+     "Today I'm changing the sheets.",
+     "Aujourd'hui, je change les draps."
+    ]
+   ],
+   "lingua": [
+    [
+     "Il greco è una lingua bella.",
+     "Greek is a beautiful language.",
+     "Le grec est une belle langue."
+    ],
+    [
+     "Che lingua parli a casa?",
+     "What language do you speak at home?",
+     "Quelle langue parles-tu à la maison ?"
+    ]
+   ],
+   "casa": [
+    [
+     "La mia casa è vicino al mare.",
+     "My house is near the sea.",
+     "Ma maison est près de la mer."
+    ],
+    [
+     "Torno a casa alle otto.",
+     "I get home at eight.",
+     "Je rentre à la maison à huit heures."
+    ]
+   ],
+   "Visse": [
+    [
+     "Visse a Torino per molti anni.",
+     "He lived in Turin for many years.",
+     "Il vécut à Turin pendant de nombreuses années."
+    ],
+    [
+     "Vivo in un appartamento piccolo.",
+     "I live in a small apartment.",
+     "Je vis dans un petit appartement."
+    ]
+   ],
+   "Morì": [
+    [
+     "Morì in un giorno di pioggia.",
+     "He died on a rainy day.",
+     "Il mourut un jour de pluie."
+    ],
+    [
+     "Senza acqua, la pianta muore.",
+     "Without water, the plant dies.",
+     "Sans eau, la plante meurt."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "smise",
+    "gr": "smettere",
+    "en": "to stop",
+    "fr": "arrêter"
+   },
+   {
+    "word": "sposò",
+    "gr": "sposare",
+    "en": "to marry",
+    "fr": "épouser, marier"
+   },
+   {
+    "word": "Nacque",
+    "gr": "nascere",
+    "en": "to be born",
+    "fr": "naître"
+   },
+   {
+    "word": "Uscì",
+    "gr": "uscire",
+    "en": "to go out, to come out",
+    "fr": "sortir"
+   },
+   {
+    "word": "nonno",
+    "gr": "nonno",
+    "en": "grandfather",
+    "fr": "grand-père"
+   },
+   {
+    "word": "paura",
+    "gr": "paura",
+    "en": "fear",
+    "fr": "peur"
+   },
+   {
+    "word": "giornale",
+    "gr": "giornale",
+    "en": "newspaper",
+    "fr": "journal"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quando nacque Alessandro Manzoni?",
+    "choices": [
+     "Il 7 marzo 1785",
+     "Ieri sera",
+     "Nel 3000"
+    ],
+    "quote": "Nacque a Milano il 7 marzo 1785.",
+    "quote_en": "He was born in Milan on 7 March 1785."
+   },
+   {
+    "q": "Quanti figli ebbero Alessandro ed Enrichetta?",
+    "choices": [
+     "Dieci",
+     "Trecento",
+     "Mille"
+    ],
+    "quote": "Ebbero dieci figli.",
+    "quote_en": "They had ten children."
+   },
+   {
+    "q": "In quanti giorni scrisse «Il cinque maggio»?",
+    "choices": [
+     "In tre giorni",
+     "In cento anni",
+     "In un secondo"
+    ],
+    "quote": "In tre giorni scrisse una poesia: «Il cinque maggio».",
+    "quote_en": "In three days he wrote a poem: \"Il cinque maggio\"."
+   }
+  ]
  }
 ]

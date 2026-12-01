@@ -203,6 +203,10 @@
   "fr": "manger",
   "en": "to eat"
  },
+ "morire": {
+  "fr": "mourir",
+  "en": "to die"
+ },
  "nascere": {
   "fr": "naître",
   "en": "to be born"
@@ -379,6 +383,10 @@
   "fr": "arranger, ranger",
   "en": "to fix up, to tidy"
  },
+ "smettere": {
+  "fr": "arrêter",
+  "en": "to stop"
+ },
  "spendere": {
   "fr": "dépenser",
   "en": "to spend"
@@ -386,6 +394,10 @@
  "spiegare": {
   "fr": "expliquer",
   "en": "to explain"
+ },
+ "sposare": {
+  "fr": "épouser, marier",
+  "en": "to marry"
  },
  "spostare": {
   "fr": "déplacer",
