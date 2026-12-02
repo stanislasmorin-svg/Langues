@@ -19391,5 +19391,445 @@
     "quote_en": "The film will come out in cinemas in 2027."
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Ένα παλιό καφέ πάνω στο φράγμα",
+  "title_fr": "Un vieux café sur le barrage",
+  "title_en": "An old café on the dam",
+  "source": {
+   "name": "Πρώτο Θέμα",
+   "url": "https://www.protothema.gr/greece/article/1919146/to-thruliko-anapsuktirio-fragma-tou-marathona-psahnei-ependuti-triakodaetias/"
+  },
+  "paragraphs": [
+   "Κοντά στην Αθήνα **υπάρχει** (there is) μια μεγάλη **λίμνη** (lake), η λίμνη του Μαραθώνα. Εκεί **στέκεται** (stands) ένα **ψηλό** (tall) **φράγμα** (dam). **Χτίστηκε** (it was built) το 1929, για να έχει **νερό** (water) η Αθήνα. Έχει ύψος 54 μέτρα. Είναι **σκεπασμένο** (covered) με **μάρμαρο** (marble), σαν τον Παρθενώνα.",
+   "Πάνω στο φράγμα **βρίσκεται** (is located) ένα **παλιό** (old) **κτίριο** (building) με μεγάλα **παράθυρα** (windows). Είναι ένα καφέ. **Άνοιξε** (it opened) το 1956. Για πολλά χρόνια, οι Αθηναίοι **πήγαιναν** (used to go) εκεί για **καφέ** (coffee) και **φαγητό** (food). Από εκεί **έβλεπαν** (they could see) όλη τη λίμνη. Αργότερα έγινε ιταλικό **εστιατόριο** (restaurant), με ζωντανή **μουσική** (music) το βράδυ.",
+   "Το 2016 το καφέ **έκλεισε** (closed). Σήμερα είναι **άδειο** (empty), με **σπασμένα** (broken) τζάμια και **σκουπίδια** (rubbish).",
+   "Τώρα το **κράτος** (the state) **ψάχνει** (is looking for) κάποιον για το καφέ. Αυτός **θα πληρώνει** (will pay) τουλάχιστον 45.000 ευρώ τον **χρόνο** (year). **Θα μείνει** (will stay) εκεί 20 χρόνια, ίσως και 30. Πρώτα όμως **θα φτιάξει** (will repair) όλο το κτίριο με δικά του **λεφτά** (money). **Πρέπει** (must) επίσης να **προσέχει** (look after) τη **φύση** (nature) γύρω από τη λίμνη. Οι **προσφορές** (offers) **κλείνουν** (close) στις 27 Ιανουαρίου 2027."
+  ],
+  "paragraphs_en": [
+   "Near Athens there is a big lake, Lake Marathon. A tall dam stands there. It was built in 1929 so that Athens would have water. It is 54 metres high. It is covered with marble, like the Parthenon.",
+   "On the dam there is an old building with big windows. It is a café. It opened in 1956. For many years, Athenians went there for coffee and food. From there they could see the whole lake. Later it became an Italian restaurant, with live music in the evening.",
+   "In 2016 the café closed. Today it is empty, with broken windows and rubbish.",
+   "Now the state is looking for someone for the café. This person will pay at least 45,000 euros a year. They will stay there for 20 years, maybe even 30. But first they will repair the whole building with their own money. They must also look after the nature around the lake. Offers close on 27 January 2027."
+  ],
+  "fr": {
+   "υπάρχει": "il y a",
+   "λίμνη": "lac",
+   "στέκεται": "se dresse",
+   "ψηλό": "haut",
+   "φράγμα": "barrage",
+   "Χτίστηκε": "il a été construit",
+   "νερό": "eau",
+   "σκεπασμένο": "recouvert",
+   "μάρμαρο": "marbre",
+   "βρίσκεται": "se trouve",
+   "παλιό": "vieux",
+   "κτίριο": "bâtiment",
+   "παράθυρα": "fenêtres",
+   "Άνοιξε": "il a ouvert",
+   "πήγαιναν": "allaient",
+   "καφέ": "café",
+   "φαγητό": "nourriture",
+   "έβλεπαν": "voyaient",
+   "εστιατόριο": "restaurant",
+   "μουσική": "musique",
+   "έκλεισε": "a fermé",
+   "άδειο": "vide",
+   "σπασμένα": "cassés",
+   "σκουπίδια": "déchets",
+   "κράτος": "l'État",
+   "ψάχνει": "cherche",
+   "θα πληρώνει": "paiera",
+   "χρόνο": "an",
+   "Θα μείνει": "restera",
+   "θα φτιάξει": "réparera",
+   "λεφτά": "argent",
+   "Πρέπει": "il faut",
+   "προσέχει": "prendre soin de",
+   "φύση": "nature",
+   "προσφορές": "offres",
+   "κλείνουν": "ferment"
+  },
+  "lemma": {
+   "στέκεται": "στέκομαι",
+   "βρίσκεται": "βρίσκομαι",
+   "Άνοιξε": "ανοίγω",
+   "πήγαιναν": "πηγαίνω",
+   "έβλεπαν": "βλέπω",
+   "έκλεισε": "κλείνω",
+   "ψάχνει": "ψάχνω",
+   "θα πληρώνει": "πληρώνω",
+   "Θα μείνει": "μένω",
+   "θα φτιάξει": "φτιάχνω",
+   "προσέχει": "προσέχω",
+   "κλείνουν": "κλείνω"
+  },
+  "examples": {
+   "λίμνη": [
+    [
+     "Η λίμνη είναι ήσυχη το πρωί.",
+     "The lake is quiet in the morning.",
+     "Le lac est calme le matin."
+    ],
+    [
+     "Κάνουμε βόλτα γύρω από τη λίμνη.",
+     "We go for a walk around the lake.",
+     "Nous faisons une promenade autour du lac."
+    ]
+   ],
+   "στέκεται": [
+    [
+     "Ο σερβιτόρος στέκεται στην πόρτα.",
+     "The waiter is standing at the door.",
+     "Le serveur se tient à la porte."
+    ],
+    [
+     "Στο λεωφορείο στέκομαι πάντα όρθιος.",
+     "On the bus I always stand.",
+     "Dans le bus, je reste toujours debout."
+    ]
+   ],
+   "ψηλό": [
+    [
+     "Το σπίτι μας είναι ψηλό και στενό.",
+     "Our house is tall and narrow.",
+     "Notre maison est haute et étroite."
+    ],
+    [
+     "Θέλω ένα ψηλό ποτήρι νερό.",
+     "I want a tall glass of water.",
+     "Je veux un grand verre d'eau."
+    ]
+   ],
+   "νερό": [
+    [
+     "Θα ήθελα λίγο νερό, παρακαλώ.",
+     "I'd like some water, please.",
+     "Je voudrais un peu d'eau, s'il vous plaît."
+    ],
+    [
+     "Το νερό στο ψυγείο είναι κρύο.",
+     "The water in the fridge is cold.",
+     "L'eau du frigo est froide."
+    ]
+   ],
+   "βρίσκεται": [
+    [
+     "Το φαρμακείο βρίσκεται στη γωνία.",
+     "The pharmacy is on the corner.",
+     "La pharmacie se trouve au coin de la rue."
+    ],
+    [
+     "Τώρα βρίσκομαι στο μετρό.",
+     "I'm on the metro right now.",
+     "Je suis dans le métro en ce moment."
+    ]
+   ],
+   "παλιό": [
+    [
+     "Μένω σε ένα παλιό διαμέρισμα.",
+     "I live in an old flat.",
+     "J'habite dans un vieil appartement."
+    ],
+    [
+     "Το παλιό μου κινητό δεν ανοίγει.",
+     "My old phone won't turn on.",
+     "Mon vieux portable ne s'allume pas."
+    ]
+   ],
+   "κτίριο": [
+    [
+     "Το κτίριο έχει έξι ορόφους.",
+     "The building has six floors.",
+     "L'immeuble a six étages."
+    ],
+    [
+     "Η τράπεζα είναι σε εκείνο το κτίριο.",
+     "The bank is in that building.",
+     "La banque est dans ce bâtiment-là."
+    ]
+   ],
+   "παράθυρα": [
+    [
+     "Κλείσε τα παράθυρα, κάνει κρύο.",
+     "Close the windows, it's cold.",
+     "Ferme les fenêtres, il fait froid."
+    ],
+    [
+     "Η κουζίνα έχει δύο παράθυρα.",
+     "The kitchen has two windows.",
+     "La cuisine a deux fenêtres."
+    ]
+   ],
+   "Άνοιξε": [
+    [
+     "Άνοιξε ένας νέος φούρνος στη γειτονιά.",
+     "A new bakery has opened in the neighbourhood.",
+     "Une nouvelle boulangerie a ouvert dans le quartier."
+    ],
+    [
+     "Κάθε πρωί ανοίγω το παράθυρο.",
+     "Every morning I open the window.",
+     "Chaque matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "πήγαιναν": [
+    [
+     "Οι γονείς μου πήγαιναν σινεμά κάθε Σάββατο.",
+     "My parents used to go to the cinema every Saturday.",
+     "Mes parents allaient au cinéma tous les samedis."
+    ],
+    [
+     "Κάθε μέρα πηγαίνω στη δουλειά με το μετρό.",
+     "Every day I go to work by metro.",
+     "Tous les jours, je vais au travail en métro."
+    ]
+   ],
+   "φαγητό": [
+    [
+     "Το φαγητό εδώ είναι πολύ νόστιμο.",
+     "The food here is very tasty.",
+     "La cuisine ici est très bonne."
+    ],
+    [
+     "Θα παραγγείλουμε φαγητό για απόψε;",
+     "Shall we order food for tonight?",
+     "On commande à manger pour ce soir ?"
+    ]
+   ],
+   "έβλεπαν": [
+    [
+     "Τα παιδιά έβλεπαν κινούμενα σχέδια.",
+     "The kids were watching cartoons.",
+     "Les enfants regardaient des dessins animés."
+    ],
+    [
+     "Από το μπαλκόνι βλέπω τη θάλασσα.",
+     "From the balcony I can see the sea.",
+     "Du balcon, je vois la mer."
+    ]
+   ],
+   "εστιατόριο": [
+    [
+     "Το εστιατόριο κλείνει στις έντεκα.",
+     "The restaurant closes at eleven.",
+     "Le restaurant ferme à onze heures."
+    ],
+    [
+     "Ξέρεις ένα καλό εστιατόριο εδώ κοντά;",
+     "Do you know a good restaurant near here?",
+     "Tu connais un bon restaurant près d'ici ?"
+    ]
+   ],
+   "έκλεισε": [
+    [
+     "Το περίπτερο έκλεισε νωρίς σήμερα.",
+     "The kiosk closed early today.",
+     "Le kiosque a fermé tôt aujourd'hui."
+    ],
+    [
+     "Το βράδυ κλείνω τα παντζούρια.",
+     "In the evening I close the shutters.",
+     "Le soir, je ferme les volets."
+    ]
+   ],
+   "άδειο": [
+    [
+     "Το ψυγείο είναι πάλι άδειο.",
+     "The fridge is empty again.",
+     "Le frigo est de nouveau vide."
+    ],
+    [
+     "Το λεωφορείο ήταν σχεδόν άδειο.",
+     "The bus was almost empty.",
+     "Le bus était presque vide."
+    ]
+   ],
+   "σπασμένα": [
+    [
+     "Δύο ποτήρια είναι σπασμένα.",
+     "Two glasses are broken.",
+     "Deux verres sont cassés."
+    ],
+    [
+     "Πέταξα τα σπασμένα πιάτα.",
+     "I threw away the broken plates.",
+     "J'ai jeté les assiettes cassées."
+    ]
+   ],
+   "σκουπίδια": [
+    [
+     "Βγάζω τα σκουπίδια κάθε βράδυ.",
+     "I take out the rubbish every evening.",
+     "Je sors les poubelles tous les soirs."
+    ],
+    [
+     "Ο δρόμος είναι γεμάτος σκουπίδια.",
+     "The street is full of rubbish.",
+     "La rue est pleine de déchets."
+    ]
+   ],
+   "ψάχνει": [
+    [
+     "Η Μαρία ψάχνει τα κλειδιά της.",
+     "Maria is looking for her keys.",
+     "Maria cherche ses clés."
+    ],
+    [
+     "Ακόμα ψάχνω σπίτι στην Αθήνα.",
+     "I'm still looking for a flat in Athens.",
+     "Je cherche encore un logement à Athènes."
+    ]
+   ],
+   "θα πληρώνει": [
+    [
+     "Από τώρα ο Νίκος θα πληρώνει το ρεύμα.",
+     "From now on Nikos will pay for the electricity.",
+     "Désormais, c'est Nikos qui paiera l'électricité."
+    ],
+    [
+     "Πάντα πληρώνω με κάρτα.",
+     "I always pay by card.",
+     "Je paie toujours par carte."
+    ]
+   ],
+   "Θα μείνει": [
+    [
+     "Θα μείνει μαζί μας μια εβδομάδα.",
+     "She will stay with us for a week.",
+     "Elle restera chez nous une semaine."
+    ],
+    [
+     "Απόψε μένω στο σπίτι μου.",
+     "Tonight I'm staying at home.",
+     "Ce soir, je reste chez moi."
+    ]
+   ],
+   "θα φτιάξει": [
+    [
+     "Ο υδραυλικός θα φτιάξει τη βρύση αύριο.",
+     "The plumber will fix the tap tomorrow.",
+     "Le plombier réparera le robinet demain."
+    ],
+    [
+     "Το Σάββατο φτιάχνω το ποδήλατό μου.",
+     "On Saturday I'm fixing my bike.",
+     "Samedi, je répare mon vélo."
+    ]
+   ],
+   "λεφτά": [
+    [
+     "Δεν έχω λεφτά πάνω μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Τα λεφτά δεν φτάνουν για όλα.",
+     "The money isn't enough for everything.",
+     "L'argent ne suffit pas pour tout."
+    ]
+   ],
+   "προσέχει": [
+    [
+     "Ο μπαμπάς προσέχει το μωρό.",
+     "Dad is looking after the baby.",
+     "Papa s'occupe du bébé."
+    ],
+    [
+     "Όταν λείπει, προσέχω τον σκύλο της.",
+     "When she's away, I look after her dog.",
+     "Quand elle n'est pas là, je m'occupe de son chien."
+    ]
+   ],
+   "κλείνουν": [
+    [
+     "Τα μαγαζιά κλείνουν στις εννιά.",
+     "The shops close at nine.",
+     "Les magasins ferment à neuf heures."
+    ],
+    [
+     "Πάντα κλείνω την πόρτα με κλειδί.",
+     "I always lock the door.",
+     "Je ferme toujours la porte à clé."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "σπασμένα",
+    "gr": "σπασμένα",
+    "en": "broken",
+    "fr": "cassés"
+   },
+   {
+    "word": "σκουπίδια",
+    "gr": "σκουπίδια",
+    "en": "rubbish",
+    "fr": "déchets"
+   },
+   {
+    "word": "άδειο",
+    "gr": "άδειο",
+    "en": "empty",
+    "fr": "vide"
+   },
+   {
+    "word": "ψάχνει",
+    "gr": "ψάχνω",
+    "en": "to look for",
+    "fr": "chercher"
+   },
+   {
+    "word": "θα φτιάξει",
+    "gr": "φτιάχνω",
+    "en": "to fix, to make",
+    "fr": "réparer, faire"
+   },
+   {
+    "word": "προσέχει",
+    "gr": "προσέχω",
+    "en": "to look after, to be careful",
+    "fr": "prendre soin de, faire attention"
+   },
+   {
+    "word": "στέκεται",
+    "gr": "στέκομαι",
+    "en": "to stand",
+    "fr": "se tenir debout"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε άνοιξε το καφέ;",
+    "choices": [
+     "Το 1956",
+     "Το 3000",
+     "Χθες το βράδυ"
+    ],
+    "quote": "Άνοιξε το 1956.",
+    "quote_en": "It opened in 1956."
+   },
+   {
+    "q": "Με τι είναι σκεπασμένο το φράγμα;",
+    "choices": [
+     "Με μάρμαρο",
+     "Με σοκολάτα",
+     "Με χαρτί"
+    ],
+    "quote": "Είναι σκεπασμένο με μάρμαρο, σαν τον Παρθενώνα.",
+    "quote_en": "It is covered with marble, like the Parthenon."
+   },
+   {
+    "q": "Πόσα λεφτά θα πληρώνει τουλάχιστον τον χρόνο;",
+    "choices": [
+     "45.000 ευρώ",
+     "Ένα ευρώ",
+     "Πέντε ευρώ"
+    ],
+    "quote": "Αυτός θα πληρώνει τουλάχιστον 45.000 ευρώ τον χρόνο.",
+    "quote_en": "This person will pay at least 45,000 euros a year."
+   }
+  ]
  }
 ]

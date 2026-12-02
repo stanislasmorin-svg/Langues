@@ -131,6 +131,10 @@
   "fr": "entrer",
   "en": "to go in"
  },
+ "fare": {
+  "fr": "faire",
+  "en": "to do, to make"
+ },
  "fermarsi": {
   "fr": "s'arrêter",
   "en": "to stop"
@@ -187,6 +191,10 @@
   "fr": "commencer",
   "en": "to start"
  },
+ "insegnare": {
+  "fr": "enseigner",
+  "en": "to teach"
+ },
  "lasciare": {
   "fr": "laisser",
   "en": "to leave"
@@ -203,9 +211,17 @@
   "fr": "manger",
   "en": "to eat"
  },
+ "mettere": {
+  "fr": "mettre",
+  "en": "to put"
+ },
  "morire": {
   "fr": "mourir",
   "en": "to die"
+ },
+ "mostrare": {
+  "fr": "montrer",
+  "en": "to show"
  },
  "nascere": {
   "fr": "naître",
@@ -246,6 +262,10 @@
  "passare": {
   "fr": "passer",
   "en": "to pass, to go through"
+ },
+ "pensare": {
+  "fr": "penser",
+  "en": "to think"
  },
  "perdere": {
   "fr": "perdre",
@@ -466,6 +486,10 @@
  "vendere": {
   "fr": "vendre",
   "en": "to sell"
+ },
+ "venire": {
+  "fr": "venir",
+  "en": "to come"
  },
  "viaggiare": {
   "fr": "voyager",

@@ -11430,5 +11430,449 @@
     "quote_en": "In three days he wrote a poem: \"Il cinque maggio\"."
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Alessandro Volta e la prima pila",
+  "title_fr": "Alessandro Volta et la première pile",
+  "title_en": "Alessandro Volta and the first battery",
+  "source": {
+   "name": "Treccani",
+   "url": "https://www.treccani.it/enciclopedia/alessandro-volta_(Enciclopedia-dei-ragazzi)/"
+  },
+  "paragraphs": [
+   "Alessandro Volta **nacque** (was born) a Como nel 1745. La sua **famiglia** (family) era **nobile** (noble). **Lasciò** (he left) la **scuola** (school) dei gesuiti e **studiò** (studied) da **solo** (alone).",
+   "Nel 1774 **diventò** (became) professore di fisica a Como. Poi **insegnò** (taught) per molti **anni** (years) all'università di Pavia.",
+   "In quegli anni un altro **scienziato** (scientist), Luigi Galvani, **faceva** (did) esperimenti con le **rane** (frogs). Galvani **pensava** (thought): «L'elettricità **viene** (comes) dagli animali». Volta non era **d'accordo** (in agreement). Per lui, la **corrente** (current) **nasceva** (came from) da metalli diversi.",
+   "Così Volta **costruì** (built) la **pila** (battery). **Mise** (he put) tanti **dischi** (discs) di **rame** (copper) e di zinco uno sopra l'altro. Tra i dischi c'era un **panno** (cloth) **bagnato** (wet). Per la prima volta, la corrente **arrivava** (flowed) senza **fermarsi** (stopping).",
+   "Nel 1800 Volta **scrisse** (wrote) una **lettera** (letter) a Londra per **raccontare** (to tell) la sua **scoperta** (discovery). Poi **mostrò** (showed) la pila a Napoleone, a Parigi. Napoleone lo **fece** (made) conte. Volta **morì** (died) a Como nel 1827. Oggi il volt **porta** (bears) il suo **nome** (name)."
+  ],
+  "paragraphs_en": [
+   "Alessandro Volta was born in Como in 1745. His family was noble. He left the Jesuit school and studied on his own.",
+   "In 1774 he became a physics teacher in Como. Then he taught for many years at the University of Pavia.",
+   "In those years another scientist, Luigi Galvani, did experiments with frogs. Galvani thought: \"Electricity comes from animals.\" Volta did not agree. For him, the current came from different metals.",
+   "So Volta built the battery. He put many discs of copper and zinc one on top of the other. Between the discs there was a wet cloth. For the first time, the current flowed without stopping.",
+   "In 1800 Volta wrote a letter to London to tell about his discovery. Then he showed the battery to Napoleon, in Paris. Napoleon made him a count. Volta died in Como in 1827. Today the volt bears his name."
+  ],
+  "fr": {
+   "nacque": "naquit",
+   "famiglia": "famille",
+   "nobile": "noble",
+   "Lasciò": "il quitta",
+   "scuola": "école",
+   "studiò": "étudia",
+   "solo": "seul",
+   "diventò": "devint",
+   "insegnò": "enseigna",
+   "anni": "années",
+   "scienziato": "scientifique",
+   "faceva": "faisait",
+   "rane": "grenouilles",
+   "pensava": "pensait",
+   "viene": "vient",
+   "d'accordo": "d'accord",
+   "corrente": "courant",
+   "nasceva": "naissait",
+   "costruì": "construisit",
+   "pila": "pile",
+   "Mise": "il mit",
+   "dischi": "disques",
+   "rame": "cuivre",
+   "panno": "chiffon",
+   "bagnato": "mouillé",
+   "arrivava": "arrivait",
+   "fermarsi": "s'arrêter",
+   "scrisse": "écrivit",
+   "lettera": "lettre",
+   "raccontare": "raconter",
+   "scoperta": "découverte",
+   "mostrò": "montra",
+   "fece": "fit",
+   "morì": "mourut",
+   "porta": "porte",
+   "nome": "nom"
+  },
+  "lemma": {
+   "nacque": "nascere",
+   "Lasciò": "lasciare",
+   "studiò": "studiare",
+   "diventò": "diventare",
+   "insegnò": "insegnare",
+   "faceva": "fare",
+   "pensava": "pensare",
+   "viene": "venire",
+   "costruì": "costruire",
+   "Mise": "mettere",
+   "scrisse": "scrivere",
+   "raccontare": "raccontare",
+   "mostrò": "mostrare",
+   "morì": "morire"
+  },
+  "examples": {
+   "nacque": [
+    [
+     "Mio nonno nacque in Sicilia.",
+     "My grandfather was born in Sicily.",
+     "Mon grand-père est né en Sicile."
+    ],
+    [
+     "Ogni anno nascono molti bambini qui.",
+     "Many babies are born here every year.",
+     "Beaucoup de bébés naissent ici chaque année."
+    ]
+   ],
+   "famiglia": [
+    [
+     "La mia famiglia vive a Roma.",
+     "My family lives in Rome.",
+     "Ma famille vit à Rome."
+    ],
+    [
+     "Domenica pranzo con la famiglia.",
+     "On Sunday I have lunch with my family.",
+     "Dimanche, je déjeune en famille."
+    ]
+   ],
+   "Lasciò": [
+    [
+     "Lasciò il lavoro e partì per Londra.",
+     "He left his job and went to London.",
+     "Il a quitté son travail et il est parti à Londres."
+    ],
+    [
+     "Lascio sempre la macchina sotto casa.",
+     "I always leave the car outside my house.",
+     "Je laisse toujours la voiture en bas de chez moi."
+    ]
+   ],
+   "scuola": [
+    [
+     "La scuola comincia alle otto.",
+     "School starts at eight.",
+     "L'école commence à huit heures."
+    ],
+    [
+     "Accompagno mio figlio a scuola.",
+     "I take my son to school.",
+     "J'accompagne mon fils à l'école."
+    ]
+   ],
+   "studiò": [
+    [
+     "Mia sorella studiò a Bologna.",
+     "My sister studied in Bologna.",
+     "Ma sœur a fait ses études à Bologne."
+    ],
+    [
+     "La sera studio l'italiano.",
+     "In the evening I study Italian.",
+     "Le soir, j'étudie l'italien."
+    ]
+   ],
+   "solo": [
+    [
+     "Oggi pranzo da solo.",
+     "Today I'm having lunch alone.",
+     "Aujourd'hui, je déjeune seul."
+    ],
+    [
+     "Mio figlio va a scuola da solo.",
+     "My son goes to school on his own.",
+     "Mon fils va à l'école tout seul."
+    ]
+   ],
+   "diventò": [
+    [
+     "Il bar diventò famoso in città.",
+     "The bar became famous in town.",
+     "Le bar est devenu célèbre en ville."
+    ],
+    [
+     "In autunno il cielo diventa grigio.",
+     "In autumn the sky turns grey.",
+     "En automne, le ciel devient gris."
+    ]
+   ],
+   "insegnò": [
+    [
+     "Mia nonna mi insegnò a cucinare.",
+     "My grandmother taught me to cook.",
+     "Ma grand-mère m'a appris à cuisiner."
+    ],
+    [
+     "Mia madre insegna in una scuola.",
+     "My mother teaches at a school.",
+     "Ma mère enseigne dans une école."
+    ]
+   ],
+   "anni": [
+    [
+     "Vivo qui da tre anni.",
+     "I've lived here for three years.",
+     "J'habite ici depuis trois ans."
+    ],
+    [
+     "Mio figlio ha dieci anni.",
+     "My son is ten years old.",
+     "Mon fils a dix ans."
+    ]
+   ],
+   "faceva": [
+    [
+     "Mio padre faceva il pane in casa.",
+     "My father used to make bread at home.",
+     "Mon père faisait le pain à la maison."
+    ],
+    [
+     "Stasera faccio la pasta al pomodoro.",
+     "Tonight I'm making pasta with tomato sauce.",
+     "Ce soir, je fais des pâtes à la tomate."
+    ]
+   ],
+   "pensava": [
+    [
+     "Lei pensava di arrivare prima.",
+     "She thought she would arrive earlier.",
+     "Elle pensait arriver plus tôt."
+    ],
+    [
+     "Penso che domani piova.",
+     "I think it will rain tomorrow.",
+     "Je pense qu'il va pleuvoir demain."
+    ]
+   ],
+   "viene": [
+    [
+     "Questo caffè viene dal Brasile.",
+     "This coffee comes from Brazil.",
+     "Ce café vient du Brésil."
+    ],
+    [
+     "Stasera Marco viene a cena da noi.",
+     "Marco is coming to dinner at ours tonight.",
+     "Ce soir, Marco vient dîner chez nous."
+    ]
+   ],
+   "d'accordo": [
+    [
+     "Non sono d'accordo con te.",
+     "I don't agree with you.",
+     "Je ne suis pas d'accord avec toi."
+    ],
+    [
+     "Va bene, siamo d'accordo.",
+     "Okay, we agree.",
+     "Très bien, nous sommes d'accord."
+    ]
+   ],
+   "costruì": [
+    [
+     "Mio nonno costruì questa casa.",
+     "My grandfather built this house.",
+     "Mon grand-père a construit cette maison."
+    ],
+    [
+     "Il comune costruisce un nuovo parcheggio.",
+     "The town council is building a new car park.",
+     "La mairie construit un nouveau parking."
+    ]
+   ],
+   "Mise": [
+    [
+     "Mise il latte nel frigo.",
+     "He put the milk in the fridge.",
+     "Il a mis le lait au frigo."
+    ],
+    [
+     "Di solito metto lo zucchero nel caffè.",
+     "I usually put sugar in my coffee.",
+     "D'habitude, je mets du sucre dans mon café."
+    ]
+   ],
+   "panno": [
+    [
+     "Pulisci il tavolo con un panno.",
+     "Wipe the table with a cloth.",
+     "Essuie la table avec un chiffon."
+    ],
+    [
+     "Questo panno è per i vetri.",
+     "This cloth is for the windows.",
+     "Ce chiffon est pour les vitres."
+    ]
+   ],
+   "bagnato": [
+    [
+     "Il pavimento è ancora bagnato.",
+     "The floor is still wet.",
+     "Le sol est encore mouillé."
+    ],
+    [
+     "Lascia qui l'ombrello bagnato, per favore.",
+     "Leave the wet umbrella here, please.",
+     "Laisse le parapluie mouillé ici, s'il te plaît."
+    ]
+   ],
+   "scrisse": [
+    [
+     "Mi scrisse un messaggio molto lungo.",
+     "He wrote me a very long message.",
+     "Il m'a écrit un très long message."
+    ],
+    [
+     "Ogni settimana scrivo la lista della spesa.",
+     "Every week I write the shopping list.",
+     "Chaque semaine, j'écris la liste de courses."
+    ]
+   ],
+   "lettera": [
+    [
+     "È arrivata una lettera per te.",
+     "A letter has arrived for you.",
+     "Une lettre est arrivée pour toi."
+    ],
+    [
+     "Porto la lettera all'ufficio postale.",
+     "I'm taking the letter to the post office.",
+     "J'apporte la lettre à la poste."
+    ]
+   ],
+   "raccontare": [
+    [
+     "Mi piace raccontare storie ai bambini.",
+     "I like telling stories to children.",
+     "J'aime raconter des histoires aux enfants."
+    ],
+    [
+     "Il nonno racconta sempre la stessa storia.",
+     "Grandpa always tells the same story.",
+     "Papi raconte toujours la même histoire."
+    ]
+   ],
+   "scoperta": [
+    [
+     "Questo ristorante è una bella scoperta.",
+     "This restaurant is a great find.",
+     "Ce restaurant est une belle découverte."
+    ],
+    [
+     "È stata una scoperta importante per tutti.",
+     "It was an important discovery for everyone.",
+     "C'était une découverte importante pour tout le monde."
+    ]
+   ],
+   "mostrò": [
+    [
+     "Mi mostrò le foto del viaggio.",
+     "He showed me the photos from the trip.",
+     "Il m'a montré les photos du voyage."
+    ],
+    [
+     "Ti mostro la strada per la stazione.",
+     "I'll show you the way to the station.",
+     "Je te montre le chemin de la gare."
+    ]
+   ],
+   "morì": [
+    [
+     "Il suo gatto morì l'anno scorso.",
+     "His cat died last year.",
+     "Son chat est mort l'année dernière."
+    ],
+    [
+     "Questa pianta muore senza sole.",
+     "This plant dies without sun.",
+     "Cette plante meurt sans soleil."
+    ]
+   ],
+   "nome": [
+    [
+     "Scrivi il tuo nome qui.",
+     "Write your name here.",
+     "Écris ton nom ici."
+    ],
+    [
+     "Il nome del bar è Luna.",
+     "The bar is called Luna.",
+     "Le bar s'appelle Luna."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "panno",
+    "gr": "panno",
+    "en": "cloth",
+    "fr": "chiffon"
+   },
+   {
+    "word": "bagnato",
+    "gr": "bagnato",
+    "en": "wet",
+    "fr": "mouillé"
+   },
+   {
+    "word": "scoperta",
+    "gr": "scoperta",
+    "en": "discovery",
+    "fr": "découverte"
+   },
+   {
+    "word": "Lasciò",
+    "gr": "lasciare",
+    "en": "to leave",
+    "fr": "quitter, laisser"
+   },
+   {
+    "word": "insegnò",
+    "gr": "insegnare",
+    "en": "to teach",
+    "fr": "enseigner"
+   },
+   {
+    "word": "costruì",
+    "gr": "costruire",
+    "en": "to build",
+    "fr": "construire"
+   },
+   {
+    "word": "mostrò",
+    "gr": "mostrare",
+    "en": "to show",
+    "fr": "montrer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove nacque Alessandro Volta?",
+    "choices": [
+     "A Como",
+     "Sulla Luna",
+     "In Antartide"
+    ],
+    "quote": "Alessandro Volta nacque a Como nel 1745.",
+    "quote_en": "Alessandro Volta was born in Como in 1745."
+   },
+   {
+    "q": "Con quali animali faceva esperimenti Galvani?",
+    "choices": [
+     "Con le rane",
+     "Con gli elefanti",
+     "Con le balene"
+    ],
+    "quote": "In quegli anni un altro scienziato, Luigi Galvani, faceva esperimenti con le rane.",
+    "quote_en": "In those years another scientist, Luigi Galvani, did experiments with frogs."
+   },
+   {
+    "q": "A chi mostrò la pila Volta?",
+    "choices": [
+     "A Napoleone",
+     "A Babbo Natale",
+     "A un dinosauro"
+    ],
+    "quote": "Poi mostrò la pila a Napoleone, a Parigi.",
+    "quote_en": "Then he showed the battery to Napoleon, in Paris."
+   }
+  ]
  }
 ]
