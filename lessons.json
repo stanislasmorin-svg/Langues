@@ -19831,5 +19831,446 @@
     "quote_en": "This person will pay at least 45,000 euros a year."
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Ο Αχιλλέας κρυμμένος στη Σκύρο",
+  "title_fr": "Achille caché à Skyros",
+  "title_en": "Achilles hidden on Skyros",
+  "source": {
+   "name": "greek-language.gr (Πόροι για τα Ομηρικά έπη)",
+   "url": "https://www.greek-language.gr/digitalResources/ancient_greek/education/mythology/epic/record.html?tbl=epic&rid=77"
+  },
+  "paragraphs": [
+   "Ο Αχιλλέας ήταν ένας μεγάλος **ήρωας** (hero) της **αρχαίας** (ancient) Ελλάδας. Η **μητέρα** (mother) του ήταν η Θέτιδα, μια **θεά** (goddess) της **θάλασσας** (sea). Ο πατέρας του ήταν ο Πηλέας. Ο Αχιλλέας **έτρεχε** (used to run) πολύ **γρήγορα** (fast).",
+   "Οι Έλληνες **ήθελαν** (wanted) να πάνε σε **πόλεμο** (war) στην Τροία. Ένας **μάντης** (seer) είπε: «Χωρίς τον Αχιλλέα, δεν **θα νικήσουμε** (we will win)». Η Θέτιδα όμως **φοβόταν** (was afraid). **Ήξερε** (she knew) ότι ο **γιος** (son) της **θα πέθαινε** (would die) στην Τροία.",
+   "Έτσι, η Θέτιδα **έκρυψε** (hid) τον Αχιλλέα στο **νησί** (island) Σκύρος, στο **παλάτι** (palace) του βασιλιά Λυκομήδη. Εκεί ο Αχιλλέας **φόρεσε** (put on) **φόρεμα** (a dress). **Ζούσε** (he lived) σαν **κορίτσι** (girl). Με την **κόρη** (daughter) του βασιλιά, τη Δηιδάμεια, έκανε έναν γιο.",
+   "Όμως ο Οδυσσέας **βρήκε** (found) έναν **τρόπο** (way). **Ήρθε** (he came) στη Σκύρο με δύο **φίλους** (friends). Ήταν **ντυμένοι** (dressed) σαν **έμποροι** (merchants). **Έφεραν** (they brought) **κοσμήματα** (jewellery) και **όπλα** (weapons). Ο Αχιλλέας δεν **κοίταξε** (looked at) τα κοσμήματα. Κοίταξε μόνο τα όπλα! Έτσι όλοι **κατάλαβαν** (understood) ποιος ήταν.",
+   "Στο τέλος, ο Αχιλλέας **έφυγε** (left) για την Τροία με τον φίλο του, τον Πάτροκλο. Σήμερα **βλέπουμε** (we see) αυτή την ιστορία σε μια παλιά ζωγραφιά από την Πομπηία."
+  ],
+  "paragraphs_en": [
+   "Achilles was a great hero of ancient Greece. His mother was Thetis, a goddess of the sea. His father was Peleus. Achilles ran very fast.",
+   "The Greeks wanted to go to war at Troy. A seer said: \"Without Achilles, we will not win.\" But Thetis was afraid. She knew that her son would die at Troy.",
+   "So Thetis hid Achilles on the island of Skyros, in the palace of King Lycomedes. There Achilles put on a dress. He lived like a girl. With the king's daughter, Deidamia, he had a son.",
+   "But Odysseus found a way. He came to Skyros with two friends. They were dressed as merchants. They brought jewellery and weapons. Achilles did not look at the jewellery. He looked only at the weapons! That is how everyone understood who he was.",
+   "In the end, Achilles left for Troy with his friend Patroclus. Today we see this story in an old painting from Pompeii."
+  ],
+  "fr": {
+   "ήρωας": "héros",
+   "αρχαίας": "antique",
+   "μητέρα": "mère",
+   "θεά": "déesse",
+   "θάλασσας": "(de la) mer",
+   "έτρεχε": "il courait",
+   "γρήγορα": "vite",
+   "ήθελαν": "ils voulaient",
+   "πόλεμο": "guerre",
+   "μάντης": "devin",
+   "θα νικήσουμε": "nous gagnerons",
+   "φοβόταν": "elle avait peur",
+   "Ήξερε": "elle savait",
+   "γιος": "fils",
+   "θα πέθαινε": "mourrait",
+   "έκρυψε": "elle cacha",
+   "νησί": "île",
+   "παλάτι": "palais",
+   "φόρεσε": "il mit (un vêtement)",
+   "φόρεμα": "une robe",
+   "Ζούσε": "il vivait",
+   "κορίτσι": "fille (petite fille)",
+   "κόρη": "fille (enfant de)",
+   "βρήκε": "il trouva",
+   "τρόπο": "moyen",
+   "Ήρθε": "il vint",
+   "φίλους": "amis",
+   "ντυμένοι": "habillés",
+   "έμποροι": "marchands",
+   "Έφεραν": "ils apportèrent",
+   "κοσμήματα": "bijoux",
+   "όπλα": "armes",
+   "κοίταξε": "il regarda",
+   "κατάλαβαν": "ils comprirent",
+   "έφυγε": "il partit",
+   "βλέπουμε": "nous voyons"
+  },
+  "lemma": {
+   "έτρεχε": "τρέχω",
+   "ήθελαν": "θέλω",
+   "θα νικήσουμε": "νικάω",
+   "φοβόταν": "φοβάμαι",
+   "Ήξερε": "ξέρω",
+   "έκρυψε": "κρύβω",
+   "φόρεσε": "φοράω",
+   "βρήκε": "βρίσκω",
+   "Ήρθε": "έρχομαι",
+   "Έφεραν": "φέρνω",
+   "κατάλαβαν": "καταλαβαίνω"
+  },
+  "examples": {
+   "ήρωας": [
+    [
+     "Ο πυροσβέστης ήταν ένας ήρωας.",
+     "The firefighter was a hero.",
+     "Le pompier était un héros."
+    ],
+    [
+     "Ο γιος μου θέλει να γίνει ήρωας.",
+     "My son wants to become a hero.",
+     "Mon fils veut devenir un héros."
+    ]
+   ],
+   "μητέρα": [
+    [
+     "Η μητέρα μου μαγειρεύει πολύ ωραία.",
+     "My mother cooks really well.",
+     "Ma mère cuisine très bien."
+    ],
+    [
+     "Τηλεφωνώ στη μητέρα μου κάθε μέρα.",
+     "I call my mother every day.",
+     "J'appelle ma mère tous les jours."
+    ]
+   ],
+   "θάλασσας": [
+    [
+     "Μου αρέσει η μυρωδιά της θάλασσας.",
+     "I love the smell of the sea.",
+     "J'aime l'odeur de la mer."
+    ],
+    [
+     "Το νερό της θάλασσας είναι κρύο σήμερα.",
+     "The sea water is cold today.",
+     "L'eau de la mer est froide aujourd'hui."
+    ]
+   ],
+   "έτρεχε": [
+    [
+     "Το παιδί έτρεχε στο πάρκο.",
+     "The child was running in the park.",
+     "L'enfant courait dans le parc."
+    ],
+    [
+     "Κάθε πρωί τρέχω στο πάρκο.",
+     "Every morning I run in the park.",
+     "Tous les matins, je cours au parc."
+    ]
+   ],
+   "γρήγορα": [
+    [
+     "Ο οδηγός πάει πολύ γρήγορα.",
+     "The driver is going very fast.",
+     "Le chauffeur va très vite."
+    ],
+    [
+     "Έλα γρήγορα, φεύγει το λεωφορείο!",
+     "Come quickly, the bus is leaving!",
+     "Viens vite, le bus part !"
+    ]
+   ],
+   "ήθελαν": [
+    [
+     "Τα παιδιά ήθελαν παγωτό.",
+     "The children wanted ice cream.",
+     "Les enfants voulaient une glace."
+    ],
+    [
+     "Το πρωί θέλω πάντα καφέ.",
+     "In the morning I always want coffee.",
+     "Le matin, je veux toujours un café."
+    ]
+   ],
+   "πόλεμο": [
+    [
+     "Ο παππούς μου θυμάται τον πόλεμο.",
+     "My grandfather remembers the war.",
+     "Mon grand-père se souvient de la guerre."
+    ],
+    [
+     "Διαβάζω ένα βιβλίο για τον πόλεμο.",
+     "I'm reading a book about the war.",
+     "Je lis un livre sur la guerre."
+    ]
+   ],
+   "θα νικήσουμε": [
+    [
+     "Αύριο θα νικήσουμε, είμαι σίγουρος!",
+     "Tomorrow we will win, I'm sure!",
+     "Demain nous gagnerons, j'en suis sûr !"
+    ],
+    [
+     "Στο τάβλι πάντα νικάω τον παππού.",
+     "I always beat Grandpa at backgammon.",
+     "Au trictrac, je bats toujours papi."
+    ]
+   ],
+   "φοβόταν": [
+    [
+     "Η γάτα φοβόταν τον σκύλο.",
+     "The cat was afraid of the dog.",
+     "Le chat avait peur du chien."
+    ],
+    [
+     "Εγώ φοβάμαι τα σκυλιά.",
+     "I'm afraid of dogs.",
+     "Moi, j'ai peur des chiens."
+    ]
+   ],
+   "Ήξερε": [
+    [
+     "Ήξερε όλα τα τραγούδια απέξω.",
+     "She knew all the songs by heart.",
+     "Elle connaissait toutes les chansons par cœur."
+    ],
+    [
+     "Δεν ξέρω πού είναι το μετρό.",
+     "I don't know where the metro is.",
+     "Je ne sais pas où est le métro."
+    ]
+   ],
+   "γιος": [
+    [
+     "Ο γιος μου πάει σχολείο.",
+     "My son goes to school.",
+     "Mon fils va à l'école."
+    ],
+    [
+     "Ο γιος της γειτόνισσας είναι γιατρός.",
+     "The neighbour's son is a doctor.",
+     "Le fils de la voisine est médecin."
+    ]
+   ],
+   "έκρυψε": [
+    [
+     "Η μαμά έκρυψε τα γλυκά.",
+     "Mum hid the sweets.",
+     "Maman a caché les bonbons."
+    ],
+    [
+     "Πάντα κρύβω τα δώρα στη ντουλάπα.",
+     "I always hide the presents in the wardrobe.",
+     "Je cache toujours les cadeaux dans l'armoire."
+    ]
+   ],
+   "νησί": [
+    [
+     "Το καλοκαίρι πάμε σε ένα νησί.",
+     "In summer we go to an island.",
+     "L'été, nous allons sur une île."
+    ],
+    [
+     "Το νησί έχει ωραίες παραλίες.",
+     "The island has lovely beaches.",
+     "L'île a de belles plages."
+    ]
+   ],
+   "φόρεσε": [
+    [
+     "Η Μαρία φόρεσε το καινούργιο της παλτό.",
+     "Maria put on her new coat.",
+     "Maria a mis son nouveau manteau."
+    ],
+    [
+     "Σήμερα φοράω ζεστά ρούχα.",
+     "Today I'm wearing warm clothes.",
+     "Aujourd'hui, je porte des vêtements chauds."
+    ]
+   ],
+   "φόρεμα": [
+    [
+     "Αγόρασα ένα κόκκινο φόρεμα.",
+     "I bought a red dress.",
+     "J'ai acheté une robe rouge."
+    ],
+    [
+     "Το φόρεμα είναι πολύ ακριβό.",
+     "The dress is very expensive.",
+     "La robe est très chère."
+    ]
+   ],
+   "κορίτσι": [
+    [
+     "Το κορίτσι παίζει στην αυλή.",
+     "The girl is playing in the yard.",
+     "La fille joue dans la cour."
+    ],
+    [
+     "Είναι ένα πολύ έξυπνο κορίτσι.",
+     "She's a very clever girl.",
+     "C'est une fille très intelligente."
+    ]
+   ],
+   "κόρη": [
+    [
+     "Η κόρη μου σπουδάζει στη Θεσσαλονίκη.",
+     "My daughter studies in Thessaloniki.",
+     "Ma fille fait ses études à Thessalonique."
+    ],
+    [
+     "Η κόρη τους παντρεύεται τον Μάιο.",
+     "Their daughter is getting married in May.",
+     "Leur fille se marie en mai."
+    ]
+   ],
+   "βρήκε": [
+    [
+     "Ο Νίκος βρήκε δουλειά στην Αθήνα.",
+     "Nikos found a job in Athens.",
+     "Nikos a trouvé du travail à Athènes."
+    ],
+    [
+     "Δεν βρίσκω τα γυαλιά μου.",
+     "I can't find my glasses.",
+     "Je ne trouve pas mes lunettes."
+    ]
+   ],
+   "τρόπο": [
+    [
+     "Βρήκα έναν τρόπο να κοιμάμαι καλύτερα.",
+     "I found a way to sleep better.",
+     "J'ai trouvé un moyen de mieux dormir."
+    ],
+    [
+     "Μιλάει με πολύ ευγενικό τρόπο.",
+     "He speaks in a very polite way.",
+     "Il parle de façon très polie."
+    ]
+   ],
+   "Ήρθε": [
+    [
+     "Ήρθε ο ταχυδρόμος;",
+     "Has the postman come?",
+     "Le facteur est passé ?"
+    ],
+    [
+     "Περίμενε, έρχομαι αμέσως!",
+     "Wait, I'm coming right away!",
+     "Attends, j'arrive tout de suite !"
+    ]
+   ],
+   "φίλους": [
+    [
+     "Το Σάββατο βλέπω τους φίλους μου.",
+     "On Saturday I see my friends.",
+     "Samedi, je vois mes amis."
+    ],
+    [
+     "Έχω πολλούς φίλους στην Αθήνα.",
+     "I have lots of friends in Athens.",
+     "J'ai beaucoup d'amis à Athènes."
+    ]
+   ],
+   "Έφεραν": [
+    [
+     "Έφεραν τον λογαριασμό στο τραπέζι.",
+     "They brought the bill to the table.",
+     "Ils ont apporté l'addition à table."
+    ],
+    [
+     "Πάντα φέρνω γλυκά στη γιαγιά.",
+     "I always bring sweets to Grandma.",
+     "J'apporte toujours des gâteaux à mamie."
+    ]
+   ],
+   "κοσμήματα": [
+    [
+     "Η γιαγιά φυλάει τα κοσμήματα στο κουτί.",
+     "Grandma keeps her jewellery in a box.",
+     "Mamie garde ses bijoux dans une boîte."
+    ],
+    [
+     "Αυτό το μαγαζί πουλάει κοσμήματα.",
+     "This shop sells jewellery.",
+     "Ce magasin vend des bijoux."
+    ]
+   ],
+   "κατάλαβαν": [
+    [
+     "Οι τουρίστες δεν κατάλαβαν τον σερβιτόρο.",
+     "The tourists didn't understand the waiter.",
+     "Les touristes n'ont pas compris le serveur."
+    ],
+    [
+     "Δεν καταλαβαίνω, μιλάτε πιο αργά;",
+     "I don't understand, could you speak more slowly?",
+     "Je ne comprends pas, vous pouvez parler plus lentement ?"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "κοσμήματα",
+    "gr": "κοσμήματα",
+    "en": "jewellery",
+    "fr": "bijoux"
+   },
+   {
+    "word": "φόρεμα",
+    "gr": "φόρεμα",
+    "en": "dress",
+    "fr": "robe"
+   },
+   {
+    "word": "τρόπο",
+    "gr": "τρόπο",
+    "en": "way",
+    "fr": "moyen"
+   },
+   {
+    "word": "έκρυψε",
+    "gr": "κρύβω",
+    "en": "to hide",
+    "fr": "cacher"
+   },
+   {
+    "word": "φοβόταν",
+    "gr": "φοβάμαι",
+    "en": "to be afraid",
+    "fr": "avoir peur"
+   },
+   {
+    "word": "κατάλαβαν",
+    "gr": "καταλαβαίνω",
+    "en": "to understand",
+    "fr": "comprendre"
+   },
+   {
+    "word": "Έφεραν",
+    "gr": "φέρνω",
+    "en": "to bring",
+    "fr": "apporter"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ποια ήταν η μητέρα του Αχιλλέα;",
+    "choices": [
+     "Μια θεά της θάλασσας",
+     "Μια ταξιτζού στην Αθήνα",
+     "Μια δασκάλα πιάνου"
+    ],
+    "quote": "Η μητέρα του ήταν η Θέτιδα, μια θεά της θάλασσας.",
+    "quote_en": "His mother was Thetis, a goddess of the sea."
+   },
+   {
+    "q": "Πού έκρυψε η Θέτιδα τον Αχιλλέα;",
+    "choices": [
+     "Στο νησί Σκύρος",
+     "Σε ένα σούπερ μάρκετ",
+     "Στο μετρό της Αθήνας"
+    ],
+    "quote": "Έτσι, η Θέτιδα έκρυψε τον Αχιλλέα στο νησί Σκύρος, στο παλάτι του βασιλιά Λυκομήδη.",
+    "quote_en": "So Thetis hid Achilles on the island of Skyros, in the palace of King Lycomedes."
+   },
+   {
+    "q": "Τι έφεραν ο Οδυσσέας και οι φίλοι του;",
+    "choices": [
+     "Κοσμήματα και όπλα",
+     "Πίτσες και αναψυκτικά",
+     "Βιβλία μαθηματικών"
+    ],
+    "quote": "Έφεραν κοσμήματα και όπλα.",
+    "quote_en": "They brought jewellery and weapons."
+   }
+  ]
  }
 ]

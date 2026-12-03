@@ -231,6 +231,10 @@
   "fr": "accueillir",
   "en": "to welcome"
  },
+ "καταλαβαίνω": {
+  "fr": "comprendre",
+  "en": "to understand"
+ },
  "κατεβαίνω": {
   "fr": "descendre",
   "en": "to go down"
@@ -266,6 +270,10 @@
  "κρατάω": {
   "fr": "durer, tenir",
   "en": "to last, to hold"
+ },
+ "κρύβω": {
+  "fr": "cacher",
+  "en": "to hide"
  },
  "κόβω": {
   "fr": "couper, arrêter",
@@ -323,6 +331,10 @@
   "fr": "sentir",
   "en": "to smell"
  },
+ "νικάω": {
+  "fr": "gagner, battre",
+  "en": "to win, to beat"
+ },
  "νιώθω": {
   "fr": "ressentir",
   "en": "to feel"
@@ -330,6 +342,10 @@
  "νομίζω": {
   "fr": "penser, croire",
   "en": "to think"
+ },
+ "ξέρω": {
+  "fr": "savoir, connaître",
+  "en": "to know"
  },
  "ξεκινάω": {
   "fr": "partir, commencer",
@@ -522,6 +538,10 @@
  "φοβάμαι": {
   "fr": "avoir peur",
   "en": "to be afraid"
+ },
+ "φοράω": {
+  "fr": "porter, mettre (un vêtement)",
+  "en": "to wear, to put on"
  },
  "φτάνω": {
   "fr": "arriver, suffire",

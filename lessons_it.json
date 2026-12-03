@@ -11874,5 +11874,447 @@
     "quote_en": "Then he showed the battery to Napoleon, in Paris."
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Amerigo Vespucci e il nome dell'America",
+  "title_fr": "Amerigo Vespucci et le nom de l'Amérique",
+  "title_en": "Amerigo Vespucci and the name of America",
+  "source": {
+   "name": "Treccani (Enciclopedia dei ragazzi)",
+   "url": "https://www.treccani.it/enciclopedia/amerigo-vespucci_(Enciclopedia-dei-ragazzi)/"
+  },
+  "paragraphs": [
+   "Amerigo Vespucci **nacque** (was born) a Firenze nel 1454. Da **giovane** (young), **lavorò** (he worked) per un uomo **ricco** (rich) della **famiglia** (family) Medici. Quest'uomo **pagava** (paid for) i **viaggi** (voyages) delle **navi** (ships).",
+   "Nel 1491 Amerigo **andò** (went) in Spagna, a Siviglia. Lì **aiutò** (he helped) a **preparare** (to prepare) le navi di Cristoforo Colombo.",
+   "Poi anche lui **partì** (set off). Nel 1499 **navigò** (he sailed) lungo la **costa** (coast) dell'America del Sud. Nel 1501 **fece** (he made) un altro viaggio, molto più a **sud** (south). Amerigo **capì** (understood) una cosa **importante** (important). Quelle **terre** (lands) non erano l'Asia. Erano un **mondo** (world) **nuovo** (new)!",
+   "Nel 1507 un **cartografo** (map maker) tedesco **disegnò** (drew) una grande **carta** (map) del mondo. **Scrisse** (he wrote) sulle nuove terre un **nome** (name): America, per **ricordare** (to remember) Amerigo. Di questa carta **stampò** (he printed) mille **copie** (copies). Oggi ne **resta** (remains) solo una **completa** (complete).",
+   "Nel 2001 una grande **biblioteca** (library) di Washington la **comprò** (bought) per dieci **milioni** (million) di dollari! Dal 1508 Amerigo fu il **capo** (head) dei piloti della Spagna. **Morì** (he died) nel 1512."
+  ],
+  "paragraphs_en": [
+   "Amerigo Vespucci was born in Florence in 1454. As a young man, he worked for a rich man from the Medici family. This man paid for ships' voyages.",
+   "In 1491 Amerigo went to Spain, to Seville. There he helped to prepare Christopher Columbus's ships.",
+   "Then he set off too. In 1499 he sailed along the coast of South America. In 1501 he made another voyage, much further south. Amerigo understood something important. Those lands were not Asia. They were a new world!",
+   "In 1507 a German map maker drew a large map of the world. On the new lands he wrote a name: America, to remember Amerigo. He printed a thousand copies of this map. Today only one complete copy remains.",
+   "In 2001 a large library in Washington bought it for ten million dollars! From 1508 Amerigo was the head of Spain's pilots. He died in 1512."
+  ],
+  "fr": {
+   "nacque": "naquit",
+   "giovane": "jeune",
+   "lavorò": "il travailla",
+   "ricco": "riche",
+   "famiglia": "famille",
+   "pagava": "payait",
+   "viaggi": "voyages",
+   "navi": "navires",
+   "andò": "il alla",
+   "aiutò": "il aida",
+   "preparare": "préparer",
+   "partì": "il partit",
+   "navigò": "il navigua",
+   "costa": "côte",
+   "fece": "il fit",
+   "sud": "sud",
+   "capì": "il comprit",
+   "importante": "importante",
+   "terre": "terres",
+   "mondo": "monde",
+   "nuovo": "nouveau",
+   "cartografo": "cartographe",
+   "disegnò": "dessina",
+   "carta": "carte (géographique)",
+   "Scrisse": "il écrivit",
+   "nome": "nom",
+   "ricordare": "rappeler (le souvenir de)",
+   "stampò": "il imprima",
+   "copie": "exemplaires",
+   "resta": "reste",
+   "completa": "complète",
+   "biblioteca": "bibliothèque",
+   "comprò": "acheta",
+   "milioni": "millions",
+   "capo": "chef",
+   "Morì": "il mourut"
+  },
+  "lemma": {
+   "lavorò": "lavorare",
+   "pagava": "pagare",
+   "andò": "andare",
+   "aiutò": "aiutare",
+   "preparare": "preparare",
+   "partì": "partire",
+   "capì": "capire",
+   "Scrisse": "scrivere",
+   "ricordare": "ricordare",
+   "resta": "restare",
+   "comprò": "comprare",
+   "Morì": "morire"
+  },
+  "examples": {
+   "giovane": [
+    [
+     "Mio zio è ancora giovane.",
+     "My uncle is still young.",
+     "Mon oncle est encore jeune."
+    ],
+    [
+     "Da giovane giocavo a calcio.",
+     "When I was young I played football.",
+     "Quand j'étais jeune, je jouais au foot."
+    ]
+   ],
+   "lavorò": [
+    [
+     "Mio nonno lavorò in banca.",
+     "My grandfather worked in a bank.",
+     "Mon grand-père a travaillé dans une banque."
+    ],
+    [
+     "Io lavoro in un negozio.",
+     "I work in a shop.",
+     "Je travaille dans un magasin."
+    ]
+   ],
+   "ricco": [
+    [
+     "Il suo vicino è molto ricco.",
+     "His neighbour is very rich.",
+     "Son voisin est très riche."
+    ],
+    [
+     "Questo piatto è ricco di verdure.",
+     "This dish is full of vegetables.",
+     "Ce plat est plein de légumes."
+    ]
+   ],
+   "famiglia": [
+    [
+     "La mia famiglia vive a Roma.",
+     "My family lives in Rome.",
+     "Ma famille vit à Rome."
+    ],
+    [
+     "Domenica pranzo con la famiglia.",
+     "On Sunday I have lunch with the family.",
+     "Dimanche, je déjeune en famille."
+    ]
+   ],
+   "pagava": [
+    [
+     "Il nonno pagava sempre il caffè.",
+     "Grandpa always paid for the coffee.",
+     "Papi payait toujours le café."
+    ],
+    [
+     "Stasera pago io la cena.",
+     "Tonight I'm paying for dinner.",
+     "Ce soir, c'est moi qui paie le dîner."
+    ]
+   ],
+   "viaggi": [
+    [
+     "Mi piacciono i viaggi in treno.",
+     "I like train journeys.",
+     "J'aime les voyages en train."
+    ],
+    [
+     "I viaggi in aereo costano molto.",
+     "Plane trips cost a lot.",
+     "Les voyages en avion coûtent cher."
+    ]
+   ],
+   "navi": [
+    [
+     "Le navi partono dal porto alle otto.",
+     "The ships leave the port at eight.",
+     "Les bateaux partent du port à huit heures."
+    ],
+    [
+     "Al Pireo ci sono molte navi.",
+     "There are lots of ships in Piraeus.",
+     "Au Pirée, il y a beaucoup de bateaux."
+    ]
+   ],
+   "andò": [
+    [
+     "Mia nonna andò a Milano nel 1960.",
+     "My grandmother went to Milan in 1960.",
+     "Ma grand-mère est allée à Milan en 1960."
+    ],
+    [
+     "Vado al mercato ogni sabato.",
+     "I go to the market every Saturday.",
+     "Je vais au marché tous les samedis."
+    ]
+   ],
+   "aiutò": [
+    [
+     "Un signore mi aiutò con la valigia.",
+     "A man helped me with my suitcase.",
+     "Un monsieur m'a aidé avec ma valise."
+    ],
+    [
+     "Aiuto mia madre in cucina.",
+     "I help my mother in the kitchen.",
+     "J'aide ma mère à la cuisine."
+    ]
+   ],
+   "preparare": [
+    [
+     "Devo preparare la cena.",
+     "I have to make dinner.",
+     "Je dois préparer le dîner."
+    ],
+    [
+     "Preparo il caffè ogni mattina.",
+     "I make coffee every morning.",
+     "Je prépare le café tous les matins."
+    ]
+   ],
+   "partì": [
+    [
+     "Il treno partì in ritardo.",
+     "The train left late.",
+     "Le train est parti en retard."
+    ],
+    [
+     "Domani parto per Napoli.",
+     "Tomorrow I'm leaving for Naples.",
+     "Demain, je pars pour Naples."
+    ]
+   ],
+   "costa": [
+    [
+     "Andiamo in vacanza sulla costa.",
+     "We're going on holiday to the coast.",
+     "Nous partons en vacances sur la côte."
+    ],
+    [
+     "La costa è piena di spiagge.",
+     "The coast is full of beaches.",
+     "La côte est pleine de plages."
+    ]
+   ],
+   "capì": [
+    [
+     "Il cameriere non capì la domanda.",
+     "The waiter didn't understand the question.",
+     "Le serveur n'a pas compris la question."
+    ],
+    [
+     "Non capisco, puoi ripetere?",
+     "I don't understand, can you repeat?",
+     "Je ne comprends pas, tu peux répéter ?"
+    ]
+   ],
+   "terre": [
+    [
+     "Mio nonno coltiva le sue terre.",
+     "My grandfather farms his land.",
+     "Mon grand-père cultive ses terres."
+    ],
+    [
+     "Mio zio ha delle terre in Toscana.",
+     "My uncle has some land in Tuscany.",
+     "Mon oncle a des terres en Toscane."
+    ]
+   ],
+   "mondo": [
+    [
+     "Voglio fare il giro del mondo.",
+     "I want to travel around the world.",
+     "Je veux faire le tour du monde."
+    ],
+    [
+     "Il mondo è piccolo!",
+     "It's a small world!",
+     "Le monde est petit !"
+    ]
+   ],
+   "nuovo": [
+    [
+     "Ho comprato un telefono nuovo.",
+     "I bought a new phone.",
+     "J'ai acheté un nouveau téléphone."
+    ],
+    [
+     "Il mio vicino è nuovo.",
+     "My neighbour is new.",
+     "Mon voisin est nouveau."
+    ]
+   ],
+   "Scrisse": [
+    [
+     "Scrisse un messaggio alla sua amica.",
+     "She wrote a message to her friend.",
+     "Elle a écrit un message à son amie."
+    ],
+    [
+     "Scrivo la lista della spesa.",
+     "I'm writing the shopping list.",
+     "J'écris la liste de courses."
+    ]
+   ],
+   "nome": [
+    [
+     "Non ricordo il nome del ristorante.",
+     "I don't remember the restaurant's name.",
+     "Je ne me souviens pas du nom du restaurant."
+    ],
+    [
+     "Il nome del bar è Roma.",
+     "The bar is called Roma.",
+     "Le bar s'appelle Roma."
+    ]
+   ],
+   "ricordare": [
+    [
+     "Non riesco a ricordare la password.",
+     "I can't remember the password.",
+     "Je n'arrive pas à me rappeler le mot de passe."
+    ],
+    [
+     "Ricordo bene la mia prima casa.",
+     "I remember my first home well.",
+     "Je me souviens bien de ma première maison."
+    ]
+   ],
+   "resta": [
+    [
+     "Nel frigo resta poco latte.",
+     "There's not much milk left in the fridge.",
+     "Il reste peu de lait dans le frigo."
+    ],
+    [
+     "Stasera resto a casa.",
+     "Tonight I'm staying home.",
+     "Ce soir, je reste à la maison."
+    ]
+   ],
+   "biblioteca": [
+    [
+     "Studio in biblioteca tutti i pomeriggi.",
+     "I study in the library every afternoon.",
+     "J'étudie à la bibliothèque tous les après-midi."
+    ],
+    [
+     "La biblioteca chiude alle sette.",
+     "The library closes at seven.",
+     "La bibliothèque ferme à sept heures."
+    ]
+   ],
+   "comprò": [
+    [
+     "Mio padre comprò questa casa nel 1990.",
+     "My father bought this house in 1990.",
+     "Mon père a acheté cette maison en 1990."
+    ],
+    [
+     "Compro il pane sotto casa.",
+     "I buy bread downstairs from my flat.",
+     "J'achète le pain en bas de chez moi."
+    ]
+   ],
+   "Morì": [
+    [
+     "Morì in pace, a novant'anni.",
+     "He died peacefully at ninety.",
+     "Il est mort paisiblement, à quatre-vingt-dix ans."
+    ],
+    [
+     "Senza acqua, la pianta muore.",
+     "Without water, the plant dies.",
+     "Sans eau, la plante meurt."
+    ]
+   ],
+   "carta": [
+    [
+     "Mi serve una carta della città.",
+     "I need a map of the city.",
+     "J'ai besoin d'une carte de la ville."
+    ],
+    [
+     "Guardiamo la carta prima di partire.",
+     "Let's look at the map before leaving.",
+     "Regardons la carte avant de partir."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "costa",
+    "gr": "costa",
+    "en": "coast",
+    "fr": "côte"
+   },
+   {
+    "word": "terre",
+    "gr": "terre",
+    "en": "lands",
+    "fr": "terres"
+   },
+   {
+    "word": "carta",
+    "gr": "carta",
+    "en": "map",
+    "fr": "carte"
+   },
+   {
+    "word": "resta",
+    "gr": "restare",
+    "en": "to remain",
+    "fr": "rester"
+   },
+   {
+    "word": "capì",
+    "gr": "capire",
+    "en": "to understand",
+    "fr": "comprendre"
+   },
+   {
+    "word": "aiutò",
+    "gr": "aiutare",
+    "en": "to help",
+    "fr": "aider"
+   },
+   {
+    "word": "partì",
+    "gr": "partire",
+    "en": "to leave",
+    "fr": "partir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In che città nacque Amerigo Vespucci?",
+    "choices": [
+     "A Firenze",
+     "Al Polo Nord",
+     "Sulla Luna"
+    ],
+    "quote": "Amerigo Vespucci nacque a Firenze nel 1454.",
+    "quote_en": "Amerigo Vespucci was born in Florence in 1454."
+   },
+   {
+    "q": "Quante copie complete della carta restano oggi?",
+    "choices": [
+     "Solo una",
+     "Tre milioni",
+     "Mille in ogni casa"
+    ],
+    "quote": "Oggi ne resta solo una completa.",
+    "quote_en": "Today only one complete copy remains."
+   },
+   {
+    "q": "Quanto pagò la biblioteca per la carta?",
+    "choices": [
+     "Dieci milioni di dollari",
+     "Due euro",
+     "Cinquanta centesimi"
+    ],
+    "quote": "Nel 2001 una grande biblioteca di Washington la comprò per dieci milioni di dollari!",
+    "quote_en": "In 2001 a large library in Washington bought it for ten million dollars!"
+   }
+  ]
  }
 ]

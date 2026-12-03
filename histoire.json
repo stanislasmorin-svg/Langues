@@ -3,7 +3,7 @@
   {
    "sujet": "Achille",
    "type": "mythe",
-   "fait": null,
+   "fait": "2026-12-03",
    "sources": [
     "greek-language.gr (lexique « Μορφές και Θέματα της Αρχαίας Ελληνικής Μυθολογίας »)",
     "greek-language.gr (« Πόροι για τα Ομηρικά έπη »)",
@@ -1089,7 +1089,7 @@
   {
    "sujet": "Amerigo Vespucci",
    "type": "personnage",
-   "fait": null,
+   "fait": "2026-12-03",
    "sources": [
     "it.wikipedia.org",
     "treccani.it (dont « Enciclopedia dei ragazzi »)"
