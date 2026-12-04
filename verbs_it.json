@@ -339,6 +339,10 @@
   "fr": "se souvenir de, rappeler",
   "en": "to remember"
  },
+ "riguardare": {
+  "fr": "concerner",
+  "en": "to concern"
+ },
  "ripetere": {
   "fr": "répéter, refaire",
   "en": "to repeat"
@@ -358,6 +362,10 @@
  "rispettare": {
   "fr": "respecter",
   "en": "to respect"
+ },
+ "saltare": {
+  "fr": "sauter, être annulé",
+  "en": "to jump, to be called off"
  },
  "sbagliare": {
   "fr": "se tromper, rater",

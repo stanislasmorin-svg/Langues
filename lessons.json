@@ -20272,5 +20272,441 @@
     "quote_en": "They brought jewellery and weapons."
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Αρχαίοι θησαυροί γυρίζουν στην Ελλάδα",
+  "title_fr": "Des trésors antiques reviennent en Grèce",
+  "title_en": "Ancient treasures return to Greece",
+  "source": {
+   "name": "To Vima",
+   "url": "https://www.tovima.gr/2026/12/03/culture/arxaiotites-pou-epestrepsan-stin-ellada-i-ekthesi-epistrofi-sto-fos-sti-stoa-tou-attalou"
+  },
+  "paragraphs": [
+   "Στην Αρχαία Αγορά της Αθήνας υπάρχει ένα **μακρύ** (long) **κτίριο** (building) με **κολόνες** (columns). **Λέγεται** (it is called) Στοά του Αττάλου. Από τις 3 Δεκεμβρίου έχει μια **νέα** (new) **έκθεση** (exhibition). Το **όνομά** (name) της είναι «Επιστροφή στο Φως».",
+   "Η έκθεση **δείχνει** (shows) **αρχαία** (ancient) **αντικείμενα** (objects) από την Ελλάδα. **Κάποτε** (once, at some time) κάποιοι τα **έβγαλαν** (took out) **παράνομα** (illegally) από τη χώρα. Οι Αμερικανοί τα **βρήκαν** (found) σε **πόλεις** (cities) όπως το Λος Άντζελες, το Σικάγο και η Νέα Υόρκη. Μετά τα **έστειλαν** (sent) **πίσω** (back) στην Ελλάδα.",
+   "Στην έκθεση υπάρχουν 106 αρχαία **νομίσματα** (coins). Ένα **ασημένιο** (silver) νόμισμα είναι από την Αίγινα. Είναι πάνω από 2.500 **χρόνια** (years) **παλιό** (old). Υπάρχει και ένα **άγαλμα** (statue) της **θεάς** (goddess) Άρτεμης από **μάρμαρο** (marble). Υπάρχει και ένα **πήλινο** (clay) **φέρετρο** (coffin) από την Κρήτη. **Μοιάζει** (it looks like) με **μπανιέρα** (a bathtub)!",
+   "Η έκθεση **θα μείνει** (will stay) **ανοιχτή** (open) **μέχρι** (until) τις 7 Φεβρουαρίου. Στις 28 Φεβρουαρίου ένα δεύτερο **μέρος** (part) **θα ανοίξει** (will open) στο Εθνικό Αρχαιολογικό Μουσείο. Αν **μένεις** (you live) στην Αθήνα, **μπορείς** (you can) να πας να τα **δεις** (see)!"
+  ],
+  "paragraphs_en": [
+   "In the Ancient Agora of Athens there is a long building with columns. It is called the Stoa of Attalos. Since 3 December it has a new exhibition. Its name is \"Return to Light\".",
+   "The exhibition shows ancient objects from Greece. At some time, people took them out of the country illegally. The Americans found them in cities like Los Angeles, Chicago and New York. Then they sent them back to Greece.",
+   "In the exhibition there are 106 ancient coins. One silver coin is from Aegina. It is more than 2,500 years old. There is also a marble statue of the goddess Artemis. There is also a clay coffin from Crete. It looks like a bathtub!",
+   "The exhibition will stay open until 7 February. On 28 February a second part will open at the National Archaeological Museum. If you live in Athens, you can go and see them!"
+  ],
+  "fr": {
+   "μακρύ": "long",
+   "κτίριο": "bâtiment",
+   "κολόνες": "colonnes",
+   "Λέγεται": "il s'appelle",
+   "νέα": "nouvelle",
+   "έκθεση": "exposition",
+   "όνομά": "nom",
+   "δείχνει": "montre",
+   "αρχαία": "antiques",
+   "αντικείμενα": "objets",
+   "Κάποτε": "un jour, autrefois",
+   "έβγαλαν": "ont sorti",
+   "παράνομα": "illégalement",
+   "βρήκαν": "ont trouvé",
+   "πόλεις": "villes",
+   "έστειλαν": "ont envoyé",
+   "πίσω": "en retour, de retour",
+   "νομίσματα": "pièces de monnaie",
+   "ασημένιο": "en argent",
+   "χρόνια": "ans",
+   "παλιό": "vieux",
+   "άγαλμα": "statue",
+   "θεάς": "de la déesse",
+   "μάρμαρο": "marbre",
+   "πήλινο": "en terre cuite",
+   "φέρετρο": "cercueil",
+   "Μοιάζει": "il ressemble",
+   "μπανιέρα": "une baignoire",
+   "θα μείνει": "restera",
+   "ανοιχτή": "ouverte",
+   "μέχρι": "jusqu'à",
+   "μέρος": "partie",
+   "θα ανοίξει": "ouvrira",
+   "μένεις": "tu habites",
+   "μπορείς": "tu peux",
+   "δεις": "voir"
+  },
+  "lemma": {
+   "δείχνει": "δείχνω",
+   "βρήκαν": "βρίσκω",
+   "έστειλαν": "στέλνω",
+   "Μοιάζει": "μοιάζω",
+   "θα μείνει": "μένω",
+   "θα ανοίξει": "ανοίγω",
+   "μένεις": "μένω",
+   "μπορείς": "μπορώ"
+  },
+  "examples": {
+   "μακρύ": [
+    [
+     "Το ταξίδι με το λεωφορείο είναι μακρύ.",
+     "The bus journey is long.",
+     "Le trajet en bus est long."
+    ],
+    [
+     "Φοράει ένα μακρύ κόκκινο φόρεμα.",
+     "She is wearing a long red dress.",
+     "Elle porte une longue robe rouge."
+    ]
+   ],
+   "κτίριο": [
+    [
+     "Το κτίριο έχει δέκα ορόφους.",
+     "The building has ten floors.",
+     "Le bâtiment a dix étages."
+    ],
+    [
+     "Δουλεύω σε ένα παλιό κτίριο.",
+     "I work in an old building.",
+     "Je travaille dans un vieux bâtiment."
+    ]
+   ],
+   "έκθεση": [
+    [
+     "Πάμε σε μια έκθεση το Σάββατο;",
+     "Shall we go to an exhibition on Saturday?",
+     "On va voir une exposition samedi ?"
+    ],
+    [
+     "Η έκθεση κλείνει στις οκτώ.",
+     "The exhibition closes at eight.",
+     "L'exposition ferme à huit heures."
+    ]
+   ],
+   "όνομά": [
+    [
+     "Το όνομά μου είναι Νίκος.",
+     "My name is Nikos.",
+     "Je m'appelle Nikos."
+    ],
+    [
+     "Ποιο είναι το όνομά σου;",
+     "What is your name?",
+     "Comment tu t'appelles ?"
+    ]
+   ],
+   "δείχνει": [
+    [
+     "Ο χάρτης δείχνει τον δρόμο.",
+     "The map shows the way.",
+     "La carte montre le chemin."
+    ],
+    [
+     "Σου δείχνω το καινούργιο μου διαμέρισμα.",
+     "I'm showing you my new flat.",
+     "Je te montre mon nouvel appartement."
+    ]
+   ],
+   "αρχαία": [
+    [
+     "Στο μουσείο βλέπουμε αρχαία αγάλματα.",
+     "At the museum we see ancient statues.",
+     "Au musée, nous voyons des statues antiques."
+    ],
+    [
+     "Μου αρέσουν τα αρχαία θέατρα.",
+     "I like ancient theatres.",
+     "J'aime les théâtres antiques."
+    ]
+   ],
+   "αντικείμενα": [
+    [
+     "Βάλε τα μικρά αντικείμενα στο κουτί.",
+     "Put the small objects in the box.",
+     "Mets les petits objets dans la boîte."
+    ],
+    [
+     "Στο τραπέζι υπάρχουν πολλά αντικείμενα.",
+     "There are many objects on the table.",
+     "Il y a beaucoup d'objets sur la table."
+    ]
+   ],
+   "βρήκαν": [
+    [
+     "Οι γονείς βρήκαν τα κλειδιά στον καναπέ.",
+     "My parents found the keys on the sofa.",
+     "Mes parents ont trouvé les clés sur le canapé."
+    ],
+    [
+     "Το πρωί βρίσκω εύκολα θέση στο μετρό.",
+     "In the morning I easily find a seat on the metro.",
+     "Le matin, je trouve facilement une place dans le métro."
+    ]
+   ],
+   "πόλεις": [
+    [
+     "Η Αθήνα και η Πάτρα είναι μεγάλες πόλεις.",
+     "Athens and Patras are big cities.",
+     "Athènes et Patras sont de grandes villes."
+    ],
+    [
+     "Μου αρέσουν οι πόλεις με θάλασσα.",
+     "I like cities by the sea.",
+     "J'aime les villes au bord de la mer."
+    ]
+   ],
+   "έστειλαν": [
+    [
+     "Μου έστειλαν ένα δέμα από τη Γαλλία.",
+     "They sent me a parcel from France.",
+     "Ils m'ont envoyé un colis de France."
+    ],
+    [
+     "Κάθε βράδυ στέλνω μήνυμα στη μαμά μου.",
+     "Every evening I send a message to my mum.",
+     "Chaque soir, j'envoie un message à ma mère."
+    ]
+   ],
+   "πίσω": [
+    [
+     "Θα σου δώσω πίσω το βιβλίο αύριο.",
+     "I'll give you the book back tomorrow.",
+     "Je te rendrai le livre demain."
+    ],
+    [
+     "Κάθεται πάντα πίσω στο λεωφορείο.",
+     "He always sits at the back of the bus.",
+     "Il s'assoit toujours au fond du bus."
+    ]
+   ],
+   "νομίσματα": [
+    [
+     "Έχω μερικά νομίσματα για τον καφέ.",
+     "I have some coins for the coffee.",
+     "J'ai quelques pièces pour le café."
+    ],
+    [
+     "Το παιδί μαζεύει παλιά νομίσματα.",
+     "The child collects old coins.",
+     "L'enfant collectionne les vieilles pièces."
+    ]
+   ],
+   "ασημένιο": [
+    [
+     "Μου χάρισε ένα ασημένιο δαχτυλίδι.",
+     "She gave me a silver ring.",
+     "Elle m'a offert une bague en argent."
+    ],
+    [
+     "Το ασημένιο κουτάλι είναι της γιαγιάς.",
+     "The silver spoon is grandma's.",
+     "La cuillère en argent est à mamie."
+    ]
+   ],
+   "χρόνια": [
+    [
+     "Μένω στην Αθήνα εδώ και πέντε χρόνια.",
+     "I've been living in Athens for five years.",
+     "J'habite à Athènes depuis cinq ans."
+    ],
+    [
+     "Πόσα χρόνια δουλεύεις εδώ;",
+     "How many years have you been working here?",
+     "Depuis combien d'années tu travailles ici ?"
+    ]
+   ],
+   "παλιό": [
+    [
+     "Το αυτοκίνητό μου είναι πολύ παλιό.",
+     "My car is very old.",
+     "Ma voiture est très vieille."
+    ],
+    [
+     "Πουλάω το παλιό μου ποδήλατο.",
+     "I'm selling my old bike.",
+     "Je vends mon vieux vélo."
+    ]
+   ],
+   "άγαλμα": [
+    [
+     "Στην πλατεία υπάρχει ένα μεγάλο άγαλμα.",
+     "There is a big statue in the square.",
+     "Il y a une grande statue sur la place."
+    ],
+    [
+     "Το άγαλμα είναι πολύ ψηλό.",
+     "The statue is very tall.",
+     "La statue est très haute."
+    ]
+   ],
+   "Μοιάζει": [
+    [
+     "Μοιάζει με τον πατέρα του.",
+     "He looks like his father.",
+     "Il ressemble à son père."
+    ],
+    [
+     "Λένε ότι μοιάζω με τη γιαγιά μου.",
+     "They say I look like my grandmother.",
+     "On dit que je ressemble à ma grand-mère."
+    ]
+   ],
+   "θα μείνει": [
+    [
+     "Η Μαρία θα μείνει σπίτι απόψε.",
+     "Maria will stay home tonight.",
+     "Maria restera à la maison ce soir."
+    ],
+    [
+     "Τα Σαββατοκύριακα μένω σπίτι.",
+     "At weekends I stay home.",
+     "Le week-end, je reste à la maison."
+    ]
+   ],
+   "ανοιχτή": [
+    [
+     "Η πόρτα είναι ανοιχτή.",
+     "The door is open.",
+     "La porte est ouverte."
+    ],
+    [
+     "Η λαϊκή είναι ανοιχτή μέχρι τις δύο.",
+     "The street market is open until two.",
+     "Le marché est ouvert jusqu'à deux heures."
+    ]
+   ],
+   "μέχρι": [
+    [
+     "Δουλεύω μέχρι τις πέντε.",
+     "I work until five.",
+     "Je travaille jusqu'à cinq heures."
+    ],
+    [
+     "Περπατάμε μέχρι τη θάλασσα.",
+     "We walk as far as the sea.",
+     "Nous marchons jusqu'à la mer."
+    ]
+   ],
+   "μέρος": [
+    [
+     "Το πρώτο μέρος της ταινίας είναι βαρετό.",
+     "The first part of the film is boring.",
+     "La première partie du film est ennuyeuse."
+    ],
+    [
+     "Διάβασα μόνο ένα μέρος του βιβλίου.",
+     "I only read part of the book.",
+     "Je n'ai lu qu'une partie du livre."
+    ]
+   ],
+   "θα ανοίξει": [
+    [
+     "Το νέο καφέ θα ανοίξει τη Δευτέρα.",
+     "The new café will open on Monday.",
+     "Le nouveau café ouvrira lundi."
+    ],
+    [
+     "Το πρωί ανοίγω το παράθυρο.",
+     "In the morning I open the window.",
+     "Le matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "μένεις": [
+    [
+     "Σε ποια γειτονιά μένεις τώρα;",
+     "Which neighbourhood do you live in now?",
+     "Dans quel quartier tu habites maintenant ?"
+    ],
+    [
+     "Εγώ μένω κοντά στο μετρό.",
+     "I live near the metro.",
+     "Moi, j'habite près du métro."
+    ]
+   ],
+   "μπορείς": [
+    [
+     "Πότε μπορείς να έρθεις για καφέ;",
+     "When can you come for a coffee?",
+     "Quand est-ce que tu peux venir prendre un café ?"
+    ],
+    [
+     "Δεν μπορώ να βρω τα κλειδιά μου.",
+     "I can't find my keys.",
+     "Je n'arrive pas à trouver mes clés."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "κτίριο",
+    "gr": "κτίριο",
+    "en": "building",
+    "fr": "bâtiment"
+   },
+   {
+    "word": "νομίσματα",
+    "gr": "νομίσματα",
+    "en": "coins",
+    "fr": "pièces de monnaie"
+   },
+   {
+    "word": "ασημένιο",
+    "gr": "ασημένιο",
+    "en": "silver",
+    "fr": "en argent"
+   },
+   {
+    "word": "δείχνει",
+    "gr": "δείχνω",
+    "en": "to show",
+    "fr": "montrer"
+   },
+   {
+    "word": "έστειλαν",
+    "gr": "στέλνω",
+    "en": "to send",
+    "fr": "envoyer"
+   },
+   {
+    "word": "Μοιάζει",
+    "gr": "μοιάζω",
+    "en": "to look like",
+    "fr": "ressembler"
+   },
+   {
+    "word": "θα ανοίξει",
+    "gr": "ανοίγω",
+    "en": "to open",
+    "fr": "ouvrir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα αρχαία νομίσματα υπάρχουν στην έκθεση;",
+    "choices": [
+     "106",
+     "Τρία εκατομμύρια",
+     "Κανένα"
+    ],
+    "quote": "Στην έκθεση υπάρχουν 106 αρχαία νομίσματα.",
+    "quote_en": "In the exhibition there are 106 ancient coins."
+   },
+   {
+    "q": "Από πού είναι το πήλινο φέρετρο;",
+    "choices": [
+     "Από την Κρήτη",
+     "Από το σούπερ μάρκετ",
+     "Από το φεγγάρι"
+    ],
+    "quote": "Υπάρχει και ένα πήλινο φέρετρο από την Κρήτη.",
+    "quote_en": "There is also a clay coffin from Crete."
+   },
+   {
+    "q": "Μέχρι πότε θα μείνει ανοιχτή η έκθεση;",
+    "choices": [
+     "Μέχρι τις 7 Φεβρουαρίου",
+     "Μέχρι το 3000",
+     "Μέχρι τις πέντε το πρωί"
+    ],
+    "quote": "Η έκθεση θα μείνει ανοιχτή μέχρι τις 7 Φεβρουαρίου.",
+    "quote_en": "The exhibition will stay open until 7 February."
+   }
+  ]
  }
 ]

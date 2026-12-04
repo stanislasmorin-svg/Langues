@@ -12316,5 +12316,441 @@
     "quote_en": "In 2001 a large library in Washington bought it for ten million dollars!"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Venerdì di sciopero in Italia",
+  "title_fr": "Un vendredi de grève en Italie",
+  "title_en": "A Friday of strikes in Italy",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/03/sciopero-generale-venerdi-4-dicembre-treni-aerei-bus-scuola-sanita-fasce-garantite/"
+  },
+  "paragraphs": [
+   "Oggi, **venerdì** (Friday) 4 dicembre, in Italia c'è uno **sciopero** (strike) generale. Molti **lavoratori** (workers) non vanno al **lavoro** (work). Lo sciopero **riguarda** (concerns) quasi tutti i **settori** (sectors): **treni** (trains), **aerei** (planes), **scuole** (schools) e **ospedali** (hospitals).",
+   "I treni **si fermano** (stop) per 24 **ore** (hours), dalle 21 di giovedì alle 21 di venerdì. Per chi va a lavorare, alcuni treni **regionali** (regional) **partono** (leave) **comunque** (anyway): dalle 6 alle 9 del **mattino** (morning) e dalle 18 alle 21 di **sera** (evening). Anche i **voli** (flights) possono avere **problemi** (problems) per tutto il **giorno** (day).",
+   "I taxi invece **funzionano** (work, run) **normalmente** (normally). Le scuole non **chiudono** (close) per forza, ma alcune **lezioni** (lessons) possono **saltare** (be called off). Negli ospedali le **urgenze** (emergencies) sono sempre **garantite** (guaranteed).",
+   "Perché c'è lo sciopero? Alcuni **sindacati** (unions) **chiedono** (ask for) **stipendi** (wages) più **alti** (higher): almeno 300 euro in più al **mese** (month). **Vogliono** (they want) anche una **paga** (pay) minima di 12 euro all'ora. Ci sono **cortei** (marches) a Roma, Milano, Napoli e in altre **città** (cities)."
+  ],
+  "paragraphs_en": [
+   "Today, Friday 4 December, there is a general strike in Italy. Many workers are not going to work. The strike concerns almost all sectors: trains, planes, schools and hospitals.",
+   "Trains stop for 24 hours, from 9 pm on Thursday to 9 pm on Friday. For people going to work, some regional trains run anyway: from 6 to 9 in the morning and from 6 to 9 in the evening. Flights can also have problems all day.",
+   "Taxis, on the other hand, are running normally. Schools do not necessarily close, but some lessons may be called off. In hospitals, emergencies are always guaranteed.",
+   "Why is there a strike? Some unions are asking for higher wages: at least 300 euros more a month. They also want a minimum pay of 12 euros an hour. There are marches in Rome, Milan, Naples and other cities."
+  ],
+  "fr": {
+   "venerdì": "vendredi",
+   "sciopero": "grève",
+   "lavoratori": "travailleurs",
+   "lavoro": "travail",
+   "riguarda": "concerne",
+   "settori": "secteurs",
+   "treni": "trains",
+   "aerei": "avions",
+   "scuole": "écoles",
+   "ospedali": "hôpitaux",
+   "si fermano": "s'arrêtent",
+   "ore": "heures",
+   "regionali": "régionaux",
+   "partono": "partent",
+   "comunque": "quand même",
+   "mattino": "matin",
+   "sera": "soir",
+   "voli": "vols",
+   "problemi": "problèmes",
+   "giorno": "jour",
+   "funzionano": "fonctionnent, roulent",
+   "normalmente": "normalement",
+   "chiudono": "ferment",
+   "lezioni": "cours",
+   "saltare": "sauter (être annulées)",
+   "urgenze": "urgences",
+   "garantite": "garanties",
+   "sindacati": "syndicats",
+   "chiedono": "demandent",
+   "stipendi": "salaires",
+   "alti": "plus élevés",
+   "mese": "mois",
+   "Vogliono": "ils veulent",
+   "paga": "paie",
+   "cortei": "cortèges",
+   "città": "villes"
+  },
+  "lemma": {
+   "riguarda": "riguardare",
+   "si fermano": "fermarsi",
+   "partono": "partire",
+   "funzionano": "funzionare",
+   "chiudono": "chiudere",
+   "saltare": "saltare",
+   "chiedono": "chiedere",
+   "Vogliono": "volere"
+  },
+  "examples": {
+   "sciopero": [
+    [
+     "Domani c'è sciopero della metro.",
+     "Tomorrow there's a metro strike.",
+     "Demain, il y a grève du métro."
+    ],
+    [
+     "Lo sciopero finisce stasera.",
+     "The strike ends tonight.",
+     "La grève se termine ce soir."
+    ]
+   ],
+   "lavoratori": [
+    [
+     "Il treno è pieno di lavoratori.",
+     "The train is full of workers.",
+     "Le train est plein de travailleurs."
+    ],
+    [
+     "I lavoratori pranzano al bar.",
+     "The workers have lunch at the café.",
+     "Les travailleurs déjeunent au café."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in bicicletta.",
+     "I go to work by bike.",
+     "Je vais au travail à vélo."
+    ],
+    [
+     "Il mio lavoro è vicino a casa.",
+     "My job is close to home.",
+     "Mon travail est près de chez moi."
+    ]
+   ],
+   "riguarda": [
+    [
+     "Questa regola riguarda tutti.",
+     "This rule concerns everyone.",
+     "Cette règle concerne tout le monde."
+    ],
+    [
+     "Queste notizie riguardano anche noi.",
+     "This news concerns us too.",
+     "Ces nouvelles nous concernent aussi."
+    ]
+   ],
+   "treni": [
+    [
+     "I treni per Milano sono in ritardo.",
+     "The trains to Milan are late.",
+     "Les trains pour Milan sont en retard."
+    ],
+    [
+     "Prendo spesso i treni regionali.",
+     "I often take regional trains.",
+     "Je prends souvent les trains régionaux."
+    ]
+   ],
+   "scuole": [
+    [
+     "Le scuole aprono a settembre.",
+     "Schools open in September.",
+     "Les écoles ouvrent en septembre."
+    ],
+    [
+     "In questa zona ci sono tre scuole.",
+     "There are three schools in this area.",
+     "Il y a trois écoles dans ce quartier."
+    ]
+   ],
+   "si fermano": [
+    [
+     "Gli autobus si fermano davanti al bar.",
+     "The buses stop in front of the café.",
+     "Les bus s'arrêtent devant le café."
+    ],
+    [
+     "Io mi fermo a comprare il pane.",
+     "I'm stopping to buy bread.",
+     "Je m'arrête pour acheter du pain."
+    ]
+   ],
+   "ore": [
+    [
+     "Ho dormito solo cinque ore.",
+     "I only slept five hours.",
+     "Je n'ai dormi que cinq heures."
+    ],
+    [
+     "Il museo apre fra due ore.",
+     "The museum opens in two hours.",
+     "Le musée ouvre dans deux heures."
+    ]
+   ],
+   "partono": [
+    [
+     "I treni per Roma partono ogni ora.",
+     "Trains to Rome leave every hour.",
+     "Les trains pour Rome partent toutes les heures."
+    ],
+    [
+     "Io parto domani mattina presto.",
+     "I'm leaving early tomorrow morning.",
+     "Je pars demain matin de bonne heure."
+    ]
+   ],
+   "comunque": [
+    [
+     "Piove, ma esco comunque.",
+     "It's raining, but I'm going out anyway.",
+     "Il pleut, mais je sors quand même."
+    ],
+    [
+     "Grazie comunque per l'aiuto!",
+     "Thanks for the help anyway!",
+     "Merci quand même pour ton aide !"
+    ]
+   ],
+   "mattino": [
+    [
+     "Mi sveglio alle sette del mattino.",
+     "I wake up at seven in the morning.",
+     "Je me réveille à sept heures du matin."
+    ],
+    [
+     "Il mattino è sempre tranquillo qui.",
+     "The morning is always quiet here.",
+     "Le matin, c'est toujours calme ici."
+    ]
+   ],
+   "sera": [
+    [
+     "Ci vediamo questa sera al bar?",
+     "Shall we meet at the café this evening?",
+     "On se voit ce soir au café ?"
+    ],
+    [
+     "La sera guardo un film.",
+     "In the evening I watch a film.",
+     "Le soir, je regarde un film."
+    ]
+   ],
+   "voli": [
+    [
+     "I voli per Atene sono pieni.",
+     "The flights to Athens are full.",
+     "Les vols pour Athènes sont complets."
+    ],
+    [
+     "A dicembre i voli costano di più.",
+     "In December flights cost more.",
+     "En décembre, les vols coûtent plus cher."
+    ]
+   ],
+   "giorno": [
+    [
+     "Bevo due caffè al giorno.",
+     "I drink two coffees a day.",
+     "Je bois deux cafés par jour."
+    ],
+    [
+     "Che giorno è oggi?",
+     "What day is it today?",
+     "On est quel jour aujourd'hui ?"
+    ]
+   ],
+   "funzionano": [
+    [
+     "Le scale mobili non funzionano.",
+     "The escalators aren't working.",
+     "Les escalators ne fonctionnent pas."
+    ],
+    [
+     "Il mio telefono non funziona più.",
+     "My phone doesn't work any more.",
+     "Mon téléphone ne marche plus."
+    ]
+   ],
+   "chiudono": [
+    [
+     "I negozi chiudono alle otto.",
+     "The shops close at eight.",
+     "Les magasins ferment à huit heures."
+    ],
+    [
+     "Io chiudo sempre la porta a chiave.",
+     "I always lock the door.",
+     "Je ferme toujours la porte à clé."
+    ]
+   ],
+   "lezioni": [
+    [
+     "Le lezioni iniziano alle otto e mezza.",
+     "Lessons start at half past eight.",
+     "Les cours commencent à huit heures et demie."
+    ],
+    [
+     "Prendo lezioni di chitarra il martedì.",
+     "I take guitar lessons on Tuesdays.",
+     "Je prends des cours de guitare le mardi."
+    ]
+   ],
+   "saltare": [
+    [
+     "La riunione di oggi può saltare.",
+     "Today's meeting may be called off.",
+     "La réunion d'aujourd'hui risque de sauter."
+    ],
+    [
+     "Se piove, la partita salta.",
+     "If it rains, the match is off.",
+     "S'il pleut, le match est annulé."
+    ]
+   ],
+   "sindacati": [
+    [
+     "I sindacati parlano con il governo.",
+     "The unions are talking to the government.",
+     "Les syndicats parlent avec le gouvernement."
+    ],
+    [
+     "I sindacati hanno sede in centro.",
+     "The unions have their offices in the centre.",
+     "Les syndicats ont leurs bureaux dans le centre."
+    ]
+   ],
+   "chiedono": [
+    [
+     "I clienti chiedono il conto.",
+     "The customers ask for the bill.",
+     "Les clients demandent l'addition."
+    ],
+    [
+     "Io chiedo sempre un caffè macchiato.",
+     "I always ask for a macchiato.",
+     "Je demande toujours un café noisette."
+    ]
+   ],
+   "stipendi": [
+    [
+     "Gli stipendi arrivano a fine mese.",
+     "Wages come at the end of the month.",
+     "Les salaires arrivent en fin de mois."
+    ],
+    [
+     "Gli stipendi aumentano a gennaio.",
+     "Wages go up in January.",
+     "Les salaires augmentent en janvier."
+    ]
+   ],
+   "mese": [
+    [
+     "Pago l'affitto ogni mese.",
+     "I pay the rent every month.",
+     "Je paie le loyer tous les mois."
+    ],
+    [
+     "Il mese prossimo vado in Grecia.",
+     "Next month I'm going to Greece.",
+     "Le mois prochain, je vais en Grèce."
+    ]
+   ],
+   "Vogliono": [
+    [
+     "Vogliono una pizza margherita.",
+     "They want a margherita pizza.",
+     "Ils veulent une pizza margherita."
+    ],
+    [
+     "Io voglio un bicchiere d'acqua.",
+     "I want a glass of water.",
+     "Je veux un verre d'eau."
+    ]
+   ],
+   "città": [
+    [
+     "Milano è una città molto grande.",
+     "Milan is a very big city.",
+     "Milan est une très grande ville."
+    ],
+    [
+     "Mi piace girare per la città.",
+     "I like wandering around the city.",
+     "J'aime me balader en ville."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "sciopero",
+    "gr": "sciopero",
+    "en": "strike",
+    "fr": "grève"
+   },
+   {
+    "word": "stipendi",
+    "gr": "stipendi",
+    "en": "wages",
+    "fr": "salaires"
+   },
+   {
+    "word": "sindacati",
+    "gr": "sindacati",
+    "en": "unions",
+    "fr": "syndicats"
+   },
+   {
+    "word": "riguarda",
+    "gr": "riguardare",
+    "en": "to concern",
+    "fr": "concerner"
+   },
+   {
+    "word": "partono",
+    "gr": "partire",
+    "en": "to leave",
+    "fr": "partir"
+   },
+   {
+    "word": "chiudono",
+    "gr": "chiudere",
+    "en": "to close",
+    "fr": "fermer"
+   },
+   {
+    "word": "chiedono",
+    "gr": "chiedere",
+    "en": "to ask for",
+    "fr": "demander"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Per quante ore si fermano i treni?",
+    "choices": [
+     "Per 24 ore",
+     "Per tre anni",
+     "Per cinque minuti"
+    ],
+    "quote": "I treni si fermano per 24 ore, dalle 21 di giovedì alle 21 di venerdì.",
+    "quote_en": "Trains stop for 24 hours, from 9 pm on Thursday to 9 pm on Friday."
+   },
+   {
+    "q": "Che cosa funziona normalmente?",
+    "choices": [
+     "I taxi",
+     "Le astronavi",
+     "I dinosauri"
+    ],
+    "quote": "I taxi invece funzionano normalmente.",
+    "quote_en": "Taxis, on the other hand, are running normally."
+   },
+   {
+    "q": "Quanti euro in più al mese chiedono i sindacati?",
+    "choices": [
+     "Almeno 300 euro",
+     "Un milione di euro",
+     "Due centesimi"
+    ],
+    "quote": "Alcuni sindacati chiedono stipendi più alti: almeno 300 euro in più al mese.",
+    "quote_en": "Some unions are asking for higher wages: at least 300 euros more a month."
+   }
+  ]
  }
 ]
