@@ -1,0 +1,2438 @@
+{
+ "Arrivavano": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "Comune": {
+  "base": "Comune",
+  "level": "A1"
+ },
+ "Domenica": {
+  "base": "Domenica",
+  "level": "A1"
+ },
+ "Giornata": {
+  "base": "Giornata",
+  "level": "A1"
+ },
+ "Guarda": {
+  "base": "guardare",
+  "level": "A1"
+ },
+ "Guardano": {
+  "base": "guardare",
+  "level": "A1"
+ },
+ "Lasciò": {
+  "base": "lasciare",
+  "level": "A1"
+ },
+ "Lavora": {
+  "base": "lavorare",
+  "level": "A1"
+ },
+ "Leggi": {
+  "base": "leggere",
+  "level": "A1"
+ },
+ "Migliaia": {
+  "base": "migliaio",
+  "level": "A2"
+ },
+ "Ministero": {
+  "base": "Ministero",
+  "level": "A2"
+ },
+ "Mise": {
+  "base": "mettere",
+  "level": "A1"
+ },
+ "Morì": {
+  "base": "morire",
+  "level": "A1"
+ },
+ "Nacque": {
+  "base": "nascere",
+  "level": "A1"
+ },
+ "Natale": {
+  "base": "Natale",
+  "level": "B1"
+ },
+ "Nord": {
+  "base": "Nord",
+  "level": "A2"
+ },
+ "Novecento": {
+  "base": "Novecento",
+  "level": "C1"
+ },
+ "Oggi": {
+  "base": "Oggi",
+  "level": "A1"
+ },
+ "Sabato": {
+  "base": "Sabato",
+  "level": "A1"
+ },
+ "Scrisse": {
+  "base": "scrivere",
+  "level": "A1"
+ },
+ "Sembra": {
+  "base": "sembrare",
+  "level": "A1"
+ },
+ "Spiega": {
+  "base": "spiegare",
+  "level": "A1"
+ },
+ "Sud": {
+  "base": "Sud",
+  "level": "A2"
+ },
+ "Uscì": {
+  "base": "uscire",
+  "level": "A1"
+ },
+ "Visse": {
+  "base": "vivere",
+  "level": "A1"
+ },
+ "Vogliono": {
+  "base": "volere",
+  "level": "A1"
+ },
+ "abbassano": {
+  "base": "abbassare",
+  "level": "B1"
+ },
+ "abbassare": {
+  "base": "abbassare",
+  "level": "B1"
+ },
+ "accanto": {
+  "base": "accanto",
+  "level": "A2"
+ },
+ "accende": {
+  "base": "accendere",
+  "level": "B1"
+ },
+ "acquisti": {
+  "base": "acquisto",
+  "level": "A2"
+ },
+ "aggiunge": {
+  "base": "aggiungere",
+  "level": "A1"
+ },
+ "aiutano": {
+  "base": "aiutare",
+  "level": "A1"
+ },
+ "aiuto": {
+  "base": "aiuto",
+  "level": "A1"
+ },
+ "aiutò": {
+  "base": "aiutare",
+  "level": "A1"
+ },
+ "alba": {
+  "base": "alba",
+  "level": "B2"
+ },
+ "alberi": {
+  "base": "albero",
+  "level": "B1"
+ },
+ "albero": {
+  "base": "albero",
+  "level": "B1"
+ },
+ "all'aperto": {
+  "base": "a il aperto",
+  "level": "C2+"
+ },
+ "allenatore": {
+  "base": "allenatore",
+  "level": "C1"
+ },
+ "allievi": {
+  "base": "allievo",
+  "level": "B1"
+ },
+ "alta": {
+  "base": "alto",
+  "level": "A1"
+ },
+ "alunni": {
+  "base": "alunno",
+  "level": "B1"
+ },
+ "ama": {
+  "base": "amare",
+  "level": "A1"
+ },
+ "amato": {
+  "base": "amato",
+  "level": "C1"
+ },
+ "anche": {
+  "base": "anche",
+  "level": "A1"
+ },
+ "andare": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "andate": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "andrete": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "andò": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "animali": {
+  "base": "animale",
+  "level": "A2"
+ },
+ "anni": {
+  "base": "anno",
+  "level": "A1"
+ },
+ "anno": {
+  "base": "anno",
+  "level": "A1"
+ },
+ "antico": {
+  "base": "antico",
+  "level": "A1"
+ },
+ "aperta": {
+  "base": "aperto",
+  "level": "A1"
+ },
+ "aperti": {
+  "base": "aperto",
+  "level": "A1"
+ },
+ "aperto": {
+  "base": "aprire",
+  "level": "A1"
+ },
+ "approvato": {
+  "base": "approvare",
+  "level": "A1"
+ },
+ "appuntamento": {
+  "base": "appuntamento",
+  "level": "A2"
+ },
+ "apre": {
+  "base": "aprire",
+  "level": "A1"
+ },
+ "apriva": {
+  "base": "aprire",
+  "level": "A1"
+ },
+ "arbitro": {
+  "base": "arbitro",
+  "level": "C1"
+ },
+ "aria": {
+  "base": "aria",
+  "level": "A2"
+ },
+ "arriva": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "arrivano": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "arrivare": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "arrivava": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "arriveranno": {
+  "base": "arrivare",
+  "level": "A1"
+ },
+ "artigiano": {
+  "base": "artigiano",
+  "level": "C1"
+ },
+ "artisti": {
+  "base": "artista",
+  "level": "A2"
+ },
+ "asino": {
+  "base": "asino",
+  "level": "C2+"
+ },
+ "assaggiare": {
+  "base": "assaggiare",
+  "level": "C2"
+ },
+ "attivo": {
+  "base": "attivo",
+  "level": "A1"
+ },
+ "aula": {
+  "base": "aula",
+  "level": "A2"
+ },
+ "azienda": {
+  "base": "azienda",
+  "level": "A1"
+ },
+ "aziende": {
+  "base": "azienda",
+  "level": "A1"
+ },
+ "bagnato": {
+  "base": "bagnato",
+  "level": "C2"
+ },
+ "ballano": {
+  "base": "ballare",
+  "level": "C1"
+ },
+ "ballerini": {
+  "base": "ballerinio",
+  "level": "C2+"
+ },
+ "balletto": {
+  "base": "balletto",
+  "level": "C2+"
+ },
+ "bambini": {
+  "base": "bambino",
+  "level": "A1"
+ },
+ "barche": {
+  "base": "barca",
+  "level": "B2"
+ },
+ "bella": {
+  "base": "bello",
+  "level": "A1"
+ },
+ "bianco": {
+  "base": "bianco",
+  "level": "A1"
+ },
+ "biblioteca": {
+  "base": "biblioteca",
+  "level": "A2"
+ },
+ "bici": {
+  "base": "bicio",
+  "level": "C2+"
+ },
+ "biglietti": {
+  "base": "biglietto",
+  "level": "B1"
+ },
+ "biglietto": {
+  "base": "biglietto",
+  "level": "B1"
+ },
+ "bloccato": {
+  "base": "bloccare",
+  "level": "A2"
+ },
+ "bollette": {
+  "base": "bolletto",
+  "level": "C2+"
+ },
+ "borgo": {
+  "base": "borgo",
+  "level": "C1"
+ },
+ "bosco": {
+  "base": "bosco",
+  "level": "B1"
+ },
+ "brutta": {
+  "base": "brutto",
+  "level": "A2"
+ },
+ "buie": {
+  "base": "buio",
+  "level": "B2"
+ },
+ "burro": {
+  "base": "burro",
+  "level": "B1"
+ },
+ "calcio": {
+  "base": "calcio",
+  "level": "A2"
+ },
+ "calda": {
+  "base": "caldo",
+  "level": "A2"
+ },
+ "caldo": {
+  "base": "caldo",
+  "level": "A2"
+ },
+ "cambi": {
+  "base": "cambiare",
+  "level": "A1"
+ },
+ "cambia": {
+  "base": "cambiare",
+  "level": "A1"
+ },
+ "cambiano": {
+  "base": "cambiare",
+  "level": "A1"
+ },
+ "cambiare": {
+  "base": "cambiare",
+  "level": "A1"
+ },
+ "cambiarla": {
+  "base": "cambiare",
+  "level": "A1"
+ },
+ "cammina": {
+  "base": "camminare",
+  "level": "B1"
+ },
+ "cantante": {
+  "base": "cantante",
+  "level": "B2"
+ },
+ "canzoni": {
+  "base": "canzone",
+  "level": "A2"
+ },
+ "capire": {
+  "base": "capire",
+  "level": "A1"
+ },
+ "capì": {
+  "base": "capire",
+  "level": "A1"
+ },
+ "carta": {
+  "base": "carta",
+  "level": "A1"
+ },
+ "casa": {
+  "base": "casa",
+  "level": "A1"
+ },
+ "cassa": {
+  "base": "cassa",
+  "level": "A2"
+ },
+ "centro": {
+  "base": "centro",
+  "level": "A1"
+ },
+ "cera": {
+  "base": "cera",
+  "level": "C2"
+ },
+ "cerimonia": {
+  "base": "cerimonia",
+  "level": "B2"
+ },
+ "cervello": {
+  "base": "cervello",
+  "level": "B1"
+ },
+ "chiamano": {
+  "base": "chiamare",
+  "level": "A1"
+ },
+ "chiedere": {
+  "base": "chiedere",
+  "level": "A1"
+ },
+ "chiedono": {
+  "base": "chiedere",
+  "level": "A1"
+ },
+ "chiesa": {
+  "base": "chiesa",
+  "level": "A1"
+ },
+ "chiude": {
+  "base": "chiudere",
+  "level": "A1"
+ },
+ "chiudono": {
+  "base": "chiudere",
+  "level": "A1"
+ },
+ "chiuso": {
+  "base": "chiudere",
+  "level": "A1"
+ },
+ "chiusure": {
+  "base": "chiusura",
+  "level": "A2"
+ },
+ "cibo": {
+  "base": "cibo",
+  "level": "B1"
+ },
+ "cielo": {
+  "base": "cielo",
+  "level": "A2"
+ },
+ "cioccolato": {
+  "base": "cioccolato",
+  "level": "B2"
+ },
+ "circa": {
+  "base": "circa",
+  "level": "A1"
+ },
+ "cittadini": {
+  "base": "cittadino",
+  "level": "A1"
+ },
+ "città": {
+  "base": "città",
+  "level": "A1"
+ },
+ "cliente": {
+  "base": "cliente",
+  "level": "A2"
+ },
+ "collezioni": {
+  "base": "collezione",
+  "level": "B2"
+ },
+ "colline": {
+  "base": "collina",
+  "level": "B2"
+ },
+ "colpisce": {
+  "base": "colpire",
+  "level": "A1"
+ },
+ "colte": {
+  "base": "colto",
+  "level": "C2+"
+ },
+ "compie": {
+  "base": "compiere",
+  "level": "A1"
+ },
+ "compleanno": {
+  "base": "compleanno",
+  "level": "A2"
+ },
+ "compra": {
+  "base": "comprare",
+  "level": "A2"
+ },
+ "comprano": {
+  "base": "comprare",
+  "level": "A2"
+ },
+ "comprare": {
+  "base": "comprare",
+  "level": "A2"
+ },
+ "comprata": {
+  "base": "comprare",
+  "level": "A2"
+ },
+ "comprò": {
+  "base": "comprare",
+  "level": "A2"
+ },
+ "comuni": {
+  "base": "comune",
+  "level": "A1"
+ },
+ "comunque": {
+  "base": "comunque",
+  "level": "A1"
+ },
+ "concerti": {
+  "base": "concerto",
+  "level": "A2"
+ },
+ "conchiglie": {
+  "base": "conchiglio",
+  "level": "C2+"
+ },
+ "conferma": {
+  "base": "confermare",
+  "level": "A1"
+ },
+ "confine": {
+  "base": "confine",
+  "level": "A2"
+ },
+ "conosce": {
+  "base": "conoscere",
+  "level": "A1"
+ },
+ "consigli": {
+  "base": "consiglio",
+  "level": "A1"
+ },
+ "consiglia": {
+  "base": "consigliare",
+  "level": "A2"
+ },
+ "contadini": {
+  "base": "contadino",
+  "level": "C1"
+ },
+ "contatto": {
+  "base": "contatto",
+  "level": "A1"
+ },
+ "contratto": {
+  "base": "contratto",
+  "level": "A1"
+ },
+ "controlla": {
+  "base": "controllare",
+  "level": "A1"
+ },
+ "controllare": {
+  "base": "controllare",
+  "level": "A1"
+ },
+ "coperte": {
+  "base": "coperta",
+  "level": "B1"
+ },
+ "corre": {
+  "base": "correre",
+  "level": "A1"
+ },
+ "corsa": {
+  "base": "corsa",
+  "level": "A2"
+ },
+ "costa": {
+  "base": "costare",
+  "level": "A2"
+ },
+ "costati": {
+  "base": "costare",
+  "level": "A2"
+ },
+ "costerà": {
+  "base": "costare",
+  "level": "A2"
+ },
+ "costi": {
+  "base": "costo",
+  "level": "A1"
+ },
+ "costruisce": {
+  "base": "costruire",
+  "level": "A1"
+ },
+ "costruito": {
+  "base": "costruire",
+  "level": "A1"
+ },
+ "costruì": {
+  "base": "costruire",
+  "level": "A1"
+ },
+ "cresce": {
+  "base": "crescere",
+  "level": "A1"
+ },
+ "d'accordo": {
+  "base": "d'accordo",
+  "level": "A1"
+ },
+ "dall'alto": {
+  "base": "da il alto",
+  "level": "C2+"
+ },
+ "danno": {
+  "base": "dare",
+  "level": "A1"
+ },
+ "danze": {
+  "base": "danza",
+  "level": "B2"
+ },
+ "debito": {
+  "base": "debito",
+  "level": "B1"
+ },
+ "decide": {
+  "base": "decidere",
+  "level": "A1"
+ },
+ "decimo": {
+  "base": "decimo",
+  "level": "B2"
+ },
+ "decreto": {
+  "base": "decreto",
+  "level": "A1"
+ },
+ "denti": {
+  "base": "dente",
+  "level": "B2"
+ },
+ "devono": {
+  "base": "dovere",
+  "level": "A1"
+ },
+ "dice": {
+  "base": "dire",
+  "level": "A1"
+ },
+ "dietro": {
+  "base": "dietro",
+  "level": "A2"
+ },
+ "difensore": {
+  "base": "difensore",
+  "level": "B2"
+ },
+ "dipinti": {
+  "base": "dipintio",
+  "level": "C2+"
+ },
+ "direttore": {
+  "base": "direttore",
+  "level": "A1"
+ },
+ "disco": {
+  "base": "disco",
+  "level": "A2"
+ },
+ "disegni": {
+  "base": "disegno",
+  "level": "A1"
+ },
+ "diventa": {
+  "base": "diventare",
+  "level": "A1"
+ },
+ "diventano": {
+  "base": "diventare",
+  "level": "A1"
+ },
+ "diventò": {
+  "base": "diventare",
+  "level": "A1"
+ },
+ "divise": {
+  "base": "dividere",
+  "level": "A2"
+ },
+ "documenti": {
+  "base": "documento",
+  "level": "A1"
+ },
+ "dolce": {
+  "base": "dolce",
+  "level": "A2"
+ },
+ "dolci": {
+  "base": "dolce",
+  "level": "A2"
+ },
+ "dura": {
+  "base": "durare",
+  "level": "A2"
+ },
+ "durano": {
+  "base": "durare",
+  "level": "A2"
+ },
+ "duri": {
+  "base": "duro",
+  "level": "A2"
+ },
+ "edificio": {
+  "base": "edificio",
+  "level": "A2"
+ },
+ "effetti": {
+  "base": "effetto",
+  "level": "A1"
+ },
+ "entrare": {
+  "base": "entrare",
+  "level": "A1"
+ },
+ "errore": {
+  "base": "errore",
+  "level": "A2"
+ },
+ "esce": {
+  "base": "uscire",
+  "level": "A1"
+ },
+ "estate": {
+  "base": "estate",
+  "level": "A2"
+ },
+ "estero": {
+  "base": "estero",
+  "level": "A2"
+ },
+ "età": {
+  "base": "età",
+  "level": "A1"
+ },
+ "eventi": {
+  "base": "evento",
+  "level": "A1"
+ },
+ "facce": {
+  "base": "faccia",
+  "level": "A2"
+ },
+ "faceva": {
+  "base": "fare",
+  "level": "A1"
+ },
+ "facile": {
+  "base": "facile",
+  "level": "A1"
+ },
+ "famiglia": {
+  "base": "famiglia",
+  "level": "A1"
+ },
+ "famiglie": {
+  "base": "famiglia",
+  "level": "A1"
+ },
+ "famoso": {
+  "base": "famoso",
+  "level": "A2"
+ },
+ "fermarsi": {
+  "base": "fermarsi",
+  "level": "B2"
+ },
+ "festa": {
+  "base": "festa",
+  "level": "A2"
+ },
+ "feste": {
+  "base": "festa",
+  "level": "A2"
+ },
+ "festeggia": {
+  "base": "festeggiare",
+  "level": "B2"
+ },
+ "fiamme": {
+  "base": "fiamma",
+  "level": "B2"
+ },
+ "fiera": {
+  "base": "fiera",
+  "level": "B2"
+ },
+ "figli": {
+  "base": "figlio",
+  "level": "A1"
+ },
+ "fila": {
+  "base": "fila",
+  "level": "A2"
+ },
+ "fine": {
+  "base": "fine",
+  "level": "A1"
+ },
+ "fine settimana": {
+  "base": "fine settimana",
+  "level": "C1"
+ },
+ "finisce": {
+  "base": "finire",
+  "level": "A1"
+ },
+ "finiscono": {
+  "base": "finire",
+  "level": "A1"
+ },
+ "finiti": {
+  "base": "finire",
+  "level": "A1"
+ },
+ "firmato": {
+  "base": "firmare",
+  "level": "A2"
+ },
+ "fiume": {
+  "base": "fiume",
+  "level": "A2"
+ },
+ "forma": {
+  "base": "forma",
+  "level": "A1"
+ },
+ "formaggio": {
+  "base": "formaggio",
+  "level": "C1"
+ },
+ "forza": {
+  "base": "forza",
+  "level": "A1"
+ },
+ "foto": {
+  "base": "foto",
+  "level": "A2"
+ },
+ "fragili": {
+  "base": "fragile",
+  "level": "C1"
+ },
+ "freddo": {
+  "base": "freddo",
+  "level": "A2"
+ },
+ "fretta": {
+  "base": "fretta",
+  "level": "B1"
+ },
+ "fritto": {
+  "base": "frire",
+  "level": "C2+"
+ },
+ "funicolari": {
+  "base": "funicolario",
+  "level": "C2+"
+ },
+ "funzionano": {
+  "base": "funzionare",
+  "level": "A2"
+ },
+ "gara": {
+  "base": "gara",
+  "level": "A2"
+ },
+ "genitori": {
+  "base": "genitore",
+  "level": "A2"
+ },
+ "gennaio": {
+  "base": "gennaio",
+  "level": "A1"
+ },
+ "gente": {
+  "base": "gente",
+  "level": "A1"
+ },
+ "giardini": {
+  "base": "giardino",
+  "level": "B1"
+ },
+ "gioca": {
+  "base": "giocare",
+  "level": "A1"
+ },
+ "giocatore": {
+  "base": "giocatore",
+  "level": "B1"
+ },
+ "giocava": {
+  "base": "giocare",
+  "level": "A1"
+ },
+ "giochi": {
+  "base": "gioco",
+  "level": "A1"
+ },
+ "giocolieri": {
+  "base": "giocolierio",
+  "level": "C2+"
+ },
+ "giornale": {
+  "base": "giornale",
+  "level": "A2"
+ },
+ "giornate": {
+  "base": "giornata",
+  "level": "A1"
+ },
+ "giorni": {
+  "base": "giorno",
+  "level": "A1"
+ },
+ "giorno": {
+  "base": "giorno",
+  "level": "A1"
+ },
+ "giovane": {
+  "base": "giovane",
+  "level": "A1"
+ },
+ "giovani": {
+  "base": "giovane",
+  "level": "A1"
+ },
+ "girato": {
+  "base": "girare",
+  "level": "A2"
+ },
+ "giro": {
+  "base": "giro",
+  "level": "A1"
+ },
+ "giudica": {
+  "base": "giudicare",
+  "level": "A2"
+ },
+ "giudice": {
+  "base": "giudice",
+  "level": "A2"
+ },
+ "gol": {
+  "base": "gol",
+  "level": "C1"
+ },
+ "gommoni": {
+  "base": "gommonio",
+  "level": "C2+"
+ },
+ "governo": {
+  "base": "governo",
+  "level": "A1"
+ },
+ "grammi": {
+  "base": "grammo",
+  "level": "C2"
+ },
+ "grandi": {
+  "base": "grande",
+  "level": "A1"
+ },
+ "gratis": {
+  "base": "gratis",
+  "level": "B2"
+ },
+ "gruppi": {
+  "base": "gruppo",
+  "level": "A1"
+ },
+ "gruppo": {
+  "base": "gruppo",
+  "level": "A1"
+ },
+ "guanti": {
+  "base": "guanto",
+  "level": "C1"
+ },
+ "guarda": {
+  "base": "guardare",
+  "level": "A1"
+ },
+ "guardano": {
+  "base": "guardare",
+  "level": "A1"
+ },
+ "guardare": {
+  "base": "guardare",
+  "level": "A1"
+ },
+ "guida": {
+  "base": "guida",
+  "level": "A1"
+ },
+ "gusto": {
+  "base": "gusto",
+  "level": "A2"
+ },
+ "illuminavano": {
+  "base": "illuminare",
+  "level": "B2"
+ },
+ "imparavano": {
+  "base": "imparare",
+  "level": "A2"
+ },
+ "incontrare": {
+  "base": "incontrare",
+  "level": "A1"
+ },
+ "incontrarsi": {
+  "base": "incontrarsi",
+  "level": "C2"
+ },
+ "infanzia": {
+  "base": "infanzia",
+  "level": "B1"
+ },
+ "ingresso": {
+  "base": "ingresso",
+  "level": "A2"
+ },
+ "iniziano": {
+  "base": "iniziare",
+  "level": "A1"
+ },
+ "iniziate": {
+  "base": "iniziare",
+  "level": "A1"
+ },
+ "insegnò": {
+  "base": "insegnare",
+  "level": "A2"
+ },
+ "insieme": {
+  "base": "insieme",
+  "level": "A1"
+ },
+ "isola": {
+  "base": "isola",
+  "level": "A2"
+ },
+ "isole": {
+  "base": "isola",
+  "level": "A2"
+ },
+ "lago": {
+  "base": "lago",
+  "level": "B2"
+ },
+ "lasciare": {
+  "base": "lasciare",
+  "level": "A1"
+ },
+ "latte": {
+  "base": "latte",
+  "level": "B1"
+ },
+ "lavora": {
+  "base": "lavorare",
+  "level": "A1"
+ },
+ "lavorano": {
+  "base": "lavorare",
+  "level": "A1"
+ },
+ "lavoratori": {
+  "base": "lavoratore",
+  "level": "A1"
+ },
+ "lavori": {
+  "base": "lavoro",
+  "level": "A1"
+ },
+ "lavoro": {
+  "base": "lavoro",
+  "level": "A1"
+ },
+ "lavorò": {
+  "base": "lavorare",
+  "level": "A1"
+ },
+ "leggi": {
+  "base": "legge",
+  "level": "A1"
+ },
+ "legna": {
+  "base": "legno",
+  "level": "B1"
+ },
+ "legno": {
+  "base": "legno",
+  "level": "B1"
+ },
+ "lesse": {
+  "base": "leggere",
+  "level": "A1"
+ },
+ "lettera": {
+  "base": "lettera",
+  "level": "A1"
+ },
+ "lezione": {
+  "base": "lezione",
+  "level": "A2"
+ },
+ "lezioni": {
+  "base": "lezione",
+  "level": "A2"
+ },
+ "libri": {
+  "base": "libro",
+  "level": "A1"
+ },
+ "libro": {
+  "base": "libro",
+  "level": "A1"
+ },
+ "limite": {
+  "base": "limite",
+  "level": "A1"
+ },
+ "limone": {
+  "base": "limone",
+  "level": "B2"
+ },
+ "lingua": {
+  "base": "lingua",
+  "level": "A1"
+ },
+ "lingue": {
+  "base": "lingua",
+  "level": "A1"
+ },
+ "luci": {
+  "base": "luce",
+  "level": "A1"
+ },
+ "lunghe": {
+  "base": "lungo",
+  "level": "A1"
+ },
+ "macchina": {
+  "base": "macchina",
+  "level": "A2"
+ },
+ "macchine": {
+  "base": "macchina",
+  "level": "A2"
+ },
+ "madre": {
+  "base": "madre",
+  "level": "A2"
+ },
+ "maiale": {
+  "base": "maiale",
+  "level": "A2"
+ },
+ "mangiano": {
+  "base": "mangiare",
+  "level": "A2"
+ },
+ "mangiare": {
+  "base": "mangiare",
+  "level": "A2"
+ },
+ "mare": {
+  "base": "mare",
+  "level": "A1"
+ },
+ "mattino": {
+  "base": "mattino",
+  "level": "B1"
+ },
+ "mese": {
+  "base": "mese",
+  "level": "A1"
+ },
+ "mesi": {
+  "base": "mese",
+  "level": "A1"
+ },
+ "mete": {
+  "base": "meta",
+  "level": "B2"
+ },
+ "metropolitana": {
+  "base": "metropolitana",
+  "level": "B1"
+ },
+ "mezzi pubblici": {
+  "base": "mezzi",
+  "level": "C2+"
+ },
+ "mezzogiorno": {
+  "base": "mezzogiorno",
+  "level": "B2"
+ },
+ "milioni": {
+  "base": "milione",
+  "level": "A1"
+ },
+ "modello": {
+  "base": "modello",
+  "level": "A1"
+ },
+ "moderne": {
+  "base": "moderno",
+  "level": "A1"
+ },
+ "molo": {
+  "base": "molo",
+  "level": "C2+"
+ },
+ "molte": {
+  "base": "molto",
+  "level": "A1"
+ },
+ "mondo": {
+  "base": "mondo",
+  "level": "A1"
+ },
+ "monopattino": {
+  "base": "Monopattino",
+  "level": "C2+"
+ },
+ "montagna": {
+  "base": "montagna",
+  "level": "A2"
+ },
+ "morte": {
+  "base": "morte",
+  "level": "A1"
+ },
+ "morì": {
+  "base": "morire",
+  "level": "A1"
+ },
+ "mostra": {
+  "base": "mostra",
+  "level": "A2"
+ },
+ "mostrò": {
+  "base": "mostrare",
+  "level": "A1"
+ },
+ "multa": {
+  "base": "multa",
+  "level": "C1"
+ },
+ "muore": {
+  "base": "morire",
+  "level": "A1"
+ },
+ "muro": {
+  "base": "muro",
+  "level": "A2"
+ },
+ "musei": {
+  "base": "museo",
+  "level": "A2"
+ },
+ "musicisti": {
+  "base": "musicista",
+  "level": "B2"
+ },
+ "nacque": {
+  "base": "nascere",
+  "level": "A1"
+ },
+ "nasce": {
+  "base": "nascere",
+  "level": "A1"
+ },
+ "nascondere": {
+  "base": "nascondere",
+  "level": "A2"
+ },
+ "navi": {
+  "base": "nave",
+  "level": "B1"
+ },
+ "negozi": {
+  "base": "negozio",
+  "level": "A2"
+ },
+ "neonati": {
+  "base": "neonato",
+  "level": "C2"
+ },
+ "noci": {
+  "base": "noce",
+  "level": "C2"
+ },
+ "nome": {
+  "base": "nome",
+  "level": "A1"
+ },
+ "nonna": {
+  "base": "nonna",
+  "level": "C2"
+ },
+ "nonno": {
+  "base": "nonno",
+  "level": "B2"
+ },
+ "notizia": {
+  "base": "notizia",
+  "level": "A1"
+ },
+ "notizie": {
+  "base": "notizia",
+  "level": "A1"
+ },
+ "notte": {
+  "base": "notte",
+  "level": "A1"
+ },
+ "nuota": {
+  "base": "nuotare",
+  "level": "C2"
+ },
+ "nuovo": {
+  "base": "nuovo",
+  "level": "A1"
+ },
+ "obiettivo": {
+  "base": "obiettivo",
+  "level": "A1"
+ },
+ "occhi": {
+  "base": "occhio",
+  "level": "A1"
+ },
+ "oltre": {
+  "base": "oltre",
+  "level": "A1"
+ },
+ "ombra": {
+  "base": "ombra",
+  "level": "A2"
+ },
+ "opere": {
+  "base": "opera",
+  "level": "A1"
+ },
+ "orari": {
+  "base": "orario",
+  "level": "A2"
+ },
+ "ore": {
+  "base": "ora",
+  "level": "A1"
+ },
+ "ospiterà": {
+  "base": "ospitare",
+  "level": "A2"
+ },
+ "ossigeno": {
+  "base": "ossigeno",
+  "level": "B2"
+ },
+ "paese": {
+  "base": "paese",
+  "level": "A1"
+ },
+ "paesi": {
+  "base": "paese",
+  "level": "A1"
+ },
+ "paga": {
+  "base": "pagare",
+  "level": "A1"
+ },
+ "pagano": {
+  "base": "pagare",
+  "level": "A1"
+ },
+ "pagare": {
+  "base": "pagare",
+  "level": "A1"
+ },
+ "pagava": {
+  "base": "pagare",
+  "level": "A1"
+ },
+ "palazzo": {
+  "base": "palazzo",
+  "level": "A2"
+ },
+ "palestra": {
+  "base": "palestra",
+  "level": "C1"
+ },
+ "palo": {
+  "base": "palo",
+  "level": "B2"
+ },
+ "panchine": {
+  "base": "panchino",
+  "level": "C2+"
+ },
+ "panna": {
+  "base": "panna",
+  "level": "C2"
+ },
+ "panno": {
+  "base": "panno",
+  "level": "C1"
+ },
+ "para": {
+  "base": "parare",
+  "level": "C2+"
+ },
+ "parchi": {
+  "base": "parco",
+  "level": "A2"
+ },
+ "pareggia": {
+  "base": "pareggio",
+  "level": "C1"
+ },
+ "pareggio": {
+  "base": "pareggio",
+  "level": "C1"
+ },
+ "parla": {
+  "base": "parlare",
+  "level": "A1"
+ },
+ "parlare": {
+  "base": "parlare",
+  "level": "A1"
+ },
+ "parte": {
+  "base": "partire",
+  "level": "A1"
+ },
+ "parti": {
+  "base": "parte",
+  "level": "A1"
+ },
+ "partita": {
+  "base": "partita",
+  "level": "A2"
+ },
+ "partono": {
+  "base": "partire",
+  "level": "A1"
+ },
+ "partì": {
+  "base": "partire",
+  "level": "A1"
+ },
+ "passa": {
+  "base": "passare",
+  "level": "A1"
+ },
+ "passi": {
+  "base": "passo",
+  "level": "A1"
+ },
+ "paura": {
+  "base": "paura",
+  "level": "A2"
+ },
+ "paure": {
+  "base": "paura",
+  "level": "A2"
+ },
+ "pazienza": {
+  "base": "pazienza",
+  "level": "B2"
+ },
+ "pelle": {
+  "base": "pelle",
+  "level": "A2"
+ },
+ "pensava": {
+  "base": "pensare",
+  "level": "A1"
+ },
+ "perdere": {
+  "base": "perdere",
+  "level": "A1"
+ },
+ "perdeva": {
+  "base": "perdere",
+  "level": "A1"
+ },
+ "pericolo": {
+  "base": "pericolo",
+  "level": "A2"
+ },
+ "permanente": {
+  "base": "permanente",
+  "level": "A2"
+ },
+ "permesso": {
+  "base": "permesso",
+  "level": "B1"
+ },
+ "persone": {
+  "base": "persona",
+  "level": "A1"
+ },
+ "pesca": {
+  "base": "pesca",
+  "level": "B1"
+ },
+ "piace": {
+  "base": "piacere",
+  "level": "A1"
+ },
+ "piazza": {
+  "base": "piazza",
+  "level": "A2"
+ },
+ "piccole": {
+  "base": "piccolo",
+  "level": "A1"
+ },
+ "piccolo": {
+  "base": "piccolo",
+  "level": "A1"
+ },
+ "piscina": {
+  "base": "piscina",
+  "level": "C1"
+ },
+ "poeta": {
+  "base": "poeta",
+  "level": "B1"
+ },
+ "pollo": {
+  "base": "pollo",
+  "level": "A2"
+ },
+ "polmoni": {
+  "base": "polmone",
+  "level": "C2"
+ },
+ "pomeriggio": {
+  "base": "pomeriggio",
+  "level": "A2"
+ },
+ "porta": {
+  "base": "portare",
+  "level": "A1"
+ },
+ "portano": {
+  "base": "portare",
+  "level": "A1"
+ },
+ "portare": {
+  "base": "portare",
+  "level": "A1"
+ },
+ "porti": {
+  "base": "portare",
+  "level": "A1"
+ },
+ "portiere": {
+  "base": "portiere",
+  "level": "B1"
+ },
+ "posti": {
+  "base": "posto",
+  "level": "A1"
+ },
+ "posto": {
+  "base": "posto",
+  "level": "A1"
+ },
+ "potere": {
+  "base": "potere",
+  "level": "A1"
+ },
+ "preferivano": {
+  "base": "preferire",
+  "level": "A2"
+ },
+ "prende": {
+  "base": "prendere",
+  "level": "A1"
+ },
+ "prendere": {
+  "base": "prendere",
+  "level": "A1"
+ },
+ "prenotare": {
+  "base": "prenotare",
+  "level": "C1"
+ },
+ "prenotazione": {
+  "base": "prenotazione",
+  "level": "B2"
+ },
+ "prenotazioni": {
+  "base": "prenotazione",
+  "level": "B2"
+ },
+ "preparare": {
+  "base": "preparare",
+  "level": "A1"
+ },
+ "presentano": {
+  "base": "presentare",
+  "level": "A1"
+ },
+ "presidente": {
+  "base": "presidente",
+  "level": "A1"
+ },
+ "prestito": {
+  "base": "prestito",
+  "level": "B1"
+ },
+ "presto": {
+  "base": "presto",
+  "level": "A1"
+ },
+ "prevendita": {
+  "base": "prevendito",
+  "level": "C2+"
+ },
+ "prezzo": {
+  "base": "prezzo",
+  "level": "A1"
+ },
+ "prima": {
+  "base": "prima",
+  "level": "A1"
+ },
+ "primavera": {
+  "base": "primavera",
+  "level": "B1"
+ },
+ "primo": {
+  "base": "primo",
+  "level": "A1"
+ },
+ "progetti": {
+  "base": "progetto",
+  "level": "A1"
+ },
+ "progetto": {
+  "base": "progetto",
+  "level": "A1"
+ },
+ "prossima": {
+  "base": "prossimo",
+  "level": "A1"
+ },
+ "prossimo": {
+  "base": "prossimo",
+  "level": "A1"
+ },
+ "proteggono": {
+  "base": "proteggere",
+  "level": "A2"
+ },
+ "provare": {
+  "base": "provare",
+  "level": "A1"
+ },
+ "pubblicità": {
+  "base": "pubblicità",
+  "level": "A2"
+ },
+ "punti": {
+  "base": "punto",
+  "level": "A1"
+ },
+ "quadri": {
+  "base": "quadro",
+  "level": "A1"
+ },
+ "quartiere": {
+  "base": "quartiere",
+  "level": "A2"
+ },
+ "raccogliere": {
+  "base": "raccogliere",
+  "level": "A1"
+ },
+ "racconta": {
+  "base": "raccontare",
+  "level": "A1"
+ },
+ "raccontano": {
+  "base": "raccontare",
+  "level": "A1"
+ },
+ "raccontare": {
+  "base": "raccontare",
+  "level": "A1"
+ },
+ "ragazzi": {
+  "base": "ragazzo",
+  "level": "A1"
+ },
+ "ragione": {
+  "base": "ragione",
+  "level": "A1"
+ },
+ "rapporti": {
+  "base": "rapporto",
+  "level": "A1"
+ },
+ "rapporto": {
+  "base": "rapporto",
+  "level": "A1"
+ },
+ "rate": {
+  "base": "rata",
+  "level": "C2"
+ },
+ "regista": {
+  "base": "regista",
+  "level": "A2"
+ },
+ "regole": {
+  "base": "regola",
+  "level": "A1"
+ },
+ "reparto": {
+  "base": "reparto",
+  "level": "B2"
+ },
+ "respirare": {
+  "base": "respirare",
+  "level": "B2"
+ },
+ "resta": {
+  "base": "restare",
+  "level": "A1"
+ },
+ "restano": {
+  "base": "restare",
+  "level": "A1"
+ },
+ "restituire": {
+  "base": "restituire",
+  "level": "B1"
+ },
+ "ricco": {
+  "base": "ricco",
+  "level": "A1"
+ },
+ "ricette": {
+  "base": "ricetta",
+  "level": "B2"
+ },
+ "riceve": {
+  "base": "ricevere",
+  "level": "A1"
+ },
+ "ricevono": {
+  "base": "ricevere",
+  "level": "A1"
+ },
+ "ricevuta": {
+  "base": "ricevuta",
+  "level": "B2"
+ },
+ "richiederanno": {
+  "base": "richiedere",
+  "level": "A1"
+ },
+ "ricordano": {
+  "base": "ricordare",
+  "level": "A1"
+ },
+ "ricordare": {
+  "base": "ricordare",
+  "level": "A1"
+ },
+ "ricordi": {
+  "base": "ricordo",
+  "level": "A2"
+ },
+ "rigore": {
+  "base": "rigore",
+  "level": "B2"
+ },
+ "riguarda": {
+  "base": "riguardare",
+  "level": "A1"
+ },
+ "ripetere": {
+  "base": "ripetere",
+  "level": "A2"
+ },
+ "riprende": {
+  "base": "riprendere",
+  "level": "A1"
+ },
+ "rischia": {
+  "base": "rischiare",
+  "level": "A2"
+ },
+ "risparmia": {
+  "base": "risparmiare",
+  "level": "B1"
+ },
+ "risparmio": {
+  "base": "risparmio",
+  "level": "B1"
+ },
+ "rispettano": {
+  "base": "rispettare",
+  "level": "A2"
+ },
+ "risposta": {
+  "base": "risposta",
+  "level": "A1"
+ },
+ "ritardo": {
+  "base": "ritardo",
+  "level": "A2"
+ },
+ "rive": {
+  "base": "riva",
+  "level": "C1"
+ },
+ "saltare": {
+  "base": "saltare",
+  "level": "A2"
+ },
+ "sarta": {
+  "base": "sarto",
+  "level": "C2+"
+ },
+ "sbaglia": {
+  "base": "sbagliare",
+  "level": "A2"
+ },
+ "scarpe": {
+  "base": "scarpa",
+  "level": "B2"
+ },
+ "sceglie": {
+  "base": "scegliere",
+  "level": "A1"
+ },
+ "scelgono": {
+  "base": "scegliere",
+  "level": "A1"
+ },
+ "scelto": {
+  "base": "scegliere",
+  "level": "A1"
+ },
+ "scena": {
+  "base": "scena",
+  "level": "A2"
+ },
+ "sciopero": {
+  "base": "sciopero",
+  "level": "B1"
+ },
+ "sconti": {
+  "base": "sconto",
+  "level": "C1"
+ },
+ "sconto": {
+  "base": "sconto",
+  "level": "C1"
+ },
+ "scoperta": {
+  "base": "scoperta",
+  "level": "A2"
+ },
+ "scoperto": {
+  "base": "scoprire",
+  "level": "A1"
+ },
+ "scrisse": {
+  "base": "scrivere",
+  "level": "A1"
+ },
+ "scrittore": {
+  "base": "scrittore",
+  "level": "B1"
+ },
+ "scuola": {
+  "base": "scuola",
+  "level": "A1"
+ },
+ "scuola elementare": {
+  "base": "scuola elementare",
+  "level": "B1"
+ },
+ "scuola superiore": {
+  "base": "scuola superiore",
+  "level": "A1"
+ },
+ "scuole": {
+  "base": "scuola",
+  "level": "A1"
+ },
+ "sedia": {
+  "base": "sedia",
+  "level": "C1"
+ },
+ "segna": {
+  "base": "segnare",
+  "level": "A2"
+ },
+ "segreti": {
+  "base": "segreto",
+  "level": "B1"
+ },
+ "seguiva": {
+  "base": "seguire",
+  "level": "A1"
+ },
+ "sentieri": {
+  "base": "sentiero",
+  "level": "B2"
+ },
+ "sera": {
+  "base": "sera",
+  "level": "A1"
+ },
+ "serate": {
+  "base": "serata",
+  "level": "A2"
+ },
+ "serve": {
+  "base": "servire",
+  "level": "A1"
+ },
+ "servizio": {
+  "base": "servizio",
+  "level": "A1"
+ },
+ "settimane": {
+  "base": "settimana",
+  "level": "A1"
+ },
+ "sfida": {
+  "base": "sfidare",
+  "level": "C1"
+ },
+ "si fermano": {
+  "base": "fermarsi",
+  "level": "B2"
+ },
+ "siedono": {
+  "base": "sedersi",
+  "level": "C2"
+ },
+ "significa": {
+  "base": "significare",
+  "level": "A1"
+ },
+ "silenzio": {
+  "base": "silenzio",
+  "level": "A2"
+ },
+ "sindacati": {
+  "base": "sindacato",
+  "level": "A2"
+ },
+ "sindaco": {
+  "base": "sindaco",
+  "level": "A2"
+ },
+ "sistema": {
+  "base": "sistemare",
+  "level": "B2"
+ },
+ "sito": {
+  "base": "sito",
+  "level": "A1"
+ },
+ "smise": {
+  "base": "smettere",
+  "level": "B1"
+ },
+ "socio": {
+  "base": "socio",
+  "level": "A2"
+ },
+ "soldati": {
+  "base": "soldato",
+  "level": "B1"
+ },
+ "soldi": {
+  "base": "soldo",
+  "level": "A2"
+ },
+ "sole": {
+  "base": "sole",
+  "level": "A1"
+ },
+ "solo": {
+  "base": "solo",
+  "level": "A1"
+ },
+ "sopra": {
+  "base": "sopra",
+  "level": "A1"
+ },
+ "sorprendente": {
+  "base": "sorprendente",
+  "level": "C2"
+ },
+ "sorprese": {
+  "base": "sorpresa",
+  "level": "B1"
+ },
+ "spalle": {
+  "base": "spalla",
+  "level": "A2"
+ },
+ "spazi": {
+  "base": "spazio",
+  "level": "A1"
+ },
+ "spende": {
+  "base": "spendere",
+  "level": "A2"
+ },
+ "spesso": {
+  "base": "spesso",
+  "level": "A1"
+ },
+ "spettacoli": {
+  "base": "spettacolo",
+  "level": "A2"
+ },
+ "spettacolo": {
+  "base": "spettacolo",
+  "level": "A2"
+ },
+ "spiegare": {
+  "base": "spiegare",
+  "level": "A1"
+ },
+ "sportelli": {
+  "base": "sportello",
+  "level": "B1"
+ },
+ "spostarsi": {
+  "base": "spostarsi",
+  "level": "C2"
+ },
+ "spostato": {
+  "base": "spostare",
+  "level": "A2"
+ },
+ "sposò": {
+  "base": "sposare",
+  "level": "B1"
+ },
+ "squadre": {
+  "base": "squadra",
+  "level": "A2"
+ },
+ "stadio": {
+  "base": "stadio",
+  "level": "B1"
+ },
+ "stagione": {
+  "base": "stagione",
+  "level": "A2"
+ },
+ "stanno": {
+  "base": "stare",
+  "level": "A1"
+ },
+ "statue": {
+  "base": "statua",
+  "level": "C1"
+ },
+ "stipendi": {
+  "base": "stipendio",
+  "level": "B2"
+ },
+ "storia": {
+  "base": "storia",
+  "level": "A1"
+ },
+ "strade": {
+  "base": "strada",
+  "level": "A1"
+ },
+ "strani": {
+  "base": "strano",
+  "level": "A2"
+ },
+ "studenti": {
+  "base": "studente",
+  "level": "A1"
+ },
+ "studiano": {
+  "base": "studiare",
+  "level": "A2"
+ },
+ "studiato": {
+  "base": "studiare",
+  "level": "A2"
+ },
+ "studiò": {
+  "base": "studiare",
+  "level": "A2"
+ },
+ "succede": {
+  "base": "succedere",
+  "level": "A1"
+ },
+ "suonano": {
+  "base": "suonare",
+  "level": "A2"
+ },
+ "tagliato": {
+  "base": "tagliare",
+  "level": "A2"
+ },
+ "tavola": {
+  "base": "tavola",
+  "level": "A2"
+ },
+ "tedesco": {
+  "base": "tedesco",
+  "level": "A2"
+ },
+ "temperatura": {
+  "base": "temperatura",
+  "level": "B1"
+ },
+ "tempo": {
+  "base": "tempo",
+  "level": "A1"
+ },
+ "tengono": {
+  "base": "tenere",
+  "level": "A1"
+ },
+ "terra": {
+  "base": "terra",
+  "level": "A1"
+ },
+ "terre": {
+  "base": "terra",
+  "level": "A1"
+ },
+ "tetto": {
+  "base": "tetto",
+  "level": "B2"
+ },
+ "tifosi": {
+  "base": "tifoso",
+  "level": "B2"
+ },
+ "tipico": {
+  "base": "tipico",
+  "level": "A2"
+ },
+ "tira": {
+  "base": "tirare",
+  "level": "A2"
+ },
+ "torna": {
+  "base": "tornare",
+  "level": "A1"
+ },
+ "torneo": {
+  "base": "torneo",
+  "level": "C1"
+ },
+ "torre": {
+  "base": "torre",
+  "level": "B2"
+ },
+ "tradizionali": {
+  "base": "tradizionale",
+  "level": "A2"
+ },
+ "tragitti": {
+  "base": "tragittio",
+  "level": "C2+"
+ },
+ "tramonto": {
+  "base": "tramonto",
+  "level": "C1"
+ },
+ "trasformare": {
+  "base": "trasformare",
+  "level": "A1"
+ },
+ "treni": {
+  "base": "treno",
+  "level": "B1"
+ },
+ "trova": {
+  "base": "trovare",
+  "level": "A1"
+ },
+ "troveremo": {
+  "base": "trovare",
+  "level": "A1"
+ },
+ "trovò": {
+  "base": "trovare",
+  "level": "A1"
+ },
+ "ultima": {
+  "base": "ultimo",
+  "level": "A1"
+ },
+ "unica": {
+  "base": "unico",
+  "level": "A1"
+ },
+ "usare": {
+  "base": "usare",
+  "level": "A1"
+ },
+ "usavano": {
+  "base": "usare",
+  "level": "A1"
+ },
+ "vale": {
+  "base": "valere",
+  "level": "A1"
+ },
+ "vanno": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "vantaggio": {
+  "base": "vantaggio",
+  "level": "A2"
+ },
+ "vasca": {
+  "base": "vasca",
+  "level": "B2"
+ },
+ "vecchia": {
+  "base": "vecchio",
+  "level": "A1"
+ },
+ "vecchio": {
+  "base": "vecchio",
+  "level": "A1"
+ },
+ "vede": {
+  "base": "vedere",
+  "level": "A1"
+ },
+ "vedono": {
+  "base": "vedere",
+  "level": "A1"
+ },
+ "vele": {
+  "base": "vela",
+  "level": "C1"
+ },
+ "vende": {
+  "base": "vendere",
+  "level": "A2"
+ },
+ "verde": {
+  "base": "verde",
+  "level": "A2"
+ },
+ "vere": {
+  "base": "vero",
+  "level": "C2+"
+ },
+ "vero": {
+  "base": "vero",
+  "level": "C2+"
+ },
+ "vestiti": {
+  "base": "vestire",
+  "level": "B1"
+ },
+ "viaggi": {
+  "base": "viaggio",
+  "level": "A1"
+ },
+ "viaggia": {
+  "base": "viaggiare",
+  "level": "B1"
+ },
+ "viaggio": {
+  "base": "viaggio",
+  "level": "A1"
+ },
+ "vicino": {
+  "base": "vicino",
+  "level": "A1"
+ },
+ "vide": {
+  "base": "vedere",
+  "level": "A1"
+ },
+ "viene": {
+  "base": "venire",
+  "level": "A1"
+ },
+ "vince": {
+  "base": "vincere",
+  "level": "A1"
+ },
+ "vino": {
+  "base": "vino",
+  "level": "A2"
+ },
+ "visitano": {
+  "base": "visitare",
+  "level": "A2"
+ },
+ "visitatori": {
+  "base": "visitatore",
+  "level": "B1"
+ },
+ "visse": {
+  "base": "vivere",
+  "level": "A1"
+ },
+ "visto": {
+  "base": "vedere",
+  "level": "A1"
+ },
+ "vive": {
+  "base": "vivere",
+  "level": "A1"
+ },
+ "vogliono": {
+  "base": "volere",
+  "level": "A1"
+ },
+ "voleva": {
+  "base": "volere",
+  "level": "A1"
+ },
+ "voli": {
+  "base": "volo",
+  "level": "B1"
+ },
+ "volta": {
+  "base": "volta",
+  "level": "A1"
+ },
+ "votato": {
+  "base": "votare",
+  "level": "A2"
+ },
+ "voto": {
+  "base": "voto",
+  "level": "A1"
+ },
+ "vuota": {
+  "base": "vuoto",
+  "level": "B1"
+ },
+ "zie": {
+  "base": "zia",
+  "level": "C2+"
+ }
+}
