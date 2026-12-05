@@ -59,6 +59,10 @@
   "fr": "comprendre",
   "en": "to understand"
  },
+ "chiamare": {
+  "fr": "appeler",
+  "en": "to call"
+ },
  "chiedere": {
   "fr": "demander",
   "en": "to ask for"
@@ -83,6 +87,10 @@
   "fr": "confirmer",
   "en": "to confirm"
  },
+ "conoscere": {
+  "fr": "connaître",
+  "en": "to know"
+ },
  "consigliare": {
   "fr": "conseiller",
   "en": "to recommend, to advise"
@@ -91,6 +99,10 @@
   "fr": "vérifier, contrôler",
   "en": "to check"
  },
+ "correre": {
+  "fr": "courir",
+  "en": "to run"
+ },
  "costare": {
   "fr": "coûter",
   "en": "to cost"
@@ -98,6 +110,10 @@
  "costruire": {
   "fr": "construire",
   "en": "to build"
+ },
+ "crescere": {
+  "fr": "grandir",
+  "en": "to grow up"
  },
  "dare": {
   "fr": "donner",

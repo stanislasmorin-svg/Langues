@@ -12752,5 +12752,447 @@
     "quote_en": "Some unions are asking for higher wages: at least 300 euros more a month."
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Anna Magnani, l'attrice di Roma",
+  "title_fr": "Anna Magnani, l'actrice de Rome",
+  "title_en": "Anna Magnani, the actress of Rome",
+  "source": {
+   "name": "Wikipedia (italiano)",
+   "url": "https://it.wikipedia.org/wiki/Nannarella"
+  },
+  "paragraphs": [
+   "Anna Magnani **nasce** (is born) a Roma nel 1908. Sua madre è una **sarta** (seamstress) e **parte** (leaves) per l'Egitto. Anna **cresce** (grows up) con la **nonna** (grandmother) e cinque **zie** (aunts). Non **conosce** (knows) suo padre.",
+   "Da ragazza **studia** (studies) **pianoforte** (piano) per due anni. Poi **sceglie** (chooses) il teatro. Nel 1927 entra in una **scuola** (school) per attori. **Lavora** (She works) a teatro e negli **spettacoli** (shows) con Totò. A Roma tutti la **chiamano** (call) «Nannarella».",
+   "Nel 1945 **gira** (shoots) il film «Roma città aperta», di Roberto Rossellini. Nella sua **scena** (scene) più famosa, Anna **corre** (runs) **dietro** (behind) a un **camion** (truck) **tedesco** (German). Sul camion c'è l'uomo che **ama** (she loves).",
+   "Nel 1956 **vince** (wins) l'Oscar per il film «La rosa tatuata». È la **prima** (first) attrice che non parla inglese a vincerlo. Ma Anna non va alla **cerimonia** (ceremony). Un **giornalista** (journalist) americano le dà la **notizia** (news). Lei **resta** (stays) in **silenzio** (silence), poi dice: «Magnani is happy!»",
+   "Anna **muore** (dies) a Roma nel 1973. **Migliaia** (Thousands) di **persone** (people) vanno al suo **funerale** (funeral). Oggi **riposa** (rests) nella **cappella** (chapel) di famiglia a San Felice Circeo, **vicino** (near) alla sua **villa** (villa)."
+  ],
+  "paragraphs_en": [
+   "Anna Magnani is born in Rome in 1908. Her mother is a seamstress and leaves for Egypt. Anna grows up with her grandmother and five aunts. She doesn't know her father.",
+   "As a girl she studies piano for two years. Then she chooses the theatre. In 1927 she enters a school for actors. She works in the theatre and in shows with Totò. In Rome everyone calls her \"Nannarella\".",
+   "In 1945 she shoots the film \"Rome, Open City\", by Roberto Rossellini. In her most famous scene, Anna runs behind a German truck. The man she loves is on the truck.",
+   "In 1956 she wins the Oscar for the film \"The Rose Tattoo\". She is the first actress who doesn't speak English to win it. But Anna doesn't go to the ceremony. An American journalist gives her the news. She stays silent, then says: \"Magnani is happy!\"",
+   "Anna dies in Rome in 1973. Thousands of people go to her funeral. Today she rests in the family chapel in San Felice Circeo, near her villa."
+  ],
+  "fr": {
+   "nasce": "naît",
+   "sarta": "couturière",
+   "parte": "part",
+   "cresce": "grandit",
+   "nonna": "grand-mère",
+   "zie": "tantes",
+   "conosce": "connaît",
+   "studia": "étudie",
+   "sceglie": "choisit",
+   "scuola": "école",
+   "Lavora": "elle travaille",
+   "spettacoli": "spectacles",
+   "chiamano": "appellent",
+   "gira": "tourne",
+   "scena": "scène",
+   "corre": "court",
+   "dietro": "derrière",
+   "camion": "camion",
+   "tedesco": "allemand",
+   "ama": "aime",
+   "vince": "gagne",
+   "prima": "première",
+   "cerimonia": "cérémonie",
+   "giornalista": "journaliste",
+   "pianoforte": "piano",
+   "notizia": "nouvelle",
+   "resta": "reste",
+   "silenzio": "silence",
+   "muore": "meurt",
+   "Migliaia": "des milliers",
+   "persone": "personnes, gens",
+   "funerale": "funérailles, enterrement",
+   "riposa": "repose",
+   "cappella": "chapelle",
+   "vicino": "près",
+   "villa": "villa"
+  },
+  "lemma": {
+   "nasce": "nascere",
+   "parte": "partire",
+   "cresce": "crescere",
+   "conosce": "conoscere",
+   "sceglie": "scegliere",
+   "Lavora": "lavorare",
+   "chiamano": "chiamare",
+   "corre": "correre",
+   "vince": "vincere",
+   "resta": "restare",
+   "muore": "morire",
+   "ama": "amare"
+  },
+  "examples": {
+   "nasce": [
+    [
+     "Il bambino di Marta nasce a maggio.",
+     "Marta's baby is due in May.",
+     "Le bébé de Marta doit naître en mai."
+    ],
+    [
+     "Molti bambini nascono in estate.",
+     "Many babies are born in summer.",
+     "Beaucoup de bébés naissent en été."
+    ]
+   ],
+   "sarta": [
+    [
+     "Mia zia fa la sarta.",
+     "My aunt is a seamstress.",
+     "Ma tante est couturière."
+    ],
+    [
+     "La sarta accorcia i miei pantaloni.",
+     "The seamstress is shortening my trousers.",
+     "La couturière raccourcit mon pantalon."
+    ]
+   ],
+   "parte": [
+    [
+     "Il treno parte alle otto.",
+     "The train leaves at eight.",
+     "Le train part à huit heures."
+    ],
+    [
+     "Domani parto per Milano.",
+     "Tomorrow I leave for Milan.",
+     "Demain, je pars pour Milan."
+    ]
+   ],
+   "cresce": [
+    [
+     "Mio figlio cresce molto in fretta.",
+     "My son is growing up very fast.",
+     "Mon fils grandit très vite."
+    ],
+    [
+     "I pomodori crescono bene sul balcone.",
+     "Tomatoes grow well on the balcony.",
+     "Les tomates poussent bien sur le balcon."
+    ]
+   ],
+   "nonna": [
+    [
+     "La domenica pranzo dalla nonna.",
+     "On Sundays I have lunch at Grandma's.",
+     "Le dimanche, je déjeune chez ma grand-mère."
+    ],
+    [
+     "La nonna fa la pasta in casa.",
+     "Grandma makes homemade pasta.",
+     "Mamie fait des pâtes maison."
+    ]
+   ],
+   "zie": [
+    [
+     "Le mie zie vivono a Napoli.",
+     "My aunts live in Naples.",
+     "Mes tantes vivent à Naples."
+    ],
+    [
+     "A Natale arrivano tutte le zie.",
+     "At Christmas all the aunts come.",
+     "À Noël, toutes les tantes arrivent."
+    ]
+   ],
+   "conosce": [
+    [
+     "Lui conosce un buon ristorante qui.",
+     "He knows a good restaurant here.",
+     "Il connaît un bon restaurant ici."
+    ],
+    [
+     "Conosco bene questo quartiere.",
+     "I know this neighbourhood well.",
+     "Je connais bien ce quartier."
+    ]
+   ],
+   "sceglie": [
+    [
+     "Mia figlia sceglie sempre il gelato al cioccolato.",
+     "My daughter always chooses chocolate ice cream.",
+     "Ma fille choisit toujours la glace au chocolat."
+    ],
+    [
+     "Io scelgo un tavolo vicino alla finestra.",
+     "I choose a table by the window.",
+     "Je choisis une table près de la fenêtre."
+    ]
+   ],
+   "Lavora": [
+    [
+     "Lavora in un bar del centro.",
+     "She works in a bar in the centre.",
+     "Elle travaille dans un bar du centre."
+    ],
+    [
+     "Io lavoro da casa il venerdì.",
+     "I work from home on Fridays.",
+     "Je travaille de chez moi le vendredi."
+    ]
+   ],
+   "spettacoli": [
+    [
+     "Gli spettacoli iniziano alle nove.",
+     "The shows start at nine.",
+     "Les spectacles commencent à neuf heures."
+    ],
+    [
+     "A Natale ci sono tanti spettacoli.",
+     "At Christmas there are lots of shows.",
+     "À Noël, il y a beaucoup de spectacles."
+    ]
+   ],
+   "chiamano": [
+    [
+     "Gli amici mi chiamano Gigi.",
+     "My friends call me Gigi.",
+     "Mes amis m'appellent Gigi."
+    ],
+    [
+     "Ti chiamo stasera dopo cena.",
+     "I'll call you tonight after dinner.",
+     "Je t'appelle ce soir après le dîner."
+    ]
+   ],
+   "scena": [
+    [
+     "Questa scena del film è bellissima.",
+     "This scene in the film is beautiful.",
+     "Cette scène du film est magnifique."
+    ],
+    [
+     "Ricordo bene l'ultima scena.",
+     "I remember the last scene well.",
+     "Je me souviens bien de la dernière scène."
+    ]
+   ],
+   "corre": [
+    [
+     "Il cane corre nel parco.",
+     "The dog runs in the park.",
+     "Le chien court dans le parc."
+    ],
+    [
+     "La mattina corro lungo il mare.",
+     "In the morning I run along the sea.",
+     "Le matin, je cours au bord de la mer."
+    ]
+   ],
+   "dietro": [
+    [
+     "Il bar è dietro la stazione.",
+     "The bar is behind the station.",
+     "Le bar est derrière la gare."
+    ],
+    [
+     "Il gatto dorme dietro il divano.",
+     "The cat sleeps behind the sofa.",
+     "Le chat dort derrière le canapé."
+    ]
+   ],
+   "ama": [
+    [
+     "Mia figlia ama la pizza con le patate.",
+     "My daughter loves pizza with potatoes.",
+     "Ma fille adore la pizza aux pommes de terre."
+    ],
+    [
+     "Io amo il mare d'inverno.",
+     "I love the sea in winter.",
+     "J'aime la mer en hiver."
+    ]
+   ],
+   "vince": [
+    [
+     "La mia squadra vince sempre in casa.",
+     "My team always wins at home.",
+     "Mon équipe gagne toujours à domicile."
+    ],
+    [
+     "Io non vinco mai a carte.",
+     "I never win at cards.",
+     "Je ne gagne jamais aux cartes."
+    ]
+   ],
+   "prima": [
+    [
+     "È la prima volta che vengo qui.",
+     "It's the first time I've come here.",
+     "C'est la première fois que je viens ici."
+    ],
+    [
+     "La prima fermata è Termini.",
+     "The first stop is Termini.",
+     "Le premier arrêt est Termini."
+    ]
+   ],
+   "notizia": [
+    [
+     "Ho una bella notizia per te.",
+     "I have some good news for you.",
+     "J'ai une bonne nouvelle pour toi."
+    ],
+    [
+     "Hai sentito la notizia di oggi?",
+     "Have you heard today's news?",
+     "Tu as entendu la nouvelle d'aujourd'hui ?"
+    ]
+   ],
+   "resta": [
+    [
+     "Stasera Marco resta a casa.",
+     "Marco is staying at home tonight.",
+     "Ce soir, Marco reste à la maison."
+    ],
+    [
+     "Io resto qui fino alle sei.",
+     "I'm staying here until six.",
+     "Je reste ici jusqu'à six heures."
+    ]
+   ],
+   "silenzio": [
+    [
+     "In biblioteca c'è silenzio.",
+     "It's quiet in the library.",
+     "C'est calme à la bibliothèque."
+    ],
+    [
+     "Per favore, silenzio in classe!",
+     "Quiet in class, please!",
+     "Silence en classe, s'il vous plaît !"
+    ]
+   ],
+   "muore": [
+    [
+     "Senza acqua la pianta muore.",
+     "Without water the plant dies.",
+     "Sans eau, la plante meurt."
+    ],
+    [
+     "Muoio di fame, andiamo a mangiare!",
+     "I'm starving, let's go and eat!",
+     "Je meurs de faim, allons manger !"
+    ]
+   ],
+   "Migliaia": [
+    [
+     "Migliaia di turisti visitano Roma ogni giorno.",
+     "Thousands of tourists visit Rome every day.",
+     "Des milliers de touristes visitent Rome chaque jour."
+    ],
+    [
+     "Migliaia di persone guardano la partita.",
+     "Thousands of people are watching the match.",
+     "Des milliers de personnes regardent le match."
+    ]
+   ],
+   "vicino": [
+    [
+     "Abito vicino al mercato.",
+     "I live near the market.",
+     "J'habite près du marché."
+    ],
+    [
+     "C'è una farmacia qui vicino?",
+     "Is there a pharmacy near here?",
+     "Il y a une pharmacie près d'ici ?"
+    ]
+   ],
+   "cerimonia": [
+    [
+     "La cerimonia inizia alle undici.",
+     "The ceremony starts at eleven.",
+     "La cérémonie commence à onze heures."
+    ],
+    [
+     "Dopo la cerimonia andiamo al ristorante.",
+     "After the ceremony we're going to the restaurant.",
+     "Après la cérémonie, nous allons au restaurant."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "sarta",
+    "gr": "sarta",
+    "en": "seamstress",
+    "fr": "couturière"
+   },
+   {
+    "word": "notizia",
+    "gr": "notizia",
+    "en": "news",
+    "fr": "nouvelle"
+   },
+   {
+    "word": "Migliaia",
+    "gr": "Migliaia",
+    "en": "thousands",
+    "fr": "des milliers"
+   },
+   {
+    "word": "sceglie",
+    "gr": "scegliere",
+    "en": "to choose",
+    "fr": "choisir"
+   },
+   {
+    "word": "cresce",
+    "gr": "crescere",
+    "en": "to grow up",
+    "fr": "grandir"
+   },
+   {
+    "word": "resta",
+    "gr": "restare",
+    "en": "to stay",
+    "fr": "rester"
+   },
+   {
+    "word": "conosce",
+    "gr": "conoscere",
+    "en": "to know",
+    "fr": "connaître"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Con chi cresce Anna?",
+    "choices": [
+     "Con la nonna e cinque zie",
+     "Con dieci pirati",
+     "Con un gruppo di pinguini"
+    ],
+    "quote": "Anna cresce con la nonna e cinque zie.",
+    "quote_en": "Anna grows up with her grandmother and five aunts."
+   },
+   {
+    "q": "Dietro a che cosa corre Anna nella scena famosa?",
+    "choices": [
+     "Un camion tedesco",
+     "Una torta",
+     "Un aquilone"
+    ],
+    "quote": "Nella sua scena più famosa, Anna corre dietro a un camion tedesco.",
+    "quote_en": "In her most famous scene, Anna runs behind a German truck."
+   },
+   {
+    "q": "In che anno vince l'Oscar?",
+    "choices": [
+     "Nel 1956",
+     "Nel 3000",
+     "Ieri sera"
+    ],
+    "quote": "Nel 1956 vince l'Oscar per il film «La rosa tatuata».",
+    "quote_en": "In 1956 she wins the Oscar for the film \"The Rose Tattoo\"."
+   }
+  ]
  }
 ]

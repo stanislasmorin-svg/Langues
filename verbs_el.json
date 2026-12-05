@@ -139,6 +139,10 @@
   "fr": "revenir",
   "en": "to come back"
  },
+ "δέχομαι": {
+  "fr": "accepter",
+  "en": "to accept"
+ },
  "δίνω": {
   "fr": "donner",
   "en": "to give"
@@ -214,6 +218,10 @@
  "θυμίζω": {
   "fr": "rappeler",
   "en": "to remind"
+ },
+ "θυμώνω": {
+  "fr": "se fâcher",
+  "en": "to get angry"
  },
  "κάνω": {
   "fr": "faire",
