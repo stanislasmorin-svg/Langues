@@ -25,6 +25,9 @@ h1{font-family:var(--text);font-weight:600;font-size:clamp(26px,7vw,36px);line-h
 .label,.note{font-size:13px;color:var(--muted);margin:0}
 .text{font-family:var(--text);font-size:20px;line-height:1.75;display:flex;flex-direction:column;gap:14px}
 .text p{margin:0;border-radius:8px}.text[hidden]{display:none}
+.para{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.text p.pen{font-family:var(--ui);font-size:16px;line-height:1.55;color:var(--muted)}.text p.pen[hidden]{display:none}
+.enp{font:inherit;font-family:var(--ui);font-size:13px;font-weight:500;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 audio{width:100%}
 .w{color:var(--accent);font-weight:600;cursor:pointer}
 .g{font-family:var(--ui);font-size:.72em;font-weight:500;color:var(--gloss);white-space:nowrap}
@@ -90,7 +93,7 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .signup button.play{align-self:flex-start}
 </style></head><body><div class="wrap">
 <header><a class="brandmini" href="/"><img src="/icon-192.png" alt="">Masimera</a><br><span class="eyebrow">Greek quiz · Thursday, 12 November 2026</span><h1>Quiz of the day</h1>
-<p class="sub">10 words from the lesson: <a href="../cours/2026-11-12.html">Οι νέοι έχουν φωνή στην Αθήνα</a></p><p class="pitch"><b>Masimera</b>: every morning, a real news story from Greece in simple Greek, with audio. 15 minutes a day.</p>
+<p class="sub">10 words from the lesson: <a href="../cours/2026-11-12.html">Οι νέοι έχουν φωνή στην Αθήνα</a></p><p class="pitch"><b>Masimera</b>: every morning, a short story from Greece, from today's news or its history, in simple Greek, with audio. 15 minutes a day.</p>
 <p class="chal" id="chal" hidden></p></header>
 <div id="q">
 <div class="qhead"><span id="n"></span><span id="pts">0 points</span></div>
@@ -106,7 +109,7 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 <div class="row"><button class="play" id="share" type="button">Send the challenge</button><button class="chip" id="again" type="button">Try again</button></div>
 <section id="rev" style="text-align:left;margin-top:12px" hidden><h2>Words to review</h2><ul class="miss" id="miss"></ul></section>
 <section class="signup"><h2>Want a new lesson and quiz every morning?</h2>
-<p>A real news story in simple Greek, with audio and the hard words translated. Free, one email a day.</p>
+<p>A short story in simple Greek, from the news or from history, with audio and the hard words translated. Free, one email a day.</p>
 <form class="bsub" action="https://33b37a50.sibforms.com/serve/MUIFAO2c8dv0jOnLkL3-on-MvbpextsCIbJxKcY7yEgOdEohVtWHrneQlkNn59KnOsyUvWNvNcuY_4sNz2nTneG4JnSZastrHhWI84RQfBJ3u5C8YkWEPlzSM0A34pX0ik2oPdRg93dYbSjlVcCLtfUT3CUBtDGQx_A_2ux6P39s7y6YMngTzu8SqIPAnjvGv01NnZdwKp6AumZG8Q==" method="POST">
 <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><input type="hidden" name="lists_28[]" value="4">
 <input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
