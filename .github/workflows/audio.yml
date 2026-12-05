@@ -28,6 +28,8 @@ jobs:
           which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Créer les MP3 manquants
         run: python3 tools/make_audio.py
+      - name: Niveaux KELLY des nouveaux mots
+        run: python3 tools/levels.py || true
       - name: Regénérer les pages
         run: python3 tools/build.py
       - name: Enregistrer
