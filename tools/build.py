@@ -36,9 +36,9 @@ def seo(path, title, desc, kind="website", image="og/home.png"):
             f'<meta property="og:url" content="{e(url)}">{img}'
             '<meta name="msvalidate.01" content="D72A41D42D834EEC49F3CDEBE04030BD">')
 
-SITE_DESC = ("Masimera is a free website for learning Greek and Italian by reading the local news. "
-             "Every morning it publishes one short lesson per language: a real local news story, rewritten in simple language, "
-             "with audio, 20 to 30 key words translated into English and French, example sentences and a short quiz with words and questions about the text. "
+SITE_DESC = ("Masimera is a free website for learning Greek and Italian with short daily stories. "
+             "Every morning it publishes one short lesson per language: a story from the local news or from the country's history, rewritten in simple language, "
+             "with audio, 24 key words translated into English and French, example sentences and a short quiz with words and questions about the text. "
              "It takes about 15 minutes a day and keeps you informed about local life.")
 ORG = {"@type": "Organization", "@id": BASE + "#org", "name": "Masimera", "url": BASE,
        "logo": BASE + "icon-512.png", "description": SITE_DESC}
@@ -71,10 +71,10 @@ Price: free. A new lesson is published every morning (Greek and Italian), with a
 """
 LANGS = {
     "el": dict(file="lessons.json", out="gr/", old_out="grec/", title="Greek of the day", eyebrow="Ελληνικά κάθε μέρα", name="Greek", col="Ελληνικά", short="ΕΛ",
-               tagline="Every morning, a real news story from Greece in simple Greek, with the hard words translated and audio.",
+               tagline="Every morning, a short story from Greece, from today's news or its history, in simple Greek, with the hard words translated and audio.",
                verbs="verbs_el.json", place="Greece", voice="el-GR-AthinaNeural", gtts="el", other=("it", "Italian of the day →"), legacy=True),
     "it": dict(file="lessons_it.json", out="it/", title="Italian of the day", eyebrow="Italiano ogni giorno", name="Italian", col="Italiano", short="IT",
-               tagline="Every morning, a real story from Italy in simple Italian, with the hard words translated and audio.",
+               tagline="Every morning, a short story from Italy, from today's news or its history, in simple Italian, with the hard words translated and audio.",
                verbs="verbs_it.json", place="Italy", voice="it-IT-ElsaNeural", gtts="it", other=("el", "Greek of the day →")),
 }
 
@@ -116,6 +116,9 @@ h1{font-family:var(--text);font-weight:600;font-size:clamp(26px,7vw,36px);line-h
 .label,.note{font-size:13px;color:var(--muted);margin:0}
 .text{font-family:var(--text);font-size:20px;line-height:1.75;display:flex;flex-direction:column;gap:14px}
 .text p{margin:0;border-radius:8px}.text[hidden]{display:none}
+.para{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.text p.pen{font-family:var(--ui);font-size:16px;line-height:1.55;color:var(--muted)}.text p.pen[hidden]{display:none}
+.enp{font:inherit;font-family:var(--ui);font-size:13px;font-weight:500;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 audio{width:100%}
 .w{color:var(--accent);font-weight:600;cursor:pointer}
 .g{font-family:var(--ui);font-size:.72em;font-weight:500;color:var(--gloss);white-space:nowrap}
@@ -267,7 +270,7 @@ JS = r"""
         if (i === ex.length) { i = -1; li.classList.remove('on'); stopAll();
           c.innerHTML = head + '<span class="fr">' + esc(c.dataset.tr) + '</span>' + (c.dataset.fr ? '<span class="fr2">' + esc(c.dataset.fr) + '</span>' : '') + '<span class="hint">' + ex.length + ' sentence' + (ex.length > 1 ? 's' : '') + ' ↻</span>';
         } else { li.classList.add('on');
-          c.innerHTML = '<span class="exg">' + esc(ex[i][0]) + '</span><span class="exf">' + esc(ex[i][1]) + '</span>' + (ex[i][2] ? '<span class="exf2">' + esc(ex[i][2]) + '</span>' : '') + '<span class="hint">' + esc(c.dataset.gr) + ' · ' + (i + 1) + '/' + ex.length + ' — tap for the next one ↻</span>';
+          c.innerHTML = '<span class="exg">' + esc(ex[i][0]) + '</span><span class="exf">' + esc(ex[i][1]) + '</span>' + (ex[i][2] ? '<span class="exf2">' + esc(ex[i][2]) + '</span>' : '') + '<span class="hint">' + esc(c.dataset.lem || c.dataset.gr) + ' · ' + (i + 1) + '/' + ex.length + ' — tap for the next one ↻</span>';
         }
         c.classList.remove('spin');
       }, 160);
@@ -283,6 +286,13 @@ JS = r"""
     var on = eb.getAttribute('aria-pressed') !== 'true';
     eb.setAttribute('aria-pressed', on);
     text.hidden = on; en.hidden = !on;
+  });
+  // « Show English » à la fin de chaque paragraphe : montre / cache la traduction de ce paragraphe seulement.
+  document.querySelectorAll('.enp').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.previousElementSibling, on = t.hidden;
+      t.hidden = !on; b.setAttribute('aria-pressed', on); b.textContent = on ? 'Hide English' : 'Show English';
+    });
   });
 })();
 // Partage : menu natif sur téléphone ; sur ordinateur, le message et le lien sont copiés (« Link copied ✓ »).
@@ -433,13 +443,13 @@ def brand_mini():
     return '<a class="brandmini" href="/"><img src="/icon-192.png" alt="">Masimera</a>'
 
 def pitch(L):
-    return (f'<p class="pitch"><b>Masimera</b>: every morning, a real news story from {L["place"]} '
+    return (f'<p class="pitch"><b>Masimera</b>: every morning, a short story from {L["place"]}, from today\'s news or its history, '
             f'in simple {L["name"]}, with audio. 15 minutes a day.</p>')
 
 def signup_box(L):
     opts = "".join(f'<option{" selected" if o == L["name"] else ""}>{o}</option>' for o in ("Greek", "Italian", "Greek and Italian"))
     return f"""<section class="signup"><h2>Want a new lesson and quiz every morning?</h2>
-<p>A real news story in simple {L["name"]}, with audio and the hard words translated. Free, one email a day.</p>
+<p>A short story in simple {L["name"]}, from the news or from history, with audio and the hard words translated. Free, one email a day.</p>
 <form class="bsub" action="{FORM_ACTION}" method="POST">
 {form_hidden(L["name"])}
 <input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
@@ -457,7 +467,7 @@ def quiz_page(s, items, lang, L):
     data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
     t = html.escape(s["title"])
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + s["date"] + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's news." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}</style></head><body><div class="wrap">
+<title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + s["date"] + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's story." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}</style></head><body><div class="wrap">
 <header>{brand_mini()}<br><span class="eyebrow">{L["name"]} quiz · {fr_date(s["date"])}</span><h1>Quiz of the day</h1>
 <p class="sub">{nq_txt(items)} from the lesson: <a href="../cours/{s["date"]}.html">{t}</a></p>{pitch(L)}
 <p class="chal" id="chal" hidden></p></header>
@@ -493,7 +503,12 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
             out += f'<span class="w">{html.escape(m.group(1))}</span><span class="g"> ({html.escape(gl)})</span>'
             last = m.end()
         out += html.escape(p[last:])
-        paras_html.append(f"<p>{out}</p>")
+        en_p = (s.get("paragraphs_en") or [])[len(paras_html)] if len(s.get("paragraphs_en") or []) > len(paras_html) else ""
+        if en_p:  # traduction anglaise de CE paragraphe, sous un petit bouton « Show English »
+            paras_html.append(f'<div class="para"><p>{out}</p><p class="pen" lang="en" hidden>{html.escape(en_p)}</p>'
+                              f'<button class="enp" type="button" aria-pressed="false">Show English</button></div>')
+        else:
+            paras_html.append(f"<p>{out}</p>")
         plain.append(RX.sub(r"\1", p))
     chunks = [s["title"] + "."] + plain
     gt = f"https://translate.google.com/?sl={lang}&tl=en&op=translate&text=" + __import__("urllib.parse").parse.quote("\n\n".join(chunks))
@@ -543,22 +558,22 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
                  'if(b){b.hidden=false;b.textContent="A friend scored "+c+"/10 on today\'s quiz. Read the lesson, then try to beat them!";}})();</script>\n')
     src_html = f'<p class="note">Source: <a href="{html.escape(src["url"])}" target="_blank" rel="noopener">{html.escape(src["name"])}</a></p>' if src else ""
     return f"""<!doctype html><html lang="en" translate="no" data-learn="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(s["title"])} · Easy {L["name"]} reading with audio · Masimera</title>{seo(L["out"] + "cours/" + s["date"] + ".html", s["title"] + " · Easy " + L["name"] + " with audio", (s.get("title_en") or s.get("title_fr","")) + ". A real news story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into English and French.", "article", image=L["out"] + "og/" + s["date"] + ".png")}{ld({
+<title>{html.escape(s["title"])} · Easy {L["name"]} reading with audio · Masimera</title>{seo(L["out"] + "cours/" + s["date"] + ".html", s["title"] + " · Easy " + L["name"] + " with audio", (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into English and French.", "article", image=L["out"] + "og/" + s["date"] + ".png")}{ld({
     "@type": ["Article", "LearningResource"], "headline": s["title"], "name": s["title"],
     "alternativeHeadline": s.get("title_en") or s.get("title_fr", ""),
-    "description": (s.get("title_en") or s.get("title_fr","")) + ". A real news story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into English and French.",
+    "description": (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into English and French.",
     "url": BASE + L["out"] + "cours/" + s["date"] + ".html", "datePublished": s["date"], "inLanguage": lang,
     "learningResourceType": "Reading lesson with audio", "teaches": L["name"] + " vocabulary and reading",
     "educationalUse": "Language learning", "isAccessibleForFree": True, "image": BASE + "icon-512.png",
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
     **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}</style></head><body><div class="wrap">
-<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson from today's news, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><a href="#friendSignup">✉ I want to receive the daily email</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short news story in simple {L["name"]}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
+<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><a href="#friendSignup">✉ I want to receive the daily email</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, from today's news or from {"Greek history" if lang == "el" else "Italy's history"}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
 <section class="player">
   {player}
 </section>
 <section><h2>The {len(cards)} words</h2>{'<p class="note" style="margin:-4px 0 10px">Tap a word to see example sentences in ' + L["name"] + ', with English and French translations.</p>' if ex else ""}<ul class="vocab">{vocab}</ul></section>
-<section><h2>The text</h2><div class="text hide" id="text" lang="{lang}">{"".join(paras_html)}</div><div class="text" id="textEn" lang="en" hidden>{en_html}</div></section>
-<div class="row"><button class="chip" id="glossBtn" aria-pressed="false">Translations hidden</button>{'<button class="chip" id="enBtn" aria-pressed="false">Show English translation</button>' if en_html else ""}</div>
+<section><h2>The text</h2><div class="text hide" id="text" lang="{lang}">{"".join(paras_html)}</div></section>
+<div class="row"><button class="chip" id="glossBtn" aria-pressed="false">Translations hidden</button></div>
 {src_html}
 {quiz_card if has_quiz else ""}
 <div id="friendSignup" hidden>{signup_box(L)}</div>
@@ -591,7 +606,7 @@ def index_page(lessons, lang, L):
     opts = "".join(f'<option{" selected" if v == L["name"] else ""}>{v}</option>' for v in ("Greek", "Italian", "Greek and Italian"))
     head = ""
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{L["title"]} · Learn {L["name"]} with simple news and audio · Masimera</title>{seo(L["out"], L["title"] + " · Masimera", L["tagline"] + " All lessons, free.", image="og/" + L["out"].strip("/") + ".png")}{ld({
+<title>{L["title"]} · Learn {L["name"]} with short daily stories and audio · Masimera</title>{seo(L["out"], L["title"] + " · Masimera", L["tagline"] + " All lessons, free.", image="og/" + L["out"].strip("/") + ".png")}{ld({
     "@type": "CollectionPage", "name": L["title"], "description": L["tagline"] + " All lessons, free.",
     "url": BASE + L["out"], "inLanguage": "en", "about": L["name"] + " language", "isAccessibleForFree": True,
     "publisher": ORG, "mainEntity": {"@type": "ItemList", "numberOfItems": len(lessons), "itemListElement": [
@@ -921,24 +936,24 @@ def home_page():
             body = '<span class="f">The first lesson is coming soon.</span>'
         cards.append(f'<div class="lang"><span class="k">{lang_name} · {L["eyebrow"]}</span>{body}</div>')
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Masimera · Learn Greek or Italian with simple daily news and audio</title>
-{seo("", "Masimera · 15 minutes a day to learn Greek or Italian", "Every morning, a real local news story in simple Greek or Italian, with the hard words translated and audio. 15 minutes a day, free.")}
+<title>Masimera · Learn Greek or Italian with short daily stories and audio</title>
+{seo("", "Masimera · 15 minutes a day to learn Greek or Italian", "Every morning, a short story from the local news or from history, in simple Greek or Italian, with the hard words translated and audio. 15 minutes a day, free.")}
 {ld({"@graph": [
     ORG,
     {"@type": "WebSite", "@id": BASE + "#site", "name": "Masimera", "url": BASE, "description": SITE_DESC,
      "inLanguage": "en", "publisher": {"@id": BASE + "#org"}},
-    {"@type": "Course", "name": "Greek of the day", "url": BASE + LANGS["el"]["out"], "description": "A free daily Greek lesson: a real local news story from Greece in simple Greek, with audio and the key words translated into English and French.",
+    {"@type": "Course", "name": "Greek of the day", "url": BASE + LANGS["el"]["out"], "description": "A free daily Greek lesson: a short story from Greece, from the local news or from history, in simple Greek, with audio and the key words translated into English and French.",
      "inLanguage": "el", "isAccessibleForFree": True, "provider": {"@id": BASE + "#org"},
      "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR", "category": "Free"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}},
-    {"@type": "Course", "name": "Italian of the day", "url": BASE + "it/", "description": "A free daily Italian lesson: a real local news story from Italy in simple Italian, with audio and the key words translated into English and French.",
+    {"@type": "Course", "name": "Italian of the day", "url": BASE + "it/", "description": "A free daily Italian lesson: a short story from Italy, from the local news or from history, in simple Italian, with audio and the key words translated into English and French.",
      "inLanguage": "it", "isAccessibleForFree": True, "provider": {"@id": BASE + "#org"},
      "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR", "category": "Free"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}}]})}
 {FONTS}<style>{CSS}{HOME_CSS}</style></head><body><div class="wrap">
 <header><a class="toplink" href="/method.html">The Masimera method</a><span class="eyebrow">15 minutes a day</span><h1 class="brand">Masimera</h1>
 <p class="meaning">μάθημα (lesson) + μέρα (day): the lesson of the day</p></header>
-<p class="lead">Every morning, a real news story, rewritten in simple sentences, with audio and the hard words translated into English and French. Slow and steady: a little every day, and you progress.</p>
+<p class="lead">Every morning, a short story from today's news or from history, rewritten in simple sentences, with audio and the hard words translated into English and French. Slow and steady: a little every day, and you progress.</p>
 <section><h2>Today's lessons</h2><div class="langs">{"".join(cards)}</div></section>
 <section><h2>How it works</h2><ol class="steps">
 <li><b>1</b><div><strong>Read a real story</strong><span>News from Greece or Italy every day, rewritten in simple Greek or Italian, with the hardest words translated.</span></div></li>
