@@ -126,6 +126,7 @@ audio{width:100%}
 h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 18px;margin:0;padding:0;list-style:none}
 .vocab li{border-bottom:1px solid var(--line);min-width:0;perspective:600px}
+.vocab li.isrev{position:relative}.vocab li.isrev .rev{position:absolute;bottom:14px;right:0;font-family:var(--ui);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--accent);pointer-events:none}
 .vocab li.on{grid-column:1/-1}
 .card{all:unset;box-sizing:border-box;width:100%;display:flex;flex-direction:column;padding:8px 0;cursor:pointer;border-radius:8px;transition:transform .25s ease,background-color .2s}
 .card:disabled{cursor:default}
@@ -350,10 +351,33 @@ QUIZ_CSS = """
 .miss b{font-size:18px}
 """
 
+def pick_review(i, lessons):
+    """Retouche 2 (05/12) : 4 mots de RÉVISION tirés au hasard (tirage stable par date) parmi les mots clés
+    des cours précédents. Seulement pour les cours à 20 mots clés ou moins (nouveau format) : les anciens
+    cours (24 mots) ne changent pas. Jamais un mot (ou un lemma) déjà présent dans le cours du jour."""
+    import random
+    s = lessons[i]; ex = s.get("examples", {})
+    if not ex or len(ex) > 20:
+        return []
+    lem = s.get("lemma", {})
+    seen = {w.lower() for w in ex} | {(lem.get(w) or w).lower() for w in ex}
+    pool = []
+    for e in lessons[i + 1:]:  # lessons est trié du plus récent au plus ancien
+        gl = {m.group(1): m.group(2) for p in e["paragraphs"] for m in RX.finditer(p)}
+        el = e.get("lemma", {})
+        for w, pairs in e.get("examples", {}).items():
+            base = (el.get(w) or w).lower()
+            if w.lower() in seen or base in seen or not pairs:
+                continue
+            seen.add(base); seen.add(w.lower())
+            pool.append(dict(word=w, en=gl.get(w, ""), fr=e.get("fr", {}).get(w, ""), lem=el.get(w, ""), pairs=pairs, date=e["date"]))
+    rng = random.Random(s["date"] + "|" + str(len(pool)))
+    return rng.sample(pool, min(4, len(pool)))
+
 def quiz_items(s, lang, outdir, all_lemmas):
     """Up to 10 quiz questions. Uses s["quiz"] (written by the daily task) if present,
     otherwise picks non-verb words of the lesson automatically (older lessons)."""
-    words, frm, lem, ex = [], s.get("fr", {}), s.get("lemma", {}), s.get("examples", {})
+    words, frm, lem, ex = [], s.get("fr", {}), dict(s.get("lemma", {})), dict(s.get("examples", {}))
     for p in s["paragraphs"]:
         for m in RX.finditer(p):
             words.append((m.group(1), m.group(2)))
@@ -362,6 +386,18 @@ def quiz_items(s, lang, outdir, all_lemmas):
         base = [(q["word"], q.get("gr") or lem.get(q["word"]) or q["word"], q["en"], q.get("fr", frm.get(q["word"], ""))) for q in s["quiz"] if q.get("word") in gloss]
     else:
         base = [(w, w, en, frm.get(w, "")) for w, en in words if w not in lem][:10]
+    rev = s.get("_review") or []
+    if rev:  # 5 mots du jour + 2 mots de révision
+        vb = s.get("_verbs", {})
+        extra = []
+        for r in rev[:2]:
+            ex[r["word"]] = r["pairs"]
+            if r["lem"]:
+                lem[r["word"]] = r["lem"]; v = vb.get(r["lem"], {})
+                extra.append((r["word"], r["lem"], v.get("en") or r["en"], v.get("fr") or r["fr"]))
+            else:
+                extra.append((r["word"], r["word"], r["en"], r["fr"]))
+        base = base[:5] + extra
     nouns = [w for w, _ in words if w not in lem]
     verbs = sorted(set(lem.values()))
     out = []
@@ -532,18 +568,24 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
             ver = __import__("hashlib").md5(open(f, "rb").read()).hexdigest()[:8]
             p.append("../audio/ex/" + n + "?v=" + ver)
         return p
-    def card(a, b, f=""):
-        pairs = [with_audio(p) for p in ex.get(a, []) if len(p) >= 2]
-        lm = lem.get(a, "")
+    def card(a, b, f="", pairs=None, lm=None, rev=False):
+        pairs = [with_audio(p) for p in (pairs if pairs is not None else ex.get(a, [])) if len(p) >= 2]
+        lm = lem.get(a, "") if lm is None else lm
         lm_html = f' <span class="lem">({html.escape(lm)})</span>' if lm else ""
         data = html.escape(json.dumps(pairs, ensure_ascii=False), quote=True)
         hint = f'<span class="hint">{len(pairs)} sentence{"s" if len(pairs) > 1 else ""} ↻</span>' if pairs else ""
-        return (f'<li><button class="card" type="button" data-ex="{data}" data-gr="{html.escape(a)}" data-tr="{html.escape(b)}" data-fr="{html.escape(f)}" data-lem="{html.escape(lm)}"'
-                f'{"" if pairs else " disabled"}><span class="gr">{html.escape(a)}{lm_html}</span><span class="fr">{html.escape(b)}</span>{f'<span class="fr2">{html.escape(f)}</span>' if f else ""}{hint}</button></li>')
+        li_cls = ' class="isrev"' if rev else ""
+        rev_tag = '<span class="rev">review</span>' if rev else ""
+        return (f'<li{li_cls}><button class="card" type="button" data-ex="{data}" data-gr="{html.escape(a)}" data-tr="{html.escape(b)}" data-fr="{html.escape(f)}" data-lem="{html.escape(lm)}"'
+                f'{"" if pairs else " disabled"}><span class="gr">{html.escape(a)}{lm_html}</span><span class="fr">{html.escape(b)}</span>{f'<span class="fr2">{html.escape(f)}</span>' if f else ""}{hint}</button>'
+                f'{rev_tag}</li>')
     # Cards ("The N words"): only the key words that have example sentences. The other words of the
     # text keep their translation in the text but get no card (since 19/11: ~40 glossed, 24 key words).
     cards = [w for w in words if ex.get(w[0])] if ex else words
     vocab = "".join(card(a, b, f) for a, b, f in cards)
+    review = s.get("_review") or []  # retouche 2 : 4 mots de révision, à la fin de la liste
+    vocab += "".join(card(r["word"], r["en"], r["fr"], pairs=r["pairs"], lm=r["lem"], rev=True) for r in review)
+    cards = cards + review
     nav = []
     if prev: nav.append(f'<a href="{prev["date"]}.html">← Previous lesson</a>')
     nav.append('<a href="../index.html">All lessons</a>')
@@ -844,6 +886,10 @@ def build(lang, L):
                                    "Can you beat their score? · masimera.com", os.path.join(outdir, "og", "defi-" + s["date"] + ".png"))
         og.page_image(L["title"], L["eyebrow"], L["tagline"], "masimera.com/" + L["out"].strip("/"),
                       os.path.join(ROOT, "og", L["out"].strip("/") + ".png"))
+    vp = os.path.join(ROOT, L.get("verbs", ""))
+    verbs = json.load(open(vp, encoding="utf-8")) if L.get("verbs") and os.path.exists(vp) else {}
+    for i, s in enumerate(lessons):
+        s["_review"] = pick_review(i, lessons); s["_verbs"] = verbs
     for i, s in enumerate(lessons):
         prev = lessons[i + 1] if i + 1 < len(lessons) else None
         nxt = lessons[i - 1] if i > 0 else None
