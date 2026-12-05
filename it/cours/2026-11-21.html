@@ -35,6 +35,7 @@ audio{width:100%}
 h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 18px;margin:0;padding:0;list-style:none}
 .vocab li{border-bottom:1px solid var(--line);min-width:0;perspective:600px}
+.vocab li.isrev{position:relative}.vocab li.isrev .rev{position:absolute;bottom:14px;right:0;font-family:var(--ui);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--accent);pointer-events:none}
 .vocab li.on{grid-column:1/-1}
 .card{all:unset;box-sizing:border-box;width:100%;display:flex;flex-direction:column;padding:8px 0;cursor:pointer;border-radius:8px;transition:transform .25s ease,background-color .2s}
 .card:disabled{cursor:default}
