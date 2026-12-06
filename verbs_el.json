@@ -255,6 +255,10 @@
   "fr": "bouger, se déplacer",
   "en": "to move"
  },
+ "κλέβω": {
+  "fr": "voler",
+  "en": "to steal"
+ },
  "κλείνω": {
   "fr": "fermer",
   "en": "to close"
@@ -554,6 +558,10 @@
  "φοράω": {
   "fr": "porter, mettre (un vêtement)",
   "en": "to wear, to put on"
+ },
+ "φροντίζω": {
+  "fr": "s'occuper de",
+  "en": "to look after"
  },
  "φτάνω": {
   "fr": "arriver, suffire",

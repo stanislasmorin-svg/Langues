@@ -21146,5 +21146,380 @@
     "quote_en": "Today you can see the golden \"mask of Agamemnon\" in the National Archaeological Museum in Athens."
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Επίθεση χάκερ στους υπολογιστές του κράτους",
+  "title_fr": "Une attaque de hackers contre les ordinateurs de l'État",
+  "title_en": "A hacker attack on the state's computers",
+  "source": {
+   "name": "To Vima",
+   "url": "https://www.tovima.gr/2026/12/05/society/kyvernoepithesi-sti-ggps-sto-kynigi-ton-xaker-ti-isxyei-gia-pothen-esxes-kai-myaade"
+  },
+  "paragraphs": [
+   "Οι **υπολογιστές** (computers) του **κράτους** (state) **δέχτηκαν** (suffered) **επίθεση** (an attack) από χάκερ. Μια **υπηρεσία** (service) στην Αθήνα **φροντίζει** (looks after) αυτούς τους υπολογιστές. Οι χάκερ **μπήκαν** (got in) **από έξω** (from outside). Μπήκαν λίγες **μέρες** (days) πριν. Την **Παρασκευή** (Friday) η επίθεση έγινε πιο **δυνατή** (strong). Τότε οι **υπάλληλοι** (employees) την **κατάλαβαν** (noticed).",
+   "Τώρα δύο υπηρεσίες **ψάχνουν** (are looking for) τους χάκερ. Η μία είναι η ΕΥΠ, η **μυστική** (secret) υπηρεσία της χώρας. Θέλουν να μάθουν **ποιοι** (who) είναι και πώς μπήκαν. Θέλουν να μάθουν αν **έκλεψαν** (stole) **στοιχεία** (data). **Μέχρι τώρα** (So far), δεν υπάρχει **σημάδι** (sign) ότι πήραν **προσωπικά** (personal) στοιχεία. Κάποιοι **είπαν** (said) ότι οι χάκερ είναι από τη Βόρεια Κορέα. Όμως δεν υπάρχουν **αποδείξεις** (proof).",
+   "Το Σάββατο, η **σελίδα** (website) myAADE για τους **φόρους** (taxes) **έκλεισε** (closed) για λίγο. Ήταν **κλειστή** (closed) μέχρι τις 15:30, για **δουλειές** (work). Υπήρχε και ένα **πρόβλημα** (problem) σε μια άλλη σελίδα. Αυτό όμως δεν έχει σχέση με τους χάκερ. Οι **τεχνικοί** (technicians) **βάζουν** (are putting in) **νέα** (new) **προστασία** (protection).",
+   "Το **υπουργείο** (ministry) λέει ότι κάθε μέρα **σταματάει** (stops) **εκατοντάδες** (hundreds of) επιθέσεις."
+  ],
+  "paragraphs_en": [
+   "The state's computers suffered an attack by hackers. A service in Athens looks after these computers. The hackers got in from outside. They got in a few days earlier. On Friday the attack became stronger. Then the employees noticed it.",
+   "Now two services are looking for the hackers. One of them is EYP, the country's secret service. They want to find out who they are and how they got in. They want to find out whether they stole data. So far, there is no sign that they took personal data. Some people said the hackers are from North Korea. But there is no proof.",
+   "On Saturday, the myAADE tax website closed for a while. It was closed until 15:30, for work. There was also a problem on another website. But that has nothing to do with the hackers. The technicians are putting in new protection.",
+   "The ministry says that every day it stops hundreds of attacks."
+  ],
+  "fr": {
+   "υπολογιστές": "ordinateurs",
+   "κράτους": "de l'État",
+   "δέχτηκαν": "ont subi",
+   "επίθεση": "une attaque",
+   "υπηρεσία": "service",
+   "φροντίζει": "s'occupe de",
+   "μπήκαν": "sont entrés",
+   "από έξω": "de l'extérieur",
+   "μέρες": "jours",
+   "Παρασκευή": "vendredi",
+   "δυνατή": "forte",
+   "υπάλληλοι": "employés",
+   "κατάλαβαν": "ont remarqué",
+   "ψάχνουν": "cherchent",
+   "μυστική": "secret",
+   "ποιοι": "qui",
+   "έκλεψαν": "ont volé",
+   "στοιχεία": "données",
+   "Μέχρι τώρα": "jusqu'à présent",
+   "σημάδι": "signe",
+   "προσωπικά": "personnelles",
+   "είπαν": "ont dit",
+   "αποδείξεις": "preuves",
+   "σελίδα": "site",
+   "φόρους": "impôts",
+   "έκλεισε": "a fermé",
+   "κλειστή": "fermée",
+   "δουλειές": "travaux",
+   "πρόβλημα": "problème",
+   "τεχνικοί": "techniciens",
+   "βάζουν": "mettent en place",
+   "νέα": "nouvelle",
+   "προστασία": "protection",
+   "υπουργείο": "ministère",
+   "σταματάει": "arrête",
+   "εκατοντάδες": "des centaines de"
+  },
+  "lemma": {
+   "φροντίζει": "φροντίζω",
+   "μπήκαν": "μπαίνω",
+   "κατάλαβαν": "καταλαβαίνω",
+   "ψάχνουν": "ψάχνω",
+   "έκλεψαν": "κλέβω",
+   "έκλεισε": "κλείνω",
+   "σταματάει": "σταματάω"
+  },
+  "examples": {
+   "υπολογιστές": [
+    [
+     "Οι υπολογιστές στο γραφείο είναι παλιοί.",
+     "The computers at the office are old.",
+     "Les ordinateurs du bureau sont vieux."
+    ],
+    [
+     "Τα παιδιά παίζουν στους υπολογιστές.",
+     "The kids are playing on the computers.",
+     "Les enfants jouent sur les ordinateurs."
+    ]
+   ],
+   "κράτους": [
+    [
+     "Αυτό το κτίριο είναι του κράτους.",
+     "This building belongs to the state.",
+     "Ce bâtiment appartient à l'État."
+    ],
+    [
+     "Τα σχολεία του κράτους είναι δωρεάν.",
+     "State schools are free.",
+     "Les écoles publiques sont gratuites."
+    ]
+   ],
+   "επίθεση": [
+    [
+     "Η ομάδα μας κάνει επίθεση τώρα.",
+     "Our team is attacking now.",
+     "Notre équipe attaque maintenant."
+    ],
+    [
+     "Η τράπεζα δέχτηκε επίθεση χθες.",
+     "The bank was attacked yesterday.",
+     "La banque a été attaquée hier."
+    ]
+   ],
+   "υπηρεσία": [
+    [
+     "Η υπηρεσία είναι κλειστή την Κυριακή.",
+     "The service is closed on Sunday.",
+     "Le service est fermé le dimanche."
+    ],
+    [
+     "Αυτή η υπηρεσία είναι δωρεάν.",
+     "This service is free.",
+     "Ce service est gratuit."
+    ]
+   ],
+   "φροντίζει": [
+    [
+     "Η γιαγιά φροντίζει τον κήπο.",
+     "Grandma looks after the garden.",
+     "Mamie s'occupe du jardin."
+    ],
+    [
+     "Εγώ φροντίζω τη γάτα μας.",
+     "I look after our cat.",
+     "Je m'occupe de notre chat."
+    ]
+   ],
+   "μπήκαν": [
+    [
+     "Τα παιδιά μπήκαν στο σπίτι.",
+     "The kids went into the house.",
+     "Les enfants sont entrés dans la maison."
+    ],
+    [
+     "Κάθε πρωί μπαίνω στο λεωφορείο.",
+     "I get on the bus every morning.",
+     "Je monte dans le bus tous les matins."
+    ]
+   ],
+   "μέρες": [
+    [
+     "Θα μείνω τρεις μέρες στη Νάξο.",
+     "I'll stay three days on Naxos.",
+     "Je vais rester trois jours à Naxos."
+    ],
+    [
+     "Οι μέρες είναι κρύες τώρα.",
+     "The days are cold now.",
+     "Les journées sont froides maintenant."
+    ]
+   ],
+   "υπάλληλοι": [
+    [
+     "Οι υπάλληλοι πίνουν καφέ στις δέκα.",
+     "The employees have coffee at ten.",
+     "Les employés prennent un café à dix heures."
+    ],
+    [
+     "Οι υπάλληλοι της τράπεζας είναι ευγενικοί.",
+     "The bank employees are polite.",
+     "Les employés de la banque sont aimables."
+    ]
+   ],
+   "κατάλαβαν": [
+    [
+     "Οι φίλοι μου κατάλαβαν το λάθος.",
+     "My friends noticed the mistake.",
+     "Mes amis ont remarqué l'erreur."
+    ],
+    [
+     "Από τη φωνή σου καταλαβαίνω ότι είσαι κουρασμένος.",
+     "I can tell from your voice that you're tired.",
+     "Je vois à ta voix que tu es fatigué."
+    ]
+   ],
+   "ψάχνουν": [
+    [
+     "Οι γονείς ψάχνουν τα κλειδιά τους.",
+     "My parents are looking for their keys.",
+     "Mes parents cherchent leurs clés."
+    ],
+    [
+     "Εδώ και μήνες ψάχνω φτηνό διαμέρισμα.",
+     "I've been looking for a cheap flat for months.",
+     "Je cherche un appartement pas cher depuis des mois."
+    ]
+   ],
+   "έκλεψαν": [
+    [
+     "Μου έκλεψαν το ποδήλατο χθες.",
+     "Someone stole my bike yesterday.",
+     "On m'a volé mon vélo hier."
+    ],
+    [
+     "Πάντα κλέβω μια πατάτα από το πιάτο σου.",
+     "I always steal a fry from your plate.",
+     "Je vole toujours une frite dans ton assiette."
+    ]
+   ],
+   "στοιχεία": [
+    [
+     "Γράψε τα στοιχεία σου εδώ.",
+     "Write your details here.",
+     "Écris tes coordonnées ici."
+    ],
+    [
+     "Χρειάζομαι τα στοιχεία της εταιρείας.",
+     "I need the company's details.",
+     "J'ai besoin des coordonnées de l'entreprise."
+    ]
+   ],
+   "σημάδι": [
+    [
+     "Έχει ένα σημάδι στο χέρι.",
+     "He has a mark on his hand.",
+     "Il a une marque sur la main."
+    ],
+    [
+     "Δεν βλέπω κανένα σημάδι εδώ.",
+     "I don't see any sign here.",
+     "Je ne vois aucun signe ici."
+    ]
+   ],
+   "αποδείξεις": [
+    [
+     "Η αστυνομία δεν έχει αποδείξεις.",
+     "The police have no proof.",
+     "La police n'a pas de preuves."
+    ],
+    [
+     "Έχεις αποδείξεις γι' αυτό;",
+     "Do you have proof of that?",
+     "Tu as des preuves de ça ?"
+    ]
+   ],
+   "φόρους": [
+    [
+     "Πόσους φόρους πληρώνεις τον χρόνο;",
+     "How much tax do you pay a year?",
+     "Combien d'impôts tu paies par an ?"
+    ],
+    [
+     "Ο λογιστής πληρώνει τους φόρους μας.",
+     "The accountant pays our taxes.",
+     "Le comptable paie nos impôts."
+    ]
+   ],
+   "έκλεισε": [
+    [
+     "Το φαρμακείο έκλεισε στις εννιά.",
+     "The pharmacy closed at nine.",
+     "La pharmacie a fermé à neuf heures."
+    ],
+    [
+     "Εγώ κλείνω το παράθυρο, κάνει κρύο.",
+     "I'm closing the window, it's cold.",
+     "Je ferme la fenêtre, il fait froid."
+    ]
+   ],
+   "δουλειές": [
+    [
+     "Ο δρόμος είναι κλειστός για δουλειές.",
+     "The road is closed for works.",
+     "La rue est fermée pour travaux."
+    ],
+    [
+     "Κάνουν δουλειές στο διαμέρισμα από πάνω.",
+     "They're doing work in the flat upstairs.",
+     "Ils font des travaux dans l'appartement du dessus."
+    ]
+   ],
+   "πρόβλημα": [
+    [
+     "Έχω ένα πρόβλημα με το αυτοκίνητο.",
+     "I have a problem with the car.",
+     "J'ai un problème avec la voiture."
+    ],
+    [
+     "Κανένα πρόβλημα, έρχομαι αργότερα.",
+     "No problem, I'll come later.",
+     "Pas de problème, je viens plus tard."
+    ]
+   ],
+   "προστασία": [
+    [
+     "Βάλε αντηλιακό για προστασία.",
+     "Put on sunscreen for protection.",
+     "Mets de la crème solaire pour te protéger."
+    ],
+    [
+     "Το κινητό χρειάζεται προστασία από ιούς.",
+     "The phone needs protection from viruses.",
+     "Le téléphone a besoin d'une protection contre les virus."
+    ]
+   ],
+   "σταματάει": [
+    [
+     "Το λεωφορείο σταματάει εδώ.",
+     "The bus stops here.",
+     "Le bus s'arrête ici."
+    ],
+    [
+     "Κάθε πρωί σταματάω για καφέ.",
+     "I stop for coffee every morning.",
+     "Je m'arrête pour un café tous les matins."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "υπάλληλοι",
+    "gr": "υπάλληλοι",
+    "en": "employees",
+    "fr": "employés"
+   },
+   {
+    "word": "αποδείξεις",
+    "gr": "αποδείξεις",
+    "en": "proof",
+    "fr": "preuves"
+   },
+   {
+    "word": "κατάλαβαν",
+    "gr": "καταλαβαίνω",
+    "en": "to notice, to understand",
+    "fr": "remarquer, comprendre"
+   },
+   {
+    "word": "έκλεψαν",
+    "gr": "κλέβω",
+    "en": "to steal",
+    "fr": "voler"
+   },
+   {
+    "word": "φροντίζει",
+    "gr": "φροντίζω",
+    "en": "to look after",
+    "fr": "s'occuper de"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε έγινε πιο δυνατή η επίθεση;",
+    "choices": [
+     "Την Παρασκευή",
+     "Τα Χριστούγεννα του 1990",
+     "Σε εκατό χρόνια"
+    ],
+    "quote": "Την Παρασκευή η επίθεση έγινε πιο δυνατή.",
+    "quote_en": "On Friday the attack became stronger."
+   },
+   {
+    "q": "Μέχρι τι ώρα ήταν κλειστή η σελίδα myAADE;",
+    "choices": [
+     "Μέχρι τις 15:30",
+     "Για δέκα χρόνια",
+     "Μέχρι το καλοκαίρι"
+    ],
+    "quote": "Ήταν κλειστή μέχρι τις 15:30, για δουλειές.",
+    "quote_en": "It was closed until 15:30, for work."
+   },
+   {
+    "q": "Πόσες επιθέσεις σταματάει το υπουργείο κάθε μέρα;",
+    "choices": [
+     "Εκατοντάδες",
+     "Μία κάθε δέκα χρόνια",
+     "Μισή"
+    ],
+    "quote": "Το υπουργείο λέει ότι κάθε μέρα σταματάει εκατοντάδες επιθέσεις.",
+    "quote_en": "The ministry says that every day it stops hundreds of attacks."
+   }
+  ]
  }
 ]

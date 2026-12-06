@@ -13194,5 +13194,385 @@
     "quote_en": "In 1956 she wins the Oscar for the film \"The Rose Tattoo\"."
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "title": "I giovani italiani si sentono soli",
+  "title_fr": "Les jeunes Italiens se sentent seuls",
+  "title_en": "Young Italians feel lonely",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/04/rapporto-censis-2026-giovani-soli-ansia-famiglie-risparmi-crisi-economica/"
+  },
+  "paragraphs": [
+   "Il Censis è un **centro** (centre) di **studi** (studies) italiano. Ogni **anno** (year) **racconta** (describes) come **vivono** (live) gli italiani. Questa **settimana** (week) ha **presentato** (presented) a Roma il suo nuovo **rapporto** (report). È il numero sessanta.",
+   "Il rapporto **parla** (talks) molto dei **giovani** (young people), dai 18 ai 34 anni. Più di un giovane su tre **soffre** (suffers) di **ansia** (anxiety) o di **depressione** (depression). Tra le **persone** (people) **sopra** (over) i 65 anni sono **meno** (fewer): **quasi** (almost) una su quattro.",
+   "Quasi un giovane su cinque è **andato** (has been) da uno **psicologo** (psychologist). E quasi uno su tre si **sente** (feels) **solo** (lonely).",
+   "Per i giovani il **lavoro** (work) non è **tutto** (everything). Deve anche **aiutare** (help) a **stare bene** (feel good).",
+   "I giovani sono anche sempre di meno. Nel 2006 erano il 21,5% degli italiani. **Oggi** (Today) sono il 17,8%. Nel 2050, invece, le persone sopra gli 80 anni **saranno** (will be) 7,4 **milioni** (million).",
+   "Una **frase** (sentence) **riassume** (sums up) tutto: i giovani sono «**ricchi** (rich) di potenzialità e **poveri** (poor) di opportunità». **Vuol dire** (It means) che **possono** (can) fare tanto, ma **trovano** (find) poche **occasioni** (chances)."
+  ],
+  "paragraphs_en": [
+   "Censis is an Italian research centre. Every year it describes how Italians live. This week it presented its new report in Rome. It is number sixty.",
+   "The report talks a lot about young people, aged 18 to 34. More than one young person in three suffers from anxiety or depression. Among people over 65 there are fewer: almost one in four.",
+   "Almost one young person in five has been to a psychologist. And almost one in three feels lonely.",
+   "For young people, work is not everything. It must also help them feel good.",
+   "There are also fewer and fewer young people. In 2006 they were 21.5% of Italians. Today they are 17.8%. In 2050, on the other hand, people over 80 will number 7.4 million.",
+   "One sentence sums it all up: young people are \"rich in potential and poor in opportunities\". It means they can do a lot, but they find few chances."
+  ],
+  "fr": {
+   "centro": "centre",
+   "studi": "études",
+   "anno": "année",
+   "racconta": "raconte",
+   "vivono": "vivent",
+   "settimana": "semaine",
+   "presentato": "présenté",
+   "rapporto": "rapport",
+   "parla": "parle",
+   "giovani": "jeunes",
+   "soffre": "souffre",
+   "ansia": "anxiété",
+   "depressione": "dépression",
+   "persone": "personnes",
+   "sopra": "au-dessus de",
+   "meno": "moins nombreux",
+   "quasi": "presque",
+   "andato": "allé",
+   "psicologo": "psychologue",
+   "sente": "se sent",
+   "solo": "seul",
+   "lavoro": "travail",
+   "tutto": "tout",
+   "aiutare": "aider",
+   "stare bene": "se sentir bien",
+   "Oggi": "aujourd'hui",
+   "saranno": "seront",
+   "milioni": "millions",
+   "frase": "phrase",
+   "riassume": "résume",
+   "ricchi": "riches",
+   "poveri": "pauvres",
+   "Vuol dire": "cela veut dire",
+   "possono": "peuvent",
+   "trovano": "trouvent",
+   "occasioni": "occasions"
+  },
+  "lemma": {
+   "racconta": "raccontare",
+   "vivono": "vivere",
+   "parla": "parlare",
+   "soffre": "soffrire",
+   "sente": "sentirsi",
+   "aiutare": "aiutare",
+   "possono": "potere",
+   "trovano": "trovare"
+  },
+  "examples": {
+   "anno": [
+    [
+     "Ogni anno andiamo al mare.",
+     "Every year we go to the seaside.",
+     "Chaque année, on va à la mer."
+    ],
+    [
+     "L'anno prossimo cambio casa.",
+     "Next year I'm moving house.",
+     "L'année prochaine, je déménage."
+    ]
+   ],
+   "racconta": [
+    [
+     "Il nonno racconta sempre storie divertenti.",
+     "Grandpa always tells funny stories.",
+     "Papi raconte toujours des histoires drôles."
+    ],
+    [
+     "Io racconto tutto alla mia amica.",
+     "I tell my friend everything.",
+     "Je raconte tout à mon amie."
+    ]
+   ],
+   "vivono": [
+    [
+     "I miei cugini vivono a Milano.",
+     "My cousins live in Milan.",
+     "Mes cousins vivent à Milan."
+    ],
+    [
+     "Io vivo in un piccolo appartamento.",
+     "I live in a small flat.",
+     "Je vis dans un petit appartement."
+    ]
+   ],
+   "settimana": [
+    [
+     "Ci vediamo la settimana prossima.",
+     "See you next week.",
+     "On se voit la semaine prochaine."
+    ],
+    [
+     "Vado in palestra tre volte a settimana.",
+     "I go to the gym three times a week.",
+     "Je vais à la salle trois fois par semaine."
+    ]
+   ],
+   "rapporto": [
+    [
+     "Il capo legge il rapporto stamattina.",
+     "The boss is reading the report this morning.",
+     "Le chef lit le rapport ce matin."
+    ],
+    [
+     "Domani finisco il rapporto per l'ufficio.",
+     "Tomorrow I'll finish the report for the office.",
+     "Demain je finis le rapport pour le bureau."
+    ]
+   ],
+   "parla": [
+    [
+     "Mia sorella parla tre lingue.",
+     "My sister speaks three languages.",
+     "Ma sœur parle trois langues."
+    ],
+    [
+     "Io parlo poco al telefono.",
+     "I don't talk much on the phone.",
+     "Je parle peu au téléphone."
+    ]
+   ],
+   "giovani": [
+    [
+     "I giovani escono il sabato sera.",
+     "Young people go out on Saturday night.",
+     "Les jeunes sortent le samedi soir."
+    ],
+    [
+     "Questo bar piace molto ai giovani.",
+     "Young people really like this bar.",
+     "Les jeunes aiment beaucoup ce bar."
+    ]
+   ],
+   "soffre": [
+    [
+     "Mia madre soffre di mal di schiena.",
+     "My mother suffers from back pain.",
+     "Ma mère souffre du dos."
+    ],
+    [
+     "Io soffro molto il freddo.",
+     "I really can't stand the cold.",
+     "Je supporte très mal le froid."
+    ]
+   ],
+   "persone": [
+    [
+     "Al bar ci sono tante persone.",
+     "There are lots of people at the café.",
+     "Il y a beaucoup de monde au café."
+    ],
+    [
+     "Due persone aspettano l'autobus.",
+     "Two people are waiting for the bus.",
+     "Deux personnes attendent le bus."
+    ]
+   ],
+   "sente": [
+    [
+     "Marco non si sente bene oggi.",
+     "Marco doesn't feel well today.",
+     "Marco ne se sent pas bien aujourd'hui."
+    ],
+    [
+     "Oggi mi sento molto stanco.",
+     "Today I feel very tired.",
+     "Aujourd'hui je me sens très fatigué."
+    ]
+   ],
+   "solo": [
+    [
+     "Il cane si sente solo senza di noi.",
+     "The dog feels lonely without us.",
+     "Le chien se sent seul sans nous."
+    ],
+    [
+     "La domenica mi sento un po' solo.",
+     "On Sundays I feel a bit lonely.",
+     "Le dimanche, je me sens un peu seul."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in metro.",
+     "I go to work by metro.",
+     "Je vais au travail en métro."
+    ],
+    [
+     "Il mio lavoro è vicino a casa.",
+     "My job is close to home.",
+     "Mon travail est près de chez moi."
+    ]
+   ],
+   "aiutare": [
+    [
+     "Puoi aiutare la nonna in cucina?",
+     "Can you help Grandma in the kitchen?",
+     "Tu peux aider mamie dans la cuisine ?"
+    ],
+    [
+     "Io aiuto mio fratello con i compiti.",
+     "I help my brother with his homework.",
+     "J'aide mon frère à faire ses devoirs."
+    ]
+   ],
+   "Oggi": [
+    [
+     "Oggi piove tutto il giorno.",
+     "It's raining all day today.",
+     "Aujourd'hui il pleut toute la journée."
+    ],
+    [
+     "Oggi il negozio chiude presto.",
+     "The shop closes early today.",
+     "Aujourd'hui le magasin ferme tôt."
+    ]
+   ],
+   "frase": [
+    [
+     "Scrivi una frase sul quaderno.",
+     "Write a sentence in your notebook.",
+     "Écris une phrase dans ton cahier."
+    ],
+    [
+     "Non capisco questa frase.",
+     "I don't understand this sentence.",
+     "Je ne comprends pas cette phrase."
+    ]
+   ],
+   "poveri": [
+    [
+     "Da studenti eravamo poveri ma felici.",
+     "As students we were poor but happy.",
+     "Étudiants, nous étions pauvres mais heureux."
+    ],
+    [
+     "I paesi poveri hanno bisogno d'aiuto.",
+     "Poor countries need help.",
+     "Les pays pauvres ont besoin d'aide."
+    ]
+   ],
+   "possono": [
+    [
+     "I bambini possono giocare in giardino.",
+     "The children can play in the garden.",
+     "Les enfants peuvent jouer dans le jardin."
+    ],
+    [
+     "Posso pagare con la carta?",
+     "Can I pay by card?",
+     "Je peux payer par carte ?"
+    ]
+   ],
+   "trovano": [
+    [
+     "Non trovano mai parcheggio in centro.",
+     "They never find parking in the centre.",
+     "Ils ne trouvent jamais de place en centre-ville."
+    ],
+    [
+     "Non trovo le chiavi di casa.",
+     "I can't find my house keys.",
+     "Je ne trouve pas mes clés."
+    ]
+   ],
+   "occasioni": [
+    [
+     "Nella vita ci sono tante occasioni.",
+     "There are lots of chances in life.",
+     "Dans la vie, il y a beaucoup d'occasions."
+    ],
+    [
+     "Non perdere le occasioni importanti.",
+     "Don't miss the important chances.",
+     "Ne rate pas les occasions importantes."
+    ]
+   ],
+   "psicologo": [
+    [
+     "Mia cugina va dallo psicologo.",
+     "My cousin sees a psychologist.",
+     "Ma cousine voit un psychologue."
+    ],
+    [
+     "Lo psicologo riceve il martedì.",
+     "The psychologist sees patients on Tuesdays.",
+     "Le psychologue reçoit le mardi."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "settimana",
+    "gr": "settimana",
+    "en": "week",
+    "fr": "semaine"
+   },
+   {
+    "word": "occasioni",
+    "gr": "occasioni",
+    "en": "chances, opportunities",
+    "fr": "occasions"
+   },
+   {
+    "word": "racconta",
+    "gr": "raccontare",
+    "en": "to tell, to describe",
+    "fr": "raconter"
+   },
+   {
+    "word": "soffre",
+    "gr": "soffrire",
+    "en": "to suffer",
+    "fr": "souffrir"
+   },
+   {
+    "word": "trovano",
+    "gr": "trovare",
+    "en": "to find",
+    "fr": "trouver"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove ha presentato il rapporto il Censis?",
+    "choices": [
+     "A Roma",
+     "Sulla Luna",
+     "In una pizzeria di Tokyo"
+    ],
+    "quote": "Questa settimana ha presentato a Roma il suo nuovo rapporto.",
+    "quote_en": "This week it presented its new report in Rome."
+   },
+   {
+    "q": "Quanti giovani soffrono di ansia o di depressione?",
+    "choices": [
+     "Più di uno su tre",
+     "Uno su un milione",
+     "Mille su uno"
+    ],
+    "quote": "Più di un giovane su tre soffre di ansia o di depressione.",
+    "quote_en": "More than one young person in three suffers from anxiety or depression."
+   },
+   {
+    "q": "Nel 2006, quanti italiani erano giovani?",
+    "choices": [
+     "Il 21,5%",
+     "Il 200%",
+     "Lo 0,001%"
+    ],
+    "quote": "Nel 2006 erano il 21,5% degli italiani.",
+    "quote_en": "In 2006 they were 21.5% of Italians."
+   }
+  ]
  }
 ]

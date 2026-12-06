@@ -295,6 +295,10 @@
   "fr": "apporter",
   "en": "to bring"
  },
+ "potere": {
+  "fr": "pouvoir",
+  "en": "to be able to"
+ },
  "preferire": {
   "fr": "préférer",
   "en": "to prefer"
@@ -415,6 +419,10 @@
   "fr": "sembler",
   "en": "to seem"
  },
+ "sentirsi": {
+  "fr": "se sentir",
+  "en": "to feel"
+ },
  "servire": {
   "fr": "servir, falloir",
   "en": "to serve, to be needed"
@@ -434,6 +442,10 @@
  "smettere": {
   "fr": "arrêter",
   "en": "to stop"
+ },
+ "soffrire": {
+  "fr": "souffrir",
+  "en": "to suffer"
  },
  "spendere": {
   "fr": "dépenser",
