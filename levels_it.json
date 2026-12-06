@@ -131,6 +131,10 @@
   "base": "aiutare",
   "level": "A1"
  },
+ "aiutare": {
+  "base": "aiutare",
+  "level": "A1"
+ },
  "aiuto": {
   "base": "aiuto",
   "level": "A1"
@@ -911,6 +915,10 @@
   "base": "fragile",
   "level": "C1"
  },
+ "frase": {
+  "base": "frase",
+  "level": "A2"
+ },
  "freddo": {
   "base": "freddo",
   "level": "A2"
@@ -1399,6 +1407,10 @@
   "base": "obiettivo",
   "level": "A1"
  },
+ "occasioni": {
+  "base": "occasione",
+  "level": "A1"
+ },
  "occhi": {
   "base": "occhio",
   "level": "A1"
@@ -1635,6 +1647,10 @@
   "base": "portiere",
   "level": "B1"
  },
+ "possono": {
+  "base": "potere",
+  "level": "A1"
+ },
  "posti": {
   "base": "posto",
   "level": "A1"
@@ -1646,6 +1662,10 @@
  "potere": {
   "base": "potere",
   "level": "A1"
+ },
+ "poveri": {
+  "base": "povero",
+  "level": "A2"
  },
  "preferivano": {
   "base": "preferire",
@@ -1734,6 +1754,10 @@
  "provare": {
   "base": "provare",
   "level": "A1"
+ },
+ "psicologo": {
+  "base": "psicologo",
+  "level": "C2"
  },
  "pubblicità": {
   "base": "pubblicità",
@@ -1987,6 +2011,10 @@
   "base": "seguire",
   "level": "A1"
  },
+ "sente": {
+  "base": "sentirsi",
+  "level": "A2"
+ },
  "sentieri": {
   "base": "sentiero",
   "level": "B2"
@@ -2005,6 +2033,10 @@
  },
  "servizio": {
   "base": "servizio",
+  "level": "A1"
+ },
+ "settimana": {
+  "base": "settimana",
   "level": "A1"
  },
  "settimane": {
@@ -2053,6 +2085,10 @@
  },
  "socio": {
   "base": "socio",
+  "level": "A2"
+ },
+ "soffre": {
+  "base": "soffrire",
   "level": "A2"
  },
  "soldati": {
@@ -2271,6 +2307,10 @@
   "base": "trovare",
   "level": "A1"
  },
+ "trovano": {
+  "base": "trovare",
+  "level": "A1"
+ },
  "troveremo": {
   "base": "trovare",
   "level": "A1"
@@ -2400,6 +2440,10 @@
   "level": "A1"
  },
  "vive": {
+  "base": "vivere",
+  "level": "A1"
+ },
+ "vivono": {
   "base": "vivere",
   "level": "A1"
  },
