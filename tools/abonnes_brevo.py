@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Morning subscriber report: new and cancelled subscribers of the last 24 h, by e-mail to the owner.
+"""Morning subscriber report: new and cancelled subscribers of the last 24 h, by e-mail to the owner (Brevo list « Masimera - Test »).
 
 Run by .github/workflows/abonnes.yml (two UTC times, to cover summer and winter time); it only acts
 between 4:00 and 4:59 Paris time, once a day, so the report is in Gmail before the 5:28 proposal task,
@@ -19,7 +19,6 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import send_brevo as s  # noqa: E402
 
-TO = "stanislas.morin@gmail.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "abonnes_etat.json")
 
@@ -134,12 +133,24 @@ def main():
             f"Total : {' · '.join(totals)}\n")
     if not baseline_ok:
         text += "(Premier relevé : nouveaux = inscrits depuis 24 h.)\n"
-    s.api("POST", "/smtp/email", {
-        "sender": s.SENDER,
-        "to": [{"email": TO}],
+    # The API key has no transactional-email right: send a one-off campaign to the list "Masimera - Test"
+    # (the owner only), like tools/check_brevo.py does.
+    test = lists.get(s.norm(s.TEST_LIST))
+    if not test:
+        raise SystemExit("Liste « Masimera - Test » introuvable : relevé impossible.")
+    esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    body_html = "<br>".join(esc(l) for l in text.strip().split("\n"))
+    cid = s.api("POST", "/emailCampaigns", {
+        "name": f"Abonnés Masimera {today}",
         "subject": f"Masimera – abonnés du {today}",
-        "textContent": text,
-    })
+        "sender": s.SENDER,
+        "htmlContent": ("<html><body style=\"font-family:Arial,sans-serif;font-size:15px\">"
+                        f"<p>{body_html}</p>"
+                        "<p style=\"color:#888;font-size:12px\"><a href=\"{{ unsubscribe }}\">Unsubscribe</a> · "
+                        f"{s.ADDRESS}</p></body></html>"),
+        "recipients": {"listIds": [test]},
+    })["id"]
+    s.api("POST", f"/emailCampaigns/{cid}/sendNow")
     print(text)
     json.dump({"date": today, "check": check, "lists": snap}, open(STATE, "w", encoding="utf-8"), indent=0)
     print("Relevé envoyé.")
