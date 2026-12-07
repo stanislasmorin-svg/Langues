@@ -1,0 +1,39 @@
+name: Relevé des abonnés
+
+on:
+  schedule:
+    # 4 h 50 à Paris : 3:50 UTC en hiver, 2:50 UTC en été (le script n'agit qu'entre 4 h et 4 h 59 Paris)
+    - cron: "50 2 * * *"
+    - cron: "50 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Envoyer maintenant (1 = oui)"
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Nouveaux et annulés des dernières 24 h → e-mail
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: python3 tools/abonnes_brevo.py
+      - name: Garder les empreintes (aucune adresse en clair)
+        run: |
+          if [ -n "$(git status --porcelain abonnes_etat.json)" ]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@users.noreply.github.com"
+            git add abonnes_etat.json
+            git commit -m "Relevé des abonnés"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
