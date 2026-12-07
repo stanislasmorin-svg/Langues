@@ -151,7 +151,8 @@ def main():
         "recipients": {"listIds": [test]},
     })["id"]
     s.api("POST", f"/emailCampaigns/{cid}/sendNow")
-    print(text)
+    # Workflow logs of a public repository are public: never print addresses.
+    print(f"Nouveaux : {len(new_lines)} · Annulés : {len(gone_lines)} · Total : {' · '.join(totals)}")
     json.dump({"date": today, "check": check, "lists": snap}, open(STATE, "w", encoding="utf-8"), indent=0)
     print("Relevé envoyé.")
 
