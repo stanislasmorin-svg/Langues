@@ -95,7 +95,7 @@ CSS = """
 .toplink{float:right;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none;margin-top:4px}.toplink:hover{text-decoration:underline}
 .topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .sharetop{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;margin-left:auto}
-.dailylink{margin:8px 0 0;font-size:15px}.dailylink a{font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+.dailylink{margin:12px 0 0;background:#fff4dc;border-left:4px solid #d48806;border-radius:10px;padding:12px 14px}.dailylink b{display:block;font-size:17px;margin-bottom:2px}.dailylink span{font-size:14px;color:#6b4a10}.dailylink a{display:inline-block;margin-top:10px;background:#d48806;color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;font-size:16px;text-decoration:none}@media (prefers-color-scheme:dark){.dailylink{background:#2e2410}.dailylink span{color:#e3c58a}}
 .friend{background:var(--soft);border-radius:12px;padding:12px 14px;margin:12px 0 0}.friend b{display:block;margin-bottom:4px}.friend a{font-weight:600}
 :root{--bg:#f6f7f9;--surface:#fff;--fg:#1c1f24;--muted:#5b6370;--line:#dde1e8;--accent:#1a56b4;--soft:#e4ecf8;--gloss:#8a5a14;
 --text:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif;--ui:"Times New Roman",Times,"Liberation Serif","Noto Serif",serif}
@@ -126,7 +126,7 @@ audio{width:100%}
 h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 18px;margin:0;padding:0;list-style:none}
 .vocab li{border-bottom:1px solid var(--line);min-width:0;perspective:600px}
-.vocab li.isrev{position:relative}.vocab li.isrev .rev{position:absolute;bottom:14px;right:0;font-family:var(--ui);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--accent);pointer-events:none}
+.vocab li.isrev .hint{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.vocab li.isrev .hint::after{content:"review";font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
 .vocab li.on{grid-column:1/-1}
 .card{all:unset;box-sizing:border-box;width:100%;display:flex;flex-direction:column;padding:8px 0;cursor:pointer;border-radius:8px;transition:transform .25s ease,background-color .2s}
 .card:disabled{cursor:default}
@@ -314,7 +314,7 @@ function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigato
   // Bandeau « A friend shared this lesson » : seulement pour les liens partagés / défis.
   var fr = (q.get('from') === 'friend' || q.has('challenge'));
   if (fr) { var t = document.getElementById('friendTop'); if (t) t.hidden = false; }
-  // Lien « I want to receive the daily email » (sauf si le bandeau ami est affiché : redondant) + formulaire du bas : pour tout le monde sauf les abonnés venus de l'e-mail.
+  // Encadré « I want to receive the daily <langue> lesson » (sauf si le bandeau ami est affiché : redondant) + formulaire du bas : pour tout le monde sauf les abonnés venus de l'e-mail.
   if (q.get('utm_source') === 'newsletter') return;
   (fr ? ['friendSignup'] : ['dailyLink', 'friendSignup']).forEach(function(id){ var e = document.getElementById(id); if (e) e.hidden = false; });
   var a = document.querySelector('#dailyLink a');
@@ -575,10 +575,8 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
         data = html.escape(json.dumps(pairs, ensure_ascii=False), quote=True)
         hint = f'<span class="hint">{len(pairs)} sentence{"s" if len(pairs) > 1 else ""} ↻</span>' if pairs else ""
         li_cls = ' class="isrev"' if rev else ""
-        rev_tag = '<span class="rev">review</span>' if rev else ""
         return (f'<li{li_cls}><button class="card" type="button" data-ex="{data}" data-gr="{html.escape(a)}" data-tr="{html.escape(b)}" data-fr="{html.escape(f)}" data-lem="{html.escape(lm)}"'
-                f'{"" if pairs else " disabled"}><span class="gr">{html.escape(a)}{lm_html}</span><span class="fr">{html.escape(b)}</span>{f'<span class="fr2">{html.escape(f)}</span>' if f else ""}{hint}</button>'
-                f'{rev_tag}</li>')
+                f'{"" if pairs else " disabled"}><span class="gr">{html.escape(a)}{lm_html}</span><span class="fr">{html.escape(b)}</span>{f'<span class="fr2">{html.escape(f)}</span>' if f else ""}{hint}</button></li>')
     # Cards ("The N words"): only the key words that have example sentences. The other words of the
     # text keep their translation in the text but get no card (since 19/11: ~40 glossed, 24 key words).
     cards = [w for w in words if ex.get(w[0])] if ex else words
@@ -609,7 +607,7 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     "educationalUse": "Language learning", "isAccessibleForFree": True, "image": BASE + "icon-512.png",
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
     **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}</style></head><body><div class="wrap">
-<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><a href="#friendSignup">✉ I want to receive the daily email</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, from today's news or from {"Greek history" if lang == "el" else "Italy's history"}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
+<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, from today's news or from {"Greek history" if lang == "el" else "Italy's history"}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
 <section class="player">
   {player}
 </section>
