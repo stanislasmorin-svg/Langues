@@ -7,6 +7,10 @@
   "fr": "allumer",
   "en": "to light, to turn on"
  },
+ "accogliere": {
+  "fr": "accueillir",
+  "en": "to welcome"
+ },
  "aggiungere": {
   "fr": "ajouter",
   "en": "to add"
@@ -62,6 +66,10 @@
  "chiamare": {
   "fr": "appeler",
   "en": "to call"
+ },
+ "chiamarsi": {
+  "fr": "s'appeler",
+  "en": "to be called"
  },
  "chiedere": {
   "fr": "demander",
@@ -250,6 +258,10 @@
  "nuotare": {
   "fr": "nager",
   "en": "to swim"
+ },
+ "organizzare": {
+  "fr": "organiser",
+  "en": "to organise"
  },
  "ospitare": {
   "fr": "accueillir, héberger",

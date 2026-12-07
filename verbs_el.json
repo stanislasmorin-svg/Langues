@@ -43,6 +43,10 @@
   "fr": "monter, mettre en scène",
   "en": "to raise, to stage"
  },
+ "ανεβαίνω": {
+  "fr": "monter, augmenter",
+  "en": "to go up"
+ },
  "ανησυχώ": {
   "fr": "s'inquiéter",
   "en": "to worry"
@@ -314,6 +318,10 @@
  "μαθαίνω": {
   "fr": "apprendre",
   "en": "to learn"
+ },
+ "μεγαλώνω": {
+  "fr": "grandir",
+  "en": "to grow up"
  },
  "μελετώ": {
   "fr": "étudier",

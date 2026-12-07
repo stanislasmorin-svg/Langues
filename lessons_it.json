@@ -13574,5 +13574,383 @@
     "quote_en": "In 2006 they were 21.5% of Italians."
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Salerno, la migliore meta d'Italia",
+  "title_fr": "Salerne, la meilleure destination d'Italie",
+  "title_en": "Salerno, Italy's best destination",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/migliori-destinazioni-italian-tourism-awards-2026/611860/"
+  },
+  "paragraphs": [
+   "Salerno è una città del sud dell'Italia, in Campania. Quest'anno ha **vinto** (won) un **premio** (prize) importante. È la **migliore** (best) **meta** (destination) italiana agli Italian Tourism Awards. La **cerimonia** (ceremony) c'è stata il 2 dicembre, a Roma. Il premio **si chiama** (is called) «Microfono d'Oro».",
+   "Per molti anni, i **turisti** (tourists) **andavano** (went) a Napoli o in Costiera Amalfitana. Salerno **restava** (stayed) un po' **nascosta** (hidden). Ma la città ha **lavorato** (worked) tanto. Ora **accoglie** (welcomes) bene i **visitatori** (visitors) e **organizza** (organises) grandi **eventi** (events).",
+   "Salerno è la **seconda** (second) città della **regione** (region). Il **centro storico** (old town) ha tante **stradine** (little streets) **strette** (narrow). Lì le persone sono **gentili** (kind), come in un piccolo **paese** (village). Nel **passato** (past), Salerno era un grande **porto** (port). Romani, Longobardi, Normanni e Arabi hanno **lasciato** (left) **tracce** (traces) nell'arte e nei **palazzi** (buildings).",
+   "In questi giorni c'è anche una festa di **luci** (lights): «Luci d'Artista». Le **opere** (works) di luce degli artisti **illuminano** (light up) le strade, il **lungomare** (seafront) e i **quartieri** (neighbourhoods). La città **sembra** (looks like) un **museo** (museum) **all'aperto** (open-air). La festa **durerà** (will last) fino al 6 gennaio."
+  ],
+  "paragraphs_en": [
+   "Salerno is a city in the south of Italy, in Campania. This year it won an important prize. It is the best Italian destination at the Italian Tourism Awards. The ceremony took place on 2 December, in Rome. The prize is called the “Golden Microphone”.",
+   "For many years, tourists went to Naples or to the Amalfi Coast. Salerno stayed a bit hidden. But the city has worked hard. Now it welcomes visitors well and organises big events.",
+   "Salerno is the second city of the region. The old town has lots of narrow little streets. There people are kind, as in a small village. In the past, Salerno was a great port. Romans, Lombards, Normans and Arabs left traces in the art and in the buildings.",
+   "These days there is also a festival of lights: “Luci d'Artista”. The artists' light works light up the streets, the seafront and the neighbourhoods. The city looks like an open-air museum. The festival will last until 6 January."
+  ],
+  "fr": {
+   "vinto": "gagné",
+   "premio": "prix",
+   "migliore": "meilleure",
+   "meta": "destination",
+   "si chiama": "s'appelle",
+   "turisti": "touristes",
+   "andavano": "allaient",
+   "restava": "restait",
+   "nascosta": "cachée",
+   "lavorato": "travaillé",
+   "accoglie": "accueille",
+   "visitatori": "visiteurs",
+   "organizza": "organise",
+   "eventi": "événements",
+   "seconda": "deuxième",
+   "regione": "région",
+   "centro storico": "centre historique",
+   "stradine": "ruelles",
+   "strette": "étroites",
+   "gentili": "gentils",
+   "paese": "village",
+   "passato": "passé",
+   "porto": "port",
+   "lasciato": "laissé",
+   "tracce": "traces",
+   "palazzi": "bâtiments",
+   "luci": "lumières",
+   "opere": "œuvres",
+   "illuminano": "illuminent",
+   "lungomare": "front de mer",
+   "quartieri": "quartiers",
+   "sembra": "ressemble à",
+   "museo": "musée",
+   "all'aperto": "en plein air",
+   "durerà": "durera",
+   "cerimonia": "cérémonie"
+  },
+  "lemma": {
+   "vinto": "vincere",
+   "si chiama": "chiamarsi",
+   "andavano": "andare",
+   "restava": "restare",
+   "accoglie": "accogliere",
+   "organizza": "organizzare",
+   "lasciato": "lasciare",
+   "illuminano": "illuminare",
+   "sembra": "sembrare",
+   "durerà": "durare"
+  },
+  "examples": {
+   "vinto": [
+    [
+     "La Grecia ha vinto la partita.",
+     "Greece won the match.",
+     "La Grèce a gagné le match."
+    ],
+    [
+     "Mio fratello vince sempre a carte.",
+     "My brother always wins at cards.",
+     "Mon frère gagne toujours aux cartes."
+    ]
+   ],
+   "premio": [
+    [
+     "Ha vinto un premio a scuola.",
+     "She won a prize at school.",
+     "Elle a gagné un prix à l'école."
+    ],
+    [
+     "Il premio è un viaggio a Parigi.",
+     "The prize is a trip to Paris.",
+     "Le prix, c'est un voyage à Paris."
+    ]
+   ],
+   "meta": [
+    [
+     "La nostra meta è il mare.",
+     "Our destination is the seaside.",
+     "Notre destination, c'est la mer."
+    ],
+    [
+     "Qual è la tua meta per l'estate?",
+     "Where are you heading this summer?",
+     "Quelle est ta destination pour l'été ?"
+    ]
+   ],
+   "si chiama": [
+    [
+     "Il mio gatto si chiama Leo.",
+     "My cat is called Leo.",
+     "Mon chat s'appelle Leo."
+    ],
+    [
+     "Io mi chiamo Marco, piacere.",
+     "My name is Marco, nice to meet you.",
+     "Je m'appelle Marco, enchanté."
+    ]
+   ],
+   "andavano": [
+    [
+     "Da piccoli andavano al mare insieme.",
+     "As kids they used to go to the seaside together.",
+     "Petits, ils allaient à la mer ensemble."
+    ],
+    [
+     "Oggi vado al lavoro in autobus.",
+     "Today I'm going to work by bus.",
+     "Aujourd'hui, je vais au travail en bus."
+    ]
+   ],
+   "restava": [
+    [
+     "La sera restava sempre a casa.",
+     "In the evening she always stayed home.",
+     "Le soir, elle restait toujours à la maison."
+    ],
+    [
+     "Stasera resto a casa con i bambini.",
+     "Tonight I'm staying home with the kids.",
+     "Ce soir, je reste à la maison avec les enfants."
+    ]
+   ],
+   "nascosta": [
+    [
+     "La chiave è nascosta sotto il vaso.",
+     "The key is hidden under the plant pot.",
+     "La clé est cachée sous le pot de fleurs."
+    ],
+    [
+     "C'è una spiaggia nascosta vicino al paese.",
+     "There's a hidden beach near the village.",
+     "Il y a une plage cachée près du village."
+    ]
+   ],
+   "accoglie": [
+    [
+     "La nonna accoglie tutti con un caffè.",
+     "Grandma welcomes everyone with a coffee.",
+     "Grand-mère accueille tout le monde avec un café."
+    ],
+    [
+     "Io accolgo gli ospiti alla porta.",
+     "I welcome the guests at the door.",
+     "J'accueille les invités à la porte."
+    ]
+   ],
+   "organizza": [
+    [
+     "Marta organizza una cena per sabato.",
+     "Marta is organising a dinner for Saturday.",
+     "Marta organise un dîner pour samedi."
+    ],
+    [
+     "Io organizzo la festa di compleanno.",
+     "I'm organising the birthday party.",
+     "J'organise la fête d'anniversaire."
+    ]
+   ],
+   "stradine": [
+    [
+     "Le stradine del centro sono piene di bar.",
+     "The little streets in the centre are full of bars.",
+     "Les ruelles du centre sont pleines de bars."
+    ],
+    [
+     "Ci perdiamo sempre tra le stradine.",
+     "We always get lost in the little streets.",
+     "On se perd toujours dans les ruelles."
+    ]
+   ],
+   "strette": [
+    [
+     "Le strade qui sono molto strette.",
+     "The streets here are very narrow.",
+     "Ici, les rues sont très étroites."
+    ],
+    [
+     "Le scale del palazzo sono strette.",
+     "The stairs in the building are narrow.",
+     "L'escalier de l'immeuble est étroit."
+    ]
+   ],
+   "gentili": [
+    [
+     "I vicini sono molto gentili.",
+     "The neighbours are very kind.",
+     "Les voisins sont très gentils."
+    ],
+    [
+     "Grazie, siete stati molto gentili.",
+     "Thank you, that was very kind of you.",
+     "Merci, vous avez été très gentils."
+    ]
+   ],
+   "paese": [
+    [
+     "Mia nonna vive in un piccolo paese.",
+     "My grandmother lives in a small village.",
+     "Ma grand-mère vit dans un petit village."
+    ],
+    [
+     "D'estate torniamo sempre al paese.",
+     "In summer we always go back to the village.",
+     "L'été, on retourne toujours au village."
+    ]
+   ],
+   "porto": [
+    [
+     "La nave parte dal porto alle otto.",
+     "The ship leaves the port at eight.",
+     "Le bateau part du port à huit heures."
+    ],
+    [
+     "Andiamo a mangiare il pesce al porto.",
+     "Let's go and eat fish at the harbour.",
+     "Allons manger du poisson au port."
+    ]
+   ],
+   "lasciato": [
+    [
+     "Ho lasciato le chiavi in macchina.",
+     "I left the keys in the car.",
+     "J'ai laissé les clés dans la voiture."
+    ],
+    [
+     "Lascio sempre il telefono in cucina.",
+     "I always leave my phone in the kitchen.",
+     "Je laisse toujours mon téléphone dans la cuisine."
+    ]
+   ],
+   "tracce": [
+    [
+     "Ci sono tracce di fango sul pavimento.",
+     "There are traces of mud on the floor.",
+     "Il y a des traces de boue par terre."
+    ],
+    [
+     "Il cane segue le tracce nella neve.",
+     "The dog follows the tracks in the snow.",
+     "Le chien suit les traces dans la neige."
+    ]
+   ],
+   "illuminano": [
+    [
+     "Le candele illuminano la stanza.",
+     "The candles light up the room.",
+     "Les bougies éclairent la pièce."
+    ],
+    [
+     "Il sole illumina la cucina al mattino.",
+     "The sun lights up the kitchen in the morning.",
+     "Le soleil éclaire la cuisine le matin."
+    ]
+   ],
+   "quartieri": [
+    [
+     "Roma ha tanti quartieri diversi.",
+     "Rome has many different neighbourhoods.",
+     "Rome a beaucoup de quartiers différents."
+    ],
+    [
+     "Nei quartieri nuovi ci sono pochi negozi.",
+     "There are few shops in the new neighbourhoods.",
+     "Il y a peu de magasins dans les nouveaux quartiers."
+    ]
+   ],
+   "sembra": [
+    [
+     "Questa casa sembra un castello.",
+     "This house looks like a castle.",
+     "Cette maison ressemble à un château."
+    ],
+    [
+     "Stasera sembri un po' stanco.",
+     "You look a bit tired tonight.",
+     "Tu as l'air un peu fatigué ce soir."
+    ]
+   ],
+   "durerà": [
+    [
+     "Il film durerà due ore.",
+     "The film will last two hours.",
+     "Le film durera deux heures."
+    ],
+    [
+     "Il viaggio in treno dura tre ore.",
+     "The train journey takes three hours.",
+     "Le trajet en train dure trois heures."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "nascosta",
+    "gr": "nascosta",
+    "en": "hidden",
+    "fr": "cachée"
+   },
+   {
+    "word": "tracce",
+    "gr": "tracce",
+    "en": "traces",
+    "fr": "traces"
+   },
+   {
+    "word": "accoglie",
+    "gr": "accogliere",
+    "en": "to welcome",
+    "fr": "accueillir"
+   },
+   {
+    "word": "lasciato",
+    "gr": "lasciare",
+    "en": "to leave",
+    "fr": "laisser"
+   },
+   {
+    "word": "durerà",
+    "gr": "durare",
+    "en": "to last",
+    "fr": "durer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quando c'è stata la cerimonia?",
+    "choices": [
+     "Il 2 dicembre",
+     "Il 15 agosto",
+     "Nel 1492"
+    ],
+    "quote": "La cerimonia c'è stata il 2 dicembre, a Roma.",
+    "quote_en": "The ceremony took place on 2 December, in Rome."
+   },
+   {
+    "q": "Che cosa era Salerno nel passato?",
+    "choices": [
+     "Un grande porto",
+     "Una stazione spaziale",
+     "Un deserto di sabbia"
+    ],
+    "quote": "Nel passato, Salerno era un grande porto.",
+    "quote_en": "In the past, Salerno was a great port."
+   },
+   {
+    "q": "Fino a quando durerà la festa di luci?",
+    "choices": [
+     "Fino al 6 gennaio",
+     "Fino a domani mattina",
+     "Fino al 2090"
+    ],
+    "quote": "La festa durerà fino al 6 gennaio.",
+    "quote_en": "The festival will last until 6 January."
+   }
+  ]
  }
 ]

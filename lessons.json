@@ -21521,5 +21521,385 @@
     "quote_en": "The ministry says that every day it stops hundreds of attacks."
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Ο DJ που ψάχνει το καλύτερο σουβλάκι",
+  "title_fr": "Le DJ qui cherche le meilleur souvlaki",
+  "title_en": "The DJ who is looking for the best souvlaki",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/culture/vivlio/o-zois-halkiopoylos-epsahne-kalytero-soyblaki-tis-athinas-kai-brike"
+  },
+  "paragraphs": [
+   "Ο Ζώης Χαλκιόπουλος είναι DJ στην Αθήνα. **Μαζεύει** (collects) **παλιούς** (old) **δίσκους** (records). **Αγαπάει** (loves) όμως και κάτι άλλο: το σουβλάκι! Τώρα **έγραψε** (wrote) ένα **βιβλίο** (book) για αυτό. Το βιβλίο **λέγεται** (is called) «Ψάχνοντας για το καλύτερο σουβλάκι».",
+   "Μέσα στο βιβλίο **υπάρχουν** (there are) 60 **μαγαζιά** (shops) με σουβλάκια. Είναι στην Αθήνα, στον Πειραιά και στα **προάστια** (suburbs). Ο Ζώης **δοκιμάζει** (tastes) σουβλάκια από το 2001. Εδώ και πέντε **χρόνια** (years) **ανεβάζει** (posts) **φωτογραφίες** (photos) στο Instagram.",
+   "Οι **γονείς** (parents) του είχαν ένα μαγαζί με σουβλάκια. Το είχαν για **σαράντα** (forty) χρόνια. Ο Ζώης **μεγάλωσε** (grew up) **εκεί** (there). Το βιβλίο είναι για τη **μητέρα** (mother) του, τη Μαρία.",
+   "Ο Ζώης δεν **κοιτάζει** (looks at) **μόνο** (only) τη **γεύση** (taste). Του **αρέσουν** (likes) τα παλιά **ψυγεία** (fridges) και οι παλιές **ταμπέλες** (signs). Κάθε μαγαζί έχει τη **δική** (own) του **ιστορία** (story). Το **αγαπημένο** (favourite) του είναι του Κώστα, στην Αγία Ειρήνη. Εκεί **γυρίζει** (goes back) **πάντα** (always).",
+   "Ο Ζώης όμως **φοβάται** (is afraid). Τα **ενοίκια** (rents) **ανεβαίνουν** (are going up). **Ίσως** (Maybe) σε δεκαπέντε χρόνια **θα κλείσουν** (will close) **πολλά** (many) παλιά μαγαζιά."
+  ],
+  "paragraphs_en": [
+   "Zois Chalkiopoulos is a DJ in Athens. He collects old records. But he also loves something else: souvlaki! Now he has written a book about it. The book is called “Searching for the best souvlaki”.",
+   "Inside the book there are 60 souvlaki shops. They are in Athens, in Piraeus and in the suburbs. Zois has been tasting souvlaki since 2001. For five years he has been posting photos on Instagram.",
+   "His parents had a souvlaki shop. They had it for forty years. Zois grew up there. The book is for his mother, Maria.",
+   "Zois doesn't only look at the taste. He likes the old fridges and the old signs. Every shop has its own story. His favourite is Kostas's, in Agia Eirini. He always goes back there.",
+   "But Zois is afraid. Rents are going up. Maybe in fifteen years many old shops will close."
+  ],
+  "fr": {
+   "Μαζεύει": "il collectionne",
+   "παλιούς": "vieux",
+   "δίσκους": "disques",
+   "Αγαπάει": "il aime",
+   "έγραψε": "il a écrit",
+   "βιβλίο": "livre",
+   "λέγεται": "s'appelle",
+   "υπάρχουν": "il y a",
+   "μαγαζιά": "magasins",
+   "προάστια": "banlieues",
+   "δοκιμάζει": "il goûte",
+   "χρόνια": "ans",
+   "φωτογραφίες": "photos",
+   "γονείς": "parents",
+   "σαράντα": "quarante",
+   "μεγάλωσε": "il a grandi",
+   "εκεί": "là",
+   "μητέρα": "mère",
+   "κοιτάζει": "il regarde",
+   "μόνο": "seulement",
+   "γεύση": "goût",
+   "αρέσουν": "plaisent",
+   "ψυγεία": "frigos",
+   "ταμπέλες": "enseignes",
+   "δική": "propre",
+   "ιστορία": "histoire",
+   "αγαπημένο": "préféré",
+   "γυρίζει": "il revient",
+   "πάντα": "toujours",
+   "φοβάται": "il a peur",
+   "ενοίκια": "loyers",
+   "ανεβαίνουν": "augmentent",
+   "Ίσως": "peut-être",
+   "θα κλείσουν": "fermeront",
+   "πολλά": "beaucoup de",
+   "ανεβάζει": "il publie"
+  },
+  "lemma": {
+   "Μαζεύει": "μαζεύω",
+   "έγραψε": "γράφω",
+   "δοκιμάζει": "δοκιμάζω",
+   "μεγάλωσε": "μεγαλώνω",
+   "κοιτάζει": "κοιτάζω",
+   "γυρίζει": "γυρίζω",
+   "φοβάται": "φοβάμαι",
+   "ανεβαίνουν": "ανεβαίνω",
+   "θα κλείσουν": "κλείνω",
+   "ανεβάζει": "ανεβάζω"
+  },
+  "examples": {
+   "Μαζεύει": [
+    [
+     "Μαζεύει γραμματόσημα από μικρός.",
+     "He has collected stamps since he was little.",
+     "Il collectionne les timbres depuis tout petit."
+    ],
+    [
+     "Στην παραλία μαζεύω κοχύλια.",
+     "On the beach I collect shells.",
+     "Sur la plage, je ramasse des coquillages."
+    ]
+   ],
+   "δίσκους": [
+    [
+     "Έχει πολλούς δίσκους στο σαλόνι.",
+     "He has lots of records in the living room.",
+     "Il a beaucoup de disques dans le salon."
+    ],
+    [
+     "Πουλάνε παλιούς δίσκους στο Μοναστηράκι.",
+     "They sell old records in Monastiraki.",
+     "On vend de vieux disques à Monastiraki."
+    ]
+   ],
+   "έγραψε": [
+    [
+     "Η Ελένη έγραψε ένα γράμμα.",
+     "Eleni wrote a letter.",
+     "Eleni a écrit une lettre."
+    ],
+    [
+     "Τώρα γράφω τη λίστα για το σούπερ μάρκετ.",
+     "I'm writing the supermarket list now.",
+     "J'écris la liste de courses maintenant."
+    ]
+   ],
+   "βιβλίο": [
+    [
+     "Διαβάζω ένα βιβλίο στο μετρό.",
+     "I read a book on the metro.",
+     "Je lis un livre dans le métro."
+    ],
+    [
+     "Το βιβλίο είναι πάνω στο τραπέζι.",
+     "The book is on the table.",
+     "Le livre est sur la table."
+    ]
+   ],
+   "μαγαζιά": [
+    [
+     "Τα μαγαζιά κλείνουν στις εννιά.",
+     "The shops close at nine.",
+     "Les magasins ferment à neuf heures."
+    ],
+    [
+     "Στη γειτονιά μου έχει πολλά μαγαζιά.",
+     "There are lots of shops in my neighbourhood.",
+     "Il y a beaucoup de magasins dans mon quartier."
+    ]
+   ],
+   "δοκιμάζει": [
+    [
+     "Η γιαγιά δοκιμάζει το φαγητό.",
+     "Grandma tastes the food.",
+     "Grand-mère goûte le plat."
+    ],
+    [
+     "Πάντα δοκιμάζω τη σάλτσα πρώτα.",
+     "I always taste the sauce first.",
+     "Je goûte toujours la sauce d'abord."
+    ]
+   ],
+   "φωτογραφίες": [
+    [
+     "Δείξε μου τις φωτογραφίες από τον γάμο.",
+     "Show me the photos from the wedding.",
+     "Montre-moi les photos du mariage."
+    ],
+    [
+     "Οι φωτογραφίες είναι στο κινητό μου.",
+     "The photos are on my phone.",
+     "Les photos sont sur mon portable."
+    ]
+   ],
+   "γονείς": [
+    [
+     "Οι γονείς μου μένουν στη Θεσσαλονίκη.",
+     "My parents live in Thessaloniki.",
+     "Mes parents habitent à Thessalonique."
+    ],
+    [
+     "Την Κυριακή τρώμε με τους γονείς μου.",
+     "On Sunday we eat with my parents.",
+     "Le dimanche, on mange avec mes parents."
+    ]
+   ],
+   "μεγάλωσε": [
+    [
+     "Ο Νίκος μεγάλωσε στην Κρήτη.",
+     "Nikos grew up in Crete.",
+     "Nikos a grandi en Crète."
+    ],
+    [
+     "Εγώ μεγαλώνω σε ένα μικρό χωριό.",
+     "I'm growing up in a small village.",
+     "Je grandis dans un petit village."
+    ]
+   ],
+   "κοιτάζει": [
+    [
+     "Η Άννα κοιτάζει το ρολόι της.",
+     "Anna looks at her watch.",
+     "Anna regarde sa montre."
+    ],
+    [
+     "Πάντα κοιτάζω τις τιμές πριν αγοράσω.",
+     "I always look at the prices before I buy.",
+     "Je regarde toujours les prix avant d'acheter."
+    ]
+   ],
+   "γεύση": [
+    [
+     "Αυτό το τυρί έχει ωραία γεύση.",
+     "This cheese tastes nice.",
+     "Ce fromage a bon goût."
+    ],
+    [
+     "Η γεύση του καφέ είναι πικρή.",
+     "The coffee tastes bitter.",
+     "Le café a un goût amer."
+    ]
+   ],
+   "ψυγεία": [
+    [
+     "Τα ψυγεία στο σούπερ μάρκετ είναι γεμάτα.",
+     "The fridges at the supermarket are full.",
+     "Les frigos du supermarché sont pleins."
+    ],
+    [
+     "Τα καινούργια ψυγεία κάνουν λίγο θόρυβο.",
+     "New fridges make little noise.",
+     "Les nouveaux frigos font peu de bruit."
+    ]
+   ],
+   "ταμπέλες": [
+    [
+     "Οι ταμπέλες στον δρόμο είναι και στα αγγλικά.",
+     "The street signs are in English too.",
+     "Les panneaux de la rue sont aussi en anglais."
+    ],
+    [
+     "Διάβασε τις ταμπέλες στο αεροδρόμιο.",
+     "Read the signs at the airport.",
+     "Lis les panneaux à l'aéroport."
+    ]
+   ],
+   "αγαπημένο": [
+    [
+     "Το αγαπημένο μου φαγητό είναι ο μουσακάς.",
+     "My favourite food is moussaka.",
+     "Mon plat préféré, c'est la moussaka."
+    ],
+    [
+     "Ποιο είναι το αγαπημένο σου τραγούδι;",
+     "What's your favourite song?",
+     "Quelle est ta chanson préférée ?"
+    ]
+   ],
+   "γυρίζει": [
+    [
+     "Ο μπαμπάς γυρίζει σπίτι στις έξι.",
+     "Dad comes back home at six.",
+     "Papa rentre à la maison à six heures."
+    ],
+    [
+     "Κάθε βράδυ γυρίζω με το μετρό.",
+     "Every evening I come back by metro.",
+     "Chaque soir, je rentre en métro."
+    ]
+   ],
+   "φοβάται": [
+    [
+     "Το παιδί φοβάται το σκοτάδι.",
+     "The child is afraid of the dark.",
+     "L'enfant a peur du noir."
+    ],
+    [
+     "Εγώ φοβάμαι τα μεγάλα σκυλιά.",
+     "I'm scared of big dogs.",
+     "Moi, j'ai peur des gros chiens."
+    ]
+   ],
+   "ενοίκια": [
+    [
+     "Τα ενοίκια στην Αθήνα είναι ακριβά.",
+     "Rents in Athens are expensive.",
+     "Les loyers à Athènes sont chers."
+    ],
+    [
+     "Τα ενοίκια στο κέντρο είναι πολύ υψηλά.",
+     "Rents in the centre are very high.",
+     "Les loyers du centre sont très élevés."
+    ]
+   ],
+   "ανεβαίνουν": [
+    [
+     "Οι τιμές ανεβαίνουν κάθε χρόνο.",
+     "Prices go up every year.",
+     "Les prix augmentent chaque année."
+    ],
+    [
+     "Κάθε μέρα ανεβαίνω τις σκάλες με τα πόδια.",
+     "Every day I walk up the stairs.",
+     "Chaque jour, je monte l'escalier à pied."
+    ]
+   ],
+   "θα κλείσουν": [
+    [
+     "Τα μαγαζιά θα κλείσουν νωρίς αύριο.",
+     "The shops will close early tomorrow.",
+     "Les magasins fermeront tôt demain."
+    ],
+    [
+     "Κάνει κρύο, κλείνω το παράθυρο.",
+     "It's cold, I'm closing the window.",
+     "Il fait froid, je ferme la fenêtre."
+    ]
+   ],
+   "ανεβάζει": [
+    [
+     "Η Άννα ανεβάζει φωτογραφίες στο Facebook.",
+     "Anna posts photos on Facebook.",
+     "Anna publie des photos sur Facebook."
+    ],
+    [
+     "Κάθε βράδυ ανεβάζω φωτογραφίες στο Instagram.",
+     "Every evening I post photos on Instagram.",
+     "Chaque soir, je publie des photos sur Instagram."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ψυγεία",
+    "gr": "ψυγεία",
+    "en": "fridges",
+    "fr": "frigos"
+   },
+   {
+    "word": "ενοίκια",
+    "gr": "ενοίκια",
+    "en": "rents",
+    "fr": "loyers"
+   },
+   {
+    "word": "φοβάται",
+    "gr": "φοβάμαι",
+    "en": "to be afraid",
+    "fr": "avoir peur"
+   },
+   {
+    "word": "γυρίζει",
+    "gr": "γυρίζω",
+    "en": "to go back, to come back",
+    "fr": "revenir, rentrer"
+   },
+   {
+    "word": "μεγάλωσε",
+    "gr": "μεγαλώνω",
+    "en": "to grow up",
+    "fr": "grandir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα μαγαζιά υπάρχουν στο βιβλίο;",
+    "choices": [
+     "60",
+     "Δύο",
+     "Ένα εκατομμύριο"
+    ],
+    "quote": "Μέσα στο βιβλίο υπάρχουν 60 μαγαζιά με σουβλάκια.",
+    "quote_en": "Inside the book there are 60 souvlaki shops."
+   },
+   {
+    "q": "Από πότε δοκιμάζει σουβλάκια ο Ζώης;",
+    "choices": [
+     "Από το 2001",
+     "Από χθες το βράδυ",
+     "Από το 1821"
+    ],
+    "quote": "Ο Ζώης δοκιμάζει σουβλάκια από το 2001.",
+    "quote_en": "Zois has been tasting souvlaki since 2001."
+   },
+   {
+    "q": "Πού είναι το αγαπημένο του μαγαζί;",
+    "choices": [
+     "Στην Αγία Ειρήνη",
+     "Στο φεγγάρι",
+     "Στο Τόκιο"
+    ],
+    "quote": "Το αγαπημένο του είναι του Κώστα, στην Αγία Ειρήνη.",
+    "quote_en": "His favourite is Kostas's, in Agia Eirini."
+   }
+  ]
  }
 ]
