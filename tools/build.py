@@ -996,7 +996,7 @@ def home_page():
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}}]})}
 {FONTS}<style>{CSS}{HOME_CSS}</style></head><body><div class="wrap">
 <header><a class="toplink" href="/method.html">The Masimera method</a><span class="eyebrow">15 minutes a day</span><h1 class="brand">Masimera</h1>
-<p class="meaning">μάθημα (lesson) + μέρα (day): the lesson of the day</p></header>
+<p class="meaning">μάθημα (lesson) + σήμερα (today): the lesson of the day</p></header>
 <p class="lead">Every morning, a short story from today's news or from history, rewritten in simple sentences, with audio and the hard words translated into English and French. Slow and steady: a little every day, and you progress.</p>
 <section><h2>Today's lessons</h2><div class="langs">{"".join(cards)}</div></section>
 <section><h2>How it works</h2><ol class="steps">
