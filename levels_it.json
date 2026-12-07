@@ -119,6 +119,10 @@
   "base": "accendere",
   "level": "B1"
  },
+ "accoglie": {
+  "base": "accogliere",
+  "level": "A1"
+ },
  "acquisti": {
   "base": "acquisto",
   "level": "A2"
@@ -192,6 +196,10 @@
   "level": "A1"
  },
  "andate": {
+  "base": "andare",
+  "level": "A1"
+ },
+ "andavano": {
   "base": "andare",
   "level": "A1"
  },
@@ -771,6 +779,10 @@
   "base": "durare",
   "level": "A2"
  },
+ "durerà": {
+  "base": "durare",
+  "level": "A2"
+ },
  "duri": {
   "base": "duro",
   "level": "A2"
@@ -955,6 +967,10 @@
   "base": "gente",
   "level": "A1"
  },
+ "gentili": {
+  "base": "gentile",
+  "level": "B2"
+ },
  "giardini": {
   "base": "giardino",
   "level": "B1"
@@ -1075,6 +1091,10 @@
   "base": "gusto",
   "level": "A2"
  },
+ "illuminano": {
+  "base": "illuminare",
+  "level": "B2"
+ },
  "illuminavano": {
   "base": "illuminare",
   "level": "B2"
@@ -1128,6 +1148,10 @@
   "level": "B2"
  },
  "lasciare": {
+  "base": "lasciare",
+  "level": "A1"
+ },
+ "lasciato": {
   "base": "lasciare",
   "level": "A1"
  },
@@ -1259,6 +1283,10 @@
   "base": "mese",
   "level": "A1"
  },
+ "meta": {
+  "base": "meta",
+  "level": "B2"
+ },
  "mete": {
   "base": "meta",
   "level": "B2"
@@ -1355,6 +1383,10 @@
   "base": "nascondere",
   "level": "A2"
  },
+ "nascosta": {
+  "base": "nascosto",
+  "level": "B2"
+ },
  "navi": {
   "base": "nave",
   "level": "B1"
@@ -1433,6 +1465,10 @@
  },
  "ore": {
   "base": "ora",
+  "level": "A1"
+ },
+ "organizza": {
+  "base": "organizzare",
   "level": "A1"
  },
  "ospiterà": {
@@ -1647,6 +1683,10 @@
   "base": "portiere",
   "level": "B1"
  },
+ "porto": {
+  "base": "porto",
+  "level": "A2"
+ },
  "possono": {
   "base": "potere",
   "level": "A1"
@@ -1669,6 +1709,10 @@
  },
  "preferivano": {
   "base": "preferire",
+  "level": "A2"
+ },
+ "premio": {
+  "base": "premio",
   "level": "A2"
  },
  "prende": {
@@ -1775,6 +1819,10 @@
   "base": "quartiere",
   "level": "A2"
  },
+ "quartieri": {
+  "base": "quartiere",
+  "level": "A2"
+ },
  "raccogliere": {
   "base": "raccogliere",
   "level": "A1"
@@ -1832,6 +1880,10 @@
   "level": "A1"
  },
  "restano": {
+  "base": "restare",
+  "level": "A1"
+ },
+ "restava": {
   "base": "restare",
   "level": "A1"
  },
@@ -2011,6 +2063,10 @@
   "base": "seguire",
   "level": "A1"
  },
+ "sembra": {
+  "base": "sembrare",
+  "level": "A1"
+ },
  "sente": {
   "base": "sentirsi",
   "level": "A2"
@@ -2046,6 +2102,10 @@
  "sfida": {
   "base": "sfidare",
   "level": "C1"
+ },
+ "si chiama": {
+  "base": "chiamarsi",
+  "level": "C2"
  },
  "si fermano": {
   "base": "fermarsi",
@@ -2195,8 +2255,16 @@
   "base": "strada",
   "level": "A1"
  },
+ "stradine": {
+  "base": "stradine",
+  "level": "C2+"
+ },
  "strani": {
   "base": "strano",
+  "level": "A2"
+ },
+ "strette": {
+  "base": "stretto",
   "level": "A2"
  },
  "studenti": {
@@ -2282,6 +2350,10 @@
  "torre": {
   "base": "torre",
   "level": "B2"
+ },
+ "tracce": {
+  "base": "tracce",
+  "level": "C2+"
  },
  "tradizionali": {
   "base": "tradizionale",
@@ -2422,6 +2494,10 @@
  "vino": {
   "base": "vino",
   "level": "A2"
+ },
+ "vinto": {
+  "base": "vincere",
+  "level": "A1"
  },
  "visitano": {
   "base": "visitare",
