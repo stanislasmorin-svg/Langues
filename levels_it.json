@@ -23,6 +23,10 @@
   "base": "guardare",
   "level": "A1"
  },
+ "Hanno cominciato": {
+  "base": "cominciare",
+  "level": "A1"
+ },
  "Lasciò": {
   "base": "lasciare",
   "level": "A1"
@@ -33,6 +37,10 @@
  },
  "Leggi": {
   "base": "leggere",
+  "level": "A1"
+ },
+ "Mancano": {
+  "base": "mancare",
   "level": "A1"
  },
  "Migliaia": {
@@ -663,6 +671,10 @@
   "base": "costruire",
   "level": "A1"
  },
+ "costruiscono": {
+  "base": "costruire",
+  "level": "A1"
+ },
  "costruito": {
   "base": "costruire",
   "level": "A1"
@@ -823,6 +835,10 @@
   "base": "evento",
   "level": "A1"
  },
+ "fabbrica": {
+  "base": "fabbrica",
+  "level": "B1"
+ },
  "facce": {
   "base": "faccia",
   "level": "A2"
@@ -886,6 +902,10 @@
  "fine settimana": {
   "base": "fine settimana",
   "level": "C1"
+ },
+ "finirà": {
+  "base": "finire",
+  "level": "A1"
  },
  "finisce": {
   "base": "finire",
@@ -1169,6 +1189,10 @@
  },
  "lavoratori": {
   "base": "lavoratore",
+  "level": "A1"
+ },
+ "lavorerà": {
+  "base": "lavorare",
   "level": "A1"
  },
  "lavori": {
@@ -1455,6 +1479,10 @@
   "base": "ombra",
   "level": "A2"
  },
+ "operai": {
+  "base": "operaio",
+  "level": "B2"
+ },
  "opere": {
   "base": "opera",
   "level": "A1"
@@ -1599,6 +1627,10 @@
   "base": "pensare",
   "level": "A1"
  },
+ "perderanno": {
+  "base": "perdere",
+  "level": "A1"
+ },
  "perdere": {
   "base": "perdere",
   "level": "A1"
@@ -1626,6 +1658,10 @@
  "pesca": {
   "base": "pesca",
   "level": "B1"
+ },
+ "pezzi": {
+  "base": "pezzo",
+  "level": "A2"
  },
  "piace": {
   "base": "piacere",
@@ -2203,6 +2239,10 @@
   "base": "spettacolo",
   "level": "A2"
  },
+ "spiega": {
+  "base": "spiegare",
+  "level": "A1"
+ },
  "spiegare": {
   "base": "spiegare",
   "level": "A1"
@@ -2390,6 +2430,10 @@
  "trovò": {
   "base": "trovare",
   "level": "A1"
+ },
+ "turno": {
+  "base": "turno",
+  "level": "B1"
  },
  "ultima": {
   "base": "ultimo",
