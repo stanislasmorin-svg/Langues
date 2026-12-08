@@ -13952,5 +13952,384 @@
     "quote_en": "The festival will last until 6 January."
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Meno lavoro alla fabbrica Fiat di Torino",
+  "title_fr": "Moins de travail à l'usine Fiat de Turin",
+  "title_en": "Less work at the Fiat factory in Turin",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/07/stellantis-taglio-operai-interinali-mirafiori/"
+  },
+  "paragraphs": [
+   "A Torino c'è una **grande** (big) **fabbrica** (factory) di auto. Si chiama Mirafiori ed è di Stellantis. Qui gli **operai** (workers) **costruiscono** (build) la Fiat 500 **elettrica** (electric) e **ibrida** (hybrid).",
+   "Da **gennaio** (January), una **parte** (part) della fabbrica **lavorerà** (will work) con un **solo** (single) **turno** (shift). Così 330 **giovani** (young) operai **perderanno** (will lose) il lavoro. Hanno tutti **meno** (less) di 30 anni. **Hanno cominciato** (they started) un anno fa, con un **contratto** (contract) a tempo determinato. A **fine** (end) dicembre il contratto **finirà** (will end).",
+   "Nella fabbrica lavorano **circa** (about) 1.200 **persone** (people). La loro **età** (age) **media** (average) è di più di 55 anni. Senza questi giovani, in fabbrica ci saranno pochi lavoratori nuovi.",
+   "Stellantis **spiega** (explains) che in Europa la **gente** (people) **compra** (buys) meno auto di prima del Covid. **Mancano** (are missing) **anche** (also) alcuni **pezzi** (parts) per le auto.",
+   "I **sindacati** (unions) non sono **d'accordo** (in agreement). Dicono che Stellantis **investe** (invests) negli Stati Uniti e in Nord Africa, non in Italia. Alcuni **politici** (politicians) di **opposizione** (opposition) **chiedono** (ask) al **governo** (government) di fare **qualcosa** (something)."
+  ],
+  "paragraphs_en": [
+   "In Turin there is a big car factory. It is called Mirafiori and it belongs to Stellantis. Here the workers build the electric and hybrid Fiat 500.",
+   "From January, one part of the factory will work with a single shift. So 330 young workers will lose their jobs. They are all under 30. They started a year ago, with a temporary contract. At the end of December the contract will end.",
+   "About 1,200 people work in the factory. Their average age is over 55. Without these young people, there will be few new workers in the factory.",
+   "Stellantis explains that in Europe people buy fewer cars than before Covid. Some car parts are also missing.",
+   "The unions do not agree. They say that Stellantis invests in the United States and North Africa, not in Italy. Some opposition politicians ask the government to do something."
+  ],
+  "fr": {
+   "grande": "grande",
+   "fabbrica": "usine",
+   "operai": "ouvriers",
+   "costruiscono": "construisent",
+   "elettrica": "électrique",
+   "ibrida": "hybride",
+   "gennaio": "janvier",
+   "parte": "partie",
+   "lavorerà": "travaillera",
+   "solo": "seul",
+   "turno": "équipe (de travail)",
+   "giovani": "jeunes",
+   "perderanno": "perdront",
+   "meno": "moins",
+   "Hanno cominciato": "ils ont commencé",
+   "contratto": "contrat",
+   "fine": "fin",
+   "finirà": "finira",
+   "circa": "environ",
+   "persone": "personnes",
+   "età": "âge",
+   "media": "moyenne",
+   "spiega": "explique",
+   "gente": "gens",
+   "compra": "achète",
+   "Mancano": "il manque",
+   "anche": "aussi",
+   "pezzi": "pièces",
+   "sindacati": "syndicats",
+   "d'accordo": "d'accord",
+   "investe": "investit",
+   "politici": "hommes politiques",
+   "opposizione": "opposition",
+   "chiedono": "demandent",
+   "governo": "gouvernement",
+   "qualcosa": "quelque chose"
+  },
+  "lemma": {
+   "costruiscono": "costruire",
+   "lavorerà": "lavorare",
+   "perderanno": "perdere",
+   "Hanno cominciato": "cominciare",
+   "finirà": "finire",
+   "spiega": "spiegare",
+   "compra": "comprare",
+   "Mancano": "mancare",
+   "chiedono": "chiedere"
+  },
+  "examples": {
+   "fabbrica": [
+    [
+     "Mio zio lavora in una fabbrica.",
+     "My uncle works in a factory.",
+     "Mon oncle travaille dans une usine."
+    ],
+    [
+     "La fabbrica è vicino alla stazione.",
+     "The factory is near the station.",
+     "L'usine est près de la gare."
+    ]
+   ],
+   "operai": [
+    [
+     "Gli operai arrivano alle sette.",
+     "The workers arrive at seven.",
+     "Les ouvriers arrivent à sept heures."
+    ],
+    [
+     "Gli operai mangiano al bar di fronte.",
+     "The workers eat at the café opposite.",
+     "Les ouvriers mangent au café d'en face."
+    ]
+   ],
+   "costruiscono": [
+    [
+     "Qui costruiscono una nuova scuola.",
+     "They're building a new school here.",
+     "Ici, ils construisent une nouvelle école."
+    ],
+    [
+     "Mio padre costruisce mobili in legno.",
+     "My father builds wooden furniture.",
+     "Mon père fabrique des meubles en bois."
+    ]
+   ],
+   "lavorerà": [
+    [
+     "Domani Marco lavorerà da casa.",
+     "Tomorrow Marco will work from home.",
+     "Demain, Marco travaillera de chez lui."
+    ],
+    [
+     "Mia sorella lavora in farmacia.",
+     "My sister works in a pharmacy.",
+     "Ma sœur travaille dans une pharmacie."
+    ]
+   ],
+   "turno": [
+    [
+     "Stasera faccio il turno di notte.",
+     "Tonight I'm on the night shift.",
+     "Ce soir, je suis de nuit."
+    ],
+    [
+     "Il mio turno finisce a mezzanotte.",
+     "My shift ends at midnight.",
+     "Mon service finit à minuit."
+    ]
+   ],
+   "giovani": [
+    [
+     "I giovani escono il sabato sera.",
+     "Young people go out on Saturday night.",
+     "Les jeunes sortent le samedi soir."
+    ],
+    [
+     "In questo bar ci sono molti giovani.",
+     "There are lots of young people in this bar.",
+     "Il y a beaucoup de jeunes dans ce bar."
+    ]
+   ],
+   "perderanno": [
+    [
+     "Se non corrono, perderanno il treno.",
+     "If they don't run, they'll miss the train.",
+     "S'ils ne courent pas, ils rateront le train."
+    ],
+    [
+     "Io perdo sempre le chiavi di casa.",
+     "I always lose my house keys.",
+     "Je perds toujours mes clés de maison."
+    ]
+   ],
+   "Hanno cominciato": [
+    [
+     "Hanno cominciato a cucinare alle otto.",
+     "They started cooking at eight.",
+     "Ils ont commencé à cuisiner à huit heures."
+    ],
+    [
+     "Il film comincia alle nove.",
+     "The film starts at nine.",
+     "Le film commence à neuf heures."
+    ]
+   ],
+   "contratto": [
+    [
+     "Ho firmato il contratto d'affitto.",
+     "I signed the rental contract.",
+     "J'ai signé le bail."
+    ],
+    [
+     "Il contratto scade a giugno.",
+     "The contract expires in June.",
+     "Le contrat expire en juin."
+    ]
+   ],
+   "finirà": [
+    [
+     "La riunione finirà alle cinque.",
+     "The meeting will end at five.",
+     "La réunion finira à cinq heures."
+    ],
+    [
+     "La lezione finisce a mezzogiorno.",
+     "The lesson ends at noon.",
+     "Le cours finit à midi."
+    ]
+   ],
+   "persone": [
+    [
+     "Al concerto ci sono mille persone.",
+     "There are a thousand people at the concert.",
+     "Il y a mille personnes au concert."
+    ],
+    [
+     "Le persone aspettano l'autobus.",
+     "People are waiting for the bus.",
+     "Les gens attendent le bus."
+    ]
+   ],
+   "età": [
+    [
+     "Non dico mai la mia età.",
+     "I never tell my age.",
+     "Je ne dis jamais mon âge."
+    ],
+    [
+     "Alla sua età, corre ancora.",
+     "At his age, he still runs.",
+     "À son âge, il court encore."
+    ]
+   ],
+   "spiega": [
+    [
+     "La maestra spiega la lezione.",
+     "The teacher explains the lesson.",
+     "La maîtresse explique la leçon."
+    ],
+    [
+     "Ti spiego la strada per la stazione.",
+     "I'll explain the way to the station.",
+     "Je t'explique le chemin de la gare."
+    ]
+   ],
+   "compra": [
+    [
+     "Mia madre compra il pane qui.",
+     "My mother buys bread here.",
+     "Ma mère achète le pain ici."
+    ],
+    [
+     "Ogni mattina compro il giornale.",
+     "Every morning I buy the paper.",
+     "Chaque matin, j'achète le journal."
+    ]
+   ],
+   "Mancano": [
+    [
+     "Mancano due sedie in cucina.",
+     "Two chairs are missing in the kitchen.",
+     "Il manque deux chaises dans la cuisine."
+    ],
+    [
+     "Mi mancano molto i miei amici.",
+     "I really miss my friends.",
+     "Mes amis me manquent beaucoup."
+    ]
+   ],
+   "pezzi": [
+    [
+     "Ho tagliato la torta in otto pezzi.",
+     "I cut the cake into eight pieces.",
+     "J'ai coupé le gâteau en huit parts."
+    ],
+    [
+     "Il meccanico aspetta i pezzi nuovi.",
+     "The mechanic is waiting for the new parts.",
+     "Le garagiste attend les pièces neuves."
+    ]
+   ],
+   "sindacati": [
+    [
+     "I sindacati organizzano uno sciopero.",
+     "The unions are organising a strike.",
+     "Les syndicats organisent une grève."
+    ],
+    [
+     "I sindacati parlano con l'azienda.",
+     "The unions are talking with the company.",
+     "Les syndicats discutent avec l'entreprise."
+    ]
+   ],
+   "d'accordo": [
+    [
+     "Non sono d'accordo con te.",
+     "I don't agree with you.",
+     "Je ne suis pas d'accord avec toi."
+    ],
+    [
+     "Siamo tutti d'accordo sul ristorante.",
+     "We all agree on the restaurant.",
+     "On est tous d'accord pour le restaurant."
+    ]
+   ],
+   "chiedono": [
+    [
+     "I turisti chiedono la strada.",
+     "The tourists ask for directions.",
+     "Les touristes demandent leur chemin."
+    ],
+    [
+     "Io chiedo il conto al cameriere.",
+     "I ask the waiter for the bill.",
+     "Je demande l'addition au serveur."
+    ]
+   ],
+   "governo": [
+    [
+     "Il governo cambia le regole.",
+     "The government is changing the rules.",
+     "Le gouvernement change les règles."
+    ],
+    [
+     "Al bar tutti parlano del governo.",
+     "At the café everyone talks about the government.",
+     "Au café, tout le monde parle du gouvernement."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "fabbrica",
+    "gr": "fabbrica",
+    "en": "factory",
+    "fr": "usine"
+   },
+   {
+    "word": "contratto",
+    "gr": "contratto",
+    "en": "contract",
+    "fr": "contrat"
+   },
+   {
+    "word": "costruiscono",
+    "gr": "costruire",
+    "en": "to build",
+    "fr": "construire"
+   },
+   {
+    "word": "perderanno",
+    "gr": "perdere",
+    "en": "to lose",
+    "fr": "perdre"
+   },
+   {
+    "word": "chiedono",
+    "gr": "chiedere",
+    "en": "to ask",
+    "fr": "demander"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In quale città c'è la fabbrica?",
+    "choices": [
+     "A Torino",
+     "Sulla Luna",
+     "In fondo al mare"
+    ],
+    "quote": "A Torino c'è una grande fabbrica di auto.",
+    "quote_en": "In Turin there is a big car factory."
+   },
+   {
+    "q": "Quanti giovani operai perderanno il lavoro?",
+    "choices": [
+     "330",
+     "Tre milioni",
+     "Diecimila miliardi"
+    ],
+    "quote": "Così 330 giovani operai perderanno il lavoro.",
+    "quote_en": "So 330 young workers will lose their jobs."
+   },
+   {
+    "q": "Quando finirà il contratto?",
+    "choices": [
+     "A fine dicembre",
+     "Tra cento anni",
+     "Ieri mattina"
+    ],
+    "quote": "A fine dicembre il contratto finirà.",
+    "quote_en": "At the end of December the contract will end."
+   }
+  ]
  }
 ]

@@ -83,6 +83,10 @@
   "fr": "frapper, toucher",
   "en": "to hit"
  },
+ "cominciare": {
+  "fr": "commencer",
+  "en": "to start"
+ },
  "compiere": {
   "fr": "atteindre (un âge)",
   "en": "to turn (an age)"
@@ -230,6 +234,10 @@
  "leggere": {
   "fr": "lire",
   "en": "to read"
+ },
+ "mancare": {
+  "fr": "manquer",
+  "en": "to be missing, to miss"
  },
  "mangiare": {
   "fr": "manger",

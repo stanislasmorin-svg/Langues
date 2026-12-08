@@ -21901,5 +21901,380 @@
     "quote_en": "His favourite is Kostas's, in Agia Eirini."
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Μια νέα δημοσκόπηση για τις εκλογές",
+  "title_fr": "Un nouveau sondage sur les élections",
+  "title_en": "A new poll about the elections",
+  "source": {
+   "name": "To Vima",
+   "url": "https://www.tovima.gr/2026/12/07/politics/dimoskopisi-alco-stis-95-monades-i-diafora-nd-el-a-s-sto-66-i-psifos-diamartyrias"
+  },
+  "paragraphs": [
+   "Η **εταιρεία** (company) ALCO κάνει μια **δημοσκόπηση** (poll) για το **κανάλι** (TV channel) Alpha. Δημοσκόπηση **σημαίνει** (means) ότι **ρωτάμε** (we ask) **πολλούς** (many) **ανθρώπους** (people) τι **σκέφτονται** (they think). Το Βήμα γράφει τα **αποτελέσματα** (results) στις 7 Δεκεμβρίου.",
+   "Η Νέα Δημοκρατία είναι πρώτη με 23,3%. Η ΕΛ.Α.Σ. είναι **δεύτερη** (second) με 13,8%. Το ΠΑΣΟΚ είναι **τρίτο** (third) με 11,4%. Η **διαφορά** (difference) ανάμεσα στα δύο πρώτα **κόμματα** (parties) είναι 9,5 **μονάδες** (points). Τον **Νοέμβριο** (November) ήταν 10,2. Πολλοί άνθρωποι, το 14,5%, δεν **ξέρουν** (know) **ακόμα** (yet) τι **θα ψηφίσουν** (they will vote).",
+   "Το 66% λέει ότι θα ψηφίσει **για να δείξει** (to show) ότι δεν είναι **ευχαριστημένο** (satisfied). Το 28% θέλει μια **σταθερή** (stable) **κυβέρνηση** (government). Για τις **τιμές** (prices) στα **μαγαζιά** (shops), το 86% δεν είναι ευχαριστημένο με την κυβέρνηση. Όμως το 60% λέει ότι η κυβέρνηση κάνει καλή **δουλειά** (work) για την **άμυνα** (defence) της **χώρας** (country). Για το 66%, το 2026 είναι μια **κακή** (bad) **χρονιά** (year) για την Ελλάδα.",
+   "Για το 2027, οι άνθρωποι θέλουν πρώτα **χαμηλότερες** (lower) τιμές. Μετά θέλουν μεγαλύτερους **μισθούς** (salaries) και **συντάξεις** (pensions). Για **πρωθυπουργό** (prime minister), το 25% **προτιμά** (prefers) τον Μητσοτάκη και το 11% τον Τσίπρα. Το 36% δεν **εμπιστεύεται** (trusts) **κανέναν** (anyone)."
+  ],
+  "paragraphs_en": [
+   "The company ALCO is doing a poll for the TV channel Alpha. A poll means that we ask many people what they think. To Vima publishes the results on 7 December.",
+   "New Democracy is first with 23.3%. ELAS is second with 13.8%. PASOK is third with 11.4%. The difference between the two first parties is 9.5 points. In November it was 10.2. Many people, 14.5%, don't know yet what they will vote for.",
+   "66% say they will vote to show that they are not satisfied. 28% want a stable government. On prices in the shops, 86% are not satisfied with the government. But 60% say the government does a good job on the country's defence. For 66%, 2026 is a bad year for Greece.",
+   "For 2027, people first want lower prices. Then they want higher salaries and pensions. As prime minister, 25% prefer Mitsotakis and 11% Tsipras. 36% trust no one."
+  ],
+  "fr": {
+   "εταιρεία": "entreprise",
+   "δημοσκόπηση": "sondage",
+   "κανάλι": "chaîne de télé",
+   "σημαίνει": "signifie",
+   "ρωτάμε": "nous demandons",
+   "πολλούς": "beaucoup de",
+   "ανθρώπους": "gens",
+   "σκέφτονται": "ils pensent",
+   "αποτελέσματα": "résultats",
+   "δεύτερη": "deuxième",
+   "τρίτο": "troisième",
+   "διαφορά": "écart, différence",
+   "κόμματα": "partis",
+   "μονάδες": "points",
+   "Νοέμβριο": "novembre",
+   "ξέρουν": "ils savent",
+   "ακόμα": "encore",
+   "θα ψηφίσουν": "ils voteront",
+   "για να δείξει": "pour montrer",
+   "ευχαριστημένο": "satisfait",
+   "σταθερή": "stable",
+   "κυβέρνηση": "gouvernement",
+   "τιμές": "prix",
+   "μαγαζιά": "magasins",
+   "δουλειά": "travail",
+   "άμυνα": "défense",
+   "χώρας": "pays",
+   "κακή": "mauvaise",
+   "χρονιά": "année",
+   "χαμηλότερες": "plus bas",
+   "μισθούς": "salaires",
+   "συντάξεις": "retraites",
+   "πρωθυπουργό": "Premier ministre",
+   "προτιμά": "préfère",
+   "εμπιστεύεται": "fait confiance à",
+   "κανέναν": "personne"
+  },
+  "lemma": {
+   "ρωτάμε": "ρωτάω",
+   "σκέφτονται": "σκέφτομαι",
+   "ξέρουν": "ξέρω",
+   "θα ψηφίσουν": "ψηφίζω",
+   "για να δείξει": "δείχνω",
+   "προτιμά": "προτιμώ",
+   "εμπιστεύεται": "εμπιστεύομαι"
+  },
+  "examples": {
+   "δημοσκόπηση": [
+    [
+     "Διάβασα μια δημοσκόπηση στο κινητό.",
+     "I read a poll on my phone.",
+     "J'ai lu un sondage sur mon téléphone."
+    ],
+    [
+     "Η δημοσκόπηση βγαίνει αύριο το πρωί.",
+     "The poll comes out tomorrow morning.",
+     "Le sondage sort demain matin."
+    ]
+   ],
+   "ρωτάμε": [
+    [
+     "Πάντα ρωτάμε τον οδηγό για τη στάση.",
+     "We always ask the driver about the stop.",
+     "On demande toujours l'arrêt au chauffeur."
+    ],
+    [
+     "Συχνά ρωτάω τον γείτονα για το λεωφορείο.",
+     "I often ask my neighbour about the bus.",
+     "Je demande souvent le bus à mon voisin."
+    ]
+   ],
+   "σκέφτονται": [
+    [
+     "Τα παιδιά σκέφτονται μόνο τα δώρα.",
+     "The kids only think about the presents.",
+     "Les enfants ne pensent qu'aux cadeaux."
+    ],
+    [
+     "Συχνά σκέφτομαι το καλοκαίρι.",
+     "I often think about the summer.",
+     "Je pense souvent à l'été."
+    ]
+   ],
+   "αποτελέσματα": [
+    [
+     "Τα αποτελέσματα βγαίνουν το απόγευμα.",
+     "The results come out in the afternoon.",
+     "Les résultats sortent l'après-midi."
+    ],
+    [
+     "Περιμένουμε τα αποτελέσματα από τον γιατρό.",
+     "We're waiting for the results from the doctor.",
+     "Nous attendons les résultats du médecin."
+    ]
+   ],
+   "διαφορά": [
+    [
+     "Ποια είναι η διαφορά στην τιμή;",
+     "What's the difference in price?",
+     "Quelle est la différence de prix ?"
+    ],
+    [
+     "Δεν βλέπω καμία διαφορά.",
+     "I don't see any difference.",
+     "Je ne vois aucune différence."
+    ]
+   ],
+   "κόμματα": [
+    [
+     "Τα κόμματα μιλάνε για τις τιμές.",
+     "The parties are talking about prices.",
+     "Les partis parlent des prix."
+    ],
+    [
+     "Στη Βουλή υπάρχουν πολλά κόμματα.",
+     "There are many parties in Parliament.",
+     "Il y a beaucoup de partis au Parlement."
+    ]
+   ],
+   "ξέρουν": [
+    [
+     "Οι φίλοι μου ξέρουν αυτό το καφέ.",
+     "My friends know this café.",
+     "Mes amis connaissent ce café."
+    ],
+    [
+     "Δεν ξέρω πού είναι η στάση.",
+     "I don't know where the stop is.",
+     "Je ne sais pas où est l'arrêt."
+    ]
+   ],
+   "θα ψηφίσουν": [
+    [
+     "Οι γονείς μου θα ψηφίσουν την Κυριακή.",
+     "My parents will vote on Sunday.",
+     "Mes parents voteront dimanche."
+    ],
+    [
+     "Πάντα ψηφίζω στο σχολείο της γειτονιάς.",
+     "I always vote at the neighbourhood school.",
+     "Je vote toujours à l'école du quartier."
+    ]
+   ],
+   "για να δείξει": [
+    [
+     "Ήρθε για να δείξει το νέο του σπίτι.",
+     "He came to show his new house.",
+     "Il est venu pour montrer sa nouvelle maison."
+    ],
+    [
+     "Σου δείχνω τον δρόμο για το μετρό.",
+     "I'll show you the way to the metro.",
+     "Je te montre le chemin du métro."
+    ]
+   ],
+   "ευχαριστημένο": [
+    [
+     "Το παιδί είναι ευχαριστημένο με το δώρο.",
+     "The child is happy with the present.",
+     "L'enfant est content de son cadeau."
+    ],
+    [
+     "Το μωρό φαίνεται ευχαριστημένο σήμερα.",
+     "The baby looks happy today.",
+     "Le bébé a l'air content aujourd'hui."
+    ]
+   ],
+   "σταθερή": [
+    [
+     "Θέλω μια σταθερή δουλειά.",
+     "I want a steady job.",
+     "Je veux un travail stable."
+    ],
+    [
+     "Η τιμή του ψωμιού είναι σταθερή.",
+     "The price of bread is stable.",
+     "Le prix du pain est stable."
+    ]
+   ],
+   "τιμές": [
+    [
+     "Οι τιμές στη λαϊκή ανεβαίνουν.",
+     "Prices at the street market are going up.",
+     "Les prix au marché augmentent."
+    ],
+    [
+     "Οι τιμές στο σούπερ μάρκετ είναι υψηλές.",
+     "Prices at the supermarket are high.",
+     "Les prix au supermarché sont élevés."
+    ]
+   ],
+   "μαγαζιά": [
+    [
+     "Τα μαγαζιά κλείνουν στις εννιά.",
+     "The shops close at nine.",
+     "Les magasins ferment à neuf heures."
+    ],
+    [
+     "Τα μαγαζιά είναι γεμάτα πριν τα Χριστούγεννα.",
+     "The shops are full before Christmas.",
+     "Les magasins sont pleins avant Noël."
+    ]
+   ],
+   "δουλειά": [
+    [
+     "Πάω στη δουλειά με το μετρό.",
+     "I go to work by metro.",
+     "Je vais au travail en métro."
+    ],
+    [
+     "Η δουλειά μου τελειώνει στις πέντε.",
+     "My work finishes at five.",
+     "Mon travail finit à cinq heures."
+    ]
+   ],
+   "χρονιά": [
+    [
+     "Καλή χρονιά σε όλους!",
+     "Happy New Year, everyone!",
+     "Bonne année à tous !"
+    ],
+    [
+     "Ήταν μια δύσκολη χρονιά για μας.",
+     "It was a difficult year for us.",
+     "Ça a été une année difficile pour nous."
+    ]
+   ],
+   "χαμηλότερες": [
+    [
+     "Στη λαϊκή οι τιμές είναι χαμηλότερες.",
+     "Prices are lower at the street market.",
+     "Les prix sont plus bas au marché."
+    ],
+    [
+     "Αύριο θα έχουμε χαμηλότερες θερμοκρασίες.",
+     "Tomorrow we'll have lower temperatures.",
+     "Demain, les températures seront plus basses."
+    ]
+   ],
+   "μισθούς": [
+    [
+     "Η εταιρεία ανεβάζει τους μισθούς.",
+     "The company is raising salaries.",
+     "L'entreprise augmente les salaires."
+    ],
+    [
+     "Στο καφέ μιλάμε για τους μισθούς.",
+     "At the café we talk about salaries.",
+     "Au café, on parle des salaires."
+    ]
+   ],
+   "συντάξεις": [
+    [
+     "Οι συντάξεις πληρώνονται στο τέλος του μήνα.",
+     "Pensions are paid at the end of the month.",
+     "Les retraites sont versées à la fin du mois."
+    ],
+    [
+     "Οι παππούδες περιμένουν τις συντάξεις τους.",
+     "Grandparents are waiting for their pensions.",
+     "Les grands-parents attendent leurs retraites."
+    ]
+   ],
+   "προτιμά": [
+    [
+     "Η μαμά μου προτιμά τον ελληνικό καφέ.",
+     "My mum prefers Greek coffee.",
+     "Ma mère préfère le café grec."
+    ],
+    [
+     "Εγώ προτιμώ το τσάι με μέλι.",
+     "I prefer tea with honey.",
+     "Moi, je préfère le thé au miel."
+    ]
+   ],
+   "εμπιστεύεται": [
+    [
+     "Ο Νίκος εμπιστεύεται μόνο τον γιατρό του.",
+     "Nikos only trusts his doctor.",
+     "Nikos ne fait confiance qu'à son médecin."
+    ],
+    [
+     "Εγώ εμπιστεύομαι τον φαρμακοποιό μου.",
+     "I trust my pharmacist.",
+     "Moi, je fais confiance à mon pharmacien."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "δημοσκόπηση",
+    "gr": "δημοσκόπηση",
+    "en": "poll",
+    "fr": "sondage"
+   },
+   {
+    "word": "συντάξεις",
+    "gr": "συντάξεις",
+    "en": "pensions",
+    "fr": "retraites"
+   },
+   {
+    "word": "ρωτάμε",
+    "gr": "ρωτάω",
+    "en": "to ask",
+    "fr": "demander"
+   },
+   {
+    "word": "προτιμά",
+    "gr": "προτιμώ",
+    "en": "to prefer",
+    "fr": "préférer"
+   },
+   {
+    "word": "εμπιστεύεται",
+    "gr": "εμπιστεύομαι",
+    "en": "to trust",
+    "fr": "faire confiance"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Τι ποσοστό έχει η Νέα Δημοκρατία;",
+    "choices": [
+     "23,3%",
+     "99%",
+     "0,1%"
+    ],
+    "quote": "Η Νέα Δημοκρατία είναι πρώτη με 23,3%.",
+    "quote_en": "New Democracy is first with 23.3%."
+   },
+   {
+    "q": "Πόση ήταν η διαφορά τον Νοέμβριο;",
+    "choices": [
+     "10,2 μονάδες",
+     "Χίλιες μονάδες",
+     "Ένα εκατομμύριο μονάδες"
+    ],
+    "quote": "Τον Νοέμβριο ήταν 10,2.",
+    "quote_en": "In November it was 10.2."
+   },
+   {
+    "q": "Τι θέλουν πρώτα οι άνθρωποι για το 2027;",
+    "choices": [
+     "Χαμηλότερες τιμές",
+     "Περισσότερο χιόνι",
+     "Μεγαλύτερα σκυλιά"
+    ],
+    "quote": "Για το 2027, οι άνθρωποι θέλουν πρώτα χαμηλότερες τιμές.",
+    "quote_en": "For 2027, people first want lower prices."
+   }
+  ]
  }
 ]
