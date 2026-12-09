@@ -251,7 +251,7 @@ function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigato
 (function(){
   var b = document.getElementById('shareBtn'); if (!b) return;
   b.addEventListener('click', function(){
-    var url = location.href.split('?')[0].split('#')[0] + '?from=friend';
+    var url = location.href.split('?')[0].split('#')[0] + '?from=friend&utm_source=friend&utm_medium=share&utm_campaign=lesson';
     msShare(b, b.dataset.text || document.title, url);
   });
 })();
