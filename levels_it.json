@@ -175,6 +175,10 @@
   "base": "allenatore",
   "level": "C1"
  },
+ "allenavano": {
+  "base": "allenarsi",
+  "level": "C2"
+ },
  "allievi": {
   "base": "allievo",
   "level": "B1"
@@ -479,6 +483,10 @@
   "base": "cervello",
   "level": "B1"
  },
+ "chiama": {
+  "base": "chiamarsi",
+  "level": "C2"
+ },
  "chiamano": {
   "base": "chiamare",
   "level": "A1"
@@ -608,6 +616,10 @@
   "level": "A2"
  },
  "conosce": {
+  "base": "conoscere",
+  "level": "A1"
+ },
+ "conosceva": {
   "base": "conoscere",
   "level": "A1"
  },
@@ -1319,6 +1331,10 @@
   "base": "metropolitana",
   "level": "B1"
  },
+ "metà": {
+  "base": "metà",
+  "level": "A1"
+ },
  "mezzi pubblici": {
   "base": "mezzi",
   "level": "C2+"
@@ -1530,6 +1546,10 @@
  "pagava": {
   "base": "pagare",
   "level": "A1"
+ },
+ "palazzi": {
+  "base": "palazzo",
+  "level": "A2"
  },
  "palazzo": {
   "base": "palazzo",
@@ -2039,6 +2059,10 @@
   "base": "scena",
   "level": "A2"
  },
+ "scendere": {
+  "base": "scendere",
+  "level": "A2"
+ },
  "sciopero": {
   "base": "sciopero",
   "level": "B1"
@@ -2081,6 +2105,10 @@
  },
  "scuole": {
   "base": "scuola",
+  "level": "A1"
+ },
+ "secolo": {
+  "base": "secolo",
   "level": "A1"
  },
  "sedia": {
@@ -2420,6 +2448,10 @@
   "level": "A1"
  },
  "trovano": {
+  "base": "trovare",
+  "level": "A1"
+ },
+ "trovarono": {
   "base": "trovare",
   "level": "A1"
  },
