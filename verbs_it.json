@@ -19,6 +19,10 @@
   "fr": "aider",
   "en": "to help"
  },
+ "allenarsi": {
+  "fr": "s'entraîner",
+  "en": "to train"
+ },
  "amare": {
   "fr": "aimer",
   "en": "to love"
@@ -414,6 +418,10 @@
  "scegliere": {
   "fr": "choisir",
   "en": "to choose"
+ },
+ "scendere": {
+  "fr": "descendre",
+  "en": "to go down, to get off"
  },
  "scoprire": {
   "fr": "découvrir",

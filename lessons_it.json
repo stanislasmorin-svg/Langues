@@ -14331,5 +14331,381 @@
     "quote_en": "At the end of December the contract will end."
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "title": "A Roma apre la casa dei gladiatori",
+  "title_fr": "À Rome, la maison des gladiateurs ouvre ses portes",
+  "title_en": "The gladiators' home opens in Rome",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/apertura-area-archeologica-ludus-magnus-roma/612093/"
+  },
+  "paragraphs": [
+   "A Roma, **vicino** (near) al Colosseo, c'è un **posto** (place) speciale. Si **chiama** (is called) Ludus Magnus. Era la più grande **palestra** (gym) dei **gladiatori** (gladiators). Qui i gladiatori si **allenavano** (trained) ogni **giorno** (day). Dall'8 dicembre tutti **possono** (can) **entrare** (go in) a **visitarlo** (visit it).",
+   "L'**imperatore** (emperor) Domiziano lo **fece costruire** (had it built) nel primo **secolo** (century) dopo Cristo. Una **galleria** (tunnel) sotto **terra** (ground) lo **univa** (connected) al Colosseo. Al **centro** (centre) c'era una piccola arena. Intorno potevano **sedere** (sit) fino a 3.000 **persone** (people).",
+   "Per molto **tempo** (time) si **conosceva** (people knew) solo il suo **disegno** (drawing) su una vecchia mappa di **marmo** (marble). Nel 1937 gli archeologi **trovarono** (found) i **resti** (remains) veri. Ma ancora oggi **metà** (half) del Ludus è sotto i **palazzi** (buildings).",
+   "Ora ci sono **passerelle** (walkways), rampe e un **ascensore** (lift). Così è facile **scendere** (go down) tra le **rovine** (ruins). Il sito è **aperto** (open) dal martedì alla domenica, dalle 9:30 alle 16. Il **biglietto** (ticket) costa 12 euro. Per chi **vive** (lives) a Roma l'**ingresso** (entry) è **gratis** (free)."
+  ],
+  "paragraphs_en": [
+   "In Rome, near the Colosseum, there is a special place. It is called Ludus Magnus. It was the biggest gym of the gladiators. Here the gladiators trained every day. Since 8 December everyone can go in and visit it.",
+   "Emperor Domitian had it built in the first century AD. A tunnel under the ground connected it to the Colosseum. In the middle there was a small arena. Up to 3,000 people could sit around it.",
+   "For a long time people only knew its drawing on an old marble map. In 1937 archaeologists found the real remains. But even today half of the Ludus lies under the buildings.",
+   "Now there are walkways, ramps and a lift. So it is easy to go down among the ruins. The site is open from Tuesday to Sunday, from 9:30 to 4 pm. The ticket costs 12 euros. For people who live in Rome, entry is free."
+  ],
+  "fr": {
+   "vicino": "près",
+   "posto": "lieu",
+   "chiama": "s'appelle",
+   "palestra": "salle de sport",
+   "gladiatori": "gladiateurs",
+   "allenavano": "s'entraînaient",
+   "giorno": "jour",
+   "possono": "peuvent",
+   "entrare": "entrer",
+   "visitarlo": "le visiter",
+   "imperatore": "empereur",
+   "fece costruire": "fit construire",
+   "secolo": "siècle",
+   "galleria": "galerie, tunnel",
+   "terra": "terre",
+   "univa": "reliait",
+   "centro": "centre",
+   "sedere": "s'asseoir",
+   "persone": "personnes",
+   "tempo": "temps",
+   "conosceva": "on connaissait",
+   "disegno": "dessin",
+   "marmo": "marbre",
+   "trovarono": "trouvèrent",
+   "resti": "vestiges",
+   "metà": "moitié",
+   "palazzi": "immeubles",
+   "passerelle": "passerelles",
+   "ascensore": "ascenseur",
+   "scendere": "descendre",
+   "rovine": "ruines",
+   "aperto": "ouvert",
+   "biglietto": "billet",
+   "vive": "vit",
+   "ingresso": "entrée",
+   "gratis": "gratuit"
+  },
+  "lemma": {
+   "chiama": "chiamarsi",
+   "allenavano": "allenarsi",
+   "possono": "potere",
+   "entrare": "entrare",
+   "conosceva": "conoscere",
+   "trovarono": "trovare",
+   "scendere": "scendere",
+   "vive": "vivere"
+  },
+  "examples": {
+   "vicino": [
+    [
+     "Abito vicino alla stazione.",
+     "I live near the station.",
+     "J'habite près de la gare."
+    ],
+    [
+     "C'è un bar vicino all'ufficio.",
+     "There's a café near the office.",
+     "Il y a un café près du bureau."
+    ]
+   ],
+   "posto": [
+    [
+     "Scusi, questo posto è libero?",
+     "Excuse me, is this seat free?",
+     "Excusez-moi, cette place est libre ?"
+    ],
+    [
+     "Conosco un posto per mangiare bene.",
+     "I know a good place to eat.",
+     "Je connais un bon endroit pour manger."
+    ]
+   ],
+   "chiama": [
+    [
+     "Il mio gatto si chiama Leo.",
+     "My cat is called Leo.",
+     "Mon chat s'appelle Leo."
+    ],
+    [
+     "Mi chiamo Marco, piacere.",
+     "My name is Marco, nice to meet you.",
+     "Je m'appelle Marco, enchanté."
+    ]
+   ],
+   "palestra": [
+    [
+     "Vado in palestra dopo il lavoro.",
+     "I go to the gym after work.",
+     "Je vais à la salle de sport après le travail."
+    ],
+    [
+     "La palestra apre alle sette.",
+     "The gym opens at seven.",
+     "La salle de sport ouvre à sept heures."
+    ]
+   ],
+   "allenavano": [
+    [
+     "Da giovani si allenavano ogni sera.",
+     "When they were young, they trained every evening.",
+     "Jeunes, ils s'entraînaient tous les soirs."
+    ],
+    [
+     "Mi alleno al parco la domenica.",
+     "I work out in the park on Sundays.",
+     "Je m'entraîne au parc le dimanche."
+    ]
+   ],
+   "possono": [
+    [
+     "I bambini possono giocare in giardino.",
+     "The children can play in the garden.",
+     "Les enfants peuvent jouer dans le jardin."
+    ],
+    [
+     "Posso avere un caffè, per favore?",
+     "Can I have a coffee, please?",
+     "Je peux avoir un café, s'il vous plaît ?"
+    ]
+   ],
+   "entrare": [
+    [
+     "Posso entrare? Fa freddo fuori.",
+     "Can I come in? It's cold outside.",
+     "Je peux entrer ? Il fait froid dehors."
+    ],
+    [
+     "Entro sempre dalla porta sul retro.",
+     "I always come in through the back door.",
+     "J'entre toujours par la porte de derrière."
+    ]
+   ],
+   "secolo": [
+    [
+     "Questa casa ha più di un secolo.",
+     "This house is over a century old.",
+     "Cette maison a plus d'un siècle."
+    ],
+    [
+     "Il ponte ha quasi un secolo.",
+     "The bridge is almost a century old.",
+     "Le pont a presque un siècle."
+    ]
+   ],
+   "terra": [
+    [
+     "Le chiavi sono cadute per terra.",
+     "The keys fell on the ground.",
+     "Les clés sont tombées par terre."
+    ],
+    [
+     "Non lasciare lo zaino per terra.",
+     "Don't leave your backpack on the floor.",
+     "Ne laisse pas ton sac à dos par terre."
+    ]
+   ],
+   "persone": [
+    [
+     "Al bar ci sono poche persone.",
+     "There are few people at the café.",
+     "Il y a peu de monde au café."
+    ],
+    [
+     "Quante persone vengono a cena?",
+     "How many people are coming to dinner?",
+     "Combien de personnes viennent dîner ?"
+    ]
+   ],
+   "tempo": [
+    [
+     "Non ho tempo per il pranzo.",
+     "I don't have time for lunch.",
+     "Je n'ai pas le temps de déjeuner."
+    ],
+    [
+     "Ci vuole tempo per imparare.",
+     "Learning takes time.",
+     "Il faut du temps pour apprendre."
+    ]
+   ],
+   "conosceva": [
+    [
+     "Nessuno conosceva quella strada.",
+     "Nobody knew that road.",
+     "Personne ne connaissait cette route."
+    ],
+    [
+     "Conosco un buon ristorante qui vicino.",
+     "I know a good restaurant nearby.",
+     "Je connais un bon restaurant près d'ici."
+    ]
+   ],
+   "trovarono": [
+    [
+     "I bambini trovarono le chiavi sotto il divano.",
+     "The children found the keys under the sofa.",
+     "Les enfants trouvèrent les clés sous le canapé."
+    ],
+    [
+     "Non trovo mai parcheggio in centro.",
+     "I never find parking in the centre.",
+     "Je ne trouve jamais de place dans le centre."
+    ]
+   ],
+   "metà": [
+    [
+     "Ho mangiato metà della pizza.",
+     "I ate half of the pizza.",
+     "J'ai mangé la moitié de la pizza."
+    ],
+    [
+     "Oggi metà della classe è in gita.",
+     "Today half the class is on a school trip.",
+     "Aujourd'hui, la moitié de la classe est en sortie."
+    ]
+   ],
+   "palazzi": [
+    [
+     "In centro ci sono palazzi antichi.",
+     "There are old buildings in the centre.",
+     "Il y a des immeubles anciens dans le centre."
+    ],
+    [
+     "Dalla finestra vedo solo palazzi.",
+     "From the window I only see buildings.",
+     "De la fenêtre, je ne vois que des immeubles."
+    ]
+   ],
+   "scendere": [
+    [
+     "Devo scendere alla prossima fermata.",
+     "I have to get off at the next stop.",
+     "Je dois descendre au prochain arrêt."
+    ],
+    [
+     "Scendo dal tram in piazza.",
+     "I get off the tram at the square.",
+     "Je descends du tram sur la place."
+    ]
+   ],
+   "biglietto": [
+    [
+     "Ho comprato il biglietto del treno.",
+     "I bought the train ticket.",
+     "J'ai acheté le billet de train."
+    ],
+    [
+     "Il biglietto dell'autobus costa poco.",
+     "The bus ticket is cheap.",
+     "Le ticket de bus ne coûte pas cher."
+    ]
+   ],
+   "vive": [
+    [
+     "Mia sorella vive a Milano.",
+     "My sister lives in Milan.",
+     "Ma sœur vit à Milan."
+    ],
+    [
+     "Vivo in un piccolo appartamento.",
+     "I live in a small flat.",
+     "Je vis dans un petit appartement."
+    ]
+   ],
+   "ingresso": [
+    [
+     "L'ingresso è sulla destra.",
+     "The entrance is on the right.",
+     "L'entrée est sur la droite."
+    ],
+    [
+     "L'ingresso del museo è gratuito.",
+     "Entry to the museum is free.",
+     "L'entrée du musée est gratuite."
+    ]
+   ],
+   "aperto": [
+    [
+     "Il negozio è aperto fino alle otto.",
+     "The shop is open until eight.",
+     "Le magasin est ouvert jusqu'à vingt heures."
+    ],
+    [
+     "Il bar sotto casa è sempre aperto.",
+     "The café downstairs is always open.",
+     "Le café en bas de chez moi est toujours ouvert."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "palestra",
+    "gr": "palestra",
+    "en": "gym",
+    "fr": "salle de sport"
+   },
+   {
+    "word": "metà",
+    "gr": "metà",
+    "en": "half",
+    "fr": "moitié"
+   },
+   {
+    "word": "scendere",
+    "gr": "scendere",
+    "en": "to go down, to get off",
+    "fr": "descendre"
+   },
+   {
+    "word": "trovarono",
+    "gr": "trovare",
+    "en": "to find",
+    "fr": "trouver"
+   },
+   {
+    "word": "allenavano",
+    "gr": "allenarsi",
+    "en": "to train",
+    "fr": "s'entraîner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quante persone potevano sedere intorno all'arena?",
+    "choices": [
+     "Fino a 3.000",
+     "Due",
+     "Un milione"
+    ],
+    "quote": "Intorno potevano sedere fino a 3.000 persone.",
+    "quote_en": "Up to 3,000 people could sit around it."
+   },
+   {
+    "q": "In che anno gli archeologi trovarono i resti?",
+    "choices": [
+     "Nel 1937",
+     "Nel 2050",
+     "Ieri sera"
+    ],
+    "quote": "Nel 1937 gli archeologi trovarono i resti veri.",
+    "quote_en": "In 1937 archaeologists found the real remains."
+   },
+   {
+    "q": "Quanto costa il biglietto?",
+    "choices": [
+     "12 euro",
+     "Mille euro",
+     "Un caffè"
+    ],
+    "quote": "Il biglietto costa 12 euro.",
+    "quote_en": "The ticket costs 12 euros."
+   }
+  ]
  }
 ]

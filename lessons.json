@@ -22276,5 +22276,378 @@
     "quote_en": "For 2027, people first want lower prices."
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Πέντε παλιά κτίρια της Αθήνας ζουν ξανά",
+  "title_fr": "Cinq vieux bâtiments d'Athènes revivent",
+  "title_en": "Five old Athens buildings come back to life",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/stiles/optiki-gonia/pente-istorika-ktiria-tis-athinas-apoktoyn-xana-zoi"
+  },
+  "paragraphs": [
+   "Στην Αθήνα **υπάρχουν** (there are) πολλά **παλιά** (old) και **όμορφα** (beautiful) **κτίρια** (buildings). Πολλά από αυτά είναι **άδεια** (empty) και **κουρασμένα** (tired). Η **επισκευή** (repair) τους **κοστίζει** (costs) πολλά **χρήματα** (money). Τώρα πέντε **ιστορικά** (historic) κτίρια **παίρνουν** (get) ξανά **ζωή** (life).",
+   "Στη **λεωφόρο** (avenue) Συγγρού υπάρχει ένα παλιό **εργοστάσιο** (factory) για **μακαρόνια** (pasta). Το **λένε** (they call it) «Δήμητρα». Εκεί **θα γίνει** (will become) ένα **ξενοδοχείο** (hotel) με 48 **δωμάτια** (rooms). Θα είναι **έτοιμο** (ready) το 2028.",
+   "Στην **οδό** (street) Ακαδημίας, στο Κολωνάκι, μια παλιά **πολυκατοικία** (apartment building) θα γίνει επίσης ξενοδοχείο. Θα έχει 40 **μεγάλα** (big) δωμάτια. Στην οδό Σταδίου, ένα παλιό **αρχοντικό** (mansion) θα έχει **γραφεία** (offices) και μια **αίθουσα** (hall) για 100 **ανθρώπους** (people).",
+   "Στην οδό Φειδίου υπάρχει ένα πολύ παλιό **σπίτι** (house), από την **εποχή** (time) του βασιλιά Όθωνα. Εκεί **μάθαιναν** (learned) μουσική η Μαρία Κάλλας και η Νάνα Μούσχουρη. Το 2022 ένα **κομμάτι** (piece) του **έπεσε** (fell). Τώρα θα γίνει ένα σπίτι για την ιστορία του **χορού** (dance). Ένα άλλο σπίτι στη Σταδίου θα γίνει **βιβλιοθήκη** (library) για το θέατρο. Έτσι η **πόλη** (city) **κρατάει** (keeps) την ιστορία της."
+  ],
+  "paragraphs_en": [
+   "In Athens there are many old and beautiful buildings. Many of them are empty and tired. Repairing them costs a lot of money. Now five historic buildings are getting a new life.",
+   "On Syngrou Avenue there is an old pasta factory. It is called \"Dimitra\". It will become a hotel with 48 rooms. It will be ready in 2028.",
+   "On Akadimias Street, in Kolonaki, an old apartment building will also become a hotel. It will have 40 big rooms. On Stadiou Street, an old mansion will have offices and a hall for 100 people.",
+   "On Feidiou Street there is a very old house, from the time of King Otto. Maria Callas and Nana Mouskouri learned music there. In 2022 a piece of it fell down. Now it will become a home for the history of dance. Another house on Stadiou Street will become a library for the theatre. This way the city keeps its history."
+  ],
+  "fr": {
+   "υπάρχουν": "il y a",
+   "παλιά": "vieux",
+   "όμορφα": "beaux",
+   "κτίρια": "bâtiments",
+   "άδεια": "vides",
+   "κουρασμένα": "fatigués",
+   "επισκευή": "réparation",
+   "κοστίζει": "coûte",
+   "χρήματα": "argent",
+   "ιστορικά": "historiques",
+   "παίρνουν": "prennent",
+   "ζωή": "vie",
+   "λεωφόρο": "avenue",
+   "εργοστάσιο": "usine",
+   "μακαρόνια": "pâtes",
+   "λένε": "on l'appelle",
+   "θα γίνει": "deviendra",
+   "ξενοδοχείο": "hôtel",
+   "δωμάτια": "chambres",
+   "έτοιμο": "prêt",
+   "οδό": "rue",
+   "πολυκατοικία": "immeuble",
+   "μεγάλα": "grandes",
+   "αρχοντικό": "demeure",
+   "γραφεία": "bureaux",
+   "αίθουσα": "salle",
+   "ανθρώπους": "personnes",
+   "σπίτι": "maison",
+   "εποχή": "époque",
+   "μάθαιναν": "apprenaient",
+   "κομμάτι": "morceau",
+   "έπεσε": "est tombé",
+   "χορού": "danse",
+   "βιβλιοθήκη": "bibliothèque",
+   "πόλη": "ville",
+   "κρατάει": "garde"
+  },
+  "lemma": {
+   "παίρνουν": "παίρνω",
+   "θα γίνει": "γίνομαι",
+   "μάθαιναν": "μαθαίνω",
+   "έπεσε": "πέφτω",
+   "κρατάει": "κρατάω"
+  },
+  "examples": {
+   "κτίρια": [
+    [
+     "Τα κτίρια εδώ είναι ψηλά.",
+     "The buildings here are tall.",
+     "Les bâtiments ici sont hauts."
+    ],
+    [
+     "Βλέπω δύο κτίρια από το παράθυρο.",
+     "I can see two buildings from the window.",
+     "Je vois deux bâtiments de la fenêtre."
+    ]
+   ],
+   "άδεια": [
+    [
+     "Τα μπουκάλια είναι άδεια.",
+     "The bottles are empty.",
+     "Les bouteilles sont vides."
+    ],
+    [
+     "Τα ράφια είναι άδεια σήμερα.",
+     "The shelves are empty today.",
+     "Les rayons sont vides aujourd'hui."
+    ]
+   ],
+   "χρήματα": [
+    [
+     "Δεν έχω χρήματα μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Τα χρήματα είναι στο πορτοφόλι.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "παίρνουν": [
+    [
+     "Τα παιδιά παίρνουν το λεωφορείο.",
+     "The kids take the bus.",
+     "Les enfants prennent le bus."
+    ],
+    [
+     "Κάθε πρωί παίρνω το μετρό.",
+     "Every morning I take the metro.",
+     "Chaque matin, je prends le métro."
+    ]
+   ],
+   "ζωή": [
+    [
+     "Η ζωή στην πόλη είναι γρήγορη.",
+     "Life in the city is fast.",
+     "La vie en ville est rapide."
+    ],
+    [
+     "Μου αρέσει η ζωή στο νησί.",
+     "I like life on the island.",
+     "J'aime la vie sur l'île."
+    ]
+   ],
+   "εργοστάσιο": [
+    [
+     "Ο πατέρας μου δουλεύει σε εργοστάσιο.",
+     "My father works in a factory.",
+     "Mon père travaille dans une usine."
+    ],
+    [
+     "Το εργοστάσιο κλείνει στις πέντε.",
+     "The factory closes at five.",
+     "L'usine ferme à cinq heures."
+    ]
+   ],
+   "θα γίνει": [
+    [
+     "Η κόρη μου θα γίνει γιατρός.",
+     "My daughter will become a doctor.",
+     "Ma fille deviendra médecin."
+    ],
+    [
+     "Όταν πεινάω, γίνομαι νευρικός.",
+     "When I'm hungry, I get grumpy.",
+     "Quand j'ai faim, je deviens nerveux."
+    ]
+   ],
+   "ξενοδοχείο": [
+    [
+     "Το ξενοδοχείο είναι κοντά στη θάλασσα.",
+     "The hotel is close to the sea.",
+     "L'hôtel est près de la mer."
+    ],
+    [
+     "Κλείσαμε ξενοδοχείο για το Σάββατο.",
+     "We booked a hotel for Saturday.",
+     "Nous avons réservé un hôtel pour samedi."
+    ]
+   ],
+   "δωμάτια": [
+    [
+     "Το σπίτι έχει τρία δωμάτια.",
+     "The house has three rooms.",
+     "La maison a trois pièces."
+    ],
+    [
+     "Τα δωμάτια είναι καθαρά και ήσυχα.",
+     "The rooms are clean and quiet.",
+     "Les chambres sont propres et calmes."
+    ]
+   ],
+   "έτοιμο": [
+    [
+     "Το φαγητό είναι έτοιμο!",
+     "The food is ready!",
+     "Le repas est prêt !"
+    ],
+    [
+     "Το πρωινό είναι έτοιμο στις οκτώ.",
+     "Breakfast is ready at eight.",
+     "Le petit-déjeuner est prêt à huit heures."
+    ]
+   ],
+   "οδό": [
+    [
+     "Μένω στην οδό Πατησίων.",
+     "I live on Patision Street.",
+     "J'habite rue Patission."
+    ],
+    [
+     "Ψάχνω την οδό Ερμού.",
+     "I'm looking for Ermou Street.",
+     "Je cherche la rue Ermou."
+    ]
+   ],
+   "πολυκατοικία": [
+    [
+     "Μένουμε σε μια μεγάλη πολυκατοικία.",
+     "We live in a big apartment building.",
+     "Nous habitons dans un grand immeuble."
+    ],
+    [
+     "Η πολυκατοικία έχει νέο ασανσέρ.",
+     "The apartment building has a new lift.",
+     "L'immeuble a un nouvel ascenseur."
+    ]
+   ],
+   "γραφεία": [
+    [
+     "Τα γραφεία κλείνουν στις τρεις.",
+     "The offices close at three.",
+     "Les bureaux ferment à trois heures."
+    ],
+    [
+     "Ο δεύτερος όροφος έχει γραφεία.",
+     "The second floor has offices.",
+     "Le deuxième étage abrite des bureaux."
+    ]
+   ],
+   "σπίτι": [
+    [
+     "Γυρίζω σπίτι με το λεωφορείο.",
+     "I go home by bus.",
+     "Je rentre à la maison en bus."
+    ],
+    [
+     "Το σπίτι μας έχει μεγάλο μπαλκόνι.",
+     "Our house has a big balcony.",
+     "Notre maison a un grand balcon."
+    ]
+   ],
+   "μάθαιναν": [
+    [
+     "Τα παιδιά μάθαιναν αγγλικά στο σχολείο.",
+     "The children were learning English at school.",
+     "Les enfants apprenaient l'anglais à l'école."
+    ],
+    [
+     "Τώρα μαθαίνω ελληνικά στην Αθήνα.",
+     "Now I'm learning Greek in Athens.",
+     "En ce moment, j'apprends le grec à Athènes."
+    ]
+   ],
+   "κομμάτι": [
+    [
+     "Θέλεις ένα κομμάτι πίτα;",
+     "Do you want a piece of pie?",
+     "Tu veux un morceau de tarte ?"
+    ],
+    [
+     "Πάρε ένα κομμάτι κέικ.",
+     "Have a piece of cake.",
+     "Prends un morceau de gâteau."
+    ]
+   ],
+   "έπεσε": [
+    [
+     "Το ποτήρι έπεσε από το τραπέζι.",
+     "The glass fell off the table.",
+     "Le verre est tombé de la table."
+    ],
+    [
+     "Όταν τρέχω, πέφτω συχνά.",
+     "When I run, I often fall.",
+     "Quand je cours, je tombe souvent."
+    ]
+   ],
+   "βιβλιοθήκη": [
+    [
+     "Η βιβλιοθήκη ανοίγει στις εννιά.",
+     "The library opens at nine.",
+     "La bibliothèque ouvre à neuf heures."
+    ],
+    [
+     "Διαβάζω στη βιβλιοθήκη κάθε απόγευμα.",
+     "I study at the library every afternoon.",
+     "J'étudie à la bibliothèque tous les après-midi."
+    ]
+   ],
+   "πόλη": [
+    [
+     "Η πόλη έχει πολλή κίνηση σήμερα.",
+     "The city has a lot of traffic today.",
+     "Il y a beaucoup de circulation en ville aujourd'hui."
+    ],
+    [
+     "Μου αρέσει να περπατάω στην πόλη.",
+     "I like walking around the city.",
+     "J'aime me promener en ville."
+    ]
+   ],
+   "κρατάει": [
+    [
+     "Η γιαγιά κρατάει τις παλιές φωτογραφίες.",
+     "Grandma keeps the old photos.",
+     "Grand-mère garde les vieilles photos."
+    ],
+    [
+     "Πάντα κρατάω τα κλειδιά στην τσάντα.",
+     "I always keep the keys in my bag.",
+     "Je garde toujours les clés dans mon sac."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "πολυκατοικία",
+    "gr": "πολυκατοικία",
+    "en": "apartment building",
+    "fr": "immeuble"
+   },
+   {
+    "word": "κομμάτι",
+    "gr": "κομμάτι",
+    "en": "piece",
+    "fr": "morceau"
+   },
+   {
+    "word": "παίρνουν",
+    "gr": "παίρνω",
+    "en": "to take, to get",
+    "fr": "prendre"
+   },
+   {
+    "word": "μάθαιναν",
+    "gr": "μαθαίνω",
+    "en": "to learn",
+    "fr": "apprendre"
+   },
+   {
+    "word": "έπεσε",
+    "gr": "πέφτω",
+    "en": "to fall",
+    "fr": "tomber"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα δωμάτια θα έχει το ξενοδοχείο στη Συγγρού;",
+    "choices": [
+     "48",
+     "Τρία",
+     "Δέκα χιλιάδες"
+    ],
+    "quote": "Εκεί θα γίνει ένα ξενοδοχείο με 48 δωμάτια.",
+    "quote_en": "It will become a hotel with 48 rooms."
+   },
+   {
+    "q": "Πότε θα είναι έτοιμο το ξενοδοχείο «Δήμητρα»;",
+    "choices": [
+     "Το 2028",
+     "Αύριο το πρωί",
+     "Το 1900"
+    ],
+    "quote": "Θα είναι έτοιμο το 2028.",
+    "quote_en": "It will be ready in 2028."
+   },
+   {
+    "q": "Ποιες μάθαιναν μουσική στο σπίτι της οδού Φειδίου;",
+    "choices": [
+     "Η Κάλλας και η Μούσχουρη",
+     "Δύο γάτες",
+     "Οι μάγειρες του ξενοδοχείου"
+    ],
+    "quote": "Εκεί μάθαιναν μουσική η Μαρία Κάλλας και η Νάνα Μούσχουρη.",
+    "quote_en": "Maria Callas and Nana Mouskouri learned music there."
+   }
+  ]
  }
 ]
