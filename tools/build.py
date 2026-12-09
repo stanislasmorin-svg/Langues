@@ -305,7 +305,7 @@ function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigato
 (function(){
   var b = document.getElementById('shareBtn'); if (!b) return;
   b.addEventListener('click', function(){
-    var url = location.href.split('?')[0].split('#')[0] + '?from=friend';
+    var url = location.href.split('?')[0].split('#')[0] + '?from=friend&utm_source=friend&utm_medium=share&utm_campaign=lesson';
     msShare(b, b.dataset.text || document.title, url);
   });
 })();
@@ -448,7 +448,7 @@ function end(){$('q').hidden=true;$('end').hidden=false;$('sc').textContent=scor
  if(CH!==null)$('msg').textContent=score>CH?'You beat your friend ('+CH+'/'+N+')!':score==CH?'Tie with your friend ('+CH+'/'+N+')!':'Your friend wins this time ('+CH+'/'+N+'). Try again!';
  $('rev').hidden=!miss.length;$('miss').innerHTML=miss.map(function(m){return '<li><b>'+esc(m.gr)+'</b><span>'+esc(m.en)+(m.fr?' · '+esc(m.fr):'')+'</span></li>'}).join('')}
 $('again').onclick=function(){i=0;score=0;miss=[];var W=sh(D.filter(function(x){return x.kind!=='q'}));D=D.map(function(x){return x.kind==='q'?x:W.shift()});$('end').hidden=true;$('q').hidden=false;$('pts').textContent='0 points';show()};
-$('share').onclick=function(){var t='I got '+score+'/'+N+' on today\'s '+LANG+' lesson on Masimera. Read it and try to beat me!',u=location.href.split('?')[0].split('#')[0].replace('/quiz/','/defi/')+'?challenge='+score;
+$('share').onclick=function(){var t='I got '+score+'/'+N+' on today\'s '+LANG+' lesson on Masimera. Read it and try to beat me!',u=location.href.split('?')[0].split('#')[0].replace('/quiz/','/defi/')+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=quiz';
  msShare($('share'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
  if(navigator.share&&mob){navigator.share({text:t,url:u}).catch(function(){});return}
@@ -728,7 +728,7 @@ function end(){$('wqQ').hidden=true;$('wqEnd').hidden=false;$('wqBar').style.wid
  $('wqMsg').textContent=m;$('wqShare').textContent='Challenge a friend';
  $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+esc(x.fr)+' · '+esc(x.en)+'</span></li>'}).join('')}
 $('wqStart').onclick=start;$('wqAgain').onclick=start;
-$('wqShare').onclick=function(){var u=PAGE+'?challenge='+score+'#wq',t='I got '+score+'/10 on the Masimera '+LANG+' challenge. Can you beat me?';
+$('wqShare').onclick=function(){var u=PAGE+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=words_quiz#wq',t='I got '+score+'/10 on the Masimera '+LANG+' challenge. Can you beat me?';
  msShare($('wqShare'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
  if(navigator.share&&mob){navigator.share({text:t,url:u}).catch(function(){});return}
