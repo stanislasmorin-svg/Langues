@@ -187,6 +187,10 @@
   "base": "alto",
   "level": "A1"
  },
+ "alti": {
+  "base": "alto",
+  "level": "A1"
+ },
  "alunni": {
   "base": "alunno",
   "level": "B1"
@@ -346,6 +350,10 @@
  "bambini": {
   "base": "bambino",
   "level": "A1"
+ },
+ "banche": {
+  "base": "banca",
+  "level": "A2"
  },
  "barche": {
   "base": "barca",
@@ -639,6 +647,10 @@
   "base": "contatto",
   "level": "A1"
  },
+ "conti": {
+  "base": "conto",
+  "level": "A1"
+ },
  "contratto": {
   "base": "contratto",
   "level": "A1"
@@ -654,6 +666,10 @@
  "coperte": {
   "base": "coperta",
   "level": "B1"
+ },
+ "coraggiosa": {
+  "base": "coraggioso",
+  "level": "B2"
  },
  "corre": {
   "base": "correre",
@@ -714,6 +730,10 @@
  "danze": {
   "base": "danza",
   "level": "B2"
+ },
+ "debiti": {
+  "base": "debito",
+  "level": "B1"
  },
  "debito": {
   "base": "debito",
@@ -1099,6 +1119,10 @@
   "base": "gruppo",
   "level": "A1"
  },
+ "guadagnavano": {
+  "base": "guadagnare",
+  "level": "B1"
+ },
  "guanti": {
   "base": "guanto",
   "level": "C1"
@@ -1123,6 +1147,14 @@
   "base": "gusto",
   "level": "A2"
  },
+ "ha chiamato": {
+  "base": "chiamare",
+  "level": "A1"
+ },
+ "ha letto": {
+  "base": "leggere",
+  "level": "A1"
+ },
  "illuminano": {
   "base": "illuminare",
   "level": "B2"
@@ -1134,6 +1166,10 @@
  "imparavano": {
   "base": "imparare",
   "level": "A2"
+ },
+ "imprese": {
+  "base": "impresa",
+  "level": "A1"
  },
  "incontrare": {
   "base": "incontrare",
@@ -1991,6 +2027,10 @@
   "base": "riguardare",
   "level": "A1"
  },
+ "rinnovare": {
+  "base": "rinnovare",
+  "level": "A2"
+ },
  "ripetere": {
   "base": "ripetere",
   "level": "A2"
@@ -2049,6 +2089,10 @@
  },
  "scelgono": {
   "base": "scegliere",
+  "level": "A1"
+ },
+ "scelta": {
+  "base": "scelta",
   "level": "A1"
  },
  "scelto": {
@@ -2462,6 +2506,10 @@
  "trovò": {
   "base": "trovare",
   "level": "A1"
+ },
+ "truffe": {
+  "base": "truffa",
+  "level": "B2"
  },
  "turno": {
   "base": "turno",
