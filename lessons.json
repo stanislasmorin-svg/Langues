@@ -22649,5 +22649,380 @@
     "quote_en": "Maria Callas and Nana Mouskouri learned music there."
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Το αέριο κοστίζει διπλάσια από πέρσι",
+  "title_fr": "Le gaz coûte deux fois plus cher que l'an dernier",
+  "title_en": "Gas costs twice as much as last year",
+  "source": {
+   "name": "News247",
+   "url": "https://www.news247.gr/oikonomia/frenarei-o-plithorismos-kalpazei-i-akriveia-afxiseis-fotia-se-aerio-revma-kai-enoikia/"
+  },
+  "paragraphs": [
+   "Η ΕΛΣΤΑΤ **μετράει** (measures) κάθε **μήνα** (month) τις **τιμές** (prices) στην Ελλάδα. Τον Νοέμβριο οι τιμές **ανεβαίνουν** (go up) **λιγότερο** (less). Η **αύξηση** (increase) είναι 5,4% μέσα σε έναν **χρόνο** (year). Τον Οκτώβριο ήταν 5,7%. **Πέρσι** (last year) τον ίδιο μήνα ήταν μόνο 2,4%.",
+   "Το φυσικό **αέριο** (gas) **κοστίζει** (costs) τώρα **διπλάσια** (twice as much) από πέρσι. Το **ρεύμα** (electricity) είναι 22% πιο **ακριβό** (expensive). Τα **ενοίκια** (rents) ανεβαίνουν **επίσης** (also), κατά 7,3%. Οι **οικογένειες** (families) **πληρώνουν** (pay) πολύ **περισσότερα** (more) για το **σπίτι** (home). Τα **έξοδα** (expenses) για το σπίτι ανεβαίνουν 16%.",
+   "Και τα **καύσιμα** (fuels) είναι πιο ακριβά. Το πετρέλαιο **θέρμανσης** (heating) ανεβαίνει **σχεδόν** (almost) 24%. Η **βενζίνη** (petrol) ανεβαίνει σχεδόν 13%. Τα **αεροπορικά** (plane) **εισιτήρια** (tickets) κοστίζουν σχεδόν 29% περισσότερο.",
+   "Στα **τρόφιμα** (food), τα **λαχανικά** (vegetables) κοστίζουν σχεδόν 12% περισσότερο. Το **αρνί** (lamb) ανεβαίνει πάνω από 9%.",
+   "Υπάρχει και ένα **καλό** (good) **νέο** (piece of news). Από τον Οκτώβριο στον Νοέμβριο, η βενζίνη **πέφτει** (falls) 9%. Το **κράτος** (state) **βοηθάει** (helps) με **χρήματα** (money) για τα καύσιμα. Όμως το ρεύμα και το αέριο **συνεχίζουν** (continue) να ανεβαίνουν."
+  ],
+  "paragraphs_en": [
+   "ELSTAT measures prices in Greece every month. In November, prices are going up less. The increase is 5.4% over one year. In October it was 5.7%. Last year, in the same month, it was only 2.4%.",
+   "Natural gas now costs twice as much as last year. Electricity is 22% more expensive. Rents are going up too, by 7.3%. Families pay much more for their home. Housing costs are up 16%.",
+   "Fuels are more expensive too. Heating oil is up almost 24%. Petrol is up almost 13%. Plane tickets cost almost 29% more.",
+   "In food, vegetables cost almost 12% more. Lamb is up more than 9%.",
+   "There is also some good news. From October to November, petrol falls by 9%. The state helps with money for fuel. But electricity and gas keep going up."
+  ],
+  "fr": {
+   "μετράει": "mesure",
+   "μήνα": "mois",
+   "τιμές": "prix",
+   "ανεβαίνουν": "montent, augmentent",
+   "λιγότερο": "moins",
+   "αύξηση": "augmentation",
+   "χρόνο": "an, année",
+   "Πέρσι": "l'an dernier",
+   "αέριο": "gaz",
+   "κοστίζει": "coûte",
+   "διπλάσια": "deux fois plus",
+   "ρεύμα": "électricité",
+   "ακριβό": "cher",
+   "ενοίκια": "loyers",
+   "επίσης": "aussi",
+   "οικογένειες": "familles",
+   "πληρώνουν": "paient",
+   "περισσότερα": "plus",
+   "σπίτι": "maison, logement",
+   "έξοδα": "dépenses",
+   "καύσιμα": "carburants",
+   "θέρμανσης": "de chauffage",
+   "σχεδόν": "presque",
+   "βενζίνη": "essence",
+   "αεροπορικά": "d'avion",
+   "εισιτήρια": "billets",
+   "τρόφιμα": "aliments",
+   "λαχανικά": "légumes",
+   "αρνί": "agneau",
+   "καλό": "bon",
+   "νέο": "nouvelle",
+   "κράτος": "État",
+   "βοηθάει": "aide",
+   "χρήματα": "argent",
+   "συνεχίζουν": "continuent",
+   "πέφτει": "baisse"
+  },
+  "lemma": {
+   "μετράει": "μετράω",
+   "ανεβαίνουν": "ανεβαίνω",
+   "πληρώνουν": "πληρώνω",
+   "βοηθάει": "βοηθάω",
+   "συνεχίζουν": "συνεχίζω"
+  },
+  "examples": {
+   "μετράει": [
+    [
+     "Η νοσοκόμα μετράει την πίεσή μου.",
+     "The nurse is measuring my blood pressure.",
+     "L'infirmière mesure ma tension."
+    ],
+    [
+     "Κάθε πρωί μετράω την πίεσή μου.",
+     "Every morning I measure my blood pressure.",
+     "Chaque matin, je mesure ma tension."
+    ]
+   ],
+   "τιμές": [
+    [
+     "Οι τιμές στη λαϊκή είναι καλές.",
+     "Prices at the street market are good.",
+     "Les prix au marché sont bons."
+    ],
+    [
+     "Στα νησιά οι τιμές είναι υψηλές.",
+     "On the islands, prices are high.",
+     "Sur les îles, les prix sont élevés."
+    ]
+   ],
+   "ανεβαίνουν": [
+    [
+     "Τα παιδιά ανεβαίνουν τις σκάλες.",
+     "The children go up the stairs.",
+     "Les enfants montent l'escalier."
+    ],
+    [
+     "Συνήθως ανεβαίνω με το ασανσέρ.",
+     "I usually take the lift up.",
+     "D'habitude, je monte en ascenseur."
+    ]
+   ],
+   "αύξηση": [
+    [
+     "Η αύξηση στο ενοίκιο με ανησυχεί.",
+     "The rent increase worries me.",
+     "L'augmentation du loyer m'inquiète."
+    ],
+    [
+     "Μια μικρή αύξηση δεν είναι πρόβλημα.",
+     "A small increase is not a problem.",
+     "Une petite augmentation n'est pas un problème."
+    ]
+   ],
+   "χρόνο": [
+    [
+     "Πηγαίνω στο χωριό μία φορά τον χρόνο.",
+     "I go to the village once a year.",
+     "Je vais au village une fois par an."
+    ],
+    [
+     "Μετά από έναν χρόνο μιλάω καλά ελληνικά.",
+     "After a year, I speak Greek well.",
+     "Au bout d'un an, je parle bien grec."
+    ]
+   ],
+   "ρεύμα": [
+    [
+     "Κόπηκε το ρεύμα στη γειτονιά.",
+     "The power went off in the neighbourhood.",
+     "Il y a eu une coupure d'électricité dans le quartier."
+    ],
+    [
+     "Το ρεύμα είναι πολύ ακριβό φέτος.",
+     "Electricity is very expensive this year.",
+     "L'électricité est très chère cette année."
+    ]
+   ],
+   "ακριβό": [
+    [
+     "Αυτό το εστιατόριο είναι ακριβό.",
+     "This restaurant is expensive.",
+     "Ce restaurant est cher."
+    ],
+    [
+     "Το ταξί είναι πιο ακριβό από το μετρό.",
+     "A taxi is more expensive than the metro.",
+     "Le taxi est plus cher que le métro."
+    ]
+   ],
+   "ενοίκια": [
+    [
+     "Τα ενοίκια στην Αθήνα είναι υψηλά.",
+     "Rents in Athens are high.",
+     "Les loyers à Athènes sont élevés."
+    ],
+    [
+     "Στο κέντρο τα ενοίκια ανεβαίνουν συνέχεια.",
+     "In the centre, rents keep going up.",
+     "Dans le centre, les loyers n'arrêtent pas d'augmenter."
+    ]
+   ],
+   "οικογένειες": [
+    [
+     "Πολλές οικογένειες πάνε στην παραλία.",
+     "Many families go to the beach.",
+     "Beaucoup de familles vont à la plage."
+    ],
+    [
+     "Οι οικογένειες τρώνε μαζί την Κυριακή.",
+     "Families eat together on Sundays.",
+     "Les familles mangent ensemble le dimanche."
+    ]
+   ],
+   "πληρώνουν": [
+    [
+     "Οι φοιτητές πληρώνουν λιγότερο στο μετρό.",
+     "Students pay less on the metro.",
+     "Les étudiants paient moins cher dans le métro."
+    ],
+    [
+     "Πάντα πληρώνω τον καφέ με κάρτα.",
+     "I always pay for coffee by card.",
+     "Je paie toujours le café par carte."
+    ]
+   ],
+   "έξοδα": [
+    [
+     "Τα έξοδα του σπιτιού είναι πολλά.",
+     "Household expenses are high.",
+     "Les dépenses de la maison sont élevées."
+    ],
+    [
+     "Μοιράζομαι τα έξοδα με τον συγκάτοικό μου.",
+     "I share the costs with my flatmate.",
+     "Je partage les frais avec mon colocataire."
+    ]
+   ],
+   "καύσιμα": [
+    [
+     "Τα καύσιμα είναι ακριβά αυτόν τον μήνα.",
+     "Fuel is expensive this month.",
+     "Le carburant est cher ce mois-ci."
+    ],
+    [
+     "Τα πλοία καίνε πολλά καύσιμα.",
+     "Ships burn a lot of fuel.",
+     "Les bateaux consomment beaucoup de carburant."
+    ]
+   ],
+   "θέρμανσης": [
+    [
+     "Τα έξοδα θέρμανσης είναι μεγάλα τον χειμώνα.",
+     "Heating costs are high in winter.",
+     "Les frais de chauffage sont élevés en hiver."
+    ],
+    [
+     "Αγοράσαμε πετρέλαιο θέρμανσης για την πολυκατοικία.",
+     "We bought heating oil for the building.",
+     "Nous avons acheté du fioul pour l'immeuble."
+    ]
+   ],
+   "σχεδόν": [
+    [
+     "Το λεωφορείο είναι σχεδόν άδειο.",
+     "The bus is almost empty.",
+     "Le bus est presque vide."
+    ],
+    [
+     "Είμαι σχεδόν έτοιμη, έρχομαι!",
+     "I'm almost ready, I'm coming!",
+     "Je suis presque prête, j'arrive !"
+    ]
+   ],
+   "εισιτήρια": [
+    [
+     "Κλείσαμε εισιτήρια για τη Θεσσαλονίκη.",
+     "We booked tickets to Thessaloniki.",
+     "Nous avons réservé des billets pour Thessalonique."
+    ],
+    [
+     "Τα εισιτήρια του πλοίου είναι ακριβά.",
+     "The ferry tickets are expensive.",
+     "Les billets de ferry sont chers."
+    ]
+   ],
+   "λαχανικά": [
+    [
+     "Αγοράζω φρέσκα λαχανικά από τη λαϊκή.",
+     "I buy fresh vegetables at the street market.",
+     "J'achète des légumes frais au marché."
+    ],
+    [
+     "Τα παιδιά δεν τρώνε λαχανικά.",
+     "The kids don't eat vegetables.",
+     "Les enfants ne mangent pas de légumes."
+    ]
+   ],
+   "κράτος": [
+    [
+     "Το κράτος πληρώνει τα σχολικά βιβλία.",
+     "The state pays for school books.",
+     "L'État paie les livres scolaires."
+    ],
+    [
+     "Το κράτος χτίζει ένα νέο νοσοκομείο.",
+     "The state is building a new hospital.",
+     "L'État construit un nouvel hôpital."
+    ]
+   ],
+   "βοηθάει": [
+    [
+     "Ο γείτονας με βοηθάει με τα ψώνια.",
+     "My neighbour helps me with the shopping.",
+     "Mon voisin m'aide pour les courses."
+    ],
+    [
+     "Συχνά βοηθάω τη γιαγιά μου στην κουζίνα.",
+     "I often help my grandmother in the kitchen.",
+     "J'aide souvent ma grand-mère à la cuisine."
+    ]
+   ],
+   "χρήματα": [
+    [
+     "Δεν έχω χρήματα μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Τα χρήματα είναι στο πορτοφόλι.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "συνεχίζουν": [
+    [
+     "Οι μαθητές συνεχίζουν το μάθημα μετά το διάλειμμα.",
+     "The pupils carry on with the lesson after the break.",
+     "Les élèves reprennent le cours après la récré."
+    ],
+    [
+     "Μετά τον καφέ συνεχίζω τη δουλειά.",
+     "After coffee, I carry on working.",
+     "Après le café, je continue à travailler."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "μετράει",
+    "gr": "μετράω",
+    "en": "to measure",
+    "fr": "mesurer"
+   },
+   {
+    "word": "βοηθάει",
+    "gr": "βοηθάω",
+    "en": "to help",
+    "fr": "aider"
+   },
+   {
+    "word": "συνεχίζουν",
+    "gr": "συνεχίζω",
+    "en": "to continue",
+    "fr": "continuer"
+   },
+   {
+    "word": "ενοίκια",
+    "gr": "ενοίκια",
+    "en": "rents",
+    "fr": "loyers"
+   },
+   {
+    "word": "λαχανικά",
+    "gr": "λαχανικά",
+    "en": "vegetables",
+    "fr": "légumes"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο κοστίζει τώρα το φυσικό αέριο;",
+    "choices": [
+     "Διπλάσια από πέρσι",
+     "Όσο ένας καφές",
+     "Τίποτα, είναι δωρεάν"
+    ],
+    "quote": "Το φυσικό αέριο κοστίζει τώρα διπλάσια από πέρσι.",
+    "quote_en": "Natural gas now costs twice as much as last year."
+   },
+   {
+    "q": "Πόσο ανεβαίνουν τα ενοίκια;",
+    "choices": [
+     "Κατά 7,3%",
+     "Κατά 500%",
+     "Κατά 1.000%"
+    ],
+    "quote": "Τα ενοίκια ανεβαίνουν επίσης, κατά 7,3%.",
+    "quote_en": "Rents are going up too, by 7.3%."
+   },
+   {
+    "q": "Ποιος βοηθάει με χρήματα για τα καύσιμα;",
+    "choices": [
+     "Το κράτος",
+     "Οι γάτες της γειτονιάς",
+     "Ο παγωτατζής"
+    ],
+    "quote": "Το κράτος βοηθάει με χρήματα για τα καύσιμα.",
+    "quote_en": "The state helps with money for fuel."
+   }
+  ]
  }
 ]

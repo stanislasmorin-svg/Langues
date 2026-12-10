@@ -199,6 +199,10 @@
   "fr": "juger",
   "en": "to judge"
  },
+ "guadagnare": {
+  "fr": "gagner",
+  "en": "to earn"
+ },
  "guardare": {
   "fr": "regarder",
   "en": "to look at"
@@ -386,6 +390,10 @@
  "riguardare": {
   "fr": "concerner",
   "en": "to concern"
+ },
+ "rinnovare": {
+  "fr": "rénover, renouveler",
+  "en": "to renovate, to renew"
  },
  "ripetere": {
   "fr": "répéter, refaire",

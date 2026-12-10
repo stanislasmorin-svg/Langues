@@ -14707,5 +14707,382 @@
     "quote_en": "The ticket costs 12 euros."
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Giorgetti e la fine del Superbonus",
+  "title_fr": "Giorgetti et la fin du Superbonus",
+  "title_en": "Giorgetti and the end of the Superbonus",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/07/giorgetti-atreju-stop-superbonus-nuvoloni/"
+  },
+  "paragraphs": [
+   "Giancarlo Giorgetti è il **ministro** (minister) dell'Economia. A Roma **parla** (speaks) ad Atreju, la **festa** (festival) del partito Fratelli d'Italia. Il **tema** (topic) è un **aiuto** (help) molto **famoso** (famous): il Superbonus.",
+   "Il Superbonus **aiutava** (helped) le persone a **rinnovare** (renovate) la casa. Lo **Stato** (State) **pagava** (paid) i **lavori** (building work). È **nato** (was born) con il governo Conte. Poi è **continuato** (continued) con il governo Draghi.",
+   "Il governo Meloni ha **deciso** (decided) di **fermarlo** (to stop it). Per Giorgetti è stata una **scelta** (choice) molto **coraggiosa** (brave). Dopo due **mesi** (months) di governo, il ministro **ha letto** (read) i **conti** (accounts) dello Stato. Allora **ha chiamato** (called) Giorgia Meloni. Le ha detto: «O lo chiudiamo o è finita».",
+   "Secondo Giorgetti, il Superbonus **piaceva** (appealed) a tutti. Le **imprese** (companies) lavoravano. Le **banche** (banks) **guadagnavano** (earned money). Ma c'erano anche **truffe** (scams) per più di 10 **miliardi** (billion) di euro.",
+   "Il ministro vede anche tre **nuvole** (clouds) sull'economia: il **prezzo** (price) dell'energia, l'inflazione e una **bolla** (bubble) della tecnologia. Secondo lui, i **tassi** (interest rates) più **alti** (high) **costeranno** (will cost) 14 miliardi in più. Il governo non vuole **lasciare** (to leave) nuovi **debiti** (debts) ai **giovani** (young people) di domani."
+  ],
+  "paragraphs_en": [
+   "Giancarlo Giorgetti is the Minister of the Economy. In Rome, he speaks at Atreju, the festival of the Brothers of Italy party. The topic is a very famous form of help: the Superbonus.",
+   "The Superbonus helped people renovate their homes. The State paid for the work. It was born under the Conte government. Then it continued under the Draghi government.",
+   "The Meloni government decided to stop it. For Giorgetti, it was a very brave choice. After two months in government, the minister read the State's accounts. Then he called Giorgia Meloni. He told her: \"Either we close it or it's over.\"",
+   "According to Giorgetti, everyone liked the Superbonus. Companies had work. Banks made money. But there were also scams worth more than 10 billion euros.",
+   "The minister also sees three clouds over the economy: the price of energy, inflation and a tech bubble. In his view, higher interest rates will cost 14 billion more. The government does not want to leave new debts to the young people of tomorrow."
+  ],
+  "fr": {
+   "ministro": "ministre",
+   "parla": "parle",
+   "festa": "fête",
+   "tema": "sujet",
+   "aiuto": "aide",
+   "famoso": "célèbre",
+   "aiutava": "aidait",
+   "rinnovare": "rénover",
+   "Stato": "État",
+   "pagava": "payait",
+   "lavori": "travaux",
+   "nato": "né",
+   "continuato": "continué",
+   "deciso": "décidé",
+   "fermarlo": "l'arrêter",
+   "scelta": "choix",
+   "coraggiosa": "courageuse",
+   "mesi": "mois",
+   "ha letto": "a lu",
+   "conti": "comptes",
+   "ha chiamato": "a appelé",
+   "piaceva": "plaisait",
+   "imprese": "entreprises",
+   "banche": "banques",
+   "guadagnavano": "gagnaient (de l'argent)",
+   "truffe": "arnaques",
+   "miliardi": "milliards",
+   "nuvole": "nuages",
+   "prezzo": "prix",
+   "bolla": "bulle",
+   "tassi": "taux d'intérêt",
+   "alti": "élevés",
+   "costeranno": "coûteront",
+   "lasciare": "laisser",
+   "debiti": "dettes",
+   "giovani": "jeunes"
+  },
+  "lemma": {
+   "parla": "parlare",
+   "rinnovare": "rinnovare",
+   "pagava": "pagare",
+   "ha letto": "leggere",
+   "ha chiamato": "chiamare",
+   "guadagnavano": "guadagnare",
+   "lasciare": "lasciare"
+  },
+  "examples": {
+   "parla": [
+    [
+     "Mia nonna parla sempre al telefono.",
+     "My grandma is always talking on the phone.",
+     "Ma grand-mère est toujours au téléphone."
+    ],
+    [
+     "Io parlo un po' di italiano.",
+     "I speak a little Italian.",
+     "Je parle un peu italien."
+    ]
+   ],
+   "festa": [
+    [
+     "Sabato c'è una festa in piazza.",
+     "On Saturday there's a festival in the square.",
+     "Samedi, il y a une fête sur la place."
+    ],
+    [
+     "La festa del paese dura tre giorni.",
+     "The village festival lasts three days.",
+     "La fête du village dure trois jours."
+    ]
+   ],
+   "aiuto": [
+    [
+     "Grazie per il tuo aiuto!",
+     "Thanks for your help!",
+     "Merci pour ton aide !"
+    ],
+    [
+     "Hai bisogno di aiuto con le valigie?",
+     "Do you need help with the suitcases?",
+     "Tu as besoin d'aide avec les valises ?"
+    ]
+   ],
+   "rinnovare": [
+    [
+     "Vogliamo rinnovare la cucina.",
+     "We want to renovate the kitchen.",
+     "Nous voulons rénover la cuisine."
+    ],
+    [
+     "Quest'anno rinnovo il bagno.",
+     "This year I'm renovating the bathroom.",
+     "Cette année, je rénove la salle de bain."
+    ]
+   ],
+   "pagava": [
+    [
+     "Quando ero piccolo, papà pagava sempre il gelato.",
+     "When I was little, Dad always paid for the ice cream.",
+     "Quand j'étais petit, papa payait toujours la glace."
+    ],
+    [
+     "Oggi pago io il caffè.",
+     "Today the coffee's on me.",
+     "Aujourd'hui, c'est moi qui paie le café."
+    ]
+   ],
+   "lavori": [
+    [
+     "In via Roma ci sono lavori.",
+     "There are roadworks on Via Roma.",
+     "Il y a des travaux via Roma."
+    ],
+    [
+     "I lavori in casa finiscono domani.",
+     "The work on the house ends tomorrow.",
+     "Les travaux à la maison se terminent demain."
+    ]
+   ],
+   "scelta": [
+    [
+     "Hai fatto una buona scelta.",
+     "You made a good choice.",
+     "Tu as fait un bon choix."
+    ],
+    [
+     "Al bar c'è tanta scelta di dolci.",
+     "The café has a big choice of pastries.",
+     "Au café, il y a beaucoup de choix de pâtisseries."
+    ]
+   ],
+   "coraggiosa": [
+    [
+     "Mia sorella è una ragazza coraggiosa.",
+     "My sister is a brave girl.",
+     "Ma sœur est une fille courageuse."
+    ],
+    [
+     "È stata una decisione coraggiosa.",
+     "It was a brave decision.",
+     "C'était une décision courageuse."
+    ]
+   ],
+   "mesi": [
+    [
+     "Vivo a Milano da sei mesi.",
+     "I've been living in Milan for six months.",
+     "J'habite à Milan depuis six mois."
+    ],
+    [
+     "Fra due mesi andiamo in vacanza.",
+     "In two months we're going on holiday.",
+     "Dans deux mois, nous partons en vacances."
+    ]
+   ],
+   "ha letto": [
+    [
+     "Marco ha letto il giornale al bar.",
+     "Marco read the paper at the café.",
+     "Marco a lu le journal au café."
+    ],
+    [
+     "La sera leggo un libro a letto.",
+     "In the evening I read a book in bed.",
+     "Le soir, je lis un livre au lit."
+    ]
+   ],
+   "conti": [
+    [
+     "Mio marito controlla i conti di casa.",
+     "My husband checks the household accounts.",
+     "Mon mari vérifie les comptes de la maison."
+    ],
+    [
+     "I conti del negozio vanno bene.",
+     "The shop's accounts are doing well.",
+     "Les comptes du magasin vont bien."
+    ]
+   ],
+   "ha chiamato": [
+    [
+     "Mia madre mi ha chiamato stamattina.",
+     "My mother called me this morning.",
+     "Ma mère m'a appelé ce matin."
+    ],
+    [
+     "Chiamo un taxi per la stazione.",
+     "I'm calling a taxi to the station.",
+     "J'appelle un taxi pour aller à la gare."
+    ]
+   ],
+   "imprese": [
+    [
+     "Molte imprese cercano nuovi lavoratori.",
+     "Many companies are looking for new workers.",
+     "Beaucoup d'entreprises cherchent de nouveaux employés."
+    ],
+    [
+     "Le piccole imprese chiudono ad agosto.",
+     "Small businesses close in August.",
+     "Les petites entreprises ferment en août."
+    ]
+   ],
+   "banche": [
+    [
+     "Le banche chiudono alle quattro.",
+     "The banks close at four.",
+     "Les banques ferment à seize heures."
+    ],
+    [
+     "Oggi le banche sono chiuse.",
+     "The banks are closed today.",
+     "Les banques sont fermées aujourd'hui."
+    ]
+   ],
+   "guadagnavano": [
+    [
+     "I miei nonni guadagnavano poco.",
+     "My grandparents earned very little.",
+     "Mes grands-parents gagnaient peu."
+    ],
+    [
+     "Guadagno abbastanza per vivere.",
+     "I earn enough to live on.",
+     "Je gagne assez pour vivre."
+    ]
+   ],
+   "truffe": [
+    [
+     "Attenzione alle truffe al telefono!",
+     "Watch out for phone scams!",
+     "Attention aux arnaques au téléphone !"
+    ],
+    [
+     "Le truffe online sono sempre di più.",
+     "There are more and more online scams.",
+     "Il y a de plus en plus d'arnaques en ligne."
+    ]
+   ],
+   "prezzo": [
+    [
+     "Il prezzo del caffè è salito.",
+     "The price of coffee has gone up.",
+     "Le prix du café a augmenté."
+    ],
+    [
+     "Qual è il prezzo di questa giacca?",
+     "What's the price of this jacket?",
+     "Quel est le prix de cette veste ?"
+    ]
+   ],
+   "alti": [
+    [
+     "Gli affitti a Milano sono alti.",
+     "Rents in Milan are high.",
+     "Les loyers à Milan sont élevés."
+    ],
+    [
+     "I prezzi in autostrada sono alti.",
+     "Prices on the motorway are high.",
+     "Les prix sur l'autoroute sont élevés."
+    ]
+   ],
+   "lasciare": [
+    [
+     "Puoi lasciare la bici qui.",
+     "You can leave your bike here.",
+     "Tu peux laisser ton vélo ici."
+    ],
+    [
+     "Lascio le chiavi alla vicina.",
+     "I leave the keys with my neighbour.",
+     "Je laisse les clés à la voisine."
+    ]
+   ],
+   "debiti": [
+    [
+     "Non mi piace avere debiti.",
+     "I don't like having debts.",
+     "Je n'aime pas avoir de dettes."
+    ],
+    [
+     "Paolo ha molti debiti con la banca.",
+     "Paolo owes the bank a lot of money.",
+     "Paolo a beaucoup de dettes auprès de la banque."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "guadagnavano",
+    "gr": "guadagnare",
+    "en": "to earn",
+    "fr": "gagner"
+   },
+   {
+    "word": "lasciare",
+    "gr": "lasciare",
+    "en": "to leave",
+    "fr": "laisser"
+   },
+   {
+    "word": "ha letto",
+    "gr": "leggere",
+    "en": "to read",
+    "fr": "lire"
+   },
+   {
+    "word": "truffe",
+    "gr": "truffe",
+    "en": "scams",
+    "fr": "arnaques"
+   },
+   {
+    "word": "scelta",
+    "gr": "scelta",
+    "en": "choice",
+    "fr": "choix"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove parla Giorgetti?",
+    "choices": [
+     "Ad Atreju, a Roma",
+     "Sulla Luna",
+     "In una piscina"
+    ],
+    "quote": "A Roma parla ad Atreju, la festa del partito Fratelli d'Italia.",
+    "quote_en": "In Rome, he speaks at Atreju, the festival of the Brothers of Italy party."
+   },
+   {
+    "q": "Dopo quanti mesi il ministro ha letto i conti dello Stato?",
+    "choices": [
+     "Dopo due mesi",
+     "Dopo cento anni",
+     "Dopo cinque minuti"
+    ],
+    "quote": "Dopo due mesi di governo, il ministro ha letto i conti dello Stato.",
+    "quote_en": "After two months in government, the minister read the State's accounts."
+   },
+   {
+    "q": "Per quanti soldi c'erano truffe?",
+    "choices": [
+     "Più di 10 miliardi di euro",
+     "Due euro",
+     "Il prezzo di un caffè"
+    ],
+    "quote": "Ma c'erano anche truffe per più di 10 miliardi di euro.",
+    "quote_en": "But there were also scams worth more than 10 billion euros."
+   }
+  ]
  }
 ]

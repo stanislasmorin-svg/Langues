@@ -339,6 +339,10 @@
   "fr": "déplacer",
   "en": "to move"
  },
+ "μετράω": {
+  "fr": "mesurer, compter",
+  "en": "to measure, to count"
+ },
  "μιλάω": {
   "fr": "parler",
   "en": "to talk"
@@ -522,6 +526,10 @@
  "συναντιέμαι": {
   "fr": "se retrouver",
   "en": "to meet"
+ },
+ "συνεχίζω": {
+  "fr": "continuer",
+  "en": "to continue"
  },
  "σχεδιάζω": {
   "fr": "concevoir, prévoir",
