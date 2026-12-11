@@ -23024,5 +23024,383 @@
     "quote_en": "The state helps with money for fuel."
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Η Αθήνα αγαπάει το ιαπωνικό φαγητό",
+  "title_fr": "Athènes adore la cuisine japonaise",
+  "title_en": "Athens loves Japanese food",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/tropos-zois/gefsi/japanification-i-athina-thelei-ramen-motsi-kai-matsa-poy-tha-breis-ta-kalytera"
+  },
+  "paragraphs": [
+   "Η Αθήνα **αγαπάει** (loves) την Ιαπωνία. Πολλοί **νέοι** (young people) **ψάχνουν** (look for) **ιαπωνικό** (Japanese) **φαγητό** (food). Θέλουν ράμεν, μότσι και μάτσα. Η LiFO **γράφει** (writes) πού **θα βρεις** (you will find) τα **καλύτερα** (best ones).",
+   "Το ράμεν είναι μια **ζεστή** (hot) **σούπα** (soup) με **μακαρόνια** (noodles). **Μπορείς** (you can) να το **φας** (eat) στο Tanpopo, στην **οδό** (street) Αριστείδου. Το Kuchisabishii είναι στο Κουκάκι. Στο Χαλάνδρι υπάρχει ένα **μικρό** (small) **μαγαζί** (shop) για γιόζα. **Λέγεται** (it is called) Kazaguruma, **δηλαδή** (that is) **ανεμόμυλος** (windmill).",
+   "Ο **σεφ** (chef) Άρης Βεζένες έχει το Ekiben. Εκεί το φαγητό **θυμίζει** (reminds of) τα μπέντο της Ιαπωνίας. Αυτά είναι **κουτιά** (boxes) με φαγητό. Ο **κόσμος** (people) τα **αγοράζει** (buys) στους **σταθμούς** (stations) του **τρένου** (train).",
+   "Τα μότσι είναι μικρά **γλυκά** (sweets) από **ρύζι** (rice). Το Mochi Athens είναι στο Σύνταγμα. Στο Kumagera τα **φτιάχνουν** (make) με το **χέρι** (hand).",
+   "Το μάτσα είναι ένα **πράσινο** (green) **τσάι** (tea). Στο Brush Athens το **πίνεις** (drink) με **φιστίκι** (pistachio) Αιγίνης. Το To Tsai είναι στο Κολωνάκι. Για ιαπωνικά **ψώνια** (shopping) **υπάρχει** (there is) το Ikigai, στην οδό Σκουφά."
+  ],
+  "paragraphs_en": [
+   "Athens loves Japan. Many young people look for Japanese food. They want ramen, mochi and matcha. LiFO writes where you will find the best ones.",
+   "Ramen is a hot soup with noodles. You can eat it at Tanpopo, on Aristidou Street. Kuchisabishii is in Koukaki. In Chalandri there is a small shop for gyoza. It is called Kazaguruma, which means \"windmill\".",
+   "Chef Aris Vezenes has Ekiben. There, the food reminds you of Japanese bento. These are boxes of food. People buy them at train stations.",
+   "Mochi are small sweets made of rice. Mochi Athens is in Syntagma. At Kumagera they make them by hand.",
+   "Matcha is a green tea. At Brush Athens you drink it with Aegina pistachio. To Tsai is in Kolonaki. For Japanese shopping, there is Ikigai, on Skoufa Street."
+  ],
+  "fr": {
+   "αγαπάει": "aime, adore",
+   "νέοι": "jeunes",
+   "ψάχνουν": "cherchent",
+   "ιαπωνικό": "japonais",
+   "φαγητό": "nourriture, cuisine",
+   "γράφει": "écrit",
+   "θα βρεις": "tu trouveras",
+   "καλύτερα": "les meilleurs",
+   "ζεστή": "chaude",
+   "σούπα": "soupe",
+   "μακαρόνια": "nouilles, pâtes",
+   "φας": "manger",
+   "οδό": "rue",
+   "μικρό": "petit",
+   "μαγαζί": "boutique, magasin",
+   "Λέγεται": "il s'appelle",
+   "δηλαδή": "c'est-à-dire",
+   "ανεμόμυλος": "moulin à vent",
+   "σεφ": "chef",
+   "θυμίζει": "rappelle",
+   "κουτιά": "boîtes",
+   "κόσμος": "les gens",
+   "αγοράζει": "achète",
+   "σταθμούς": "gares",
+   "τρένου": "du train",
+   "γλυκά": "douceurs, gâteaux",
+   "ρύζι": "riz",
+   "φτιάχνουν": "font, fabriquent",
+   "χέρι": "main",
+   "πράσινο": "vert",
+   "τσάι": "thé",
+   "πίνεις": "tu bois",
+   "φιστίκι": "pistache",
+   "ψώνια": "courses, achats",
+   "υπάρχει": "il y a",
+   "Μπορείς": "tu peux"
+  },
+  "lemma": {
+   "αγαπάει": "αγαπάω",
+   "ψάχνουν": "ψάχνω",
+   "γράφει": "γράφω",
+   "θα βρεις": "βρίσκω",
+   "φας": "τρώω",
+   "αγοράζει": "αγοράζω",
+   "φτιάχνουν": "φτιάχνω",
+   "πίνεις": "πίνω"
+  },
+  "examples": {
+   "αγαπάει": [
+    [
+     "Η γιαγιά αγαπάει τα λουλούδια.",
+     "Grandma loves flowers.",
+     "Grand-mère adore les fleurs."
+    ],
+    [
+     "Σ' αγαπάω πολύ, μαμά.",
+     "I love you very much, Mum.",
+     "Je t'aime beaucoup, maman."
+    ]
+   ],
+   "ψάχνουν": [
+    [
+     "Οι τουρίστες ψάχνουν το μετρό.",
+     "The tourists are looking for the metro.",
+     "Les touristes cherchent le métro."
+    ],
+    [
+     "Πάντα ψάχνω τα κλειδιά μου.",
+     "I'm always looking for my keys.",
+     "Je cherche toujours mes clés."
+    ]
+   ],
+   "φαγητό": [
+    [
+     "Το φαγητό είναι έτοιμο!",
+     "The food is ready!",
+     "Le repas est prêt !"
+    ],
+    [
+     "Το φαγητό της μαμάς είναι το καλύτερο.",
+     "Mum's food is the best.",
+     "La cuisine de maman est la meilleure."
+    ]
+   ],
+   "γράφει": [
+    [
+     "Η Μαρία γράφει ένα μήνυμα.",
+     "Maria is writing a message.",
+     "Maria écrit un message."
+    ],
+    [
+     "Τώρα γράφω τη λίστα για τα ψώνια.",
+     "Now I'm writing the shopping list.",
+     "Là, j'écris la liste de courses."
+    ]
+   ],
+   "θα βρεις": [
+    [
+     "Στο ψυγείο θα βρεις γάλα.",
+     "You'll find milk in the fridge.",
+     "Tu trouveras du lait dans le frigo."
+    ],
+    [
+     "Δεν βρίσκω το κινητό μου.",
+     "I can't find my phone.",
+     "Je ne trouve pas mon portable."
+    ]
+   ],
+   "ζεστή": [
+    [
+     "Προσοχή, η πίτα είναι ζεστή!",
+     "Careful, the pie is hot!",
+     "Attention, la tourte est chaude !"
+    ],
+    [
+     "Θέλω μια ζεστή κουβέρτα.",
+     "I want a warm blanket.",
+     "Je veux une couverture chaude."
+    ]
+   ],
+   "σούπα": [
+    [
+     "Το βράδυ τρώμε σούπα.",
+     "In the evening we eat soup.",
+     "Le soir, on mange de la soupe."
+    ],
+    [
+     "Η σούπα θέλει λίγο αλάτι.",
+     "The soup needs a little salt.",
+     "La soupe a besoin d'un peu de sel."
+    ]
+   ],
+   "φας": [
+    [
+     "Τι θα φας απόψε;",
+     "What will you eat tonight?",
+     "Qu'est-ce que tu vas manger ce soir ?"
+    ],
+    [
+     "Το πρωί τρώω ψωμί με μέλι.",
+     "In the morning I eat bread with honey.",
+     "Le matin, je mange du pain avec du miel."
+    ]
+   ],
+   "μικρό": [
+    [
+     "Το διαμέρισμα είναι μικρό.",
+     "The flat is small.",
+     "L'appartement est petit."
+    ],
+    [
+     "Έχουμε ένα μικρό μπαλκόνι.",
+     "We have a small balcony.",
+     "Nous avons un petit balcon."
+    ]
+   ],
+   "μαγαζί": [
+    [
+     "Το μαγαζί ανοίγει στις εννιά.",
+     "The shop opens at nine.",
+     "La boutique ouvre à neuf heures."
+    ],
+    [
+     "Αυτό το μαγαζί έχει ωραία ρούχα.",
+     "This shop has nice clothes.",
+     "Cette boutique a de beaux vêtements."
+    ]
+   ],
+   "κουτιά": [
+    [
+     "Βάλε τα κουτιά στο αυτοκίνητο.",
+     "Put the boxes in the car.",
+     "Mets les cartons dans la voiture."
+    ],
+    [
+     "Τα κουτιά είναι πολύ βαριά.",
+     "The boxes are very heavy.",
+     "Les cartons sont très lourds."
+    ]
+   ],
+   "αγοράζει": [
+    [
+     "Ο μπαμπάς αγοράζει ψωμί.",
+     "Dad is buying bread.",
+     "Papa achète du pain."
+    ],
+    [
+     "Πάντα αγοράζω φρούτα από τη λαϊκή.",
+     "I always buy fruit at the street market.",
+     "J'achète toujours mes fruits au marché."
+    ]
+   ],
+   "σταθμούς": [
+    [
+     "Το τρένο σταματάει σε πολλούς σταθμούς.",
+     "The train stops at many stations.",
+     "Le train s'arrête dans beaucoup de gares."
+    ],
+    [
+     "Ξέρεις τους σταθμούς του μετρό;",
+     "Do you know the metro stations?",
+     "Tu connais les stations de métro ?"
+    ]
+   ],
+   "τρένου": [
+    [
+     "Το εισιτήριο του τρένου είναι φθηνό.",
+     "The train ticket is cheap.",
+     "Le billet de train est bon marché."
+    ],
+    [
+     "Η πόρτα του τρένου ανοίγει.",
+     "The train door is opening.",
+     "La porte du train s'ouvre."
+    ]
+   ],
+   "γλυκά": [
+    [
+     "Τα παιδιά θέλουν γλυκά.",
+     "The children want sweets.",
+     "Les enfants veulent des bonbons."
+    ],
+    [
+     "Τα γλυκά του ζαχαροπλαστείου είναι νόστιμα.",
+     "The pastry shop's cakes are tasty.",
+     "Les gâteaux de la pâtisserie sont délicieux."
+    ]
+   ],
+   "ρύζι": [
+    [
+     "Σήμερα μαγειρεύω ρύζι με κοτόπουλο.",
+     "Today I'm cooking rice with chicken.",
+     "Aujourd'hui je cuisine du riz au poulet."
+    ],
+    [
+     "Το ρύζι θέλει είκοσι λεπτά.",
+     "The rice needs twenty minutes.",
+     "Le riz a besoin de vingt minutes."
+    ]
+   ],
+   "φτιάχνουν": [
+    [
+     "Οι γείτονες φτιάχνουν κουλουράκια.",
+     "The neighbours are making biscuits.",
+     "Les voisins font des petits gâteaux."
+    ],
+    [
+     "Κάθε πρωί φτιάχνω καφέ για όλους.",
+     "Every morning I make coffee for everyone.",
+     "Chaque matin, je fais du café pour tout le monde."
+    ]
+   ],
+   "χέρι": [
+    [
+     "Δώσε μου το χέρι σου.",
+     "Give me your hand.",
+     "Donne-moi ta main."
+    ],
+    [
+     "Με πονάει το χέρι μου.",
+     "My hand hurts.",
+     "J'ai mal à la main."
+    ]
+   ],
+   "πίνεις": [
+    [
+     "Τι καφέ πίνεις;",
+     "What coffee do you drink?",
+     "Quel café tu bois ?"
+    ],
+    [
+     "Το καλοκαίρι πίνω πολύ νερό.",
+     "In summer I drink a lot of water.",
+     "En été, je bois beaucoup d'eau."
+    ]
+   ],
+   "ψώνια": [
+    [
+     "Κάνω ψώνια το Σάββατο.",
+     "I do the shopping on Saturday.",
+     "Je fais les courses le samedi."
+    ],
+    [
+     "Τα ψώνια είναι στην κουζίνα.",
+     "The shopping is in the kitchen.",
+     "Les courses sont dans la cuisine."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ψάχνουν",
+    "gr": "ψάχνω",
+    "en": "to look for",
+    "fr": "chercher"
+   },
+   {
+    "word": "φτιάχνουν",
+    "gr": "φτιάχνω",
+    "en": "to make",
+    "fr": "faire, fabriquer"
+   },
+   {
+    "word": "θα βρεις",
+    "gr": "βρίσκω",
+    "en": "to find",
+    "fr": "trouver"
+   },
+   {
+    "word": "κουτιά",
+    "gr": "κουτιά",
+    "en": "boxes",
+    "fr": "boîtes"
+   },
+   {
+    "word": "σταθμούς",
+    "gr": "σταθμούς",
+    "en": "stations",
+    "fr": "gares"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πού είναι το Kuchisabishii;",
+    "choices": [
+     "Στο Κουκάκι",
+     "Στο φεγγάρι",
+     "Στη μέση της θάλασσας"
+    ],
+    "quote": "Το Kuchisabishii είναι στο Κουκάκι.",
+    "quote_en": "Kuchisabishii is in Koukaki."
+   },
+   {
+    "q": "Πού αγοράζει ο κόσμος τα μπέντο στην Ιαπωνία;",
+    "choices": [
+     "Στους σταθμούς του τρένου",
+     "Στον οδοντίατρο",
+     "Στην κορυφή του βουνού"
+    ],
+    "quote": "Ο κόσμος τα αγοράζει στους σταθμούς του τρένου.",
+    "quote_en": "People buy them at train stations."
+   },
+   {
+    "q": "Από τι είναι τα μότσι;",
+    "choices": [
+     "Από ρύζι",
+     "Από πέτρα",
+     "Από χαρτί"
+    ],
+    "quote": "Τα μότσι είναι μικρά γλυκά από ρύζι.",
+    "quote_en": "Mochi are small sweets made of rice."
+   }
+  ]
  }
 ]

@@ -3,6 +3,10 @@
   "fr": "venir",
   "en": "to come"
  },
+ "αγαπάω": {
+  "fr": "aimer",
+  "en": "to love"
+ },
  "αγοράζω": {
   "fr": "acheter",
   "en": "to buy"
@@ -399,6 +403,10 @@
   "fr": "tomber",
   "en": "to fall"
  },
+ "πίνω": {
+  "fr": "boire",
+  "en": "to drink"
+ },
  "παίζω": {
   "fr": "jouer",
   "en": "to play"
@@ -562,6 +570,10 @@
  "τραγουδώ": {
   "fr": "chanter",
   "en": "to sing"
+ },
+ "τρώω": {
+  "fr": "manger",
+  "en": "to eat"
  },
  "τυπώνομαι": {
   "fr": "être imprimé",

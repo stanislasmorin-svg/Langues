@@ -15084,5 +15084,381 @@
     "quote_en": "But there were also scams worth more than 10 billion euros."
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Arriva Santa Lucia",
+  "title_fr": "Sainte-Lucie arrive",
+  "title_en": "Saint Lucy is coming",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/santa-lucia-eventi-italia-2026/612263/"
+  },
+  "paragraphs": [
+   "In molte parti d'Italia, a dicembre **arriva** (comes) Santa Lucia. Per tanti **bambini** (children) è più **importante** (important) di Babbo Natale. Nel 2026 la **festa** (feast day) **cade** (falls) di **domenica** (Sunday), il 13 dicembre.",
+   "A Siracusa Santa Lucia è **nata** (was born). Qui le persone **portano** (carry) una **statua** (statue) d'**argento** (silver) tra la **gente** (crowd). La statua **va** (goes) dal Duomo alla **chiesa** (church) di Santa Lucia. **Resta** (it stays) lì fino al 20 dicembre. Il **dolce** (sweet) della festa è la cuccìa.",
+   "In Trentino Santa Lucia porta i **regali** (presents) ai bambini. A Trento c'è una **grande** (big) **fiera** (fair) con **circa** (about) 350 **bancarelle** (stalls). A Nurachi, in Sardegna, c'è un grande **falò** (bonfire) e la gente **balla** (dances).",
+   "Anche Verona **festeggia** (celebrates) la santa. Una **vecchia** (old) **leggenda** (legend) **racconta** (tells) di bambini **malati** (sick) agli **occhi** (eyes). I bambini **guariscono** (get better). Poi **trovano** (find) le loro **scarpe** (shoes) **piene** (full) di dolci. A Verona ci sono circa 180 bancarelle tra piazza Bra e via Roma.",
+   "A Bergamo ci sono **spettacoli** (shows) di **burattini** (puppets). C'è anche un **ufficio** (office) postale per le **lettere** (letters) a Santa Lucia."
+  ],
+  "paragraphs_en": [
+   "In many parts of Italy, Saint Lucy comes in December. For many children she is more important than Father Christmas. In 2026 the feast day falls on a Sunday, 13 December.",
+   "Saint Lucy was born in Syracuse. Here people carry a silver statue through the crowd. The statue goes from the cathedral to the church of Saint Lucy. It stays there until 20 December. The sweet of the feast is cuccìa.",
+   "In Trentino, Saint Lucy brings presents to the children. In Trento there is a big fair with about 350 stalls. In Nurachi, in Sardinia, there is a big bonfire and people dance.",
+   "Verona celebrates the saint too. An old legend tells of children with sick eyes. The children get better. Then they find their shoes full of sweets. In Verona there are about 180 stalls between Piazza Bra and Via Roma.",
+   "In Bergamo there are puppet shows. There is also a post office for letters to Saint Lucy."
+  ],
+  "fr": {
+   "arriva": "arrive",
+   "bambini": "enfants",
+   "importante": "importante",
+   "festa": "fête",
+   "cade": "tombe",
+   "domenica": "dimanche",
+   "nata": "née",
+   "portano": "portent",
+   "statua": "statue",
+   "argento": "argent",
+   "gente": "foule, gens",
+   "va": "va",
+   "chiesa": "église",
+   "Resta": "elle reste",
+   "dolce": "douceur, dessert",
+   "regali": "cadeaux",
+   "grande": "grand",
+   "fiera": "foire",
+   "circa": "environ",
+   "bancarelle": "stands, étals",
+   "falò": "feu de joie",
+   "balla": "danse",
+   "festeggia": "fête, célèbre",
+   "vecchia": "vieille",
+   "leggenda": "légende",
+   "racconta": "raconte",
+   "malati": "malades",
+   "occhi": "yeux",
+   "guariscono": "guérissent",
+   "trovano": "trouvent",
+   "scarpe": "chaussures",
+   "piene": "pleines",
+   "spettacoli": "spectacles",
+   "burattini": "marionnettes",
+   "ufficio": "bureau",
+   "lettere": "lettres"
+  },
+  "lemma": {
+   "portano": "portare",
+   "Resta": "restare",
+   "balla": "ballare",
+   "festeggia": "festeggiare",
+   "racconta": "raccontare",
+   "trovano": "trovare"
+  },
+  "examples": {
+   "bambini": [
+    [
+     "I bambini giocano in piazza.",
+     "The children are playing in the square.",
+     "Les enfants jouent sur la place."
+    ],
+    [
+     "Domani i bambini non vanno a scuola.",
+     "Tomorrow the children aren't going to school.",
+     "Demain, les enfants ne vont pas à l'école."
+    ]
+   ],
+   "festa": [
+    [
+     "Sabato c'è una festa da Marco.",
+     "There's a party at Marco's on Saturday.",
+     "Samedi, il y a une fête chez Marco."
+    ],
+    [
+     "La festa finisce a mezzanotte.",
+     "The party ends at midnight.",
+     "La fête finit à minuit."
+    ]
+   ],
+   "domenica": [
+    [
+     "La domenica mangiamo dalla nonna.",
+     "On Sundays we eat at Grandma's.",
+     "Le dimanche, on mange chez mamie."
+    ],
+    [
+     "Il museo è chiuso domenica.",
+     "The museum is closed on Sunday.",
+     "Le musée est fermé dimanche."
+    ]
+   ],
+   "portano": [
+    [
+     "I nonni portano i bambini al parco.",
+     "The grandparents take the children to the park.",
+     "Les grands-parents emmènent les enfants au parc."
+    ],
+    [
+     "Io porto il vino alla cena.",
+     "I'm bringing the wine to dinner.",
+     "J'apporte le vin au dîner."
+    ]
+   ],
+   "statua": [
+    [
+     "In piazza c'è una statua famosa.",
+     "There's a famous statue in the square.",
+     "Il y a une statue célèbre sur la place."
+    ],
+    [
+     "Facciamo una foto vicino alla statua.",
+     "Let's take a photo near the statue.",
+     "On prend une photo près de la statue."
+    ]
+   ],
+   "argento": [
+    [
+     "Ho un anello d'argento.",
+     "I have a silver ring.",
+     "J'ai une bague en argent."
+    ],
+    [
+     "Questa collana è d'argento.",
+     "This necklace is silver.",
+     "Ce collier est en argent."
+    ]
+   ],
+   "chiesa": [
+    [
+     "La chiesa è in fondo alla strada.",
+     "The church is at the end of the street.",
+     "L'église est au bout de la rue."
+    ],
+    [
+     "La chiesa apre alle otto.",
+     "The church opens at eight.",
+     "L'église ouvre à huit heures."
+    ]
+   ],
+   "Resta": [
+    [
+     "Resta qui, torno subito!",
+     "Stay here, I'll be right back!",
+     "Reste ici, je reviens tout de suite !"
+    ],
+    [
+     "Stasera io resto a casa.",
+     "Tonight I'm staying at home.",
+     "Ce soir, je reste à la maison."
+    ]
+   ],
+   "dolce": [
+    [
+     "Per me un dolce, per favore.",
+     "A dessert for me, please.",
+     "Pour moi un dessert, s'il vous plaît."
+    ],
+    [
+     "Questo dolce è troppo buono!",
+     "This dessert is so good!",
+     "Ce dessert est trop bon !"
+    ]
+   ],
+   "regali": [
+    [
+     "Compro i regali di Natale.",
+     "I'm buying the Christmas presents.",
+     "J'achète les cadeaux de Noël."
+    ],
+    [
+     "I regali sono sotto l'albero.",
+     "The presents are under the tree.",
+     "Les cadeaux sont sous le sapin."
+    ]
+   ],
+   "fiera": [
+    [
+     "Domenica andiamo alla fiera.",
+     "On Sunday we're going to the fair.",
+     "Dimanche, on va à la foire."
+    ],
+    [
+     "La fiera è piena di gente.",
+     "The fair is full of people.",
+     "La foire est pleine de monde."
+    ]
+   ],
+   "bancarelle": [
+    [
+     "Al mercato ci sono tante bancarelle.",
+     "There are lots of stalls at the market.",
+     "Il y a plein d'étals au marché."
+    ],
+    [
+     "Le bancarelle aprono alle nove.",
+     "The stalls open at nine.",
+     "Les stands ouvrent à neuf heures."
+    ]
+   ],
+   "balla": [
+    [
+     "Mia sorella balla molto bene.",
+     "My sister dances very well.",
+     "Ma sœur danse très bien."
+    ],
+    [
+     "Io ballo solo alle feste.",
+     "I only dance at parties.",
+     "Je ne danse qu'aux fêtes."
+    ]
+   ],
+   "festeggia": [
+    [
+     "Luca festeggia il compleanno al bar.",
+     "Luca is celebrating his birthday at the bar.",
+     "Luca fête son anniversaire au bar."
+    ],
+    [
+     "Io festeggio con gli amici.",
+     "I'm celebrating with friends.",
+     "Je fais la fête avec des amis."
+    ]
+   ],
+   "racconta": [
+    [
+     "Il nonno racconta sempre storie.",
+     "Grandpa always tells stories.",
+     "Grand-père raconte toujours des histoires."
+    ],
+    [
+     "Ti racconto tutto domani.",
+     "I'll tell you everything tomorrow.",
+     "Je te raconte tout demain."
+    ]
+   ],
+   "malati": [
+    [
+     "Oggi i bambini sono malati.",
+     "Today the children are sick.",
+     "Aujourd'hui, les enfants sont malades."
+    ],
+    [
+     "Siamo tutti malati in famiglia.",
+     "Everyone in the family is sick.",
+     "Toute la famille est malade."
+    ]
+   ],
+   "occhi": [
+    [
+     "Hai gli occhi stanchi.",
+     "Your eyes look tired.",
+     "Tu as les yeux fatigués."
+    ],
+    [
+     "Chiudi gli occhi un momento.",
+     "Close your eyes for a moment.",
+     "Ferme les yeux un instant."
+    ]
+   ],
+   "trovano": [
+    [
+     "Non trovano le chiavi di casa.",
+     "They can't find the house keys.",
+     "Ils ne trouvent pas les clés de la maison."
+    ],
+    [
+     "Non trovo il mio telefono.",
+     "I can't find my phone.",
+     "Je ne trouve pas mon téléphone."
+    ]
+   ],
+   "scarpe": [
+    [
+     "Queste scarpe sono comode.",
+     "These shoes are comfortable.",
+     "Ces chaussures sont confortables."
+    ],
+    [
+     "Togli le scarpe, per favore.",
+     "Take off your shoes, please.",
+     "Enlève tes chaussures, s'il te plaît."
+    ]
+   ],
+   "lettere": [
+    [
+     "Oggi ci sono due lettere per te.",
+     "Today there are two letters for you.",
+     "Aujourd'hui, il y a deux lettres pour toi."
+    ],
+    [
+     "Metto le lettere sul tavolo.",
+     "I'm putting the letters on the table.",
+     "Je pose les lettres sur la table."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "festeggia",
+    "gr": "festeggiare",
+    "en": "to celebrate",
+    "fr": "fêter"
+   },
+   {
+    "word": "racconta",
+    "gr": "raccontare",
+    "en": "to tell",
+    "fr": "raconter"
+   },
+   {
+    "word": "Resta",
+    "gr": "restare",
+    "en": "to stay",
+    "fr": "rester"
+   },
+   {
+    "word": "bancarelle",
+    "gr": "bancarelle",
+    "en": "stalls",
+    "fr": "stands, étals"
+   },
+   {
+    "word": "scarpe",
+    "gr": "scarpe",
+    "en": "shoes",
+    "fr": "chaussures"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quante bancarelle ci sono alla fiera di Trento?",
+    "choices": [
+     "Circa 350",
+     "Una sola",
+     "Un milione"
+    ],
+    "quote": "A Trento c'è una grande fiera con circa 350 bancarelle.",
+    "quote_en": "In Trento there is a big fair with about 350 stalls."
+   },
+   {
+    "q": "Fino a quando resta la statua nella chiesa?",
+    "choices": [
+     "Fino al 20 dicembre",
+     "Fino ad agosto",
+     "Per cinque minuti"
+    ],
+    "quote": "Resta lì fino al 20 dicembre.",
+    "quote_en": "It stays there until 20 December."
+   },
+   {
+    "q": "Come sono le scarpe dei bambini?",
+    "choices": [
+     "Piene di dolci",
+     "Piene di sabbia",
+     "Piene di pesci"
+    ],
+    "quote": "Poi trovano le loro scarpe piene di dolci.",
+    "quote_en": "Then they find their shoes full of sweets."
+   }
+  ]
  }
 ]
