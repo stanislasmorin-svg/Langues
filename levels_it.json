@@ -79,6 +79,10 @@
   "base": "Oggi",
   "level": "A1"
  },
+ "Resta": {
+  "base": "restare",
+  "level": "A1"
+ },
  "Sabato": {
   "base": "Sabato",
   "level": "A1"
@@ -275,6 +279,10 @@
   "base": "arbitro",
   "level": "C1"
  },
+ "argento": {
+  "base": "argento",
+  "level": "C1"
+ },
  "aria": {
   "base": "aria",
   "level": "A2"
@@ -335,6 +343,10 @@
   "base": "bagnato",
   "level": "C2"
  },
+ "balla": {
+  "base": "ballare",
+  "level": "C1"
+ },
  "ballano": {
   "base": "ballare",
   "level": "C1"
@@ -350,6 +362,10 @@
  "bambini": {
   "base": "bambino",
   "level": "A1"
+ },
+ "bancarelle": {
+  "base": "bancarelle",
+  "level": "C2+"
  },
  "banche": {
   "base": "banca",
@@ -815,6 +831,10 @@
   "base": "dolce",
   "level": "A2"
  },
+ "domenica": {
+  "base": "domenica",
+  "level": "A1"
+ },
  "dura": {
   "base": "durare",
   "level": "A2"
@@ -1275,6 +1295,10 @@
   "base": "lettera",
   "level": "A1"
  },
+ "lettere": {
+  "base": "lettera",
+  "level": "A1"
+ },
  "lezione": {
   "base": "lezione",
   "level": "A2"
@@ -1330,6 +1354,10 @@
  "maiale": {
   "base": "maiale",
   "level": "A2"
+ },
+ "malati": {
+  "base": "malato",
+  "level": "B2"
  },
  "mangiano": {
   "base": "mangiare",
@@ -1951,6 +1979,10 @@
   "base": "rata",
   "level": "C2"
  },
+ "regali": {
+  "base": "regalo",
+  "level": "B2"
+ },
  "regista": {
   "base": "regista",
   "level": "A2"
@@ -2350,6 +2382,10 @@
  "stanno": {
   "base": "stare",
   "level": "A1"
+ },
+ "statua": {
+  "base": "statua",
+  "level": "C1"
  },
  "statue": {
   "base": "statua",
