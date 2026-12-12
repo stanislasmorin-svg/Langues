@@ -171,6 +171,10 @@
   "base": "albero",
   "level": "B1"
  },
+ "albero di Natale": {
+  "base": "albero di Natale",
+  "level": "B1"
+ },
  "all'aperto": {
   "base": "a il aperto",
   "level": "C2+"
@@ -241,6 +245,10 @@
  },
  "anno": {
   "base": "anno",
+  "level": "A1"
+ },
+ "antica": {
+  "base": "antico",
   "level": "A1"
  },
  "antico": {
@@ -1359,6 +1367,10 @@
   "base": "malato",
   "level": "B2"
  },
+ "mangia": {
+  "base": "mangiare",
+  "level": "A2"
+ },
  "mangiano": {
   "base": "mangiare",
   "level": "A2"
@@ -1751,6 +1763,10 @@
   "base": "piacere",
   "level": "A1"
  },
+ "piatti": {
+  "base": "piatto",
+  "level": "B1"
+ },
  "piazza": {
   "base": "piazza",
   "level": "A2"
@@ -1929,6 +1945,10 @@
  },
  "punti": {
   "base": "punto",
+  "level": "A1"
+ },
+ "può": {
+  "base": "potere",
   "level": "A1"
  },
  "quadri": {
@@ -2116,6 +2136,10 @@
   "level": "B2"
  },
  "sceglie": {
+  "base": "scegliere",
+  "level": "A1"
+ },
+ "scegliere": {
   "base": "scegliere",
   "level": "A1"
  },
