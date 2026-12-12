@@ -187,6 +187,10 @@
   "fr": "faire confiance",
   "en": "to trust"
  },
+ "εμφανίζομαι": {
+  "fr": "apparaître, se présenter",
+  "en": "to appear, to show up"
+ },
  "εξηγώ": {
   "fr": "expliquer",
   "en": "to explain"
@@ -398,6 +402,10 @@
  "ξοδεύω": {
   "fr": "dépenser",
   "en": "to spend"
+ },
+ "οργανώνω": {
+  "fr": "organiser",
+  "en": "to organize"
  },
  "πέφτω": {
   "fr": "tomber",

@@ -15460,5 +15460,383 @@
     "quote_en": "Then they find their shoes full of sweets."
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Le sagre del fine settimana",
+  "title_fr": "Les fêtes gourmandes du week-end",
+  "title_en": "This weekend's food festivals",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/sagre-weekend-11-12-13-dicembre-2026-italia/612341/"
+  },
+  "paragraphs": [
+   "Questo **fine settimana** (weekend), dall'11 al 13 dicembre, l'Italia **festeggia** (celebrates) con il **cibo** (food). In tante **città** (towns) ci sono le **sagre** (food festivals). Una sagra è una **festa** (party) dove la gente **mangia** (eats) i **piatti** (dishes) del posto.",
+   "A Nurachi, in Sardegna, c'è la festa di Santa Lucia. Sabato sera la gente **accende** (lights) un grande **falò** (bonfire) nella **piazza** (square) della **chiesa** (church). Ci sono **anguille** (eels) **arrosto** (roast) e **porchetta** (roast pork).",
+   "A Casumaro, vicino a Ferrara, le **lumache** (snails) sono le **regine** (queens) della festa. C'è anche un **dolce** (dessert) **strano** (strange): un piccolo **tartufo** (truffle) di lumaca al **cioccolato** (chocolate), con il **profumo** (scent) di rum. Chi non **ama** (loves) le lumache **può** (can) **scegliere** (choose) un altro menù.",
+   "A Roma, all'Atlantico Live, ci sono i Japan Days. Cento **espositori** (exhibitors) **portano** (bring) il Giappone in città. Si possono **assaggiare** (taste) onigiri, takoyaki e sakè.",
+   "A Morozzo, in Piemonte, c'è la **fiera** (fair) del **cappone** (capon). È una festa molto **antica** (old): **nasce** (was born) all'inizio del Novecento. A Cerveteri, vicino a Roma, le famiglie mangiano **pizzette** (little pizzas) **fritte** (fried). Domenica **pomeriggio** (afternoon) si accende l'**albero di Natale** (Christmas tree)."
+  ],
+  "paragraphs_en": [
+   "This weekend, from 11 to 13 December, Italy celebrates with food. In many towns there are \"sagre\". A sagra is a party where people eat the local dishes.",
+   "In Nurachi, in Sardinia, there is the Saint Lucy festival. On Saturday evening people light a big bonfire in the church square. There is roast eel and porchetta.",
+   "In Casumaro, near Ferrara, snails are the queens of the festival. There is also a strange dessert: a little snail truffle with chocolate and a hint of rum. Anyone who doesn't love snails can choose another menu.",
+   "In Rome, at Atlantico Live, there are the Japan Days. A hundred exhibitors bring Japan to the city. You can taste onigiri, takoyaki and sake.",
+   "In Morozzo, in Piedmont, there is the capon fair. It is a very old festival: it was born at the start of the 1900s. In Cerveteri, near Rome, families eat little fried pizzas. On Sunday afternoon the Christmas tree is lit."
+  ],
+  "fr": {
+   "fine settimana": "week-end",
+   "festeggia": "fête",
+   "cibo": "nourriture",
+   "città": "villes",
+   "sagre": "fêtes gourmandes (sagre)",
+   "festa": "fête",
+   "mangia": "mange",
+   "piatti": "plats",
+   "accende": "allume",
+   "falò": "feu de joie",
+   "piazza": "place",
+   "chiesa": "église",
+   "anguille": "anguilles",
+   "arrosto": "rôties",
+   "porchetta": "porchetta (porc rôti)",
+   "lumache": "escargots",
+   "regine": "reines",
+   "dolce": "dessert",
+   "strano": "étrange",
+   "tartufo": "truffe",
+   "cioccolato": "chocolat",
+   "profumo": "parfum",
+   "ama": "aime",
+   "può": "peut",
+   "scegliere": "choisir",
+   "espositori": "exposants",
+   "portano": "apportent",
+   "assaggiare": "goûter",
+   "fiera": "foire",
+   "cappone": "chapon",
+   "antica": "ancienne",
+   "nasce": "est née",
+   "pizzette": "petites pizzas",
+   "fritte": "frites",
+   "pomeriggio": "après-midi",
+   "albero di Natale": "sapin de Noël"
+  },
+  "lemma": {
+   "festeggia": "festeggiare",
+   "mangia": "mangiare",
+   "accende": "accendere",
+   "ama": "amare",
+   "può": "potere",
+   "scegliere": "scegliere",
+   "portano": "portare",
+   "assaggiare": "assaggiare"
+  },
+  "examples": {
+   "fine settimana": [
+    [
+     "Questo fine settimana vado al mare.",
+     "This weekend I'm going to the seaside.",
+     "Ce week-end, je vais à la mer."
+    ],
+    [
+     "Il fine settimana dormo fino a tardi.",
+     "At the weekend I sleep in.",
+     "Le week-end, je fais la grasse matinée."
+    ]
+   ],
+   "festeggia": [
+    [
+     "Mia sorella festeggia il compleanno sabato.",
+     "My sister is celebrating her birthday on Saturday.",
+     "Ma sœur fête son anniversaire samedi."
+    ],
+    [
+     "Io festeggio sempre con gli amici.",
+     "I always celebrate with friends.",
+     "Je fête toujours avec des amis."
+    ]
+   ],
+   "cibo": [
+    [
+     "Il cibo di questo bar è buono.",
+     "The food at this bar is good.",
+     "La nourriture de ce bar est bonne."
+    ],
+    [
+     "Compro il cibo per il gatto.",
+     "I'm buying food for the cat.",
+     "J'achète à manger pour le chat."
+    ]
+   ],
+   "città": [
+    [
+     "Le città sono piene di luci a Natale.",
+     "The towns are full of lights at Christmas.",
+     "Les villes sont pleines de lumières à Noël."
+    ],
+    [
+     "Visito sempre città piccole.",
+     "I always visit small towns.",
+     "Je visite toujours de petites villes."
+    ]
+   ],
+   "festa": [
+    [
+     "Stasera c'è una festa da Marco.",
+     "There's a party at Marco's tonight.",
+     "Ce soir, il y a une fête chez Marco."
+    ],
+    [
+     "La festa comincia alle nove.",
+     "The party starts at nine.",
+     "La fête commence à neuf heures."
+    ]
+   ],
+   "mangia": [
+    [
+     "Il bambino mangia una mela.",
+     "The child is eating an apple.",
+     "L'enfant mange une pomme."
+    ],
+    [
+     "Io mangio sempre a casa a pranzo.",
+     "I always eat at home at lunchtime.",
+     "Je mange toujours à la maison le midi."
+    ]
+   ],
+   "piatti": [
+    [
+     "I piatti sono nel lavandino.",
+     "The dishes are in the sink.",
+     "La vaisselle est dans l'évier."
+    ],
+    [
+     "Questo ristorante ha piatti semplici.",
+     "This restaurant has simple dishes.",
+     "Ce restaurant a des plats simples."
+    ]
+   ],
+   "accende": [
+    [
+     "Papà accende la luce in cucina.",
+     "Dad turns on the light in the kitchen.",
+     "Papa allume la lumière dans la cuisine."
+    ],
+    [
+     "Io accendo il riscaldamento la sera.",
+     "I turn on the heating in the evening.",
+     "J'allume le chauffage le soir."
+    ]
+   ],
+   "piazza": [
+    [
+     "Ci vediamo in piazza alle sei.",
+     "See you in the square at six.",
+     "On se voit sur la place à six heures."
+    ],
+    [
+     "La piazza è piena di gente.",
+     "The square is full of people.",
+     "La place est pleine de monde."
+    ]
+   ],
+   "chiesa": [
+    [
+     "La chiesa è vicino alla stazione.",
+     "The church is near the station.",
+     "L'église est près de la gare."
+    ],
+    [
+     "La chiesa apre alle otto.",
+     "The church opens at eight.",
+     "L'église ouvre à huit heures."
+    ]
+   ],
+   "dolce": [
+    [
+     "Per dolce prendo il tiramisù.",
+     "For dessert I'll have tiramisu.",
+     "En dessert, je prends un tiramisu."
+    ],
+    [
+     "Questo dolce è troppo zuccherato.",
+     "This dessert is too sweet.",
+     "Ce dessert est trop sucré."
+    ]
+   ],
+   "ama": [
+    [
+     "Mia nonna ama il caffè forte.",
+     "My grandma loves strong coffee.",
+     "Ma grand-mère adore le café fort."
+    ],
+    [
+     "Io amo passeggiare in centro.",
+     "I love walking around the centre.",
+     "J'adore me promener dans le centre."
+    ]
+   ],
+   "può": [
+    [
+     "Lei può prendere l'autobus.",
+     "She can take the bus.",
+     "Elle peut prendre le bus."
+    ],
+    [
+     "Posso pagare con la carta?",
+     "Can I pay by card?",
+     "Je peux payer par carte ?"
+    ]
+   ],
+   "scegliere": [
+    [
+     "Non riesco a scegliere la pizza.",
+     "I can't choose a pizza.",
+     "Je n'arrive pas à choisir ma pizza."
+    ],
+    [
+     "Io scelgo sempre il tavolo vicino alla finestra.",
+     "I always choose the table by the window.",
+     "Je choisis toujours la table près de la fenêtre."
+    ]
+   ],
+   "portano": [
+    [
+     "I ragazzi portano le bibite alla festa.",
+     "The kids are bringing drinks to the party.",
+     "Les jeunes apportent les boissons à la fête."
+    ],
+    [
+     "Io porto il dolce stasera.",
+     "I'm bringing dessert tonight.",
+     "J'apporte le dessert ce soir."
+    ]
+   ],
+   "assaggiare": [
+    [
+     "Vuoi assaggiare la mia pasta?",
+     "Do you want to taste my pasta?",
+     "Tu veux goûter mes pâtes ?"
+    ],
+    [
+     "Io assaggio sempre il sugo.",
+     "I always taste the sauce.",
+     "Je goûte toujours la sauce."
+    ]
+   ],
+   "fiera": [
+    [
+     "Domenica andiamo alla fiera del libro.",
+     "On Sunday we're going to the book fair.",
+     "Dimanche, on va au salon du livre."
+    ],
+    [
+     "La fiera chiude alle venti.",
+     "The fair closes at eight p.m.",
+     "La foire ferme à vingt heures."
+    ]
+   ],
+   "antica": [
+    [
+     "Abito in una casa antica.",
+     "I live in an old house.",
+     "J'habite dans une maison ancienne."
+    ],
+    [
+     "Questa piazza è molto antica.",
+     "This square is very old.",
+     "Cette place est très ancienne."
+    ]
+   ],
+   "pomeriggio": [
+    [
+     "Il pomeriggio bevo un tè.",
+     "In the afternoon I drink a tea.",
+     "L'après-midi, je bois un thé."
+    ],
+    [
+     "Ci vediamo domani pomeriggio.",
+     "See you tomorrow afternoon.",
+     "On se voit demain après-midi."
+    ]
+   ],
+   "albero di Natale": [
+    [
+     "Facciamo l'albero di Natale domani.",
+     "We're putting up the Christmas tree tomorrow.",
+     "On fait le sapin de Noël demain."
+    ],
+    [
+     "L'albero di Natale è in salotto.",
+     "The Christmas tree is in the living room.",
+     "Le sapin de Noël est dans le salon."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "fiera",
+    "gr": "fiera",
+    "en": "fair",
+    "fr": "foire"
+   },
+   {
+    "word": "antica",
+    "gr": "antica",
+    "en": "old, ancient",
+    "fr": "ancienne"
+   },
+   {
+    "word": "festeggia",
+    "gr": "festeggiare",
+    "en": "to celebrate",
+    "fr": "fêter"
+   },
+   {
+    "word": "accende",
+    "gr": "accendere",
+    "en": "to light",
+    "fr": "allumer"
+   },
+   {
+    "word": "assaggiare",
+    "gr": "assaggiare",
+    "en": "to taste",
+    "fr": "goûter"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove si fa il falò a Nurachi?",
+    "choices": [
+     "Nella piazza della chiesa",
+     "In fondo al mare",
+     "Sul tetto di un treno"
+    ],
+    "quote": "Sabato sera la gente accende un grande falò nella piazza della chiesa.",
+    "quote_en": "On Saturday evening people light a big bonfire in the church square."
+   },
+   {
+    "q": "Quanti espositori ci sono ai Japan Days?",
+    "choices": [
+     "Cento",
+     "Due",
+     "Un milione"
+    ],
+    "quote": "Cento espositori portano il Giappone in città.",
+    "quote_en": "A hundred exhibitors bring Japan to the city."
+   },
+   {
+    "q": "Che cosa mangiano le famiglie a Cerveteri?",
+    "choices": [
+     "Pizzette fritte",
+     "Sassi di fiume",
+     "Matite colorate"
+    ],
+    "quote": "A Cerveteri, vicino a Roma, le famiglie mangiano pizzette fritte.",
+    "quote_en": "In Cerveteri, near Rome, families eat little fried pizzas."
+   }
+  ]
  }
 ]

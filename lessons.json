@@ -23402,5 +23402,384 @@
     "quote_en": "Mochi are small sweets made of rice."
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Μισός αιώνας ελληνικό πανκ",
+  "title_fr": "Un demi-siècle de punk grec",
+  "title_en": "Half a century of Greek punk",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/culture/music/elliniko-pank-misos-aionas-anexartisias-orgis-kai-aytoorganosis"
+  },
+  "paragraphs": [
+   "Την Κυριακή, 13 Δεκεμβρίου, θα γίνει μια **συζήτηση** (discussion) για το ελληνικό πανκ. Εκεί **θα μιλήσουν** (will speak) τρεις άνθρωποι. Ο ένας **παίζει** (plays) **κιθάρα** (guitar) στο **συγκρότημα** (band) Stress. Ο άλλος **γράφει** (writes) για τη **μουσική** (music). Η τρίτη είναι **καλλιτέχνιδα** (artist).",
+   "Οι πρώτοι πανκ **εμφανίστηκαν** (appeared) στην Αθήνα γύρω στο 1978. Στην **αρχή** (beginning) **μαζεύονταν** (used to gather) στην Πλάκα. **Αργότερα** (later) **πήγαν** (went) στα Εξάρχεια και στην **πλατεία** (square) Μαβίλη. Γνωστά συγκροτήματα ήταν οι Stress, το Αδιέξοδο και η Γενιά του Χάους.",
+   "Οι πανκ **ήθελαν** (wanted) να κάνουν τα πάντα **μόνοι τους** (on their own). **Έβγαζαν** (put out) τους δικούς τους **δίσκους** (records) και **κασέτες** (cassettes). **Τύπωναν** (printed) **μπλουζάκια** (T-shirts) και μικρά **περιοδικά** (magazines). **Ταξίδευαν** (traveled) με ένα **βανάκι** (little van). **Κοιμόντουσαν** (slept) στα **σπίτια** (homes) αυτών που **οργάνωναν** (organized) τις **συναυλίες** (concerts).",
+   "Ο **γνωστός** (well-known) Δημήτρης Παπαϊωάννου **σχεδίασε** (designed) το **εξώφυλλο** (cover) του πρώτου δίσκου της Γενιάς του Χάους, το 1986.",
+   "Για τον **συγγραφέα** (writer) Γιάννη Κολοβό, το πανκ δεν είναι μόνο ένα **είδος** (kind) μουσικής. Είναι ένας **κοινός** (shared) **χώρος** (space). Χωρίς τις συναυλίες, δεν υπάρχει **σκηνή** (scene)."
+  ],
+  "paragraphs_en": [
+   "On Sunday, 13 December, there will be a discussion about Greek punk. Three people will speak there. One plays guitar in the band Stress. Another writes about music. The third is an artist.",
+   "The first punks appeared in Athens around 1978. At the beginning they used to gather in Plaka. Later they went to Exarchia and Mavili Square. Well-known bands were Stress, Adiexodo and Genia tou Chaous.",
+   "The punks wanted to do everything on their own. They put out their own records and cassettes. They printed T-shirts and small magazines. They traveled in a little van. They slept in the homes of the people who organized the concerts.",
+   "The well-known Dimitris Papaioannou designed the cover of Genia tou Chaous's first record, in 1986.",
+   "For the writer Giannis Kolovos, punk is not just a kind of music. It is a shared space. Without concerts, there is no scene."
+  ],
+  "fr": {
+   "συζήτηση": "discussion",
+   "θα μιλήσουν": "ils parleront",
+   "παίζει": "joue",
+   "κιθάρα": "guitare",
+   "συγκρότημα": "groupe (de musique)",
+   "γράφει": "écrit",
+   "μουσική": "musique",
+   "καλλιτέχνιδα": "artiste (femme)",
+   "εμφανίστηκαν": "sont apparus",
+   "αρχή": "début",
+   "μαζεύονταν": "se réunissaient",
+   "Αργότερα": "plus tard",
+   "πήγαν": "sont allés",
+   "πλατεία": "place",
+   "ήθελαν": "voulaient",
+   "μόνοι τους": "eux-mêmes, seuls",
+   "Έβγαζαν": "sortaient",
+   "δίσκους": "disques",
+   "κασέτες": "cassettes",
+   "Τύπωναν": "imprimaient",
+   "μπλουζάκια": "t-shirts",
+   "περιοδικά": "magazines",
+   "Ταξίδευαν": "voyageaient",
+   "βανάκι": "petite camionnette",
+   "Κοιμόντουσαν": "dormaient",
+   "σπίτια": "maisons",
+   "οργάνωναν": "organisaient",
+   "συναυλίες": "concerts",
+   "γνωστός": "célèbre, connu",
+   "σχεδίασε": "a dessiné",
+   "εξώφυλλο": "pochette, couverture",
+   "συγγραφέα": "écrivain",
+   "είδος": "genre",
+   "κοινός": "commun",
+   "χώρος": "espace",
+   "σκηνή": "scène"
+  },
+  "lemma": {
+   "θα μιλήσουν": "μιλάω",
+   "παίζει": "παίζω",
+   "γράφει": "γράφω",
+   "εμφανίστηκαν": "εμφανίζομαι",
+   "μαζεύονταν": "μαζεύομαι",
+   "πήγαν": "πηγαίνω",
+   "ήθελαν": "θέλω",
+   "οργάνωναν": "οργανώνω",
+   "σχεδίασε": "σχεδιάζω"
+  },
+  "examples": {
+   "συζήτηση": [
+    [
+     "Είχαμε μια ωραία συζήτηση στο καφέ.",
+     "We had a nice conversation at the café.",
+     "On a eu une belle discussion au café."
+    ],
+    [
+     "Η συζήτηση κράτησε δύο ώρες.",
+     "The discussion lasted two hours.",
+     "La discussion a duré deux heures."
+    ]
+   ],
+   "θα μιλήσουν": [
+    [
+     "Αύριο θα μιλήσουν με τον δάσκαλο.",
+     "Tomorrow they will talk to the teacher.",
+     "Demain, ils parleront avec le professeur."
+    ],
+    [
+     "Κάθε βράδυ μιλάω με τη μαμά μου.",
+     "Every evening I talk to my mum.",
+     "Tous les soirs, je parle avec ma mère."
+    ]
+   ],
+   "παίζει": [
+    [
+     "Ο γιος μου παίζει στο πάρκο.",
+     "My son is playing in the park.",
+     "Mon fils joue au parc."
+    ],
+    [
+     "Το βράδυ παίζω τάβλι με τον παππού.",
+     "In the evening I play backgammon with grandpa.",
+     "Le soir, je joue au tavli avec grand-père."
+    ]
+   ],
+   "κιθάρα": [
+    [
+     "Η κιθάρα είναι πάνω στον καναπέ.",
+     "The guitar is on the sofa.",
+     "La guitare est sur le canapé."
+    ],
+    [
+     "Θέλω να μάθω κιθάρα.",
+     "I want to learn the guitar.",
+     "Je veux apprendre la guitare."
+    ]
+   ],
+   "συγκρότημα": [
+    [
+     "Το συγκρότημα παίζει απόψε στο μπαρ.",
+     "The band is playing at the bar tonight.",
+     "Le groupe joue ce soir au bar."
+    ],
+    [
+     "Ποιο είναι το αγαπημένο σου συγκρότημα;",
+     "What is your favourite band?",
+     "Quel est ton groupe préféré ?"
+    ]
+   ],
+   "γράφει": [
+    [
+     "Η Μαρία γράφει ένα μήνυμα.",
+     "Maria is writing a message.",
+     "Maria écrit un message."
+    ],
+    [
+     "Τώρα γράφω τη λίστα για το σούπερ μάρκετ.",
+     "I'm writing the supermarket list now.",
+     "J'écris la liste pour le supermarché maintenant."
+    ]
+   ],
+   "μουσική": [
+    [
+     "Ακούω μουσική στο λεωφορείο.",
+     "I listen to music on the bus.",
+     "J'écoute de la musique dans le bus."
+    ],
+    [
+     "Η μουσική είναι πολύ δυνατή εδώ.",
+     "The music is very loud here.",
+     "La musique est très forte ici."
+    ]
+   ],
+   "εμφανίστηκαν": [
+    [
+     "Οι φίλοι μας εμφανίστηκαν στις δέκα.",
+     "Our friends showed up at ten.",
+     "Nos amis sont arrivés à dix heures."
+    ],
+    [
+     "Πάντα εμφανίζομαι τελευταίος στα πάρτι.",
+     "I always show up last at parties.",
+     "J'arrive toujours le dernier aux fêtes."
+    ]
+   ],
+   "μαζεύονταν": [
+    [
+     "Τα παιδιά μαζεύονταν στην αυλή.",
+     "The children used to gather in the yard.",
+     "Les enfants se réunissaient dans la cour."
+    ],
+    [
+     "Κάθε Παρασκευή μαζεύομαι με φίλους για καφέ.",
+     "Every Friday I get together with friends for coffee.",
+     "Chaque vendredi, je me retrouve avec des amis pour un café."
+    ]
+   ],
+   "πήγαν": [
+    [
+     "Οι γονείς μου πήγαν στη θάλασσα.",
+     "My parents went to the beach.",
+     "Mes parents sont allés à la mer."
+    ],
+    [
+     "Κάθε μέρα πηγαίνω στη δουλειά με το μετρό.",
+     "Every day I go to work by metro.",
+     "Tous les jours, je vais au travail en métro."
+    ]
+   ],
+   "πλατεία": [
+    [
+     "Θα σε περιμένω στην πλατεία.",
+     "I'll wait for you in the square.",
+     "Je t'attendrai sur la place."
+    ],
+    [
+     "Η πλατεία έχει πολλά καφέ.",
+     "The square has lots of cafés.",
+     "La place a beaucoup de cafés."
+    ]
+   ],
+   "ήθελαν": [
+    [
+     "Τα παιδιά ήθελαν παγωτό.",
+     "The kids wanted ice cream.",
+     "Les enfants voulaient une glace."
+    ],
+    [
+     "Εγώ θέλω ένα φρέντο, παρακαλώ.",
+     "I'd like a freddo, please.",
+     "Moi, je voudrais un freddo, s'il vous plaît."
+    ]
+   ],
+   "δίσκους": [
+    [
+     "Ο πατέρας μου έχει παλιούς δίσκους.",
+     "My father has old records.",
+     "Mon père a de vieux disques."
+    ],
+    [
+     "Πουλάνε δίσκους στο Μοναστηράκι.",
+     "They sell records in Monastiraki.",
+     "On vend des disques à Monastiraki."
+    ]
+   ],
+   "μπλουζάκια": [
+    [
+     "Τα μπλουζάκια είναι στην ντουλάπα.",
+     "The T-shirts are in the wardrobe.",
+     "Les t-shirts sont dans l'armoire."
+    ],
+    [
+     "Αγόρασα δύο μπλουζάκια για το καλοκαίρι.",
+     "I bought two T-shirts for the summer.",
+     "J'ai acheté deux t-shirts pour l'été."
+    ]
+   ],
+   "σπίτια": [
+    [
+     "Τα σπίτια εδώ είναι παλιά.",
+     "The houses here are old.",
+     "Les maisons ici sont anciennes."
+    ],
+    [
+     "Στο χωριό τα σπίτια είναι πέτρινα.",
+     "In the village the houses are made of stone.",
+     "Au village, les maisons sont en pierre."
+    ]
+   ],
+   "οργάνωναν": [
+    [
+     "Οι γείτονες οργάνωναν πάρτι κάθε καλοκαίρι.",
+     "The neighbours used to organize a party every summer.",
+     "Les voisins organisaient une fête chaque été."
+    ],
+    [
+     "Το Σάββατο οργανώνω δείπνο για τα γενέθλιά της.",
+     "On Saturday I'm organizing a dinner for her birthday.",
+     "Samedi, j'organise un dîner pour son anniversaire."
+    ]
+   ],
+   "συναυλίες": [
+    [
+     "Το καλοκαίρι έχει πολλές συναυλίες.",
+     "There are lots of concerts in summer.",
+     "L'été, il y a beaucoup de concerts."
+    ],
+    [
+     "Μου αρέσουν οι συναυλίες στο Ηρώδειο.",
+     "I love the concerts at the Odeon of Herodes Atticus.",
+     "J'aime les concerts à l'Odéon d'Hérode Atticus."
+    ]
+   ],
+   "σχεδίασε": [
+    [
+     "Η κόρη μου σχεδίασε ένα σπίτι.",
+     "My daughter drew a house.",
+     "Ma fille a dessiné une maison."
+    ],
+    [
+     "Στη δουλειά μου σχεδιάζω ρούχα.",
+     "At work I design clothes.",
+     "Au travail, je dessine des vêtements."
+    ]
+   ],
+   "εξώφυλλο": [
+    [
+     "Το εξώφυλλο του βιβλίου είναι μπλε.",
+     "The book's cover is blue.",
+     "La couverture du livre est bleue."
+    ],
+    [
+     "Μου αρέσει πολύ αυτό το εξώφυλλο.",
+     "I really like this cover.",
+     "J'aime beaucoup cette couverture."
+    ]
+   ],
+   "γνωστός": [
+    [
+     "Ο γνωστός σεφ ανοίγει νέο εστιατόριο.",
+     "The well-known chef is opening a new restaurant.",
+     "Le chef célèbre ouvre un nouveau restaurant."
+    ],
+    [
+     "Είναι γνωστός σε όλη τη γειτονιά.",
+     "He's known in the whole neighbourhood.",
+     "Il est connu dans tout le quartier."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "εξώφυλλο",
+    "gr": "εξώφυλλο",
+    "en": "cover",
+    "fr": "couverture, pochette"
+   },
+   {
+    "word": "συζήτηση",
+    "gr": "συζήτηση",
+    "en": "discussion",
+    "fr": "discussion"
+   },
+   {
+    "word": "μαζεύονταν",
+    "gr": "μαζεύομαι",
+    "en": "to gather",
+    "fr": "se réunir"
+   },
+   {
+    "word": "σχεδίασε",
+    "gr": "σχεδιάζω",
+    "en": "to design",
+    "fr": "dessiner, concevoir"
+   },
+   {
+    "word": "οργάνωναν",
+    "gr": "οργανώνω",
+    "en": "to organize",
+    "fr": "organiser"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε θα γίνει η συζήτηση;",
+    "choices": [
+     "Την Κυριακή",
+     "Τον Αύγουστο",
+     "Σε δέκα χρόνια"
+    ],
+    "quote": "Την Κυριακή, 13 Δεκεμβρίου, θα γίνει μια συζήτηση για το ελληνικό πανκ.",
+    "quote_en": "On Sunday, 13 December, there will be a discussion about Greek punk."
+   },
+   {
+    "q": "Πού μαζεύονταν στην αρχή οι πανκ;",
+    "choices": [
+     "Στην Πλάκα",
+     "Στο φεγγάρι",
+     "Σε ένα υποβρύχιο"
+    ],
+    "quote": "Στην αρχή μαζεύονταν στην Πλάκα.",
+    "quote_en": "At the beginning they used to gather in Plaka."
+   },
+   {
+    "q": "Με τι ταξίδευαν οι πανκ;",
+    "choices": [
+     "Με ένα βανάκι",
+     "Με ένα αερόστατο",
+     "Με μια καμήλα"
+    ],
+    "quote": "Ταξίδευαν με ένα βανάκι.",
+    "quote_en": "They traveled in a little van."
+   }
+  ]
  }
 ]
