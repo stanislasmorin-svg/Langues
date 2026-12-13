@@ -79,6 +79,10 @@
   "base": "Oggi",
   "level": "A1"
  },
+ "Ogni": {
+  "base": "Ogni",
+  "level": "A1"
+ },
  "Resta": {
   "base": "restare",
   "level": "A1"
@@ -619,6 +623,10 @@
   "base": "comprare",
   "level": "A2"
  },
+ "comprerà": {
+  "base": "comprare",
+  "level": "A2"
+ },
  "comprò": {
   "base": "comprare",
   "level": "A2"
@@ -767,6 +775,10 @@
   "base": "decidere",
   "level": "A1"
  },
+ "deciderà": {
+  "base": "decidere",
+  "level": "A1"
+ },
  "decimo": {
   "base": "decimo",
   "level": "B2"
@@ -802,6 +814,10 @@
  "direttore": {
   "base": "direttore",
   "level": "A1"
+ },
+ "dirigeranno": {
+  "base": "dirigere",
+  "level": "A2"
  },
  "disco": {
   "base": "disco",
@@ -995,6 +1011,10 @@
   "base": "formaggio",
   "level": "C1"
  },
+ "forse": {
+  "base": "forse",
+  "level": "A1"
+ },
  "forza": {
   "base": "forza",
   "level": "A1"
@@ -1138,6 +1158,10 @@
  "gratis": {
   "base": "gratis",
   "level": "B2"
+ },
+ "grave": {
+  "base": "grave",
+  "level": "A1"
  },
  "gruppi": {
   "base": "gruppo",
@@ -1358,6 +1382,10 @@
  "madre": {
   "base": "madre",
   "level": "A2"
+ },
+ "magazzini": {
+  "base": "magazzino",
+  "level": "C1"
  },
  "maiale": {
   "base": "maiale",
@@ -1871,6 +1899,10 @@
   "base": "prenotazione",
   "level": "B2"
  },
+ "prepara": {
+  "base": "preparare",
+  "level": "A1"
+ },
  "preparare": {
   "base": "preparare",
   "level": "A1"
@@ -1911,12 +1943,20 @@
   "base": "primo",
   "level": "A1"
  },
+ "prodotti": {
+  "base": "prodotto",
+  "level": "A1"
+ },
  "progetti": {
   "base": "progetto",
   "level": "A1"
  },
  "progetto": {
   "base": "progetto",
+  "level": "A1"
+ },
+ "pronto": {
+  "base": "pronto",
   "level": "A1"
  },
  "prossima": {
@@ -2183,6 +2223,10 @@
   "base": "scoprire",
   "level": "A1"
  },
+ "scorta": {
+  "base": "scorta",
+  "level": "B2"
+ },
  "scrisse": {
   "base": "scrivere",
   "level": "A1"
@@ -2355,6 +2399,10 @@
   "base": "spendere",
   "level": "A2"
  },
+ "spenderà": {
+  "base": "spendere",
+  "level": "A2"
+ },
  "spesso": {
   "base": "spesso",
   "level": "A1"
@@ -2495,6 +2543,10 @@
   "base": "terra",
   "level": "A1"
  },
+ "terrà": {
+  "base": "tenere",
+  "level": "A1"
+ },
  "tetto": {
   "base": "tetto",
   "level": "B2"
@@ -2630,6 +2682,10 @@
  "vende": {
   "base": "vendere",
   "level": "A2"
+ },
+ "vengono": {
+  "base": "venire",
+  "level": "A1"
  },
  "verde": {
   "base": "verde",
