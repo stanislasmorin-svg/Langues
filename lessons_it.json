@@ -15838,5 +15838,383 @@
     "quote_en": "In Cerveteri, near Rome, families eat little fried pizzas."
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "title": "L'Italia mette da parte il cibo",
+  "title_fr": "L'Italie met de la nourriture de côté",
+  "title_en": "Italy puts food aside",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/11/manovra-26-riserva-alimentare-nazionale-scorte-cibo/"
+  },
+  "paragraphs": [
+   "L'Italia vuole fare una **scorta** (stock) di **cibo** (food) per le **emergenze** (emergencies). Il governo **prepara** (is preparing) una nuova **società** (company) dello Stato. Si **chiamerà** (will be called) «Riserva Alimentare Nazionale». **Nascerà** (will be born) il primo **gennaio** (January) 2027.",
+   "Perché? A volte arriva una **grave** (serious) **crisi** (crisis). Allora **forse** (maybe) il cibo non **arriva** (arrives) più. Lo Stato vuole essere **pronto** (ready). Così avrà una **riserva** (reserve) di cibo **essenziale** (essential).",
+   "La società **comprerà** (will buy) il cibo. Lo **terrà** (will keep) in **grandi** (big) **magazzini** (warehouses) e silos. Potrà anche **spostarlo** (move it) e **venderlo** (sell it).",
+   "**Ogni** (every) **anno** (year), il **ministro** (minister) dell'**Agricoltura** (Agriculture) **deciderà** (will decide) quali **prodotti** (products) comprare. Deciderà anche le **quantità** (quantities). Lo farà entro il primo **marzo** (March).",
+   "Lo Stato **spenderà** (will spend) 175 **milioni** (million) di euro in tre anni. Nel 2027 ci saranno 50 milioni. Nel 2028 ci saranno 100 milioni, e nel 2029 25 milioni. I **soldi** (money) **vengono** (come) da un **fondo** (fund) per l'agricoltura. Cinque **persone** (people) **dirigeranno** (will run) la società."
+  ],
+  "paragraphs_en": [
+   "Italy wants to build up a stock of food for emergencies. The government is preparing a new state company. It will be called \"National Food Reserve\". It will be born on 1 January 2027.",
+   "Why? Sometimes a serious crisis comes. Then maybe the food doesn't arrive any more. The state wants to be ready. So it will have a reserve of essential food.",
+   "The company will buy the food. It will keep it in big warehouses and silos. It will also be able to move it and sell it.",
+   "Every year, the Minister of Agriculture will decide which products to buy. He will also decide the quantities. He will do it by 1 March.",
+   "The state will spend 175 million euros over three years. In 2027 there will be 50 million. In 2028 there will be 100 million, and in 2029 25 million. The money comes from a fund for agriculture. Five people will run the company."
+  ],
+  "fr": {
+   "scorta": "réserve, stock",
+   "cibo": "nourriture",
+   "emergenze": "urgences",
+   "prepara": "prépare",
+   "società": "société, entreprise",
+   "chiamerà": "s'appellera",
+   "Nascerà": "naîtra",
+   "gennaio": "janvier",
+   "grave": "grave",
+   "crisi": "crise",
+   "forse": "peut-être",
+   "arriva": "arrive",
+   "pronto": "prêt",
+   "riserva": "réserve",
+   "essenziale": "essentiel",
+   "comprerà": "achètera",
+   "terrà": "gardera",
+   "grandi": "grands",
+   "magazzini": "entrepôts",
+   "spostarlo": "le déplacer",
+   "venderlo": "le vendre",
+   "Ogni": "chaque",
+   "anno": "année",
+   "ministro": "ministre",
+   "Agricoltura": "Agriculture",
+   "deciderà": "décidera",
+   "prodotti": "produits",
+   "quantità": "quantités",
+   "marzo": "mars",
+   "spenderà": "dépensera",
+   "milioni": "millions",
+   "soldi": "argent",
+   "vengono": "viennent",
+   "fondo": "fonds",
+   "persone": "personnes",
+   "dirigeranno": "dirigeront"
+  },
+  "lemma": {
+   "prepara": "preparare",
+   "arriva": "arrivare",
+   "comprerà": "comprare",
+   "terrà": "tenere",
+   "deciderà": "decidere",
+   "spenderà": "spendere",
+   "vengono": "venire",
+   "dirigeranno": "dirigere"
+  },
+  "examples": {
+   "scorta": [
+    [
+     "Ho una scorta di caffè in cucina.",
+     "I have a stock of coffee in the kitchen.",
+     "J'ai une réserve de café dans la cuisine."
+    ],
+    [
+     "Facciamo una scorta di acqua per l'estate.",
+     "Let's stock up on water for the summer.",
+     "On fait une réserve d'eau pour l'été."
+    ]
+   ],
+   "cibo": [
+    [
+     "Il cibo di questo bar è buono.",
+     "The food at this bar is good.",
+     "La nourriture de ce bar est bonne."
+    ],
+    [
+     "Compro il cibo per il gatto.",
+     "I buy food for the cat.",
+     "J'achète à manger pour le chat."
+    ]
+   ],
+   "prepara": [
+    [
+     "La nonna prepara il ragù la domenica.",
+     "Grandma makes ragù on Sundays.",
+     "Mamie prépare le ragù le dimanche."
+    ],
+    [
+     "Io preparo la colazione per tutti.",
+     "I make breakfast for everyone.",
+     "Je prépare le petit-déjeuner pour tout le monde."
+    ]
+   ],
+   "grave": [
+    [
+     "Non è grave, è solo un graffio.",
+     "It's not serious, it's just a scratch.",
+     "Ce n'est pas grave, c'est juste une égratignure."
+    ],
+    [
+     "Il problema è grave, chiama un idraulico.",
+     "The problem is serious, call a plumber.",
+     "Le problème est sérieux, appelle un plombier."
+    ]
+   ],
+   "forse": [
+    [
+     "Domani forse piove tutto il giorno.",
+     "Maybe it will rain all day tomorrow.",
+     "Demain, il pleuvra peut-être toute la journée."
+    ],
+    [
+     "Il negozio forse è chiuso.",
+     "Maybe the shop is closed.",
+     "Le magasin est peut-être fermé."
+    ]
+   ],
+   "arriva": [
+    [
+     "Il treno arriva alle otto.",
+     "The train arrives at eight.",
+     "Le train arrive à huit heures."
+    ],
+    [
+     "Io arrivo a casa alle sette.",
+     "I get home at seven.",
+     "J'arrive à la maison à sept heures."
+    ]
+   ],
+   "pronto": [
+    [
+     "Il pranzo è pronto!",
+     "Lunch is ready!",
+     "Le déjeuner est prêt !"
+    ],
+    [
+     "Sei pronto per uscire?",
+     "Are you ready to go out?",
+     "Tu es prêt à sortir ?"
+    ]
+   ],
+   "comprerà": [
+    [
+     "Domani Luca comprerà il pane.",
+     "Tomorrow Luca will buy the bread.",
+     "Demain, Luca achètera le pain."
+    ],
+    [
+     "Io compro la frutta al mercato.",
+     "I buy fruit at the market.",
+     "J'achète les fruits au marché."
+    ]
+   ],
+   "terrà": [
+    [
+     "Mia sorella terrà il cane questa settimana.",
+     "My sister will keep the dog this week.",
+     "Ma sœur gardera le chien cette semaine."
+    ],
+    [
+     "Io tengo le chiavi nella borsa.",
+     "I keep the keys in my bag.",
+     "Je garde les clés dans mon sac."
+    ]
+   ],
+   "grandi": [
+    [
+     "In centro ci sono grandi negozi.",
+     "There are big shops in the centre.",
+     "Il y a de grands magasins dans le centre."
+    ],
+    [
+     "Le camere sono grandi e luminose.",
+     "The rooms are big and bright.",
+     "Les chambres sont grandes et lumineuses."
+    ]
+   ],
+   "magazzini": [
+    [
+     "I magazzini sono vicino al porto.",
+     "The warehouses are near the port.",
+     "Les entrepôts sont près du port."
+    ],
+    [
+     "Mio zio lavora nei magazzini.",
+     "My uncle works in the warehouses.",
+     "Mon oncle travaille dans les entrepôts."
+    ]
+   ],
+   "Ogni": [
+    [
+     "Ogni mattina bevo un caffè.",
+     "Every morning I drink a coffee.",
+     "Chaque matin, je bois un café."
+    ],
+    [
+     "Ogni sera ceniamo alle otto.",
+     "Every evening we have dinner at eight.",
+     "Chaque soir, on dîne à huit heures."
+    ]
+   ],
+   "anno": [
+    [
+     "Quest'anno andiamo in Sicilia.",
+     "This year we're going to Sicily.",
+     "Cette année, on va en Sicile."
+    ],
+    [
+     "Il bambino ha un anno.",
+     "The baby is one year old.",
+     "Le bébé a un an."
+    ]
+   ],
+   "deciderà": [
+    [
+     "Il medico deciderà domani.",
+     "The doctor will decide tomorrow.",
+     "Le médecin décidera demain."
+    ],
+    [
+     "Io decido dove mangiare stasera.",
+     "I decide where to eat tonight.",
+     "Je décide où on mange ce soir."
+    ]
+   ],
+   "prodotti": [
+    [
+     "Compro prodotti freschi al mercato.",
+     "I buy fresh products at the market.",
+     "J'achète des produits frais au marché."
+    ],
+    [
+     "Questi prodotti vengono dalla Puglia.",
+     "These products come from Puglia.",
+     "Ces produits viennent des Pouilles."
+    ]
+   ],
+   "spenderà": [
+    [
+     "Marco spenderà poco per il regalo.",
+     "Marco will spend little on the present.",
+     "Marco dépensera peu pour le cadeau."
+    ],
+    [
+     "Io spendo troppo al supermercato.",
+     "I spend too much at the supermarket.",
+     "Je dépense trop au supermarché."
+    ]
+   ],
+   "soldi": [
+    [
+     "Non ho soldi per il taxi.",
+     "I don't have money for the taxi.",
+     "Je n'ai pas d'argent pour le taxi."
+    ],
+    [
+     "I soldi sono nel portafoglio.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "vengono": [
+    [
+     "I miei amici vengono a cena.",
+     "My friends are coming to dinner.",
+     "Mes amis viennent dîner."
+    ],
+    [
+     "Io vengo con te al cinema.",
+     "I'm coming with you to the cinema.",
+     "Je viens avec toi au cinéma."
+    ]
+   ],
+   "persone": [
+    [
+     "Al bar ci sono tante persone.",
+     "There are lots of people at the bar.",
+     "Il y a beaucoup de monde au bar."
+    ],
+    [
+     "Quante persone vengono alla festa?",
+     "How many people are coming to the party?",
+     "Combien de personnes viennent à la fête ?"
+    ]
+   ],
+   "dirigeranno": [
+    [
+     "Due amici dirigeranno il nuovo bar.",
+     "Two friends will run the new bar.",
+     "Deux amis dirigeront le nouveau bar."
+    ],
+    [
+     "Mia zia dirige un piccolo albergo.",
+     "My aunt runs a small hotel.",
+     "Ma tante dirige un petit hôtel."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "magazzini",
+    "gr": "magazzini",
+    "en": "warehouses",
+    "fr": "entrepôts"
+   },
+   {
+    "word": "scorta",
+    "gr": "scorta",
+    "en": "stock, supply",
+    "fr": "réserve, stock"
+   },
+   {
+    "word": "terrà",
+    "gr": "tenere",
+    "en": "to keep",
+    "fr": "garder"
+   },
+   {
+    "word": "spenderà",
+    "gr": "spendere",
+    "en": "to spend",
+    "fr": "dépenser"
+   },
+   {
+    "word": "deciderà",
+    "gr": "decidere",
+    "en": "to decide",
+    "fr": "décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quando nascerà la nuova società?",
+    "choices": [
+     "Il primo gennaio 2027",
+     "Ieri sera",
+     "Nel 1800"
+    ],
+    "quote": "Nascerà il primo gennaio 2027.",
+    "quote_en": "It will be born on 1 January 2027."
+   },
+   {
+    "q": "Dove terrà il cibo la società?",
+    "choices": [
+     "In grandi magazzini",
+     "In spiaggia",
+     "In una gelateria"
+    ],
+    "quote": "Lo terrà in grandi magazzini e silos.",
+    "quote_en": "It will keep it in big warehouses and silos."
+   },
+   {
+    "q": "Quanto spenderà lo Stato in tre anni?",
+    "choices": [
+     "175 milioni di euro",
+     "Dieci euro",
+     "Mille miliardi di euro"
+    ],
+    "quote": "Lo Stato spenderà 175 milioni di euro in tre anni.",
+    "quote_en": "The state will spend 175 million euros over three years."
+   }
+  ]
  }
 ]

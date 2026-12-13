@@ -23781,5 +23781,386 @@
     "quote_en": "They traveled in a little van."
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Πρόστιμο για πατάτες στις Σέρρες",
+  "title_fr": "Une amende pour des pommes de terre à Serres",
+  "title_en": "A fine for potatoes in Serres",
+  "source": {
+   "name": "Το Βήμα",
+   "url": "https://www.tovima.gr/2026/12/12/society/serres-prostimo-2-500-eyro-se-69xrono-kardiopathi-pou-poulouse-patates-kai-fasolia-kyma-allileggyis/"
+  },
+  "paragraphs": [
+   "Ένας **άντρας** (man) 69 χρονών **ζει** (lives) σε ένα **χωριό** (village) κοντά στις Σέρρες. Έχει πρόβλημα με την **καρδιά** (heart) του. Έχει ένα μικρό **χωράφι** (field). Εκεί **καλλιεργεί** (grows) πατάτες, **φασόλια** (beans) και **κρεμμύδια** (onions). Εδώ και 20 χρόνια, **πουλάει** (sells) τα **λαχανικά** (vegetables) του στον **δρόμο** (road).",
+   "Την Παρασκευή, 11 Δεκεμβρίου, ήρθαν **ελεγκτές** (inspectors) της εφορίας με την **αστυνομία** (police). Ο άντρας δεν είχε **άδεια** (licence) για να πουλάει. Παλιά είχε άδεια, αλλά δεν την **ανανέωσε** (renewed). Του **έδωσαν** (they gave) **πρόστιμο** (fine) 2.500 ευρώ. **Πήραν** (they took) τα λαχανικά και το **αυτοκίνητό** (car) του. Τα λαχανικά τα **πέταξαν** (they threw) στα **σκουπίδια** (rubbish).",
+   "Ο άντρας έχει μόνο 280 ευρώ τον **μήνα** (month). «Ένιωσα σαν **εγκληματίας** (criminal)», **λέει** (says).",
+   "Τώρα πολλοί **άνθρωποι** (people) θέλουν να τον **βοηθήσουν** (help). Έρχονται από τη Θεσσαλονίκη και την Ξάνθη. Η **δήμαρχος** (mayor) των Σερρών **υπόσχεται** (promises) **βοήθεια** (help) για τα **φάρμακά** (medicines) του. Οι **δικηγόροι** (lawyers) της πόλης **θα δουλέψουν** (will work) γι' αυτόν **δωρεάν** (for free).",
+   "Κάποιοι ζητούν έναν νέο **νόμο** (law). Τα **τρόφιμα** (food) από τέτοιους ελέγχους δεν θα πηγαίνουν στα σκουπίδια. Θα πηγαίνουν σε ανθρώπους που τα **χρειάζονται** (need)."
+  ],
+  "paragraphs_en": [
+   "A 69-year-old man lives in a village near Serres. He has a problem with his heart. He has a small field. There he grows potatoes, beans and onions. For 20 years, he has been selling his vegetables by the road.",
+   "On Friday, 11 December, tax inspectors came with the police. The man did not have a licence to sell. He used to have a licence, but he did not renew it. They gave him a fine of 2,500 euros. They took the vegetables and his car. They threw the vegetables in the rubbish.",
+   "The man has only 280 euros a month. \"I felt like a criminal,\" he says.",
+   "Now many people want to help him. They come from Thessaloniki and Xanthi. The mayor of Serres promises help with his medicines. The city's lawyers will work for him for free.",
+   "Some people are asking for a new law. Food from such checks will not go in the rubbish. It will go to people who need it."
+  ],
+  "fr": {
+   "άντρας": "homme",
+   "ζει": "vit",
+   "χωριό": "village",
+   "καρδιά": "cœur",
+   "χωράφι": "champ",
+   "καλλιεργεί": "cultive",
+   "φασόλια": "haricots",
+   "κρεμμύδια": "oignons",
+   "πουλάει": "vend",
+   "λαχανικά": "légumes",
+   "δρόμο": "route, rue",
+   "ελεγκτές": "contrôleurs",
+   "αστυνομία": "police",
+   "άδεια": "permis, licence",
+   "ανανέωσε": "a renouvelé",
+   "έδωσαν": "ils ont donné",
+   "πρόστιμο": "amende",
+   "Πήραν": "ils ont pris",
+   "αυτοκίνητό": "voiture",
+   "πέταξαν": "ils ont jeté",
+   "σκουπίδια": "poubelle, ordures",
+   "μήνα": "mois",
+   "εγκληματίας": "criminel",
+   "λέει": "dit",
+   "άνθρωποι": "gens",
+   "βοηθήσουν": "aider",
+   "δήμαρχος": "maire",
+   "υπόσχεται": "promet",
+   "βοήθεια": "aide",
+   "φάρμακά": "médicaments",
+   "δικηγόροι": "avocats",
+   "θα δουλέψουν": "travailleront",
+   "δωρεάν": "gratuitement",
+   "νόμο": "loi",
+   "τρόφιμα": "nourriture, denrées",
+   "χρειάζονται": "ont besoin"
+  },
+  "lemma": {
+   "ζει": "ζω",
+   "καλλιεργεί": "καλλιεργώ",
+   "πουλάει": "πουλάω",
+   "ανανέωσε": "ανανεώνω",
+   "έδωσαν": "δίνω",
+   "Πήραν": "παίρνω",
+   "πέταξαν": "πετάω",
+   "λέει": "λέω",
+   "βοηθήσουν": "βοηθάω",
+   "υπόσχεται": "υπόσχομαι",
+   "χρειάζονται": "χρειάζομαι"
+  },
+  "examples": {
+   "ζει": [
+    [
+     "Η γιαγιά μου ζει στην Κρήτη.",
+     "My grandmother lives in Crete.",
+     "Ma grand-mère vit en Crète."
+    ],
+    [
+     "Εγώ ζω στην Αθήνα εδώ και δύο χρόνια.",
+     "I've been living in Athens for two years.",
+     "Je vis à Athènes depuis deux ans."
+    ]
+   ],
+   "χωριό": [
+    [
+     "Το καλοκαίρι πάμε στο χωριό.",
+     "In the summer we go to the village.",
+     "L'été, on va au village."
+    ],
+    [
+     "Το χωριό έχει μια μικρή πλατεία.",
+     "The village has a small square.",
+     "Le village a une petite place."
+    ]
+   ],
+   "χωράφι": [
+    [
+     "Ο παππούς δουλεύει στο χωράφι.",
+     "Grandpa works in the field.",
+     "Grand-père travaille au champ."
+    ],
+    [
+     "Πίσω από το σπίτι έχει ένα χωράφι.",
+     "There is a field behind the house.",
+     "Il y a un champ derrière la maison."
+    ]
+   ],
+   "καλλιεργεί": [
+    [
+     "Ο θείος μου καλλιεργεί ντομάτες.",
+     "My uncle grows tomatoes.",
+     "Mon oncle cultive des tomates."
+    ],
+    [
+     "Στον κήπο καλλιεργώ λίγα μυρωδικά.",
+     "I grow a few herbs in the garden.",
+     "Je cultive quelques herbes dans le jardin."
+    ]
+   ],
+   "πουλάει": [
+    [
+     "Ο φούρνος πουλάει και καφέ.",
+     "The bakery also sells coffee.",
+     "La boulangerie vend aussi du café."
+    ],
+    [
+     "Αύριο πουλάω το παλιό μου ποδήλατο.",
+     "Tomorrow I'm selling my old bike.",
+     "Demain, je vends mon vieux vélo."
+    ]
+   ],
+   "λαχανικά": [
+    [
+     "Αγοράζω λαχανικά από τη λαϊκή.",
+     "I buy vegetables at the street market.",
+     "J'achète des légumes au marché."
+    ],
+    [
+     "Τα παιδιά δεν τρώνε λαχανικά.",
+     "The kids don't eat vegetables.",
+     "Les enfants ne mangent pas de légumes."
+    ]
+   ],
+   "άδεια": [
+    [
+     "Το περίπτερο έχει άδεια.",
+     "The kiosk has a licence.",
+     "Le kiosque a une licence."
+    ],
+    [
+     "Χρειάζεσαι άδεια για αυτό το μαγαζί.",
+     "You need a licence for this shop.",
+     "Il te faut une licence pour cette boutique."
+    ]
+   ],
+   "ανανέωσε": [
+    [
+     "Η Μαρία ανανέωσε το διαβατήριό της.",
+     "Maria renewed her passport.",
+     "Maria a renouvelé son passeport."
+    ],
+    [
+     "Κάθε χρόνο ανανεώνω την κάρτα του μετρό.",
+     "Every year I renew my metro card.",
+     "Chaque année, je renouvelle ma carte de métro."
+    ]
+   ],
+   "έδωσαν": [
+    [
+     "Μου έδωσαν ένα δώρο.",
+     "They gave me a present.",
+     "Ils m'ont donné un cadeau."
+    ],
+    [
+     "Κάθε πρωί δίνω νερό στη γάτα.",
+     "Every morning I give the cat water.",
+     "Chaque matin, je donne de l'eau au chat."
+    ]
+   ],
+   "πρόστιμο": [
+    [
+     "Πλήρωσα πρόστιμο για το παρκάρισμα.",
+     "I paid a parking fine.",
+     "J'ai payé une amende de stationnement."
+    ],
+    [
+     "Το πρόστιμο είναι πενήντα ευρώ.",
+     "The fine is fifty euros.",
+     "L'amende est de cinquante euros."
+    ]
+   ],
+   "Πήραν": [
+    [
+     "Πήραν ταξί για το αεροδρόμιο.",
+     "They took a taxi to the airport.",
+     "Ils ont pris un taxi pour l'aéroport."
+    ],
+    [
+     "Εγώ παίρνω το λεωφορείο κάθε πρωί.",
+     "I take the bus every morning.",
+     "Je prends le bus tous les matins."
+    ]
+   ],
+   "πέταξαν": [
+    [
+     "Χθες πέταξαν τα παλιά τους ρούχα.",
+     "Yesterday they threw away their old clothes.",
+     "Hier, ils ont jeté leurs vieux vêtements."
+    ],
+    [
+     "Εγώ πετάω τα χαρτιά στην ανακύκλωση.",
+     "I throw the papers in the recycling.",
+     "Je jette les papiers au recyclage."
+    ]
+   ],
+   "σκουπίδια": [
+    [
+     "Βγάζω τα σκουπίδια το βράδυ.",
+     "I take out the rubbish in the evening.",
+     "Je sors les poubelles le soir."
+    ],
+    [
+     "Ο δρόμος είναι γεμάτος σκουπίδια.",
+     "The street is full of rubbish.",
+     "La rue est pleine d'ordures."
+    ]
+   ],
+   "μήνα": [
+    [
+     "Πληρώνω το ενοίκιο κάθε μήνα.",
+     "I pay the rent every month.",
+     "Je paie le loyer chaque mois."
+    ],
+    [
+     "Τον άλλο μήνα πάμε διακοπές.",
+     "Next month we're going on holiday.",
+     "Le mois prochain, on part en vacances."
+    ]
+   ],
+   "λέει": [
+    [
+     "Η μαμά λέει ότι βρέχει.",
+     "Mum says it's raining.",
+     "Maman dit qu'il pleut."
+    ],
+    [
+     "Πάντα λέω καλημέρα στον γείτονα.",
+     "I always say good morning to the neighbour.",
+     "Je dis toujours bonjour au voisin."
+    ]
+   ],
+   "βοηθήσουν": [
+    [
+     "Οι φίλοι μου θα με βοηθήσουν.",
+     "My friends will help me.",
+     "Mes amis vont m'aider."
+    ],
+    [
+     "Συχνά βοηθάω τη γιαγιά με τα ψώνια.",
+     "I often help my grandmother with the shopping.",
+     "J'aide souvent ma grand-mère à faire les courses."
+    ]
+   ],
+   "υπόσχεται": [
+    [
+     "Ο Νίκος υπόσχεται να έρθει νωρίς.",
+     "Nikos promises to come early.",
+     "Nikos promet de venir tôt."
+    ],
+    [
+     "Σου υπόσχομαι να σε πάρω τηλέφωνο.",
+     "I promise to call you.",
+     "Je promets de t'appeler."
+    ]
+   ],
+   "δωρεάν": [
+    [
+     "Η είσοδος στο μουσείο είναι δωρεάν.",
+     "Entry to the museum is free.",
+     "L'entrée du musée est gratuite."
+    ],
+    [
+     "Το καφέ έχει δωρεάν ίντερνετ.",
+     "The café has free internet.",
+     "Le café a Internet gratuit."
+    ]
+   ],
+   "τρόφιμα": [
+    [
+     "Αγοράσαμε τρόφιμα για όλη την εβδομάδα.",
+     "We bought food for the whole week.",
+     "On a acheté de quoi manger pour toute la semaine."
+    ],
+    [
+     "Τα τρόφιμα είναι πιο ακριβά φέτος.",
+     "Food is more expensive this year.",
+     "La nourriture est plus chère cette année."
+    ]
+   ],
+   "χρειάζονται": [
+    [
+     "Τα φυτά χρειάζονται νερό.",
+     "The plants need water.",
+     "Les plantes ont besoin d'eau."
+    ],
+    [
+     "Τώρα χρειάζομαι έναν καφέ.",
+     "Right now I need a coffee.",
+     "Là, j'ai besoin d'un café."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "πρόστιμο",
+    "gr": "πρόστιμο",
+    "en": "fine",
+    "fr": "amende"
+   },
+   {
+    "word": "χωράφι",
+    "gr": "χωράφι",
+    "en": "field",
+    "fr": "champ"
+   },
+   {
+    "word": "ανανέωσε",
+    "gr": "ανανεώνω",
+    "en": "to renew",
+    "fr": "renouveler"
+   },
+   {
+    "word": "πέταξαν",
+    "gr": "πετάω",
+    "en": "to throw",
+    "fr": "jeter"
+   },
+   {
+    "word": "υπόσχεται",
+    "gr": "υπόσχομαι",
+    "en": "to promise",
+    "fr": "promettre"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα χρόνια πουλάει ο άντρας τα λαχανικά του;",
+    "choices": [
+     "20 χρόνια",
+     "Δύο λεπτά",
+     "500 χρόνια"
+    ],
+    "quote": "Εδώ και 20 χρόνια, πουλάει τα λαχανικά του στον δρόμο.",
+    "quote_en": "For 20 years, he has been selling his vegetables by the road."
+   },
+   {
+    "q": "Πόσο είναι το πρόστιμο;",
+    "choices": [
+     "2.500 ευρώ",
+     "Ένα ευρώ",
+     "Ένα δισεκατομμύριο ευρώ"
+    ],
+    "quote": "Του έδωσαν πρόστιμο 2.500 ευρώ.",
+    "quote_en": "They gave him a fine of 2,500 euros."
+   },
+   {
+    "q": "Από πού έρχονται άνθρωποι για να βοηθήσουν;",
+    "choices": [
+     "Από τη Θεσσαλονίκη",
+     "Από το φεγγάρι",
+     "Από την Ανταρκτική"
+    ],
+    "quote": "Έρχονται από τη Θεσσαλονίκη και την Ξάνθη.",
+    "quote_en": "They come from Thessaloniki and Xanthi."
+   }
+  ]
  }
 ]

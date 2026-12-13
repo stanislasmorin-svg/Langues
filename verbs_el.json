@@ -43,6 +43,10 @@
   "fr": "recycler",
   "en": "to recycle"
  },
+ "ανανεώνω": {
+  "fr": "renouveler",
+  "en": "to renew"
+ },
  "ανεβάζω": {
   "fr": "monter, mettre en scène",
   "en": "to raise, to stage"
@@ -251,6 +255,10 @@
   "fr": "nettoyer",
   "en": "to clean"
  },
+ "καλλιεργώ": {
+  "fr": "cultiver",
+  "en": "to grow, to cultivate"
+ },
  "καλωσορίζω": {
   "fr": "accueillir",
   "en": "to welcome"
@@ -447,6 +455,10 @@
   "fr": "marcher",
   "en": "to walk"
  },
+ "πετάω": {
+  "fr": "jeter, voler",
+  "en": "to throw, to fly"
+ },
  "πετυχαίνω": {
   "fr": "réussir",
   "en": "to succeed"
@@ -586,6 +598,10 @@
  "τυπώνομαι": {
   "fr": "être imprimé",
   "en": "to be printed"
+ },
+ "υπόσχομαι": {
+  "fr": "promettre",
+  "en": "to promise"
  },
  "φέρνω": {
   "fr": "apporter, amener",
