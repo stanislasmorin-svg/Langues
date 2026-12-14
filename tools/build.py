@@ -67,12 +67,15 @@ Price: free. A new lesson is published every morning (Greek and Italian), with a
 - [Italian of the day]({BASE}it/): all Italian lessons, newest first
 - [Greek vocabulary]({BASE}gr/mots.html): every Greek word from the lessons, in English and French, with example sentences and audio
 - [Italian vocabulary]({BASE}it/mots.html): every Italian word from the lessons, in English and French, with example sentences and audio
+- [Most common Greek words]({BASE}gr/common-greek-words.html): the most frequent Greek words from level A1 to B1, with English and French, example sentences and audio
+- [Greek verbs list]({BASE}gr/greek-verbs.html): common Greek verbs in their dictionary form, with English and French, a present-tense example and audio
 - [The Masimera method]({BASE}method.html): how many words you need and why 15 minutes a day works
 """
 LANGS = {
     "el": dict(file="lessons.json", out="gr/", old_out="grec/", title="Greek of the day", eyebrow="Ελληνικά κάθε μέρα", name="Greek", col="Ελληνικά", short="ΕΛ",
                tagline="Every morning, a short story from Greece, from today's news or its history, in simple Greek, with the hard words translated and audio.",
-               verbs="verbs_el.json", place="Greece", voice="el-GR-AthinaNeural", gtts="el", other=("it", "Italian of the day →"), legacy=True),
+               verbs="verbs_el.json", place="Greece", voice="el-GR-AthinaNeural", gtts="el", other=("it", "Italian of the day →"), legacy=True,
+               seo=dict(words="common-greek-words.html", verbs="greek-verbs.html")),
     "it": dict(file="lessons_it.json", out="it/", title="Italian of the day", eyebrow="Italiano ogni giorno", name="Italian", col="Italiano", short="IT",
                tagline="Every morning, a short story from Italy, from today's news or its history, in simple Italian, with the hard words translated and audio.",
                verbs="verbs_it.json", place="Italy", voice="it-IT-ElsaNeural", gtts="it", other=("el", "Greek of the day →")),
@@ -645,8 +648,9 @@ def index_page(lessons, lang, L):
     previous = f'<section><h2>Previous lessons</h2><ul class="list">{"".join(li(s) for s in prev)}</ul>{more}</section>' if prev else ""
     opts = "".join(f'<option{" selected" if v == L["name"] else ""}>{v}</option>' for v in ("Greek", "Italian", "Greek and Italian"))
     head = ""
+    seo_links = (f' · <a href="{L["seo"]["words"]}">Most common {L["name"]} words</a> · <a href="{L["seo"]["verbs"]}">{L["name"]} verbs list</a>' if L.get("seo") else "")
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{L["title"]} · Learn {L["name"]} with short daily stories and audio · Masimera</title>{seo(L["out"], L["title"] + " · Masimera", L["tagline"] + " All lessons, free.", image="og/" + L["out"].strip("/") + ".png")}{ld({
+<title>{L["title"]} · Easy {L["name"]} reading practice with daily stories and audio · Masimera</title>{seo(L["out"], L["title"] + " · Masimera", L["tagline"] + " All lessons, free.", image="og/" + L["out"].strip("/") + ".png")}{ld({
     "@type": "CollectionPage", "name": L["title"], "description": L["tagline"] + " All lessons, free.",
     "url": BASE + L["out"], "inLanguage": "en", "about": L["name"] + " language", "isAccessibleForFree": True,
     "publisher": ORG, "mainEntity": {"@type": "ItemList", "numberOfItems": len(lessons), "itemListElement": [
@@ -672,7 +676,7 @@ def index_page(lessons, lang, L):
 <button class="play" type="submit">Sign up</button>
 <p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
 </form></section>{SIGNUP_JS}
-<p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a> · <a href="../{o["out"]}">{o["title"]}</a></p>
+<p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a>{seo_links} · <a href="../{o["out"]}">{o["title"]}</a></p>
 {FOOTER}
 </div></body></html>"""
 
@@ -812,6 +816,7 @@ def gloss_page(lessons, lang, L):
     js = """(function(){var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();
 document.querySelectorAll('.vocab li[data-s]').forEach(function(r){r.hidden=v&&r.dataset.s.indexOf(v)<0;});
 document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;});});})();"""
+    seo_links = (f' · <a href="{L["seo"]["words"]}">Most common {L["name"]} words</a> · <a href="{L["seo"]["verbs"]}">{L["name"]} verbs list</a>' if L.get("seo") else "")
     extra = (".vocab li.letter{grid-column:1/-1;border:0;padding:18px 0 2px;font-size:15px;font-weight:600;color:var(--accent)}"
              ".vocab .from{display:block;font-size:12px;color:var(--muted);padding:0 0 8px}.vocab li[hidden]{display:none}"
              ".lexc .card>.gr{font-family:var(--ui);color:var(--gloss)}.lexc .card>.fr{font-family:var(--text);font-size:17px;font-weight:600;color:var(--fg)}"
@@ -825,9 +830,156 @@ document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;}
 {words_quiz_html(L)}
 <input class="search" id="q" type="search" placeholder="Search (French, English or {L["name"]})…" autocomplete="off">
 <ul class="vocab lexc">{"".join(out)}</ul>
-<nav class="row"><a href="index.html">All lessons</a> · <a href="../index.html">Home</a></nav>
+<nav class="row"><a href="index.html">All lessons</a>{seo_links} · <a href="../index.html">Home</a></nav>
 {FOOTER}
 </div><script>{js}</script><script>var SPK={json.dumps(SPEAKER)};{WORDS_QUIZ_JS}</script><script>{JS}</script></body></html>"""
+
+SEO_CSS = """
+.wl{list-style:none;margin:0;padding:0}
+.wl li{border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:3px}
+.wl .h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.wl .gr{font-family:var(--text);font-size:21px;font-weight:600}
+.wl .en{font-weight:600}.wl .fr{color:var(--muted)}
+.wl .lv{font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--gloss);margin-left:auto}
+.wl .ex{font-family:var(--text);font-size:17px;display:flex;align-items:center;flex-wrap:wrap;gap:2px}
+.wl .ex .say{width:28px;height:28px;margin-left:4px}.wl .ex .say svg{width:15px;height:15px}
+.wl .exe{font-size:14px;color:var(--muted)}
+.wl .from{font-size:12px;color:var(--muted)}
+.intro p{margin:0 0 10px}.intro p:last-child{margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px}.toc a{text-decoration:none}
+.faq dl{margin:0}.faq dt{font-weight:600;margin-top:12px}.faq dt:first-child{margin-top:0}.faq dd{margin:2px 0 0}
+"""
+SEO_JS = ("(function(){var A=new Audio();document.addEventListener('click',function(e){var b=e.target.closest('.say');"
+          "if(!b||!b.dataset.au)return;A.pause();A.src=b.dataset.au;A.currentTime=0;A.play().catch(function(){})})})();")
+LEVEL_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2", "C2+"]
+
+def seo_entries(lessons, lang, L):
+    """Key words of all lessons (one entry per word met), with level (KELLY list), translations, examples and audio."""
+    outdir = os.path.join(ROOT, L["out"])
+    vp = os.path.join(ROOT, L.get("verbs", "")); lp = os.path.join(ROOT, "levels_" + lang + ".json")
+    verbs = json.load(open(vp, encoding="utf-8")) if L.get("verbs") and os.path.exists(vp) else {}
+    levels = json.load(open(lp, encoding="utf-8")) if os.path.exists(lp) else {}
+    def audio(text):
+        n = ex_audio_name(lang, text); fp = os.path.join(outdir, "audio", "ex", n)
+        return ("audio/ex/" + n + "?v=" + hashlib.md5(open(fp, "rb").read()).hexdigest()[:8]) if os.path.exists(fp) else ""
+    out = []
+    for s in sorted(lessons, key=lambda s: s["date"]):
+        ex = s.get("examples", {}); lem = s.get("lemma", {}); fr = s.get("fr", {})
+        for p in s["paragraphs"]:
+            for m in RX.finditer(p):
+                w, en = m.group(1), m.group(2)
+                if not ex.get(w): continue          # only the key words
+                lv = levels.get(w, {})
+                vb = verbs.get(lem.get(w, ""))
+                e = [list(x[:3]) + [""] * (3 - len(x[:3])) for x in ex[w] if len(x) >= 2]
+                out.append(dict(form=w, base=lv.get("base") or w, level=lv.get("level") or "C2+", en=en, fr=fr.get(w, ""),
+                                lemma=lem.get(w, "") if vb else "", ven=vb["en"] if vb else "", vfr=vb["fr"] if vb else "",
+                                ex=[x + [audio(x[0])] for x in e[:2]], d=s["date"]))
+    return out
+
+def seo_item(head, en, fr, lv, exs, d):
+    say = lambda a: (f'<button class="say" type="button" data-au="{html.escape(a, quote=True)}" aria-label="Listen">{SPEAKER}</button>' if a else "")
+    exh = "".join(f'<div class="ex"><span>{html.escape(x[0])}</span>{say(x[3])}</div><div class="exe">{html.escape(x[1])}</div>' for x in exs)
+    return (f'<li><div class="h"><span class="gr">{html.escape(head)}</span><span class="en">{html.escape(en)}</span>'
+            f'<span class="fr" lang="fr">{html.escape(fr)}</span><span class="lv">{lv}</span></div>{exh}'
+            f'<a class="from" href="cours/{d}.html">Read it in a story: lesson of {d[8:10]}/{d[5:7]}/{d[:4]} →</a></li>')
+
+def seo_page(L, lang, path, title, h1, sub, desc, intro, toc, body, faq, terms, other):
+    faq_html = "".join(f"<dt>{html.escape(q)}</dt><dd>{a}</dd>" for q, a in faq)
+    strip = lambda t: re.sub(r"<[^>]+>", "", t)
+    return f"""<!doctype html><html lang="en" translate="no" data-learn="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(title)}</title>{seo(L["out"] + path, h1 + " · Masimera", desc, image="og/" + L["out"].strip("/") + ".png")}{ld({
+    "@type": "DefinedTermSet", "name": h1, "description": desc, "url": BASE + L["out"] + path, "inLanguage": [lang, "en", "fr"],
+    "isAccessibleForFree": True, "publisher": ORG,
+    "hasDefinedTerm": [{"@type": "DefinedTerm", "name": n, "description": dsc} for n, dsc in terms[:150]]})}{ld({
+    "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})}{FONTS}<style>{CSS}{QUIZ_CSS}{SEO_CSS}</style></head><body><div class="wrap">
+<header>{brand_mini()}<br><span class="eyebrow" lang="{lang}">{L["col"]}</span><h1>{html.escape(h1)}</h1><p class="sub">{sub}</p>
+<div class="dailylink"><b>✉ Learn them in a story, every morning</b><span>A short story in simple {L["name"]} from today's news, with audio. Free.</span><br><a href="#signup">Sign up — it's free</a></div></header>
+<section class="intro">{intro}</section>
+{toc}
+{body}
+<section class="faq"><h2>Questions</h2><dl>{faq_html}</dl></section>
+<div id="signup">{signup_box(L)}</div>
+<nav class="row"><a href="index.html">All lessons</a> · <a href="mots.html">All words</a> · {other} · <a href="../index.html">Home</a></nav>
+{FOOTER}
+</div><script>{SEO_JS}</script></body></html>"""
+
+def common_words_page(entries, lang, L):
+    """« The most common Greek words »: key words of levels A1, A2 and B1 (KELLY list), most used first."""
+    seen, count = {}, {}
+    for e in entries:
+        k = e["lemma"] or e["base"]
+        count.setdefault(k, set()).add(e["d"])
+        if k not in seen: seen[k] = e
+    groups = {lv: [] for lv in ("A1", "A2", "B1")}
+    for k, e in seen.items():
+        if e["level"] in groups: groups[e["level"]].append((k, e))
+    n = sum(len(g) for g in groups.values()); name = L["name"]
+    secs, terms = [], []
+    labels = {"A1": "Level A1 · the basics", "A2": "Level A2 · everyday life", "B1": "Level B1 · getting fluent"}
+    for lv, g in groups.items():
+        g.sort(key=lambda kv: (-len(count[kv[0]]), sort_key(kv[0])))
+        items = []
+        for k, e in g:
+            head = e["lemma"] or e["form"]
+            en = e["ven"] or e["en"]; fr = e["vfr"] or e["fr"]
+            exs = ([x for x in e["ex"] if e["lemma"] and e["lemma"] in x[0]][:1] or e["ex"][:1])  # verbe : la phrase au présent
+            items.append(seo_item(head, en, fr, lv, exs, e["d"])); terms.append((head, en))
+        secs.append(f'<section id="{lv.lower()}"><h2>{labels[lv]} — {len(g)} words</h2><ul class="wl">{"".join(items)}</ul></section>')
+    toc = '<nav class="toc">' + "".join(f'<a class="chip" href="#{lv.lower()}">{lv} · {len(g)} words</a>' for lv, g in groups.items()) + "</nav>"
+    intro = (f"<p>Here are <b>{n} of the most common {name} words</b>, from level A1 to B1, sorted by level and by how often they come up. "
+             f"Each word has its English and French translation, an example sentence you can listen to, and a link to the short story where it appears.</p>"
+             f"<p>The levels come from the <b>KELLY list</b>, a list of the most frequent {name} words graded for learners (A1 = the very first words to learn). "
+             f"Verbs are given in their dictionary form, nouns and adjectives as they appear in the story. "
+             f"The list grows every day: each new Masimera lesson adds its words.</p>")
+    faq = [(f"How many {name} words do you need?",
+            "About 3,000 words cover around 96% of everyday conversation, roughly level B1 (Nation 2006). "
+            "The A1 and A2 words on this page are the ones you will meet most often. <a href=\"/method.html\">More on the method</a>."),
+           ("Where does this list come from?",
+            f"Every word was met in a Masimera lesson: a short story from {L['place']}'s news or history, rewritten in simple {name}. "
+            "The level of each word (A1, A2, B1) comes from the KELLY list of frequent words."),
+           ("What is the best way to learn these words?",
+            "In context, a little every day: read a short story, listen to it, then review the words with example sentences. "
+            "That is what a Masimera lesson does, in about 15 minutes.")]
+    other = f'<a href="{L["seo"]["verbs"]}">{name} verbs list</a>'
+    return seo_page(L, lang, L["seo"]["words"], f"Most common {name} words (A1–B1) with audio and examples · Masimera",
+                    f"The most common {name} words",
+                    f"{n} everyday {name} words from level A1 to B1, with English and French, example sentences and audio.",
+                    f"The {n} most common {name} words from level A1 to B1, each with its English and French translation, an example sentence with audio, and the short story where it appears. Free.",
+                    intro, toc, "".join(secs), faq, terms, other)
+
+def verbs_page(entries, lang, L):
+    """« Greek verbs list »: every verb met in the lessons, dictionary form, English, French, a present-tense example with audio."""
+    seen, count = {}, {}
+    for e in entries:
+        if not e["lemma"]: continue
+        k = e["lemma"]; count.setdefault(k, set()).add(e["d"])
+        if k not in seen: seen[k] = dict(e)
+        if LEVEL_ORDER.index(e["level"]) < LEVEL_ORDER.index(seen[k]["level"]): seen[k]["level"] = e["level"]
+    rows = sorted(seen.items(), key=lambda kv: (LEVEL_ORDER.index(kv[1]["level"]), -len(count[kv[0]]), sort_key(kv[0])))
+    name = L["name"]; n = len(rows); items, terms = [], []
+    for k, e in rows:
+        ex = [x for x in e["ex"] if k in x[0]][:1] or e["ex"][:1]   # the present-tense sentence when there is one
+        lv = "" if e["level"] == "C2+" else e["level"]
+        items.append(seo_item(k, e["ven"], e["vfr"], lv, ex, e["d"])); terms.append((k, e["ven"]))
+    intro = (f"<p>Here are <b>{n} common {name} verbs</b>, the most useful first. For each verb: its dictionary form, "
+             f"its meaning in English and French, an example sentence in the present tense that you can listen to, and the short story where it appears.</p>"
+             + ("<p>Modern Greek has no infinitive: dictionaries list verbs in the first person singular of the present, "
+                "so <b>ετοιμάζω</b> means “I prepare” and is translated “to prepare”.</p>" if lang == "el" else "")
+             + "<p>The list grows every day: each new Masimera lesson adds its verbs.</p>")
+    faq = ([("Why are Greek verbs listed with -ω?",
+             "Modern Greek has no infinitive. Dictionaries give the first person singular of the present tense: "
+             "τρέχω (I run) is the form you look up for “to run”."),
+            ("How do you make the future in Greek?",
+             "Put θα before the verb: θα πάω (I will go), θα δούμε (we will see).")] if lang == "el" else []) + [
+           ("Where do the example sentences come from?",
+            f"They were written for the Masimera lessons: short, everyday sentences in simple {name}, each read aloud by a natural voice.")]
+    other = f'<a href="{L["seo"]["words"]}">Most common {name} words</a>'
+    return seo_page(L, lang, L["seo"]["verbs"], f"{name} verbs list: {n} common verbs with examples and audio · Masimera",
+                    f"{name} verbs list",
+                    f"{n} common {name} verbs with English and French, example sentences and audio.",
+                    f"{n} common {name} verbs with their dictionary form, English and French meaning, a present-tense example sentence with audio, and the story where they appear. Free.",
+                    intro, "", f'<section><h2>{n} verbs</h2><ul class="wl">{"".join(items)}</ul></section>', faq, terms, other)
 
 def challenge_page(s, L):
     """Lien envoyé par « Send this quiz to a friend » : seulement un aperçu de partage « A friend challenges your Greek! »,
@@ -899,6 +1051,10 @@ def build(lang, L):
     open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(index_page(lessons, lang, L))
     open(os.path.join(outdir, "mots.html"), "w", encoding="utf-8").write(gloss_page(lessons, lang, L))
     open(os.path.join(outdir, "feed.xml"), "w", encoding="utf-8").write(feed_xml(lessons, L, outdir))
+    if L.get("seo"):  # pages fixes pour les recherches (mots courants, verbes)
+        ent = seo_entries(lessons, lang, L)
+        open(os.path.join(outdir, L["seo"]["words"]), "w", encoding="utf-8").write(common_words_page(ent, lang, L))
+        open(os.path.join(outdir, L["seo"]["verbs"]), "w", encoding="utf-8").write(verbs_page(ent, lang, L))
     print(f"{lang}: built {len(lessons)} lesson(s)")
 
 def moved(target):
@@ -1257,6 +1413,7 @@ def main():
         ls = sorted(json.load(open(os.path.join(ROOT, L["file"]), encoding="utf-8")), key=lambda s: s["date"], reverse=True)
         last = ls[0]["date"] if ls else None
         urls += [(BASE + L["out"], last), (BASE + L["out"] + "mots.html", last)]
+        urls += [(BASE + L["out"] + f, last) for f in L.get("seo", {}).values()]
         urls += [(f'{BASE}{L["out"]}cours/{s["date"]}.html', s["date"]) for s in ls]
     sm = "".join(f"<url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>" for u, d in urls)
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
