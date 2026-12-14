@@ -69,6 +69,7 @@ Price: free. A new lesson is published every morning (Greek and Italian), with a
 - [Italian vocabulary]({BASE}it/mots.html): every Italian word from the lessons, in English and French, with example sentences and audio
 - [Most common Greek words]({BASE}gr/common-greek-words.html): the most frequent Greek words from level A1 to B1, with English and French, example sentences and audio
 - [Greek verbs list]({BASE}gr/greek-verbs.html): common Greek verbs in their dictionary form, with English and French, a present-tense example and audio
+- [Masimera vs Duolingo for Greek]({BASE}gr/masimera-vs-duolingo.html): what each one does, levels, audio, price, and how to use both
 - [The Masimera method]({BASE}method.html): how many words you need and why 15 minutes a day works
 """
 LANGS = {
@@ -607,7 +608,8 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     "description": (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into English and French.",
     "url": BASE + L["out"] + "cours/" + s["date"] + ".html", "datePublished": s["date"], "inLanguage": lang,
     "learningResourceType": "Reading lesson with audio", "teaches": L["name"] + " vocabulary and reading",
-    "educationalUse": "Language learning", "isAccessibleForFree": True, "image": BASE + "icon-512.png",
+    "educationalUse": "Language learning", "educationalLevel": "B1 (CEFR), simple " + L["name"] + " for learners", "timeRequired": "PT15M",
+    "isAccessibleForFree": True, "image": BASE + L["out"] + "og/" + s["date"] + ".png",
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
     **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}</style></head><body><div class="wrap">
 <header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, from today's news or from {"Greek history" if lang == "el" else "Italy's history"}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
@@ -676,7 +678,7 @@ def index_page(lessons, lang, L):
 <button class="play" type="submit">Sign up</button>
 <p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
 </form></section>{SIGNUP_JS}
-<p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a>{seo_links} · <a href="../{o["out"]}">{o["title"]}</a></p>
+<p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a>{seo_links}{VS_LINK if L.get("seo") else ""} · <a href="../{o["out"]}">{o["title"]}</a></p>
 {FOOTER}
 </div></body></html>"""
 
@@ -892,7 +894,7 @@ def seo_page(L, lang, path, title, h1, sub, desc, intro, toc, body, faq, terms, 
     "@type": "DefinedTermSet", "name": h1, "description": desc, "url": BASE + L["out"] + path, "inLanguage": [lang, "en", "fr"],
     "isAccessibleForFree": True, "publisher": ORG,
     "hasDefinedTerm": [{"@type": "DefinedTerm", "name": n, "description": dsc} for n, dsc in terms[:150]]})}{ld({
-    "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})}{FONTS}<style>{CSS}{QUIZ_CSS}{SEO_CSS}</style></head><body><div class="wrap">
+    "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}{SEO_CSS}</style></head><body><div class="wrap">
 <header>{brand_mini()}<br><span class="eyebrow" lang="{lang}">{L["col"]}</span><h1>{html.escape(h1)}</h1><p class="sub">{sub}</p>
 <div class="dailylink"><b>✉ Learn them in a story, every morning</b><span>A short story in simple {L["name"]} from today's news, with audio. Free.</span><br><a href="#signup">Sign up — it's free</a></div></header>
 <section class="intro">{intro}</section>
@@ -1119,6 +1121,26 @@ HOME_CSS = """
 .join .small{font-size:13px;color:var(--muted)}
 """
 
+HOME_FAQ = [
+    ("Is Masimera free?", "Yes. The lessons, the audio, the quizzes and the daily email are all free."),
+    ("What level do I need?", "The stories are written in very simple Greek or Italian, around level B1 for reading. "
+     "If you can read the alphabet and know some basic words (A1–A2), you can start: the hard words are translated into English and French."),
+    ("How long does a lesson take?", "About 15 minutes: read the story, listen to it, then review the key words and take the short quiz."),
+    ("Is there an app?", "There is nothing to install. The lessons work in the browser of your phone or computer, and you can get each new lesson by email every morning."),
+    ("How is Masimera different from Duolingo?", "Duolingo teaches the basics with game-like exercises. Masimera gives you one real story a day, "
+     "from today's news or from history, to practise reading and listening. Many learners use both. "
+     '<a href="/gr/masimera-vs-duolingo.html">Masimera vs Duolingo for Greek</a>.'),
+    ("Where do the stories come from?", "From Greek and Italian news sites and from the history of each country. Each story is rewritten in simple language, "
+     "and the original article is linked under the lesson."),
+]
+VS_LINK = ' · <a href="masimera-vs-duolingo.html">Masimera vs Duolingo</a>'
+
+def faq_html(items):
+    return "".join(f"<dt>{html.escape(q)}</dt><dd>{a}</dd>" for q, a in items)
+
+def faq_ld(items):
+    return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in items]}
+
 def home_page():
     cards = []
     for lang, L in LANGS.items():
@@ -1149,8 +1171,9 @@ def home_page():
     {"@type": "Course", "name": "Italian of the day", "url": BASE + "it/", "description": "A free daily Italian lesson: a short story from Italy, from the local news or from history, in simple Italian, with audio and the key words translated into English and French.",
      "inLanguage": "it", "isAccessibleForFree": True, "provider": {"@id": BASE + "#org"},
      "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR", "category": "Free"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}}]})}
-{FONTS}<style>{CSS}{HOME_CSS}</style></head><body><div class="wrap">
+     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}},
+    faq_ld(HOME_FAQ)]})}
+{FONTS}<style>{CSS}{HOME_CSS}{SEO_CSS}</style></head><body><div class="wrap">
 <header><a class="toplink" href="/method.html">The Masimera method</a><span class="eyebrow">15 minutes a day</span><h1 class="brand">Masimera</h1>
 <p class="meaning">μάθημα (lesson) + σήμερα (today): the lesson of the day</p></header>
 <p class="lead">Every morning, a short story from today's news or from history, rewritten in simple sentences, with audio and the hard words translated into English and French. Slow and steady: a little every day, and you progress.</p>
@@ -1172,6 +1195,57 @@ def home_page():
 <button class="play" type="submit">Sign up</button>
 <p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
 </form></section>{SIGNUP_JS}
+<section class="faq"><h2>Questions</h2><dl>{faq_html(HOME_FAQ)}</dl></section>
+<p class="row"><a href="gr/common-greek-words.html">Most common Greek words</a> · <a href="gr/greek-verbs.html">Greek verbs list</a> · <a href="gr/masimera-vs-duolingo.html">Masimera vs Duolingo</a></p>
+{FOOTER}
+</div></body></html>"""
+
+VS_ROWS = [
+    ("What it is", "Game-like lessons: translate, match, listen, repeat", "One short story every morning, rewritten in simple Greek"),
+    ("What you read", "Sentences made for the course, step by step", "Real news from Greece and Greek history"),
+    ("Level", "From zero to about early A2 (see sources)", "Simple Greek, around B1 for reading; usable from A2"),
+    ("Audio", "Yes", "Yes, a natural voice for each story and each example sentence; you can slow it down"),
+    ("Translations", "English", "24 key words a day in English and French, with example sentences"),
+    ("Grammar and speaking", "Short tips and some speaking exercises", "No grammar course, no speaking practice"),
+    ("Format", "App and website, streaks and points", "Website and a daily email, no app to install"),
+    ("Price", "Free with ads and a daily limit; a paid plan (Super) removes them", "Free"),
+]
+VS_FAQ = [
+    ("Is Duolingo enough to learn Greek?", "It is a good start, but its Greek course stops around early A2. To go further you need to read and hear a lot of real Greek: "
+     "that is the gap Masimera fills, with one short story a day."),
+    ("Can I use Masimera as a beginner?", "Yes, once you can read the Greek alphabet and know some basic words. The stories use short sentences and the hard words are translated. "
+     "Many learners start Masimera while they are still doing Duolingo."),
+    ("Which one should I choose?", "Both, if you can: Duolingo (or a class) for the basics and the grammar, Masimera for 15 minutes of real Greek every morning. "
+     "If you already know the basics, Masimera alone keeps you reading every day."),
+]
+
+def vs_page():
+    """« Masimera vs Duolingo for Greek »: honest comparison, for searches and AI assistants."""
+    L = LANGS["el"]; path = L["out"] + "masimera-vs-duolingo.html"
+    title = "Masimera vs Duolingo for Greek"
+    desc = ("Masimera vs Duolingo for learning Greek: what each one does, levels, audio, price, and how to use both. "
+            "Duolingo teaches the basics with games; Masimera gives you one real Greek story a day, in simple Greek, with audio.")
+    rows = "".join(f'<tr><th scope="row">{html.escape(a)}</th><td>{html.escape(b)}</td><td>{html.escape(c)}</td></tr>' for a, b, c in VS_ROWS)
+    css = (".vs{width:100%;border-collapse:collapse;font-size:15px}.vs th,.vs td{text-align:left;vertical-align:top;padding:10px 8px 10px 0;border-bottom:1px solid var(--line)}"
+           ".vs thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.vs tbody th{font-weight:600;width:28%}"
+           ".answer{background:var(--soft);border-radius:12px;padding:14px 16px}.answer p{margin:0}.src{font-size:13px;color:var(--muted)}")
+    return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}: which one, and how to use both · Masimera</title>{seo(path, title + " · Masimera", desc, "article", image="og/gr.png")}{ld({
+    "@type": "Article", "headline": title, "description": desc, "url": BASE + path, "inLanguage": "en", "dateModified": "2026-12-14",
+    "about": "Learning Greek", "author": {"@id": BASE + "#org"}, "publisher": ORG})}{ld(faq_ld(VS_FAQ))}{FONTS}<style>{CSS}{SHARE_CSS}{SEO_CSS}{css}</style></head><body><div class="wrap">
+<header>{brand_mini()}<br><span class="eyebrow" lang="el">{L["col"]}</span><h1>{title}</h1><p class="sub">What each one does, and how to use both. Checked in December 2026.</p></header>
+<section class="answer"><p><b>Short answer:</b> they do different jobs. <b>Duolingo</b> is a game-like app that teaches the basics of Greek step by step, up to about early A2.
+<b>Masimera</b> gives you one short real story a day, from today's news in Greece or from Greek history, in simple Greek with audio, to practise reading and listening.
+Many learners use Duolingo for the basics and Masimera to read real Greek every morning.</p></section>
+<section><h2>Side by side</h2><table class="vs"><thead><tr><th></th><th>Duolingo (Greek)</th><th>Masimera (Greek)</th></tr></thead><tbody>{rows}</tbody></table></section>
+<section class="intro"><h2>When to use which</h2>
+<p><b>Starting from zero?</b> Duolingo, a class or a textbook will teach you the alphabet and the first grammar. Start Masimera as soon as you can read the alphabet: the hard words are translated.</p>
+<p><b>Finished Duolingo, or stuck around A2?</b> This is where reading real Greek every day helps most. A Masimera story takes about 15 minutes and keeps you in touch with life in Greece.</p>
+<p><b>What Masimera does not do:</b> there is no grammar course and no speaking practice. Pair it with a class, a tutor or conversations with Greek friends.</p></section>
+<section class="faq"><h2>Questions</h2><dl>{faq_html(VS_FAQ)}</dl></section>
+<p class="src">Sources for Duolingo: <a href="https://www.duolingo.com/course/el/en/Learn-Greek" rel="noopener">Duolingo Greek course</a>; course size and level (about early A2, July 2025): <a href="https://duolingodata.com/dat/elfen95v2.html" rel="noopener">duolingodata.com</a>. Duolingo is a trademark of Duolingo, Inc.; Masimera is not affiliated with Duolingo.</p>
+<div id="signup">{signup_box(L)}</div>
+<nav class="row"><a href="index.html">Greek of the day</a> · <a href="common-greek-words.html">Most common Greek words</a> · <a href="greek-verbs.html">Greek verbs list</a> · <a href="../index.html">Home</a></nav>
 {FOOTER}
 </div></body></html>"""
 
@@ -1381,6 +1455,7 @@ def main():
     open(os.path.join(ROOT, "thanks.html"), "w", encoding="utf-8").write(thanks_page())
     open(os.path.join(ROOT, "confirm.html"), "w", encoding="utf-8").write(confirm_page())
     open(os.path.join(ROOT, "method.html"), "w", encoding="utf-8").write(method_page())
+    open(os.path.join(ROOT, LANGS["el"]["out"], "masimera-vs-duolingo.html"), "w", encoding="utf-8").write(vs_page())
     # anciennes adresses du grec (avant le dossier grec/) → redirection
     for lang, L in LANGS.items():
         if not L.get("legacy"): continue
@@ -1408,7 +1483,7 @@ def main():
             target = "/" + L["out"] + ("" if rel == "index.html" else rel.replace(os.sep, "/"))
             open(dst, "w", encoding="utf-8").write(moved(BASE.rstrip("/") + target))
     open(os.path.join(ROOT, ".nojekyll"), "w").close()
-    urls = [(BASE, None), (BASE + "method.html", None)]
+    urls = [(BASE, None), (BASE + "method.html", None), (BASE + LANGS["el"]["out"] + "masimera-vs-duolingo.html", None)]
     for lang, L in LANGS.items():
         ls = sorted(json.load(open(os.path.join(ROOT, L["file"]), encoding="utf-8")), key=lambda s: s["date"], reverse=True)
         last = ls[0]["date"] if ls else None
