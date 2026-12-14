@@ -27,6 +27,10 @@
   "base": "cominciare",
   "level": "A1"
  },
+ "Insieme": {
+  "base": "Insieme",
+  "level": "A1"
+ },
  "Lasciò": {
   "base": "lasciare",
   "level": "A1"
@@ -109,6 +113,10 @@
  },
  "Uscì": {
   "base": "uscire",
+  "level": "A1"
+ },
+ "Vede": {
+  "base": "vedere",
   "level": "A1"
  },
  "Visse": {
@@ -527,6 +535,10 @@
   "base": "chiamare",
   "level": "A1"
  },
+ "chiede": {
+  "base": "chiedere",
+  "level": "A1"
+ },
  "chiedere": {
   "base": "chiedere",
   "level": "A1"
@@ -763,6 +775,10 @@
   "base": "danza",
   "level": "B2"
  },
+ "davanti": {
+  "base": "davanti",
+  "level": "A2"
+ },
  "debiti": {
   "base": "debito",
   "level": "B1"
@@ -993,6 +1009,10 @@
  },
  "finiti": {
   "base": "finire",
+  "level": "A1"
+ },
+ "fino": {
+  "base": "fino",
   "level": "A1"
  },
  "firmato": {
@@ -1531,6 +1551,10 @@
   "base": "nascosto",
   "level": "B2"
  },
+ "nato": {
+  "base": "nascere",
+  "level": "A1"
+ },
  "navi": {
   "base": "nave",
   "level": "B1"
@@ -1903,6 +1927,10 @@
   "base": "preparare",
   "level": "A1"
  },
+ "preparano": {
+  "base": "preparare",
+  "level": "A1"
+ },
  "preparare": {
   "base": "preparare",
   "level": "A1"
@@ -2097,6 +2125,10 @@
  },
  "richiederanno": {
   "base": "richiedere",
+  "level": "A1"
+ },
+ "ricorda": {
+  "base": "ricordare",
   "level": "A1"
  },
  "ricordano": {
@@ -2698,6 +2730,10 @@
  "vero": {
   "base": "vero",
   "level": "C2+"
+ },
+ "vestite": {
+  "base": "vestito",
+  "level": "B2"
  },
  "vestiti": {
   "base": "vestire",
