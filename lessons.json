@@ -24162,5 +24162,380 @@
     "quote_en": "They come from Thessaloniki and Xanthi."
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Σινεμά κάτω από τα αστέρια, με 4 βαθμούς",
+  "title_fr": "Cinéma sous les étoiles, par 4 degrés",
+  "title_en": "Cinema under the stars, at 4 degrees",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/now/greece/sti-thessaloniki-monos-sto-spiti-blepoyn-oloi-mazi-se-therino-sinema-me-4-bathmoys"
+  },
+  "paragraphs": [
+   "Είναι **Σάββατο** (Saturday) **βράδυ** (evening) στη Θεσσαλονίκη. Κάνει πολύ **κρύο** (cold), μόνο 4 **βαθμούς** (degrees). Όμως ο **θερινός** (summer) **κινηματογράφος** (cinema) «Απόλλων» είναι **γεμάτος** (full). **Μικροί** (young) και **μεγάλοι** (grown-ups) **κάθονται** (sit) **έξω** (outside), με **παλτά** (coats) και **κουβέρτες** (blankets). Όλοι μαζί **βλέπουν** (watch) μια **αγαπημένη** (favourite) **ταινία** (film), το «Μόνος στο σπίτι».",
+   "**Φέτος** (this year) ο «Απόλλων» έχει δέκα **βραδιές** (evenings) με ταινίες των **Χριστουγέννων** (Christmas). **Ξεκίνησαν** (they started) στις 5 Δεκεμβρίου και **θα τελειώσουν** (will end) στις 27 Δεκεμβρίου. Η **είσοδος** (entry) είναι **δωρεάν** (free). Υπάρχουν **σόμπες** (stoves) για να **ζεσταίνονται** (warm up) οι **θεατές** (viewers). Υπάρχει επίσης **ζεστό** (hot) **κρασί** (wine), ζεστή σοκολάτα και σούπα.",
+   "Το **πρόγραμμα** (programme) έχει κι άλλες ταινίες, όπως το «Love Actually». Στις 27 Δεκεμβρίου, η **τελευταία** (last) ταινία θα είναι το «Τι ωραία ζωή» του Φρανκ Κάπρα. Αυτή η ταινία **βγήκε** (came out) πριν από 80 **χρόνια** (years).",
+   "Όλοι **μπορούν** (can) να δουν αυτές τις ταινίες στο σπίτι. Όμως εδώ τις βλέπουν μαζί με **άγνωστους** (unknown) ανθρώπους, κάτω από τα **αστέρια** (stars) και τα χριστουγεννιάτικα **φώτα** (lights)."
+  ],
+  "paragraphs_en": [
+   "It is Saturday evening in Thessaloniki. It is very cold, only 4 degrees. But the Apollon summer cinema is full. Young and old sit outside, with coats and blankets. Together they all watch a favourite film, \"Home Alone\".",
+   "This year the Apollon has ten evenings of Christmas films. They started on 5 December and will end on 27 December. Entry is free. There are stoves so the viewers can warm up. There is also hot wine, hot chocolate and soup.",
+   "The programme has other films too, like \"Love Actually\". On 27 December, the last film will be Frank Capra's \"It's a Wonderful Life\". This film came out 80 years ago.",
+   "Everyone can watch these films at home. But here they watch them together with strangers, under the stars and the Christmas lights."
+  ],
+  "fr": {
+   "Σάββατο": "samedi",
+   "βράδυ": "soir",
+   "κρύο": "froid",
+   "βαθμούς": "degrés",
+   "θερινός": "d'été",
+   "κινηματογράφος": "cinéma",
+   "γεμάτος": "plein",
+   "Μικροί": "petits",
+   "μεγάλοι": "grands",
+   "κάθονται": "ils sont assis",
+   "έξω": "dehors",
+   "παλτά": "manteaux",
+   "κουβέρτες": "couvertures",
+   "βλέπουν": "ils regardent",
+   "αγαπημένη": "préféré(e)",
+   "ταινία": "film",
+   "Φέτος": "cette année",
+   "βραδιές": "soirées",
+   "Χριστουγέννων": "de Noël",
+   "Ξεκίνησαν": "elles ont commencé",
+   "θα τελειώσουν": "elles finiront",
+   "είσοδος": "entrée",
+   "δωρεάν": "gratuit",
+   "σόμπες": "poêles",
+   "ζεσταίνονται": "ils se réchauffent",
+   "θεατές": "spectateurs",
+   "ζεστό": "chaud",
+   "κρασί": "vin",
+   "πρόγραμμα": "programme",
+   "τελευταία": "dernière",
+   "βγήκε": "il est sorti",
+   "χρόνια": "ans",
+   "μπορούν": "ils peuvent",
+   "άγνωστους": "inconnus",
+   "αστέρια": "étoiles",
+   "φώτα": "lumières"
+  },
+  "lemma": {
+   "κάθονται": "κάθομαι",
+   "βλέπουν": "βλέπω",
+   "Ξεκίνησαν": "ξεκινάω",
+   "θα τελειώσουν": "τελειώνω",
+   "ζεσταίνονται": "ζεσταίνομαι",
+   "βγήκε": "βγαίνω",
+   "μπορούν": "μπορώ"
+  },
+  "examples": {
+   "βράδυ": [
+    [
+     "Το βράδυ τρώμε στο σπίτι.",
+     "In the evening we eat at home.",
+     "Le soir, on mange à la maison."
+    ],
+    [
+     "Τι κάνεις αύριο το βράδυ;",
+     "What are you doing tomorrow evening?",
+     "Qu'est-ce que tu fais demain soir ?"
+    ]
+   ],
+   "κρύο": [
+    [
+     "Σήμερα κάνει πολύ κρύο.",
+     "It's very cold today.",
+     "Il fait très froid aujourd'hui."
+    ],
+    [
+     "Δεν μου αρέσει το κρύο.",
+     "I don't like the cold.",
+     "Je n'aime pas le froid."
+    ]
+   ],
+   "γεμάτος": [
+    [
+     "Ο δρόμος είναι γεμάτος αυτοκίνητα.",
+     "The street is full of cars.",
+     "La rue est pleine de voitures."
+    ],
+    [
+     "Ο φούρνος είναι γεμάτος κόσμο.",
+     "The bakery is full of people.",
+     "La boulangerie est pleine de monde."
+    ]
+   ],
+   "κάθονται": [
+    [
+     "Οι φίλοι κάθονται στο καφέ.",
+     "The friends are sitting at the café.",
+     "Les amis sont assis au café."
+    ],
+    [
+     "Συνήθως κάθομαι δίπλα στο παράθυρο.",
+     "I usually sit by the window.",
+     "D'habitude, je m'assois près de la fenêtre."
+    ]
+   ],
+   "έξω": [
+    [
+     "Πάμε έξω για φαγητό απόψε;",
+     "Shall we go out to eat tonight?",
+     "On sort manger ce soir ?"
+    ],
+    [
+     "Τα παιδιά παίζουν έξω.",
+     "The children are playing outside.",
+     "Les enfants jouent dehors."
+    ]
+   ],
+   "κουβέρτες": [
+    [
+     "Έχουμε δύο κουβέρτες στο κρεβάτι.",
+     "We have two blankets on the bed.",
+     "On a deux couvertures sur le lit."
+    ],
+    [
+     "Οι κουβέρτες είναι στη ντουλάπα.",
+     "The blankets are in the wardrobe.",
+     "Les couvertures sont dans l'armoire."
+    ]
+   ],
+   "βλέπουν": [
+    [
+     "Τα παιδιά βλέπουν τηλεόραση.",
+     "The children are watching TV.",
+     "Les enfants regardent la télé."
+    ],
+    [
+     "Από το μπαλκόνι βλέπω τη θάλασσα.",
+     "I see the sea from the balcony.",
+     "Du balcon, je vois la mer."
+    ]
+   ],
+   "αγαπημένη": [
+    [
+     "Αυτή είναι η αγαπημένη μου ταβέρνα.",
+     "This is my favourite taverna.",
+     "C'est ma taverne préférée."
+    ],
+    [
+     "Ποια είναι η αγαπημένη σου ταινία;",
+     "What's your favourite film?",
+     "Quel est ton film préféré ?"
+    ]
+   ],
+   "ταινία": [
+    [
+     "Πάμε σινεμά να δούμε μια ταινία;",
+     "Shall we go to the cinema to see a film?",
+     "On va au cinéma voir un film ?"
+    ],
+    [
+     "Η ταινία αρχίζει στις εννιά.",
+     "The film starts at nine.",
+     "Le film commence à neuf heures."
+    ]
+   ],
+   "Φέτος": [
+    [
+     "Φέτος κάνει πολύ κρύο.",
+     "It's very cold this year.",
+     "Cette année, il fait très froid."
+    ],
+    [
+     "Φέτος δεν πάμε διακοπές.",
+     "We're not going on holiday this year.",
+     "Cette année, on ne part pas en vacances."
+    ]
+   ],
+   "Ξεκίνησαν": [
+    [
+     "Ξεκίνησαν τα μαθήματα στο σχολείο.",
+     "Lessons have started at school.",
+     "Les cours ont commencé à l'école."
+    ],
+    [
+     "Κάθε μέρα ξεκινάω δουλειά στις οκτώ.",
+     "Every day I start work at eight.",
+     "Tous les jours, je commence le travail à huit heures."
+    ]
+   ],
+   "θα τελειώσουν": [
+    [
+     "Τα έργα θα τελειώσουν τον Μάιο.",
+     "The works will end in May.",
+     "Les travaux finiront en mai."
+    ],
+    [
+     "Συνήθως τελειώνω τη δουλειά στις πέντε.",
+     "I usually finish work at five.",
+     "D'habitude, je finis le travail à cinq heures."
+    ]
+   ],
+   "είσοδος": [
+    [
+     "Η είσοδος είναι από πίσω.",
+     "The entrance is at the back.",
+     "L'entrée est à l'arrière."
+    ],
+    [
+     "Πού είναι η είσοδος του μετρό;",
+     "Where is the metro entrance?",
+     "Où est l'entrée du métro ?"
+    ]
+   ],
+   "δωρεάν": [
+    [
+     "Το Wi-Fi στο καφέ είναι δωρεάν.",
+     "The Wi-Fi in the café is free.",
+     "Le Wi-Fi au café est gratuit."
+    ],
+    [
+     "Την Κυριακή τα μουσεία είναι δωρεάν.",
+     "On Sunday the museums are free.",
+     "Le dimanche, les musées sont gratuits."
+    ]
+   ],
+   "ζεσταίνονται": [
+    [
+     "Οι γάτες ζεσταίνονται δίπλα στη σόμπα.",
+     "The cats warm up next to the stove.",
+     "Les chats se réchauffent près du poêle."
+    ],
+    [
+     "Το χειμώνα ζεσταίνομαι με ένα τσάι.",
+     "In winter I warm up with a tea.",
+     "L'hiver, je me réchauffe avec un thé."
+    ]
+   ],
+   "ζεστό": [
+    [
+     "Θέλεις ένα ζεστό τσάι;",
+     "Do you want a hot tea?",
+     "Tu veux un thé chaud ?"
+    ],
+    [
+     "Το ψωμί είναι ακόμα ζεστό.",
+     "The bread is still warm.",
+     "Le pain est encore chaud."
+    ]
+   ],
+   "τελευταία": [
+    [
+     "Αυτή είναι η τελευταία στάση.",
+     "This is the last stop.",
+     "C'est le dernier arrêt."
+    ],
+    [
+     "Πήρα την τελευταία φέτα πίτσα.",
+     "I took the last slice of pizza.",
+     "J'ai pris la dernière part de pizza."
+    ]
+   ],
+   "βγήκε": [
+    [
+     "Ο ήλιος βγήκε επιτέλους.",
+     "The sun finally came out.",
+     "Le soleil est enfin sorti."
+    ],
+    [
+     "Κάθε απόγευμα βγαίνω βόλτα με τον σκύλο.",
+     "Every afternoon I go for a walk with the dog.",
+     "Tous les après-midi, je sors promener le chien."
+    ]
+   ],
+   "μπορούν": [
+    [
+     "Τα παιδιά μπορούν να παίξουν εδώ.",
+     "The children can play here.",
+     "Les enfants peuvent jouer ici."
+    ],
+    [
+     "Δεν μπορώ να έρθω απόψε.",
+     "I can't come tonight.",
+     "Je ne peux pas venir ce soir."
+    ]
+   ],
+   "φώτα": [
+    [
+     "Σβήσε τα φώτα, σε παρακαλώ.",
+     "Turn off the lights, please.",
+     "Éteins les lumières, s'il te plaît."
+    ],
+    [
+     "Τα φώτα στην πλατεία είναι όμορφα.",
+     "The lights in the square are beautiful.",
+     "Les lumières sur la place sont belles."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "κουβέρτες",
+    "gr": "κουβέρτες",
+    "en": "blankets",
+    "fr": "couvertures"
+   },
+   {
+    "word": "αγαπημένη",
+    "gr": "αγαπημένη",
+    "en": "favourite",
+    "fr": "préféré(e)"
+   },
+   {
+    "word": "κάθονται",
+    "gr": "κάθομαι",
+    "en": "to sit",
+    "fr": "être assis, s'asseoir"
+   },
+   {
+    "word": "ζεσταίνονται",
+    "gr": "ζεσταίνομαι",
+    "en": "to warm up",
+    "fr": "se réchauffer"
+   },
+   {
+    "word": "θα τελειώσουν",
+    "gr": "τελειώνω",
+    "en": "to finish, to end",
+    "fr": "finir, terminer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσους βαθμούς έχει το Σάββατο βράδυ;",
+    "choices": [
+     "4 βαθμούς",
+     "40 βαθμούς",
+     "100 βαθμούς"
+    ],
+    "quote": "Κάνει πολύ κρύο, μόνο 4 βαθμούς.",
+    "quote_en": "It is very cold, only 4 degrees."
+   },
+   {
+    "q": "Πόσο κοστίζει η είσοδος;",
+    "choices": [
+     "Τίποτα, είναι δωρεάν",
+     "Χίλια ευρώ",
+     "Ένα αυτοκίνητο"
+    ],
+    "quote": "Η είσοδος είναι δωρεάν.",
+    "quote_en": "Entry is free."
+   },
+   {
+    "q": "Ποια ταινία βλέπουν όλοι μαζί;",
+    "choices": [
+     "Το «Μόνος στο σπίτι»",
+     "Μια ταινία για σαλιγκάρια",
+     "Ένα μάθημα μαγειρικής"
+    ],
+    "quote": "Όλοι μαζί βλέπουν μια αγαπημένη ταινία, το «Μόνος στο σπίτι».",
+    "quote_en": "Together they all watch a favourite film, \"Home Alone\"."
+   }
+  ]
  }
 ]

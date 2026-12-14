@@ -16216,5 +16216,380 @@
     "quote_en": "The state will spend 175 million euros over three years."
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Greccio, il primo presepe",
+  "title_fr": "Greccio, la première crèche",
+  "title_en": "Greccio, the first nativity scene",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/greccio-betlemme-italiana-conquista-francia/612521/"
+  },
+  "paragraphs": [
+   "Greccio è un piccolo **paese** (village) nel Lazio, vicino a Rieti. Un **giornale** (newspaper) francese, Le Figaro, lo **chiama** (calls) la «nuova Betlemme». Perché? Perché qui è **nato** (born) il primo **presepe** (nativity scene).",
+   "Nel 1223 san Francesco **torna** (comes back) dalla Terra Santa. **Vede** (he sees) le **grotte** (caves) della **valle** (valley). Sono **simili** (similar) ai **posti** (places) che ha visto là. Due **settimane** (weeks) prima di Natale, **chiede** (he asks) **aiuto** (help) a un **uomo** (man) del paese, Giovanni. **Insieme** (together) **preparano** (they prepare) una grotta con una **mangiatoia** (manger), il **fieno** (hay), un **bue** (ox) e un **asino** (donkey).",
+   "La **notte** (night) di Natale arrivano i **frati** (friars) e i **contadini** (farmers), con le **torce** (torches). Si dice la **messa** (Mass) **davanti** (in front) alla mangiatoia. Non ci sono statue e non ci sono attori. C'è **solo** (only) la grotta, con gli animali.",
+   "**Oggi** (today) il paese **ricorda** (remembers) quella notte con un presepe **vivente** (living). Ci sono **circa** (about) cento persone **vestite** (dressed) come una volta. Il primo **spettacolo** (show) è il 24 dicembre alle 22:30. Poi ci sono altre date, **fino** (until) al 6 **gennaio** (January)."
+  ],
+  "paragraphs_en": [
+   "Greccio is a small village in Lazio, near Rieti. A French newspaper, Le Figaro, calls it the \"new Bethlehem\". Why? Because the first nativity scene was born here.",
+   "In 1223 Saint Francis comes back from the Holy Land. He sees the caves of the valley. They are similar to the places he saw there. Two weeks before Christmas, he asks a man from the village, Giovanni, for help. Together they prepare a cave with a manger, hay, an ox and a donkey.",
+   "On Christmas night the friars and the farmers arrive, with torches. Mass is said in front of the manger. There are no statues and no actors. There is only the cave, with the animals.",
+   "Today the village remembers that night with a living nativity scene. There are about a hundred people dressed as in the old days. The first show is on 24 December at 22:30. Then there are other dates, until 6 January."
+  ],
+  "fr": {
+   "paese": "village",
+   "giornale": "journal",
+   "chiama": "appelle",
+   "nato": "né",
+   "presepe": "crèche",
+   "torna": "revient",
+   "Vede": "il voit",
+   "grotte": "grottes",
+   "valle": "vallée",
+   "simili": "semblables",
+   "posti": "endroits",
+   "settimane": "semaines",
+   "chiede": "il demande",
+   "aiuto": "aide",
+   "uomo": "homme",
+   "Insieme": "ensemble",
+   "preparano": "ils préparent",
+   "mangiatoia": "mangeoire",
+   "fieno": "foin",
+   "bue": "bœuf",
+   "asino": "âne",
+   "notte": "nuit",
+   "frati": "frères (moines)",
+   "contadini": "paysans",
+   "torce": "torches",
+   "messa": "messe",
+   "davanti": "devant",
+   "solo": "seulement",
+   "Oggi": "aujourd'hui",
+   "ricorda": "se souvient de",
+   "vivente": "vivant(e)",
+   "circa": "environ",
+   "vestite": "habillées",
+   "spettacolo": "spectacle",
+   "fino": "jusqu'à",
+   "gennaio": "janvier"
+  },
+  "lemma": {
+   "chiama": "chiamare",
+   "nato": "nascere",
+   "torna": "tornare",
+   "Vede": "vedere",
+   "chiede": "chiedere",
+   "preparano": "preparare",
+   "ricorda": "ricordare"
+  },
+  "examples": {
+   "paese": [
+    [
+     "Il mio paese è vicino al mare.",
+     "My village is near the sea.",
+     "Mon village est près de la mer."
+    ],
+    [
+     "In paese c'è solo un bar.",
+     "There's only one bar in the village.",
+     "Au village, il n'y a qu'un bar."
+    ]
+   ],
+   "giornale": [
+    [
+     "Il nonno legge il giornale al bar.",
+     "Grandpa reads the newspaper at the café.",
+     "Grand-père lit le journal au café."
+    ],
+    [
+     "Il giornale costa due euro.",
+     "The newspaper costs two euros.",
+     "Le journal coûte deux euros."
+    ]
+   ],
+   "chiama": [
+    [
+     "Mia madre mi chiama ogni sera.",
+     "My mother calls me every evening.",
+     "Ma mère m'appelle tous les soirs."
+    ],
+    [
+     "Io chiamo un taxi per la stazione.",
+     "I'm calling a taxi to the station.",
+     "J'appelle un taxi pour la gare."
+    ]
+   ],
+   "nato": [
+    [
+     "Mio figlio è nato a Roma.",
+     "My son was born in Rome.",
+     "Mon fils est né à Rome."
+    ],
+    [
+     "In Italia nascono pochi bambini.",
+     "Few babies are born in Italy.",
+     "En Italie, il naît peu de bébés."
+    ]
+   ],
+   "torna": [
+    [
+     "Marco torna a casa alle sette.",
+     "Marco comes home at seven.",
+     "Marco rentre à la maison à sept heures."
+    ],
+    [
+     "Io torno subito, aspetta qui.",
+     "I'll be right back, wait here.",
+     "Je reviens tout de suite, attends ici."
+    ]
+   ],
+   "Vede": [
+    [
+     "Vede bene solo con gli occhiali.",
+     "He only sees well with glasses.",
+     "Il ne voit bien qu'avec ses lunettes."
+    ],
+    [
+     "Io vedo i miei amici il sabato.",
+     "I see my friends on Saturdays.",
+     "Je vois mes amis le samedi."
+    ]
+   ],
+   "posti": [
+    [
+     "Roma ha tanti posti belli.",
+     "Rome has lots of beautiful places.",
+     "Rome a plein de beaux endroits."
+    ],
+    [
+     "Conosci dei posti carini per cena?",
+     "Do you know any nice places for dinner?",
+     "Tu connais des endroits sympas pour dîner ?"
+    ]
+   ],
+   "settimane": [
+    [
+     "Le vacanze durano due settimane.",
+     "The holidays last two weeks.",
+     "Les vacances durent deux semaines."
+    ],
+    [
+     "Ci vediamo tra tre settimane.",
+     "See you in three weeks.",
+     "On se voit dans trois semaines."
+    ]
+   ],
+   "chiede": [
+    [
+     "Lui chiede il conto al cameriere.",
+     "He asks the waiter for the bill.",
+     "Il demande l'addition au serveur."
+    ],
+    [
+     "Io chiedo un caffè al bancone.",
+     "I ask for a coffee at the counter.",
+     "Je demande un café au comptoir."
+    ]
+   ],
+   "aiuto": [
+    [
+     "Mi serve aiuto con la valigia.",
+     "I need help with the suitcase.",
+     "J'ai besoin d'aide avec la valise."
+    ],
+    [
+     "Grazie mille per il tuo aiuto!",
+     "Thanks a lot for your help!",
+     "Merci beaucoup pour ton aide !"
+    ]
+   ],
+   "Insieme": [
+    [
+     "Insieme andiamo al mercato.",
+     "We go to the market together.",
+     "On va ensemble au marché."
+    ],
+    [
+     "Insieme è più facile.",
+     "It's easier together.",
+     "C'est plus facile ensemble."
+    ]
+   ],
+   "preparano": [
+    [
+     "I nonni preparano il pranzo della domenica.",
+     "The grandparents make Sunday lunch.",
+     "Les grands-parents préparent le déjeuner du dimanche."
+    ],
+    [
+     "Io preparo il caffè ogni mattina.",
+     "I make the coffee every morning.",
+     "Je prépare le café tous les matins."
+    ]
+   ],
+   "notte": [
+    [
+     "Buona notte, a domani!",
+     "Good night, see you tomorrow!",
+     "Bonne nuit, à demain !"
+    ],
+    [
+     "Di notte la città è tranquilla.",
+     "At night the city is quiet.",
+     "La nuit, la ville est calme."
+    ]
+   ],
+   "contadini": [
+    [
+     "I contadini vendono frutta al mercato.",
+     "The farmers sell fruit at the market.",
+     "Les paysans vendent des fruits au marché."
+    ],
+    [
+     "I contadini lavorano anche la domenica.",
+     "The farmers work on Sundays too.",
+     "Les paysans travaillent aussi le dimanche."
+    ]
+   ],
+   "davanti": [
+    [
+     "Ci vediamo davanti al cinema.",
+     "See you in front of the cinema.",
+     "On se retrouve devant le cinéma."
+    ],
+    [
+     "C'è un bar davanti alla stazione.",
+     "There's a café in front of the station.",
+     "Il y a un café devant la gare."
+    ]
+   ],
+   "Oggi": [
+    [
+     "Oggi piove tutto il giorno.",
+     "Today it's raining all day.",
+     "Aujourd'hui, il pleut toute la journée."
+    ],
+    [
+     "Oggi il negozio è chiuso.",
+     "Today the shop is closed.",
+     "Aujourd'hui, le magasin est fermé."
+    ]
+   ],
+   "ricorda": [
+    [
+     "Lei ricorda sempre il mio compleanno.",
+     "She always remembers my birthday.",
+     "Elle se souvient toujours de mon anniversaire."
+    ],
+    [
+     "Non ricordo dove ho parcheggiato.",
+     "I don't remember where I parked.",
+     "Je ne me souviens pas où je me suis garé."
+    ]
+   ],
+   "vestite": [
+    [
+     "Le bambine sono vestite di rosso.",
+     "The little girls are dressed in red.",
+     "Les petites filles sont habillées en rouge."
+    ],
+    [
+     "Le ragazze sono già vestite per la festa.",
+     "The girls are already dressed for the party.",
+     "Les filles sont déjà habillées pour la fête."
+    ]
+   ],
+   "spettacolo": [
+    [
+     "Lo spettacolo inizia alle nove.",
+     "The show starts at nine.",
+     "Le spectacle commence à neuf heures."
+    ],
+    [
+     "Ti è piaciuto lo spettacolo?",
+     "Did you like the show?",
+     "Le spectacle t'a plu ?"
+    ]
+   ],
+   "fino": [
+    [
+     "Il negozio è aperto fino alle otto.",
+     "The shop is open until eight.",
+     "Le magasin est ouvert jusqu'à huit heures."
+    ],
+    [
+     "Resto a Napoli fino a domenica.",
+     "I'm staying in Naples until Sunday.",
+     "Je reste à Naples jusqu'à dimanche."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "contadini",
+    "gr": "contadini",
+    "en": "farmers",
+    "fr": "paysans"
+   },
+   {
+    "word": "settimane",
+    "gr": "settimane",
+    "en": "weeks",
+    "fr": "semaines"
+   },
+   {
+    "word": "chiede",
+    "gr": "chiedere",
+    "en": "to ask",
+    "fr": "demander"
+   },
+   {
+    "word": "preparano",
+    "gr": "preparare",
+    "en": "to prepare",
+    "fr": "préparer"
+   },
+   {
+    "word": "ricorda",
+    "gr": "ricordare",
+    "en": "to remember",
+    "fr": "se souvenir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In che anno san Francesco torna dalla Terra Santa?",
+    "choices": [
+     "Nel 1223",
+     "Nel 3000",
+     "L'anno prossimo"
+    ],
+    "quote": "Nel 1223 san Francesco torna dalla Terra Santa.",
+    "quote_en": "In 1223 Saint Francis comes back from the Holy Land."
+   },
+   {
+    "q": "Quali animali ci sono nella grotta?",
+    "choices": [
+     "Un bue e un asino",
+     "Due pinguini",
+     "Un leone e una giraffa"
+    ],
+    "quote": "Insieme preparano una grotta con una mangiatoia, il fieno, un bue e un asino.",
+    "quote_en": "Together they prepare a cave with a manger, hay, an ox and a donkey."
+   },
+   {
+    "q": "Quando è il primo spettacolo?",
+    "choices": [
+     "Il 24 dicembre",
+     "Il 15 agosto",
+     "Il primo aprile"
+    ],
+    "quote": "Il primo spettacolo è il 24 dicembre alle 22:30.",
+    "quote_en": "The first show is on 24 December at 22:30."
+   }
+  ]
  }
 ]
