@@ -211,6 +211,10 @@
   "base": "alto",
   "level": "A1"
  },
+ "altra": {
+  "base": "altro",
+  "level": "A1"
+ },
  "alunni": {
   "base": "alunno",
   "level": "B1"
@@ -225,6 +229,10 @@
  },
  "anche": {
   "base": "anche",
+  "level": "A1"
+ },
+ "ancora": {
+  "base": "ancora",
   "level": "A1"
  },
  "andare": {
@@ -871,6 +879,10 @@
   "base": "dolce",
   "level": "A2"
  },
+ "domanda": {
+  "base": "domanda",
+  "level": "A1"
+ },
  "domenica": {
   "base": "domenica",
   "level": "A1"
@@ -908,6 +920,10 @@
   "level": "A2"
  },
  "esce": {
+  "base": "uscire",
+  "level": "A1"
+ },
+ "escono": {
   "base": "uscire",
   "level": "A1"
  },
@@ -1155,6 +1171,10 @@
   "base": "giudice",
   "level": "A2"
  },
+ "già": {
+  "base": "già",
+  "level": "A1"
+ },
  "gol": {
   "base": "gol",
   "level": "C1"
@@ -1307,6 +1327,10 @@
   "base": "lavorare",
   "level": "A1"
  },
+ "lavorare": {
+  "base": "lavorare",
+  "level": "A1"
+ },
  "lavoratori": {
   "base": "lavoratore",
   "level": "A1"
@@ -1414,6 +1438,10 @@
  "malati": {
   "base": "malato",
   "level": "B2"
+ },
+ "mandare": {
+  "base": "mandare",
+  "level": "A2"
  },
  "mangia": {
   "base": "mangiare",
@@ -1987,6 +2015,10 @@
   "base": "pronto",
   "level": "A1"
  },
+ "propone": {
+  "base": "proporre",
+  "level": "A1"
+ },
  "prossima": {
   "base": "prossimo",
   "level": "A1"
@@ -2030,6 +2062,10 @@
  "quartieri": {
   "base": "quartiere",
   "level": "A2"
+ },
+ "quasi": {
+  "base": "quasi",
+  "level": "A1"
  },
  "raccogliere": {
   "base": "raccogliere",
@@ -2179,6 +2215,10 @@
   "base": "rispettare",
   "level": "A2"
  },
+ "risponde": {
+  "base": "rispondere",
+  "level": "A1"
+ },
  "risposta": {
   "base": "risposta",
   "level": "A1"
@@ -2208,6 +2248,10 @@
   "level": "B2"
  },
  "sceglie": {
+  "base": "scegliere",
+  "level": "A1"
+ },
+ "sceglieranno": {
   "base": "scegliere",
   "level": "A1"
  },
@@ -2350,6 +2394,10 @@
  "si fermano": {
   "base": "fermarsi",
   "level": "B2"
+ },
+ "si incontrano": {
+  "base": "incontrarsi",
+  "level": "C2"
  },
  "siedono": {
   "base": "sedersi",
@@ -2658,6 +2706,10 @@
  "turno": {
   "base": "turno",
   "level": "B1"
+ },
+ "tutti": {
+  "base": "tutto",
+  "level": "A1"
  },
  "ultima": {
   "base": "ultimo",
