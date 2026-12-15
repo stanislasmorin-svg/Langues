@@ -34,6 +34,8 @@ def main():
     ap.add_argument('--story', required=True)         # résumé anglais (1 à 2 phrases)
     ap.add_argument('--photo')
     ap.add_argument('--out', required=True)
+    ap.add_argument('--frame', type=int, choices=[1, 2, 3],
+                    help='épaisseur du cadre blanc (×1, ×2, ×3) ; par défaut selon le jour de la semaine')
     a = ap.parse_args()
 
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
@@ -120,11 +122,15 @@ def main():
     rgb(BLUE); font(36, bold=True); t = "masimera.com"; c.move_to(W-60-tw(t), H-62); c.show_text(t)
 
     tmp = tempfile.NamedTemporaryFile(suffix='.png', delete=False).name; s.write_to_png(tmp)
-    card = Image.open(tmp).convert('RGB').resize((W-2*M, H-2*M), Image.LANCZOS); os.unlink(tmp)
-    mask = Image.new('L', ((W-2*M)*K, (H-2*M)*K), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, mask.width-1, mask.height-1], radius=R*K, fill=255)
+    # cadre : lun 1, mar 3, mer 2, jeu 1, ven 3, sam 2, dim 3 (choix de l'utilisateur, 15/12)
+    import datetime
+    f = a.frame or [1, 3, 2, 1, 3, 2, 3][datetime.date.fromisoformat(a.date).weekday()]
+    FM, FR = M * f, R + 14 * (f - 1)
+    card = Image.open(tmp).convert('RGB').resize((W-2*FM, H-2*FM), Image.LANCZOS); os.unlink(tmp)
+    mask = Image.new('L', ((W-2*FM)*K, (H-2*FM)*K), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, mask.width-1, mask.height-1], radius=FR*K, fill=255)
     mask = mask.resize(card.size, Image.LANCZOS)
-    out = Image.new('RGB', (W, H), 'white'); out.paste(card, (M, M), mask)
+    out = Image.new('RGB', (W, H), 'white'); out.paste(card, (FM, FM), mask)
     out.save(a.out, quality=92)
     print(a.out)
 
