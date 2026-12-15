@@ -211,6 +211,10 @@
   "fr": "regarder",
   "en": "to look at"
  },
+ "guidare": {
+  "fr": "conduire, diriger",
+  "en": "to drive, to lead"
+ },
  "illuminare": {
   "fr": "éclairer",
   "en": "to light up"
@@ -250,6 +254,10 @@
  "mancare": {
   "fr": "manquer",
   "en": "to be missing, to miss"
+ },
+ "mandare": {
+  "fr": "envoyer",
+  "en": "to send"
  },
  "mangiare": {
   "fr": "manger",
@@ -351,6 +359,10 @@
   "fr": "présenter",
   "en": "to present"
  },
+ "proporre": {
+  "fr": "proposer",
+  "en": "to propose, to suggest"
+ },
  "proteggere": {
   "fr": "protéger",
   "en": "to protect"
@@ -418,6 +430,10 @@
  "rispettare": {
   "fr": "respecter",
   "en": "to respect"
+ },
+ "rispondere": {
+  "fr": "répondre",
+  "en": "to answer, to reply"
  },
  "saltare": {
   "fr": "sauter, être annulé",

@@ -16591,5 +16591,383 @@
     "quote_en": "The first show is on 24 December at 22:30."
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Schlein e Conte cercano un accordo",
+  "title_fr": "Schlein et Conte cherchent un accord",
+  "title_en": "Schlein and Conte look for an agreement",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/14/incontro-schlein-conte-camera-ucraina-primarie-centrosinistra/"
+  },
+  "paragraphs": [
+   "Elly Schlein **guida** (leads) il Partito Democratico. Giuseppe Conte guida il Movimento 5 Stelle. **Lunedì** (Monday) i due **capi** (leaders) **si incontrano** (meet) alla Camera dei Deputati, a Roma. Parlano per più di quattro **ore** (hours).",
+   "I due **partiti** (parties) **vogliono** (want) **lavorare** (to work) **insieme** (together). Preparano un **programma** (programme) **comune** (shared). Conte **dice** (says) che sono **già** (already) **d'accordo** (in agreement) su **quasi** (almost) tutto. Ma c'è un problema: la **guerra** (war) in Ucraina. Conte non vuole **mandare** (to send) **armi** (weapons) a Kiev. **Secondo** (according to) lui, è un **rischio** (risk) per l'Italia. Il Partito Democratico ha un'**altra** (another) **posizione** (position).",
+   "C'è anche una **domanda** (question): chi sarà il capo di **tutti** (everyone)? Forse gli **elettori** (voters) **sceglieranno** (will choose) con un **voto** (vote), le «primarie». Conte **propone** (proposes) di votare **presto** (soon). Stefano Bonaccini, del Partito Democratico, **risponde** (replies): **prima** (first) **serve** (is needed) un programma comune.",
+   "Dopo l'incontro, Schlein e Conte **escono** (come out) insieme. Non c'è **ancora** (yet) un accordo finale. Però Schlein dice che vogliono andare **avanti** (forward) insieme. Anche per Conte il **lavoro** (work) continua."
+  ],
+  "paragraphs_en": [
+   "Elly Schlein leads the Democratic Party. Giuseppe Conte leads the Five Star Movement. On Monday the two leaders meet at the Chamber of Deputies, in Rome. They talk for more than four hours.",
+   "The two parties want to work together. They are preparing a shared programme. Conte says that they already agree on almost everything. But there is a problem: the war in Ukraine. Conte does not want to send weapons to Kyiv. According to him, it is a risk for Italy. The Democratic Party has another position.",
+   "There is also a question: who will be everyone's leader? Maybe the voters will choose with a vote, the \"primaries\". Conte proposes voting soon. Stefano Bonaccini, from the Democratic Party, replies: first, a shared programme is needed.",
+   "After the meeting, Schlein and Conte come out together. There is no final agreement yet. But Schlein says that they want to move forward together. For Conte too, the work continues."
+  ],
+  "fr": {
+   "guida": "dirige",
+   "Lunedì": "lundi",
+   "capi": "chefs",
+   "si incontrano": "se rencontrent",
+   "ore": "heures",
+   "partiti": "partis",
+   "vogliono": "veulent",
+   "lavorare": "travailler",
+   "insieme": "ensemble",
+   "programma": "programme",
+   "comune": "commun",
+   "dice": "dit",
+   "già": "déjà",
+   "d'accordo": "d'accord",
+   "quasi": "presque",
+   "guerra": "guerre",
+   "mandare": "envoyer",
+   "armi": "armes",
+   "Secondo": "selon",
+   "rischio": "risque",
+   "altra": "autre",
+   "posizione": "position",
+   "domanda": "question",
+   "tutti": "tous",
+   "elettori": "électeurs",
+   "sceglieranno": "choisiront",
+   "voto": "vote",
+   "propone": "propose",
+   "presto": "bientôt",
+   "risponde": "répond",
+   "prima": "d'abord",
+   "serve": "il faut",
+   "escono": "sortent",
+   "ancora": "encore",
+   "avanti": "en avant",
+   "lavoro": "travail"
+  },
+  "lemma": {
+   "guida": "guidare",
+   "si incontrano": "incontrarsi",
+   "vogliono": "volere",
+   "lavorare": "lavorare",
+   "mandare": "mandare",
+   "sceglieranno": "scegliere",
+   "propone": "proporre",
+   "risponde": "rispondere",
+   "serve": "servire",
+   "escono": "uscire"
+  },
+  "examples": {
+   "guida": [
+    [
+     "Mia zia guida una piccola squadra.",
+     "My aunt leads a small team.",
+     "Ma tante dirige une petite équipe."
+    ],
+    [
+     "In ufficio guido un gruppo di cinque persone.",
+     "At work I lead a group of five people.",
+     "Au bureau, je dirige un groupe de cinq personnes."
+    ]
+   ],
+   "si incontrano": [
+    [
+     "Gli amici si incontrano al bar.",
+     "The friends meet at the café.",
+     "Les amis se retrouvent au café."
+    ],
+    [
+     "Ci incontriamo davanti alla stazione.",
+     "We're meeting in front of the station.",
+     "On se retrouve devant la gare."
+    ]
+   ],
+   "ore": [
+    [
+     "Il volo dura due ore.",
+     "The flight lasts two hours.",
+     "Le vol dure deux heures."
+    ],
+    [
+     "Ti aspetto da tre ore!",
+     "I've been waiting for you for three hours!",
+     "Je t'attends depuis trois heures !"
+    ]
+   ],
+   "vogliono": [
+    [
+     "I bambini vogliono un gelato.",
+     "The children want an ice cream.",
+     "Les enfants veulent une glace."
+    ],
+    [
+     "Voglio un caffè, per favore.",
+     "I want a coffee, please.",
+     "Je veux un café, s'il vous plaît."
+    ]
+   ],
+   "lavorare": [
+    [
+     "Domani devo lavorare fino a tardi.",
+     "Tomorrow I have to work late.",
+     "Demain, je dois travailler tard."
+    ],
+    [
+     "Il venerdì lavoro da casa.",
+     "On Fridays I work from home.",
+     "Le vendredi, je travaille à la maison."
+    ]
+   ],
+   "insieme": [
+    [
+     "Stasera mangiamo insieme a casa?",
+     "Shall we eat together at home tonight?",
+     "On mange ensemble à la maison ce soir ?"
+    ],
+    [
+     "Andiamo insieme al mercato.",
+     "Let's go to the market together.",
+     "On va au marché ensemble."
+    ]
+   ],
+   "già": [
+    [
+     "Hai già fatto la spesa?",
+     "Have you already done the shopping?",
+     "Tu as déjà fait les courses ?"
+    ],
+    [
+     "Il treno è già partito.",
+     "The train has already left.",
+     "Le train est déjà parti."
+    ]
+   ],
+   "quasi": [
+    [
+     "La cena è quasi pronta.",
+     "Dinner is almost ready.",
+     "Le dîner est presque prêt."
+    ],
+    [
+     "Sono quasi le otto.",
+     "It's almost eight o'clock.",
+     "Il est presque huit heures."
+    ]
+   ],
+   "mandare": [
+    [
+     "Devo mandare un pacco a Milano.",
+     "I have to send a parcel to Milan.",
+     "Je dois envoyer un colis à Milan."
+    ],
+    [
+     "Ti mando l'indirizzo con un messaggio.",
+     "I'll send you the address in a message.",
+     "Je t'envoie l'adresse par message."
+    ]
+   ],
+   "altra": [
+    [
+     "Vuoi un'altra fetta di torta?",
+     "Do you want another slice of cake?",
+     "Tu veux une autre part de gâteau ?"
+    ],
+    [
+     "Prendiamo un'altra strada, c'è traffico.",
+     "Let's take another road, there's traffic.",
+     "Prenons une autre route, il y a des bouchons."
+    ]
+   ],
+   "domanda": [
+    [
+     "Posso fare una domanda?",
+     "Can I ask a question?",
+     "Je peux poser une question ?"
+    ],
+    [
+     "Questa domanda è difficile.",
+     "This question is difficult.",
+     "Cette question est difficile."
+    ]
+   ],
+   "tutti": [
+    [
+     "Buongiorno a tutti e benvenuti!",
+     "Good morning everyone, and welcome!",
+     "Bonjour à tous et bienvenue !"
+    ],
+    [
+     "Domenica vengono tutti a pranzo.",
+     "Everyone's coming to lunch on Sunday.",
+     "Dimanche, tout le monde vient déjeuner."
+    ]
+   ],
+   "sceglieranno": [
+    [
+     "I bambini sceglieranno il film stasera.",
+     "The children will choose the film tonight.",
+     "Les enfants choisiront le film ce soir."
+    ],
+    [
+     "Al ristorante scelgo sempre la pizza.",
+     "At the restaurant I always choose pizza.",
+     "Au restaurant, je choisis toujours la pizza."
+    ]
+   ],
+   "propone": [
+    [
+     "Marco propone una gita al mare.",
+     "Marco suggests a trip to the seaside.",
+     "Marco propose une sortie à la mer."
+    ],
+    [
+     "Io propongo una pizza per stasera.",
+     "I suggest pizza for tonight.",
+     "Je propose une pizza pour ce soir."
+    ]
+   ],
+   "presto": [
+    [
+     "Ci vediamo presto a Roma!",
+     "See you soon in Rome!",
+     "On se voit bientôt à Rome !"
+    ],
+    [
+     "Torno presto, aspettami a casa.",
+     "I'll be back soon, wait for me at home.",
+     "Je reviens bientôt, attends-moi à la maison."
+    ]
+   ],
+   "risponde": [
+    [
+     "Anna non risponde al telefono.",
+     "Anna isn't answering the phone.",
+     "Anna ne répond pas au téléphone."
+    ],
+    [
+     "Rispondo ai messaggi dopo cena.",
+     "I reply to messages after dinner.",
+     "Je réponds aux messages après le dîner."
+    ]
+   ],
+   "serve": [
+    [
+     "Per la torta serve il burro.",
+     "You need butter for the cake.",
+     "Pour le gâteau, il faut du beurre."
+    ],
+    [
+     "Ti servono le chiavi della macchina?",
+     "Do you need the car keys?",
+     "Tu as besoin des clés de la voiture ?"
+    ]
+   ],
+   "escono": [
+    [
+     "I ragazzi escono da scuola all'una.",
+     "The kids get out of school at one.",
+     "Les jeunes sortent de l'école à une heure."
+    ],
+    [
+     "Stasera esco con gli amici.",
+     "Tonight I'm going out with friends.",
+     "Ce soir, je sors avec des amis."
+    ]
+   ],
+   "ancora": [
+    [
+     "Il negozio non è ancora aperto.",
+     "The shop isn't open yet.",
+     "Le magasin n'est pas encore ouvert."
+    ],
+    [
+     "Non ho ancora fame.",
+     "I'm not hungry yet.",
+     "Je n'ai pas encore faim."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in bicicletta.",
+     "I go to work by bike.",
+     "Je vais au travail à vélo."
+    ],
+    [
+     "Mia sorella cerca un nuovo lavoro.",
+     "My sister is looking for a new job.",
+     "Ma sœur cherche un nouveau travail."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "quasi",
+    "gr": "quasi",
+    "en": "almost",
+    "fr": "presque"
+   },
+   {
+    "word": "domanda",
+    "gr": "domanda",
+    "en": "question",
+    "fr": "question"
+   },
+   {
+    "word": "mandare",
+    "gr": "mandare",
+    "en": "to send",
+    "fr": "envoyer"
+   },
+   {
+    "word": "sceglieranno",
+    "gr": "scegliere",
+    "en": "to choose",
+    "fr": "choisir"
+   },
+   {
+    "word": "escono",
+    "gr": "uscire",
+    "en": "to go out, to come out",
+    "fr": "sortir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Per quanto tempo parlano Schlein e Conte?",
+    "choices": [
+     "Più di quattro ore",
+     "Dieci secondi",
+     "Tre anni"
+    ],
+    "quote": "Parlano per più di quattro ore.",
+    "quote_en": "They talk for more than four hours."
+   },
+   {
+    "q": "Dove si incontrano?",
+    "choices": [
+     "Alla Camera dei Deputati",
+     "In piscina",
+     "Sulla Luna"
+    ],
+    "quote": "Lunedì i due capi si incontrano alla Camera dei Deputati, a Roma.",
+    "quote_en": "On Monday the two leaders meet at the Chamber of Deputies, in Rome."
+   },
+   {
+    "q": "Che cosa non c'è ancora?",
+    "choices": [
+     "Un accordo finale",
+     "Il tetto della Camera",
+     "La pizza"
+    ],
+    "quote": "Non c'è ancora un accordo finale.",
+    "quote_en": "There is no final agreement yet."
+   }
+  ]
  }
 ]

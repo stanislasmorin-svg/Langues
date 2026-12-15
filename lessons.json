@@ -24537,5 +24537,383 @@
     "quote_en": "Together they all watch a favourite film, \"Home Alone\"."
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Σήμερα η Αθήνα δεν έχει ταξί",
+  "title_fr": "Aujourd'hui, Athènes n'a pas de taxis",
+  "title_en": "No taxis in Athens today",
+  "source": {
+   "name": "Τα Νέα",
+   "url": "https://www.tanea.gr/2026/12/14/greece/apergiakes-kinitopoiiseis-paralyei-i-athina-tin-triti-xoris-taksi-stasi-ergasias-sto-dimosio-kai-syllalitirio/"
+  },
+  "paragraphs": [
+   "Σήμερα, Τρίτη, η Αθήνα δεν έχει ταξί. Οι **οδηγοί** (drivers) κάνουν **απεργία** (strike). Η απεργία **αρχίζει** (starts) στις έξι το πρωί. **Τελειώνει** (it ends) **αύριο** (tomorrow), στις έξι το πρωί. **Κρατάει** (it lasts) είκοσι τέσσερις **ώρες** (hours).",
+   "Γιατί κάνουν απεργία; Τα ταξί **πρέπει** (must) να γίνουν **ηλεκτρικά** (electric). Οι οδηγοί λένε ότι αυτό **κοστίζει** (costs) πολύ. Ο **καθένας** (each one) μπορεί **να πληρώσει** (to pay) **δεκάδες** (tens) **χιλιάδες** (thousands) ευρώ. Λένε επίσης ότι δεν υπάρχουν **αρκετοί** (enough) **φορτιστές** (chargers). Και όταν το αυτοκίνητο **φορτίζει** (is charging), ο οδηγός **χάνει** (loses) ώρες **δουλειάς** (of work).",
+   "Οι οδηγοί δεν είναι **εναντίον** (against) της τεχνολογίας. Δεν είναι ούτε εναντίον του **περιβάλλοντος** (environment). Όμως θέλουν πρώτα **χρήματα** (money) και **βοήθεια** (help). **Ζητούν** (they ask for) επίσης **χαμηλότερους** (lower) **φόρους** (taxes).",
+   "Στις δέκα το πρωί, τα ταξί **μαζεύονται** (gather) σε μια μεγάλη **λεωφόρο** (avenue). Μετά **πηγαίνουν** (they go) στο **υπουργείο** (ministry) Περιβάλλοντος.",
+   "Σήμερα ο **κόσμος** (people) μπορεί να πάρει το μετρό ή το λεωφορείο. Όμως κάποια λεωφορεία **θα αλλάξουν** (will change) **δρόμο** (route), γιατί θα έχει διαδηλώσεις στο **κέντρο** (centre). Ο **σταθμός** (station) στο Σύνταγμα **ίσως** (maybe) κλείσει για λίγο."
+  ],
+  "paragraphs_en": [
+   "Today, Tuesday, Athens has no taxis. The drivers are on strike. The strike starts at six in the morning. It ends tomorrow at six in the morning. It lasts twenty-four hours.",
+   "Why are they on strike? Taxis must become electric. The drivers say that this costs a lot. Each of them may have to pay tens of thousands of euros. They also say that there are not enough chargers. And when the car is charging, the driver loses hours of work.",
+   "The drivers are not against technology. They are not against the environment either. But first they want money and help. They also ask for lower taxes.",
+   "At ten in the morning, the taxis gather on a big avenue. Then they go to the Ministry of the Environment.",
+   "Today people can take the metro or the bus. But some buses will change route, because there will be demonstrations in the centre. The station at Syntagma may close for a little while."
+  ],
+  "fr": {
+   "οδηγοί": "chauffeurs",
+   "απεργία": "grève",
+   "αρχίζει": "commence",
+   "Τελειώνει": "elle se termine",
+   "αύριο": "demain",
+   "Κρατάει": "elle dure",
+   "ώρες": "heures",
+   "πρέπει": "il faut, doivent",
+   "ηλεκτρικά": "électriques",
+   "κοστίζει": "coûte",
+   "καθένας": "chacun",
+   "να πληρώσει": "payer",
+   "δεκάδες": "dizaines",
+   "χιλιάδες": "milliers",
+   "αρκετοί": "assez de",
+   "φορτιστές": "bornes de recharge, chargeurs",
+   "φορτίζει": "se recharge",
+   "χάνει": "perd",
+   "δουλειάς": "de travail",
+   "εναντίον": "contre",
+   "περιβάλλοντος": "environnement",
+   "χρήματα": "argent",
+   "βοήθεια": "aide",
+   "Ζητούν": "ils demandent",
+   "χαμηλότερους": "plus bas",
+   "φόρους": "impôts",
+   "μαζεύονται": "se rassemblent",
+   "λεωφόρο": "avenue",
+   "πηγαίνουν": "ils vont",
+   "υπουργείο": "ministère",
+   "κόσμος": "gens",
+   "θα αλλάξουν": "changeront",
+   "δρόμο": "route, chemin",
+   "κέντρο": "centre",
+   "σταθμός": "station",
+   "ίσως": "peut-être"
+  },
+  "lemma": {
+   "αρχίζει": "αρχίζω",
+   "Τελειώνει": "τελειώνω",
+   "να πληρώσει": "πληρώνω",
+   "φορτίζει": "φορτίζω",
+   "χάνει": "χάνω",
+   "Ζητούν": "ζητάω",
+   "μαζεύονται": "μαζεύομαι",
+   "θα αλλάξουν": "αλλάζω"
+  },
+  "examples": {
+   "οδηγοί": [
+    [
+     "Οι οδηγοί περιμένουν στο φανάρι.",
+     "The drivers are waiting at the traffic light.",
+     "Les conducteurs attendent au feu."
+    ],
+    [
+     "Στην Αθήνα οι οδηγοί κορνάρουν συχνά.",
+     "In Athens drivers often honk.",
+     "À Athènes, les conducteurs klaxonnent souvent."
+    ]
+   ],
+   "απεργία": [
+    [
+     "Αύριο έχει απεργία το μετρό.",
+     "The metro is on strike tomorrow.",
+     "Demain, le métro est en grève."
+    ],
+    [
+     "Οι δάσκαλοι κάνουν απεργία σήμερα.",
+     "The teachers are on strike today.",
+     "Les instituteurs font grève aujourd'hui."
+    ]
+   ],
+   "αρχίζει": [
+    [
+     "Το μάθημα αρχίζει στις εννιά.",
+     "The lesson starts at nine.",
+     "Le cours commence à neuf heures."
+    ],
+    [
+     "Κάθε μέρα αρχίζω δουλειά στις οκτώ.",
+     "Every day I start work at eight.",
+     "Tous les jours, je commence le travail à huit heures."
+    ]
+   ],
+   "Τελειώνει": [
+    [
+     "Η ταινία τελειώνει στις έντεκα.",
+     "The film ends at eleven.",
+     "Le film finit à onze heures."
+    ],
+    [
+     "Σήμερα τελειώνω νωρίς τη δουλειά.",
+     "I finish work early today.",
+     "Aujourd'hui, je finis le travail tôt."
+    ]
+   ],
+   "ώρες": [
+    [
+     "Το ταξίδι κρατάει τρεις ώρες.",
+     "The trip takes three hours.",
+     "Le voyage dure trois heures."
+    ],
+    [
+     "Κοιμήθηκα μόνο πέντε ώρες.",
+     "I only slept five hours.",
+     "Je n'ai dormi que cinq heures."
+    ]
+   ],
+   "αύριο": [
+    [
+     "Αύριο δουλεύω από το σπίτι.",
+     "Tomorrow I'm working from home.",
+     "Demain, je travaille à la maison."
+    ],
+    [
+     "Τα λέμε αύριο στο γραφείο.",
+     "See you tomorrow at the office.",
+     "On se voit demain au bureau."
+    ]
+   ],
+   "να πληρώσει": [
+    [
+     "Ο Νίκος θέλει να πληρώσει τον λογαριασμό.",
+     "Nikos wants to pay the bill.",
+     "Nikos veut payer l'addition."
+    ],
+    [
+     "Συνήθως πληρώνω με κάρτα.",
+     "I usually pay by card.",
+     "D'habitude, je paie par carte."
+    ]
+   ],
+   "αρκετοί": [
+    [
+     "Είμαστε αρκετοί για να παίξουμε μπάσκετ.",
+     "There are enough of us to play basketball.",
+     "On est assez nombreux pour jouer au basket."
+    ],
+    [
+     "Δεν υπάρχουν αρκετοί κάδοι στη γειτονιά.",
+     "There aren't enough bins in the neighbourhood.",
+     "Il n'y a pas assez de poubelles dans le quartier."
+    ]
+   ],
+   "φορτίζει": [
+    [
+     "Το κινητό μου φορτίζει στην κουζίνα.",
+     "My phone is charging in the kitchen.",
+     "Mon téléphone charge dans la cuisine."
+    ],
+    [
+     "Κάθε βράδυ φορτίζω το κινητό μου.",
+     "Every evening I charge my phone.",
+     "Chaque soir, je recharge mon téléphone."
+    ]
+   ],
+   "χάνει": [
+    [
+     "Η Μαρία χάνει συνέχεια τα κλειδιά της.",
+     "Maria is always losing her keys.",
+     "Maria perd tout le temps ses clés."
+    ],
+    [
+     "Πάντα χάνω το λεωφορείο το πρωί.",
+     "I always miss the bus in the morning.",
+     "Je rate toujours le bus le matin."
+    ]
+   ],
+   "εναντίον": [
+    [
+     "Δεν έχω τίποτα εναντίον σου.",
+     "I have nothing against you.",
+     "Je n'ai rien contre toi."
+    ],
+    [
+     "Απόψε παίζουμε εναντίον της Ιταλίας.",
+     "Tonight we're playing against Italy.",
+     "Ce soir, on joue contre l'Italie."
+    ]
+   ],
+   "χρήματα": [
+    [
+     "Δεν έχω χρήματα μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Βάζω λίγα χρήματα στην άκρη.",
+     "I put a little money aside.",
+     "Je mets un peu d'argent de côté."
+    ]
+   ],
+   "βοήθεια": [
+    [
+     "Χρειάζεσαι βοήθεια με τις σακούλες;",
+     "Do you need help with the bags?",
+     "Tu as besoin d'aide avec les sacs ?"
+    ],
+    [
+     "Ευχαριστώ πολύ για τη βοήθεια!",
+     "Thank you very much for the help!",
+     "Merci beaucoup pour l'aide !"
+    ]
+   ],
+   "Ζητούν": [
+    [
+     "Τα παιδιά ζητούν παγωτό.",
+     "The children are asking for ice cream.",
+     "Les enfants demandent une glace."
+    ],
+    [
+     "Ζητάω τον λογαριασμό από τον σερβιτόρο.",
+     "I ask the waiter for the bill.",
+     "Je demande l'addition au serveur."
+    ]
+   ],
+   "φόρους": [
+    [
+     "Πληρώνουμε πολλούς φόρους κάθε χρόνο.",
+     "We pay a lot of taxes every year.",
+     "On paie beaucoup d'impôts chaque année."
+    ],
+    [
+     "Ο λογιστής ξέρει καλά τους φόρους.",
+     "The accountant knows taxes well.",
+     "Le comptable connaît bien les impôts."
+    ]
+   ],
+   "μαζεύονται": [
+    [
+     "Οι φίλοι μαζεύονται στην πλατεία.",
+     "The friends gather in the square.",
+     "Les amis se retrouvent sur la place."
+    ],
+    [
+     "Όταν κρυώνω, μαζεύομαι κάτω από την κουβέρτα.",
+     "When I'm cold, I curl up under the blanket.",
+     "Quand j'ai froid, je me blottis sous la couverture."
+    ]
+   ],
+   "κόσμος": [
+    [
+     "Ο κόσμος κάνει βόλτα στην παραλία.",
+     "People are strolling along the seafront.",
+     "Les gens se promènent au bord de la mer."
+    ],
+    [
+     "Ο κόσμος περιμένει στη στάση.",
+     "People are waiting at the stop.",
+     "Les gens attendent à l'arrêt."
+    ]
+   ],
+   "θα αλλάξουν": [
+    [
+     "Τα ωράρια θα αλλάξουν τον Ιανουάριο.",
+     "The timetables will change in January.",
+     "Les horaires changeront en janvier."
+    ],
+    [
+     "Αλλάζω λεωφορείο στο Σύνταγμα.",
+     "I change buses at Syntagma.",
+     "Je change de bus à Syntagma."
+    ]
+   ],
+   "κέντρο": [
+    [
+     "Το Σάββατο πάμε στο κέντρο.",
+     "On Saturday we're going to the centre.",
+     "Samedi, on va dans le centre."
+    ],
+    [
+     "Στο κέντρο δεν βρίσκεις πάρκινγκ.",
+     "You can't find parking in the centre.",
+     "Dans le centre, on ne trouve pas à se garer."
+    ]
+   ],
+   "σταθμός": [
+    [
+     "Ο σταθμός είναι δίπλα στο σπίτι μου.",
+     "The station is next to my house.",
+     "La station est à côté de chez moi."
+    ],
+    [
+     "Πού είναι ο σταθμός του τρένου;",
+     "Where is the train station?",
+     "Où est la gare ?"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "φόρους",
+    "gr": "φόρους",
+    "en": "taxes",
+    "fr": "impôts"
+   },
+   {
+    "word": "εναντίον",
+    "gr": "εναντίον",
+    "en": "against",
+    "fr": "contre"
+   },
+   {
+    "word": "φορτίζει",
+    "gr": "φορτίζω",
+    "en": "to charge",
+    "fr": "charger, recharger"
+   },
+   {
+    "word": "χάνει",
+    "gr": "χάνω",
+    "en": "to lose, to miss",
+    "fr": "perdre, rater"
+   },
+   {
+    "word": "μαζεύονται",
+    "gr": "μαζεύομαι",
+    "en": "to gather",
+    "fr": "se rassembler"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο κρατάει η απεργία;",
+    "choices": [
+     "Είκοσι τέσσερις ώρες",
+     "Πέντε λεπτά",
+     "Εκατό χρόνια"
+    ],
+    "quote": "Κρατάει είκοσι τέσσερις ώρες.",
+    "quote_en": "It lasts twenty-four hours."
+   },
+   {
+    "q": "Πώς πρέπει να γίνουν τα ταξί;",
+    "choices": [
+     "Ηλεκτρικά",
+     "Σοκολατένια",
+     "Αόρατα"
+    ],
+    "quote": "Τα ταξί πρέπει να γίνουν ηλεκτρικά.",
+    "quote_en": "Taxis must become electric."
+   },
+   {
+    "q": "Πού μαζεύονται τα ταξί στις δέκα;",
+    "choices": [
+     "Σε μια μεγάλη λεωφόρο",
+     "Στην παραλία",
+     "Σε μια κουζίνα"
+    ],
+    "quote": "Στις δέκα το πρωί, τα ταξί μαζεύονται σε μια μεγάλη λεωφόρο.",
+    "quote_en": "At ten in the morning, the taxis gather on a big avenue."
+   }
+  ]
  }
 ]
