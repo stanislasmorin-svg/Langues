@@ -41,7 +41,8 @@ SITE_DESC = ("Masimera is a free website for learning Greek and Italian with sho
              "with audio, 24 key words translated into English and French, example sentences and a short quiz with words and questions about the text. "
              "It takes about 15 minutes a day and keeps you informed about local life.")
 ORG = {"@type": "Organization", "@id": BASE + "#org", "name": "Masimera", "url": BASE,
-       "logo": BASE + "icon-512.png", "description": SITE_DESC}
+       "logo": BASE + "icon-512.png", "description": SITE_DESC,
+       "sameAs": ["https://www.instagram.com/masimera.gr/", "https://www.instagram.com/masimera.italiano/"]}
 
 def ld(data):
     """Structured data (JSON-LD) for search engines and AI assistants. Invisible on the page."""
@@ -96,6 +97,8 @@ def fr_date(iso):
 
 CSS = """
 .sitefoot{border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px}
+.insta{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.insta svg{flex:none}
+.follow{background:var(--soft);border-radius:12px;padding:14px 16px;margin:0}.follow b{display:block;margin-bottom:8px}.follow span{display:flex;flex-wrap:wrap;gap:8px 22px}.follow a{font-weight:600}
 .toplink{float:right;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none;margin-top:4px}.toplink:hover{text-decoration:underline}
 .topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .sharetop{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;margin-left:auto}
@@ -477,7 +480,21 @@ SHARE_CSS = """
 .signup button.play{align-self:flex-start}
 """
 
-FOOTER = '<footer class="sitefoot"><a href="/method.html">The Masimera method</a><span>·</span><a href="/">Home</a></footer>'
+# comptes Instagram, un par langue (pied de page, page de remerciement, sameAs des données structurées)
+INSTAGRAM = {"el": ("Greek", "https://www.instagram.com/masimera.gr/"),
+             "it": ("Italian", "https://www.instagram.com/masimera.italiano/")}
+INSTA_ICON = ('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+              '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>')
+
+def insta_link(lang, text):
+    return f'<a class="insta" href="{INSTAGRAM[lang][1]}" target="_blank" rel="noopener">{INSTA_ICON}{text}</a>'
+
+def footer(lang=None):
+    """Pied de page : le compte Instagram de la langue, ou les deux sur les pages communes."""
+    links = [insta_link(lang, "Instagram")] if lang else [insta_link(k, f"Instagram · {v[0]}") for k, v in INSTAGRAM.items()]
+    sep = "<span>·</span>"
+    return ('<footer class="sitefoot"><a href="/method.html">The Masimera method</a>' + sep + '<a href="/">Home</a>'
+            + "".join(sep + x for x in links) + "</footer>")
 
 def brand_mini():
     return '<a class="brandmini" href="/"><img src="/icon-192.png" alt="">Masimera</a>'
@@ -527,7 +544,7 @@ def quiz_page(s, items, lang, L):
 {signup_box(L)}
 <p class="row"><a href="../cours/{s["date"]}.html">← Back to the lesson</a> · <a href="../mots.html">All words</a></p>
 </div>
-{FOOTER}
+{footer(lang)}
 </div><script>var D={data},SPK={json.dumps(SPEAKER)},LANG={json.dumps(L["name"])},BRAVO={json.dumps(bravo)};{QUIZ_JS}</script></body></html>"""
 
 def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
@@ -623,7 +640,7 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
 {quiz_card if has_quiz else ""}
 <div id="friendSignup" hidden>{signup_box(L)}</div>
 <nav class="row">{" · ".join(nav)}</nav>
-{FOOTER}
+{footer(lang)}
 </div><script>{JS}</script></body></html>"""
 
 def index_page(lessons, lang, L):
@@ -679,7 +696,7 @@ def index_page(lessons, lang, L):
 <p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
 </form></section>{SIGNUP_JS}
 <p class="row"><a href="mots.html">All words (FR · EN · {L["short"]})</a>{seo_links}{VS_LINK if L.get("seo") else ""} · <a href="../{o["out"]}">{o["title"]}</a></p>
-{FOOTER}
+{footer(lang)}
 </div></body></html>"""
 
 ARTICLES = re.compile(r"^(?:l'|l’|d'|d’|le |la |les |un |une |des |du |de la |de l'|de l’|de |à |au |aux |se |s'|a |ont |est |sont |va |vont |va |s’)", re.I)
@@ -833,7 +850,7 @@ document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;}
 <input class="search" id="q" type="search" placeholder="Search (French, English or {L["name"]})…" autocomplete="off">
 <ul class="vocab lexc">{"".join(out)}</ul>
 <nav class="row"><a href="index.html">All lessons</a>{seo_links} · <a href="../index.html">Home</a></nav>
-{FOOTER}
+{footer(lang)}
 </div><script>{js}</script><script>var SPK={json.dumps(SPEAKER)};{WORDS_QUIZ_JS}</script><script>{JS}</script></body></html>"""
 
 SEO_CSS = """
@@ -903,7 +920,7 @@ def seo_page(L, lang, path, title, h1, sub, desc, intro, toc, body, faq, terms, 
 <section class="faq"><h2>Questions</h2><dl>{faq_html}</dl></section>
 <div id="signup">{signup_box(L)}</div>
 <nav class="row"><a href="index.html">All lessons</a> · <a href="mots.html">All words</a> · {other} · <a href="../index.html">Home</a></nav>
-{FOOTER}
+{footer(lang)}
 </div><script>{SEO_JS}</script></body></html>"""
 
 def common_words_page(entries, lang, L):
@@ -1197,7 +1214,7 @@ def home_page():
 </form></section>{SIGNUP_JS}
 <section class="faq"><h2>Questions</h2><dl>{faq_html(HOME_FAQ)}</dl></section>
 <p class="row"><a href="gr/common-greek-words.html">Most common Greek words</a> · <a href="gr/greek-verbs.html">Greek verbs list</a> · <a href="gr/masimera-vs-duolingo.html">Masimera vs Duolingo</a></p>
-{FOOTER}
+{footer()}
 </div></body></html>"""
 
 VS_ROWS = [
@@ -1246,7 +1263,7 @@ Many learners use Duolingo for the basics and Masimera to read real Greek every 
 <p class="src">Sources for Duolingo: <a href="https://www.duolingo.com/course/el/en/Learn-Greek" rel="noopener">Duolingo Greek course</a>; course size and level (about early A2, July 2025): <a href="https://duolingodata.com/dat/elfen95v2.html" rel="noopener">duolingodata.com</a>. Duolingo is a trademark of Duolingo, Inc.; Masimera is not affiliated with Duolingo.</p>
 <div id="signup">{signup_box(L)}</div>
 <nav class="row"><a href="index.html">Greek of the day</a> · <a href="common-greek-words.html">Most common Greek words</a> · <a href="greek-verbs.html">Greek verbs list</a> · <a href="../index.html">Home</a></nav>
-{FOOTER}
+{footer("el")}
 </div></body></html>"""
 
 from math import erf as _erf, sqrt as _sqrt
@@ -1423,7 +1440,7 @@ def method_page():
 <section><h2>Questions and answers</h2>{faq_html}</section>
 
 <section><h2>Sources</h2><ul class="src">{src_html}</ul></section>
-{FOOTER}
+{footer()}
 </div></body></html>"""
 
 def thanks_page():
@@ -1432,7 +1449,8 @@ def thanks_page():
 <header><span class="eyebrow">Masimera</span><h1>You're in!</h1>
 <p class="sub">Your subscription is confirmed. Your first lesson arrives tomorrow morning, around 6:30 am (Paris time). If you don't see it, check your spam folder.</p></header>
 <p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
-{FOOTER}
+<p class="follow"><b>Follow us on Instagram</b><span>{insta_link("el", "Greek: @masimera.gr")}{insta_link("it", "Italian: @masimera.italiano")}</span></p>
+{footer()}
 </div></body></html>"""
 
 def confirm_page():
@@ -1441,7 +1459,7 @@ def confirm_page():
 <header><span class="eyebrow">Masimera</span><h1>Almost done!</h1>
 <p class="sub">We've sent you an email. Click the link inside to confirm your subscription. If you don't see it within a few minutes, check your spam folder.</p></header>
 <p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
-{FOOTER}
+{footer()}
 </div></body></html>"""
 
 def main():
