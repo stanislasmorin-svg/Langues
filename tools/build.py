@@ -1145,13 +1145,15 @@ HOME_CSS = """
 .brand{font-family:var(--text);font-weight:600;font-size:clamp(40px,12vw,64px);line-height:1;margin:6px 0 4px;letter-spacing:-.01em}
 .meaning{font-family:var(--text);font-style:italic;color:var(--muted);margin:0}
 .lead{font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
-.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.lang{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.lang .k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.lang .t{font-family:var(--text);font-size:19px;font-weight:600;line-height:1.3}
-.lang .f{color:var(--muted);font-size:14px;margin-top:-4px}
-.lang .row{margin-top:auto;padding-top:6px}
-.lang .play{font-size:15px;padding:9px 16px}
+.langs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media (max-width:560px){.langs{grid-template-columns:1fr}}
+.lang{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px;display:flex;flex-direction:column;gap:7px;text-align:center;align-items:center}
+.lang .k{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.lang .t{font-family:var(--text);font-size:17px;font-weight:600;line-height:1.25}
+.lang .f{color:var(--muted);font-size:13px;margin-top:-3px}
+.lang .row{margin-top:auto;padding-top:6px;gap:6px;justify-content:center}
+.lang .play{font-size:14px;padding:8px 13px}
+.lang .row a:not(.play){font-size:13px}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .steps li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:baseline}
 .steps b{font-family:var(--text);font-size:18px;color:var(--accent)}
