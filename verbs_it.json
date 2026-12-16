@@ -55,6 +55,10 @@
   "fr": "bloquer",
   "en": "to block"
  },
+ "cadere": {
+  "fr": "tomber",
+  "en": "to fall"
+ },
  "cambiare": {
   "fr": "changer",
   "en": "to change"
@@ -407,6 +411,10 @@
   "fr": "concerner",
   "en": "to concern"
  },
+ "rimanere": {
+  "fr": "rester",
+  "en": "to stay, to remain"
+ },
  "rinnovare": {
   "fr": "rénover, renouveler",
   "en": "to renovate, to renew"
@@ -434,6 +442,10 @@
  "rispondere": {
   "fr": "répondre",
   "en": "to answer, to reply"
+ },
+ "rovinare": {
+  "fr": "abîmer, gâcher",
+  "en": "to damage, to ruin"
  },
  "saltare": {
   "fr": "sauter, être annulé",
@@ -558,6 +570,10 @@
  "trasformare": {
   "fr": "transformer",
   "en": "to transform"
+ },
+ "tremare": {
+  "fr": "trembler",
+  "en": "to shake, to tremble"
  },
  "trovare": {
   "fr": "trouver",

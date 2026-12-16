@@ -24915,5 +24915,384 @@
     "quote_en": "At ten in the morning, the taxis gather on a big avenue."
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Γιορτή βιβλίων στο μετρό",
+  "title_fr": "Une fête des livres dans le métro",
+  "title_en": "A book celebration in the metro",
+  "source": {
+   "name": "Πρώτο Θέμα",
+   "url": "https://www.protothema.gr/culture/article/1927548/hristougenna-me-vivlia-sto-metro-sto-sudagma/"
+  },
+  "paragraphs": [
+   "Το μετρό στο Σύνταγμα **γιορτάζει** (is celebrating) τα **Χριστούγεννα** (Christmas) με **βιβλία** (books). Η **γιορτή** (celebration) είναι το **Σάββατο** (Saturday) και την **Κυριακή** (Sunday), 19 και 20 **Δεκεμβρίου** (December).",
+   "Στον **σταθμό** (station) υπάρχει μια **βιβλιοθήκη** (library). Εκεί οι άνθρωποι **ανταλλάσσουν** (exchange) βιβλία. **Δίνεις** (you give) ένα βιβλίο και **διαλέγεις** (you choose) ένα άλλο. Η βιβλιοθήκη **άνοιξε** (opened) **πέρσι** (last year), τα Χριστούγεννα. Τώρα **κλείνει** (completes) έναν **χρόνο** (year)!",
+   "Το Σάββατο έχει μουσική, από τις πέντε έως τις έξι το **απόγευμα** (afternoon). Οι μουσικοί **θα παίξουν** (will play) **βιολί** (violin), κλαρίνο και **λαούτο** (lute). Μια γυναίκα **θα πει** (will tell) **ιστορίες** (stories) για τα παλιά **έθιμα** (customs). Μαζί τους θα είναι και παιδιά από ένα **σχολείο** (school). Η γιορτή **λέγεται** (is called) «Να τα πούμε;». Αυτό **ρωτούν** (ask) τα παιδιά, όταν λένε τα **κάλαντα** (carols).",
+   "Την Κυριακή η γιορτή είναι από τις δώδεκα έως τις δύο το **μεσημέρι** (midday). **Μικροί** (children) και **μεγάλοι** (grown-ups) **θα φτιάξουν** (will make) μια μικρή **ετικέτα** (label). Τη **βάζεις** (you put) μέσα στο βιβλίο σου. Έτσι όλοι **ξέρουν** (know) ότι είναι **δικό σου** (yours).",
+   "Η γιορτή είναι **δωρεάν** (free) για όλους. Θα πας κι εσύ, με ένα βιβλίο στην τσάντα;"
+  ],
+  "paragraphs_en": [
+   "The metro at Syntagma is celebrating Christmas with books. The celebration is on Saturday and Sunday, 19 and 20 December.",
+   "There is a library in the station. People exchange books there. You give one book and choose another. The library opened last year, at Christmas. Now it is turning one!",
+   "On Saturday there is music, from five to six in the afternoon. The musicians will play violin, clarinet and lute. A woman will tell stories about the old customs. Children from a school will be with them too. The celebration is called \"Shall we sing them?\". That is what children ask when they sing the carols.",
+   "On Sunday the celebration is from twelve to two in the afternoon. Children and grown-ups will make a small label. You put it inside your book. That way everyone knows that it is yours.",
+   "The celebration is free for everyone. Will you go too, with a book in your bag?"
+  ],
+  "fr": {
+   "γιορτάζει": "fête",
+   "Χριστούγεννα": "Noël",
+   "βιβλία": "livres",
+   "γιορτή": "fête",
+   "Σάββατο": "samedi",
+   "Κυριακή": "dimanche",
+   "Δεκεμβρίου": "décembre",
+   "σταθμό": "station",
+   "βιβλιοθήκη": "bibliothèque",
+   "ανταλλάσσουν": "échangent",
+   "Δίνεις": "tu donnes",
+   "διαλέγεις": "tu choisis",
+   "άνοιξε": "a ouvert",
+   "πέρσι": "l'année dernière",
+   "κλείνει": "fête, accomplit (un an)",
+   "χρόνο": "an",
+   "απόγευμα": "après-midi",
+   "θα παίξουν": "joueront",
+   "βιολί": "violon",
+   "λαούτο": "luth",
+   "θα πει": "racontera, dira",
+   "ιστορίες": "histoires",
+   "έθιμα": "coutumes",
+   "σχολείο": "école",
+   "λέγεται": "s'appelle",
+   "ρωτούν": "demandent",
+   "κάλαντα": "chants de Noël",
+   "μεσημέρι": "midi, début d'après-midi",
+   "Μικροί": "petits",
+   "μεγάλοι": "grands",
+   "θα φτιάξουν": "fabriqueront",
+   "ετικέτα": "étiquette",
+   "βάζεις": "tu mets",
+   "ξέρουν": "savent",
+   "δικό σου": "à toi",
+   "δωρεάν": "gratuit"
+  },
+  "lemma": {
+   "ανταλλάσσουν": "ανταλλάσσω",
+   "Δίνεις": "δίνω",
+   "διαλέγεις": "διαλέγω",
+   "άνοιξε": "ανοίγω",
+   "θα παίξουν": "παίζω",
+   "θα πει": "λέω",
+   "ρωτούν": "ρωτάω",
+   "θα φτιάξουν": "φτιάχνω",
+   "βάζεις": "βάζω"
+  },
+  "examples": {
+   "βιβλία": [
+    [
+     "Έχω πολλά βιβλία στο σπίτι.",
+     "I have a lot of books at home.",
+     "J'ai beaucoup de livres à la maison."
+    ],
+    [
+     "Τα βιβλία είναι πάνω στο τραπέζι.",
+     "The books are on the table.",
+     "Les livres sont sur la table."
+    ]
+   ],
+   "γιορτή": [
+    [
+     "Η γιορτή αρχίζει στις οκτώ.",
+     "The party starts at eight.",
+     "La fête commence à huit heures."
+    ],
+    [
+     "Το σχολείο ετοιμάζει μια μεγάλη γιορτή.",
+     "The school is preparing a big celebration.",
+     "L'école prépare une grande fête."
+    ]
+   ],
+   "βιβλιοθήκη": [
+    [
+     "Διαβάζω συχνά στη βιβλιοθήκη.",
+     "I often study at the library.",
+     "J'étudie souvent à la bibliothèque."
+    ],
+    [
+     "Η βιβλιοθήκη κλείνει στις εννιά.",
+     "The library closes at nine.",
+     "La bibliothèque ferme à neuf heures."
+    ]
+   ],
+   "ανταλλάσσουν": [
+    [
+     "Τα παιδιά ανταλλάσσουν κάρτες στο διάλειμμα.",
+     "The children swap cards at break time.",
+     "Les enfants échangent des cartes à la récréation."
+    ],
+    [
+     "Συχνά ανταλλάσσω συνταγές με τη γειτόνισσα.",
+     "I often swap recipes with my neighbour.",
+     "J'échange souvent des recettes avec ma voisine."
+    ]
+   ],
+   "Δίνεις": [
+    [
+     "Δίνεις το αλάτι στη Μαρία;",
+     "Can you pass Maria the salt?",
+     "Tu passes le sel à Maria ?"
+    ],
+    [
+     "Κάθε βράδυ δίνω φαγητό στη γάτα.",
+     "Every evening I give the cat some food.",
+     "Chaque soir, je donne à manger au chat."
+    ]
+   ],
+   "διαλέγεις": [
+    [
+     "Εσύ διαλέγεις ταινία απόψε.",
+     "You're choosing the film tonight.",
+     "C'est toi qui choisis le film ce soir."
+    ],
+    [
+     "Πάντα διαλέγω το πιο γλυκό καρπούζι.",
+     "I always pick the sweetest watermelon.",
+     "Je choisis toujours la pastèque la plus sucrée."
+    ]
+   ],
+   "άνοιξε": [
+    [
+     "Άνοιξε ένα καινούργιο καφέ στη γειτονιά.",
+     "A new café has opened in the neighbourhood.",
+     "Un nouveau café a ouvert dans le quartier."
+    ],
+    [
+     "Το πρωί ανοίγω όλα τα παράθυρα.",
+     "In the morning I open all the windows.",
+     "Le matin, j'ouvre toutes les fenêtres."
+    ]
+   ],
+   "πέρσι": [
+    [
+     "Πέρσι πήγαμε διακοπές στην Κρήτη.",
+     "Last year we went on holiday to Crete.",
+     "L'année dernière, on est partis en vacances en Crète."
+    ],
+    [
+     "Αγόρασα αυτό το παλτό πέρσι.",
+     "I bought this coat last year.",
+     "J'ai acheté ce manteau l'année dernière."
+    ]
+   ],
+   "χρόνο": [
+    [
+     "Μένω στην Αθήνα έναν χρόνο.",
+     "I've been living in Athens for a year.",
+     "J'habite à Athènes depuis un an."
+    ],
+    [
+     "Κάθε χρόνο πάμε στο χωριό.",
+     "Every year we go to the village.",
+     "Chaque année, on va au village."
+    ]
+   ],
+   "απόγευμα": [
+    [
+     "Το απόγευμα πίνω καφέ με φίλους.",
+     "In the afternoon I have coffee with friends.",
+     "L'après-midi, je prends un café avec des amis."
+    ],
+    [
+     "Είσαι ελεύθερη αύριο το απόγευμα;",
+     "Are you free tomorrow afternoon?",
+     "Tu es libre demain après-midi ?"
+    ]
+   ],
+   "θα παίξουν": [
+    [
+     "Τα παιδιά θα παίξουν στο πάρκο.",
+     "The children will play in the park.",
+     "Les enfants joueront au parc."
+    ],
+    [
+     "Την Κυριακή παίζω τάβλι με τον παππού.",
+     "On Sundays I play backgammon with Grandpa.",
+     "Le dimanche, je joue au backgammon avec papi."
+    ]
+   ],
+   "θα πει": [
+    [
+     "Η γιαγιά θα πει ένα παραμύθι.",
+     "Grandma will tell a fairy tale.",
+     "Mamie racontera un conte."
+    ],
+    [
+     "Πάντα λέω καλημέρα στους γείτονες.",
+     "I always say good morning to the neighbours.",
+     "Je dis toujours bonjour aux voisins."
+    ]
+   ],
+   "ιστορίες": [
+    [
+     "Ο παππούς λέει αστείες ιστορίες.",
+     "Grandpa tells funny stories.",
+     "Papi raconte des histoires drôles."
+    ],
+    [
+     "Μου αρέσουν οι ιστορίες με δράκους.",
+     "I like stories with dragons.",
+     "J'aime les histoires de dragons."
+    ]
+   ],
+   "ρωτούν": [
+    [
+     "Οι τουρίστες ρωτούν πού είναι η Ακρόπολη.",
+     "The tourists ask where the Acropolis is.",
+     "Les touristes demandent où est l'Acropole."
+    ],
+    [
+     "Όταν δεν καταλαβαίνω, ρωτάω τη δασκάλα.",
+     "When I don't understand, I ask the teacher.",
+     "Quand je ne comprends pas, je demande à la maîtresse."
+    ]
+   ],
+   "κάλαντα": [
+    [
+     "Τα παιδιά λένε τα κάλαντα.",
+     "The children are singing carols.",
+     "Les enfants chantent les chants de Noël."
+    ],
+    [
+     "Ξέρεις τα κάλαντα στα ελληνικά;",
+     "Do you know the carols in Greek?",
+     "Tu connais les chants de Noël en grec ?"
+    ]
+   ],
+   "μεσημέρι": [
+    [
+     "Το μεσημέρι τρώμε όλοι μαζί.",
+     "At midday we all eat together.",
+     "Le midi, on mange tous ensemble."
+    ],
+    [
+     "Θα σε πάρω τηλέφωνο το μεσημέρι.",
+     "I'll call you at lunchtime.",
+     "Je t'appellerai à midi."
+    ]
+   ],
+   "θα φτιάξουν": [
+    [
+     "Τα παιδιά θα φτιάξουν ένα κάστρο.",
+     "The children will make a castle.",
+     "Les enfants feront un château."
+    ],
+    [
+     "Κάθε Κυριακή φτιάχνω μια πίτα.",
+     "Every Sunday I make a pie.",
+     "Tous les dimanches, je fais une tourte."
+    ]
+   ],
+   "βάζεις": [
+    [
+     "Βάζεις ζάχαρη στον καφέ σου;",
+     "Do you take sugar in your coffee?",
+     "Tu mets du sucre dans ton café ?"
+    ],
+    [
+     "Βάζω τα κλειδιά στην τσέπη μου.",
+     "I put the keys in my pocket.",
+     "Je mets les clés dans ma poche."
+    ]
+   ],
+   "ετικέτα": [
+    [
+     "Η ετικέτα γράφει την τιμή.",
+     "The label shows the price.",
+     "L'étiquette indique le prix."
+    ],
+    [
+     "Κόβω την ετικέτα από την μπλούζα.",
+     "I'm cutting the label off the top.",
+     "Je coupe l'étiquette du haut."
+    ]
+   ],
+   "δωρεάν": [
+    [
+     "Σήμερα το μουσείο είναι δωρεάν.",
+     "The museum is free today.",
+     "Aujourd'hui, le musée est gratuit."
+    ],
+    [
+     "Το δεύτερο ποτό είναι δωρεάν.",
+     "The second drink is free.",
+     "La deuxième boisson est gratuite."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "γιορτή",
+    "gr": "γιορτή",
+    "en": "celebration",
+    "fr": "fête"
+   },
+   {
+    "word": "απόγευμα",
+    "gr": "απόγευμα",
+    "en": "afternoon",
+    "fr": "après-midi"
+   },
+   {
+    "word": "ανταλλάσσουν",
+    "gr": "ανταλλάσσω",
+    "en": "to exchange",
+    "fr": "échanger"
+   },
+   {
+    "word": "διαλέγεις",
+    "gr": "διαλέγω",
+    "en": "to choose",
+    "fr": "choisir"
+   },
+   {
+    "word": "θα φτιάξουν",
+    "gr": "φτιάχνω",
+    "en": "to make",
+    "fr": "fabriquer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Τι υπάρχει στον σταθμό;",
+    "choices": [
+     "Μια βιβλιοθήκη",
+     "Μια πισίνα",
+     "Ένα ηφαίστειο"
+    ],
+    "quote": "Στον σταθμό υπάρχει μια βιβλιοθήκη.",
+    "quote_en": "There is a library in the station."
+   },
+   {
+    "q": "Πότε έχει μουσική;",
+    "choices": [
+     "Το Σάββατο το απόγευμα",
+     "Στις τρεις το πρωί",
+     "Τον Αύγουστο"
+    ],
+    "quote": "Το Σάββατο έχει μουσική, από τις πέντε έως τις έξι το απόγευμα.",
+    "quote_en": "On Saturday there is music, from five to six in the afternoon."
+   },
+   {
+    "q": "Τι θα φτιάξουν την Κυριακή;",
+    "choices": [
+     "Μια μικρή ετικέτα",
+     "Ένα αληθινό τρένο",
+     "Μια τεράστια πίτσα"
+    ],
+    "quote": "Μικροί και μεγάλοι θα φτιάξουν μια μικρή ετικέτα.",
+    "quote_en": "Children and grown-ups will make a small label."
+   }
+  ]
  }
 ]

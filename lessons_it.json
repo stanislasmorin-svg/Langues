@@ -16969,5 +16969,381 @@
     "quote_en": "There is no final agreement yet."
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Tram più lenti per Leonardo",
+  "title_fr": "Des trams plus lents pour Léonard de Vinci",
+  "title_en": "Slower trams for Leonardo",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/15/tram-milano-obbligati-rallentare-salvare-ultima-cena-leonardo-3-milioni-proteggere-affresco/"
+  },
+  "paragraphs": [
+   "A Milano c'è un **dipinto** (painting) molto famoso: l'«Ultima Cena» di Leonardo da Vinci. È in una **sala** (room) di un convento. **Una volta** (once) lì **mangiavano** (used to eat) i **frati** (friars).",
+   "**Fuori** (outside), sulla **strada** (street), **passano** (go by) i tram. Allora la **terra** (ground) **trema** (shakes) un po'. Questo può **rovinare** (to damage) il dipinto. **Perciò** (so) il **direttore** (director) del museo **chiede** (asks for) **aiuto** (help) alla città. **Vuole** (he wants) tram più **lenti** (slow) **vicino** (near) al convento. Già nel 2017 la città **ha rallentato** (slowed down) due linee, per cento metri. Ci saranno anche tre milioni di euro per **proteggere** (to protect) il dipinto.",
+   "Perché è così fragile? Leonardo **voleva** (wanted) lavorare con **calma** (calm). Così **ha dipinto** (painted) su un **muro** (wall) **asciutto** (dry). Dopo pochi anni il **colore** (paint) ha cominciato a **cadere** (to fall). Nel 1943 le **bombe** (bombs) hanno distrutto il **soffitto** (ceiling) della sala. Ma il muro con il dipinto **è rimasto** (stayed) in piedi.",
+   "Da **gennaio** (January) **entreranno** (will enter) più **visitatori** (visitors): 45 **ogni** (every) 15 minuti. Però il **biglietto** (ticket) **costerà** (will cost) di più: 25 euro, non 15."
+  ],
+  "paragraphs_en": [
+   "In Milan there is a very famous painting: Leonardo da Vinci's \"Last Supper\". It is in a room of a convent. Friars once used to eat there.",
+   "Outside, on the street, the trams go by. Then the ground shakes a little. This can damage the painting. So the director of the museum is asking the city for help. He wants slower trams near the convent. Back in 2017 the city already slowed down two lines, for a hundred metres. There will also be three million euros to protect the painting.",
+   "Why is it so fragile? Leonardo wanted to work calmly. So he painted on a dry wall. After a few years the paint started to fall off. In 1943 bombs destroyed the ceiling of the room. But the wall with the painting stayed standing.",
+   "From January more visitors will enter: 45 every 15 minutes. But the ticket will cost more: 25 euros, not 15."
+  ],
+  "fr": {
+   "dipinto": "tableau, peinture",
+   "sala": "salle",
+   "Una volta": "autrefois",
+   "mangiavano": "mangeaient",
+   "frati": "moines",
+   "Fuori": "dehors",
+   "strada": "rue",
+   "passano": "passent",
+   "terra": "sol, terre",
+   "trema": "tremble",
+   "rovinare": "abîmer",
+   "Perciò": "c'est pourquoi",
+   "direttore": "directeur",
+   "chiede": "demande",
+   "aiuto": "aide",
+   "Vuole": "il veut",
+   "lenti": "lents",
+   "vicino": "près",
+   "ha rallentato": "a ralenti",
+   "proteggere": "protéger",
+   "voleva": "voulait",
+   "calma": "calme",
+   "ha dipinto": "a peint",
+   "muro": "mur",
+   "asciutto": "sec",
+   "colore": "peinture, couleur",
+   "cadere": "tomber",
+   "bombe": "bombes",
+   "soffitto": "plafond",
+   "è rimasto": "est resté",
+   "gennaio": "janvier",
+   "entreranno": "entreront",
+   "visitatori": "visiteurs",
+   "ogni": "chaque, toutes les",
+   "biglietto": "billet",
+   "costerà": "coûtera"
+  },
+  "lemma": {
+   "passano": "passare",
+   "trema": "tremare",
+   "rovinare": "rovinare",
+   "chiede": "chiedere",
+   "proteggere": "proteggere",
+   "cadere": "cadere",
+   "è rimasto": "rimanere",
+   "entreranno": "entrare"
+  },
+  "examples": {
+   "dipinto": [
+    [
+     "Questo dipinto è di mia nonna.",
+     "This painting is by my grandmother.",
+     "Ce tableau est de ma grand-mère."
+    ],
+    [
+     "Il dipinto è sopra il divano.",
+     "The painting is above the sofa.",
+     "Le tableau est au-dessus du canapé."
+    ]
+   ],
+   "Fuori": [
+    [
+     "Fuori fa freddo, metti il cappotto.",
+     "It's cold outside, put your coat on.",
+     "Il fait froid dehors, mets ton manteau."
+    ],
+    [
+     "Stasera mangiamo fuori con gli amici.",
+     "Tonight we're eating out with friends.",
+     "Ce soir, on mange dehors avec des amis."
+    ]
+   ],
+   "strada": [
+    [
+     "La strada è piena di macchine.",
+     "The street is full of cars.",
+     "La rue est pleine de voitures."
+    ],
+    [
+     "Attento quando attraversi la strada!",
+     "Be careful when you cross the street!",
+     "Fais attention en traversant la rue !"
+    ]
+   ],
+   "passano": [
+    [
+     "Qui gli autobus passano spesso.",
+     "Buses come by often here.",
+     "Ici, les bus passent souvent."
+    ],
+    [
+     "Passo da te dopo il lavoro.",
+     "I'll drop by your place after work.",
+     "Je passe chez toi après le travail."
+    ]
+   ],
+   "trema": [
+    [
+     "Il cane trema per il freddo.",
+     "The dog is shivering with cold.",
+     "Le chien tremble de froid."
+    ],
+    [
+     "Tremo sempre prima di un esame.",
+     "I always shake before an exam.",
+     "Je tremble toujours avant un examen."
+    ]
+   ],
+   "rovinare": [
+    [
+     "Non voglio rovinare le scarpe nuove.",
+     "I don't want to ruin my new shoes.",
+     "Je ne veux pas abîmer mes chaussures neuves."
+    ],
+    [
+     "Così rovini la sorpresa!",
+     "You're spoiling the surprise!",
+     "Tu gâches la surprise !"
+    ]
+   ],
+   "Perciò": [
+    [
+     "Piove, perciò prendo l'ombrello.",
+     "It's raining, so I'm taking the umbrella.",
+     "Il pleut, donc je prends le parapluie."
+    ],
+    [
+     "Sono stanca, perciò resto a casa.",
+     "I'm tired, so I'm staying home.",
+     "Je suis fatiguée, donc je reste à la maison."
+    ]
+   ],
+   "chiede": [
+    [
+     "Il cliente chiede il conto.",
+     "The customer asks for the bill.",
+     "Le client demande l'addition."
+    ],
+    [
+     "Chiedo un'informazione al vigile.",
+     "I'm asking the traffic officer for information.",
+     "Je demande un renseignement à l'agent."
+    ]
+   ],
+   "aiuto": [
+    [
+     "Hai bisogno di aiuto in cucina?",
+     "Do you need help in the kitchen?",
+     "Tu as besoin d'aide à la cuisine ?"
+    ],
+    [
+     "Grazie mille per l'aiuto!",
+     "Thank you so much for the help!",
+     "Merci mille fois pour l'aide !"
+    ]
+   ],
+   "lenti": [
+    [
+     "Oggi i treni sono lenti.",
+     "The trains are slow today.",
+     "Aujourd'hui, les trains sont lents."
+    ],
+    [
+     "Come siete lenti stamattina!",
+     "You're so slow this morning!",
+     "Que vous êtes lents ce matin !"
+    ]
+   ],
+   "vicino": [
+    [
+     "Abito vicino alla stazione.",
+     "I live near the station.",
+     "J'habite près de la gare."
+    ],
+    [
+     "C'è una farmacia qui vicino?",
+     "Is there a pharmacy near here?",
+     "Il y a une pharmacie près d'ici ?"
+    ]
+   ],
+   "proteggere": [
+    [
+     "Il cappello serve a proteggere la testa.",
+     "The hat is for protecting your head.",
+     "Le chapeau sert à protéger la tête."
+    ],
+    [
+     "Proteggo la pelle con la crema.",
+     "I protect my skin with cream.",
+     "Je protège ma peau avec de la crème."
+    ]
+   ],
+   "muro": [
+    [
+     "Il gatto dorme sul muro.",
+     "The cat is sleeping on the wall.",
+     "Le chat dort sur le mur."
+    ],
+    [
+     "Dipingiamo questo muro di giallo?",
+     "Shall we paint this wall yellow?",
+     "On peint ce mur en jaune ?"
+    ]
+   ],
+   "asciutto": [
+    [
+     "Il bucato è già asciutto.",
+     "The laundry is already dry.",
+     "Le linge est déjà sec."
+    ],
+    [
+     "Mi passi un asciugamano asciutto?",
+     "Can you pass me a dry towel?",
+     "Tu me passes une serviette sèche ?"
+    ]
+   ],
+   "cadere": [
+    [
+     "Attento a non cadere dalle scale!",
+     "Be careful not to fall down the stairs!",
+     "Attention à ne pas tomber dans l'escalier !"
+    ],
+    [
+     "Se corro sul ghiaccio, cado.",
+     "If I run on ice, I fall.",
+     "Si je cours sur la glace, je tombe."
+    ]
+   ],
+   "soffitto": [
+    [
+     "C'è un ragno sul soffitto.",
+     "There's a spider on the ceiling.",
+     "Il y a une araignée au plafond."
+    ],
+    [
+     "Il soffitto della camera è alto.",
+     "The bedroom ceiling is high.",
+     "Le plafond de la chambre est haut."
+    ]
+   ],
+   "è rimasto": [
+    [
+     "Marco è rimasto a casa ieri.",
+     "Marco stayed home yesterday.",
+     "Marco est resté à la maison hier."
+    ],
+    [
+     "Oggi rimango in ufficio fino alle sei.",
+     "Today I'm staying at the office until six.",
+     "Aujourd'hui, je reste au bureau jusqu'à six heures."
+    ]
+   ],
+   "entreranno": [
+    [
+     "Gli invitati entreranno dalla porta principale.",
+     "The guests will come in through the main door.",
+     "Les invités entreront par la porte principale."
+    ],
+    [
+     "Entro un attimo in panetteria.",
+     "I'm popping into the bakery for a moment.",
+     "J'entre un instant dans la boulangerie."
+    ]
+   ],
+   "ogni": [
+    [
+     "Faccio colazione al bar ogni mattina.",
+     "I have breakfast at the café every morning.",
+     "Je prends mon petit-déjeuner au café chaque matin."
+    ],
+    [
+     "Il tram passa ogni dieci minuti.",
+     "The tram comes every ten minutes.",
+     "Le tram passe toutes les dix minutes."
+    ]
+   ],
+   "biglietto": [
+    [
+     "Hai già comprato il biglietto?",
+     "Have you already bought the ticket?",
+     "Tu as déjà acheté le billet ?"
+    ],
+    [
+     "Il biglietto del cinema costa nove euro.",
+     "The cinema ticket costs nine euros.",
+     "Le billet de cinéma coûte neuf euros."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "soffitto",
+    "gr": "soffitto",
+    "en": "ceiling",
+    "fr": "plafond"
+   },
+   {
+    "word": "asciutto",
+    "gr": "asciutto",
+    "en": "dry",
+    "fr": "sec"
+   },
+   {
+    "word": "rovinare",
+    "gr": "rovinare",
+    "en": "to damage, to ruin",
+    "fr": "abîmer"
+   },
+   {
+    "word": "trema",
+    "gr": "tremare",
+    "en": "to shake",
+    "fr": "trembler"
+   },
+   {
+    "word": "è rimasto",
+    "gr": "rimanere",
+    "en": "to stay, to remain",
+    "fr": "rester"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Che cosa passa fuori, sulla strada?",
+    "choices": [
+     "I tram",
+     "I dinosauri",
+     "Le navi"
+    ],
+    "quote": "Fuori, sulla strada, passano i tram.",
+    "quote_en": "Outside, on the street, the trams go by."
+   },
+   {
+    "q": "Dove ha dipinto Leonardo?",
+    "choices": [
+     "Su un muro asciutto",
+     "Su una pizza",
+     "Su un ombrello"
+    ],
+    "quote": "Così ha dipinto su un muro asciutto.",
+    "quote_en": "So he painted on a dry wall."
+   },
+   {
+    "q": "Quanto costerà il biglietto?",
+    "choices": [
+     "25 euro",
+     "Due caramelle",
+     "Un miliardo di euro"
+    ],
+    "quote": "Però il biglietto costerà di più: 25 euro, non 15.",
+    "quote_en": "But the ticket will cost more: 25 euros, not 15."
+   }
+  ]
  }
 ]
