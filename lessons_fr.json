@@ -1,1 +1,303 @@
-[]
+[
+ {
+  "date": "2026-12-16",
+  "title": "Un drôle de Père Noël au cinéma",
+  "title_en": "A funny kind of Santa at the cinema",
+  "source": {
+   "name": "Sortiraparis",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/67900-le-pere-noel-est-une-ordure-aujourd-hui-au-cinema-en-version-restauree-aussi-sur-prime-video"
+  },
+  "paragraphs": [
+   "Aujourd'hui, un film très **drôle** (funny) **revient** (is coming back) au cinéma en France. Il s'appelle « Le Père Noël est une ordure ». Une « ordure », c'est une personne très **méchante** (nasty). C'est un grand classique de Noël.",
+   "L'histoire **se passe** (takes place) le **soir** (evening) du **réveillon** (Christmas Eve). Pierre et Thérèse **restent** (stay) au **bureau** (office). Ils **répondent** (answer) au téléphone. Ils **veulent** (want) **aider** (to help) les **gens** (people) **seuls** (lonely) et **tristes** (sad). Mais des visiteurs arrivent, l'un **après** (after) l'autre. **Chacun** (each one) **comprend** (understands) **mal** (badly) les autres. **Bientôt** (soon), c'est la catastrophe !",
+   "Ce n'est pas une histoire **gaie** (cheerful). **Pourtant** (yet), on **rit** (laugh) **beaucoup** (a lot). C'est de l'**humour noir** (dark humour).",
+   "**D'abord** (first), c'était une **pièce** (play) de théâtre. La troupe du Splendid a créé cette pièce. **Ensuite** (then), Jean-Marie Poiré **a tourné** (shot) le film. Josiane Balasko, Gérard Jugnot et Christian Clavier jouent **dedans** (in it).",
+   "Pour ce **retour** (return), la société Studiocanal **a réparé** (repaired) le film. On peut aussi le **regarder** (to watch) à la **maison** (home), sur Prime Video. Mais il faut **payer** (to pay) l'abonnement. **Alors** (so), cinéma ou **canapé** (sofa) ?"
+  ],
+  "paragraphs_en": [
+   "Today, a very funny film is coming back to cinemas in France. It is called \"Le Père Noël est une ordure\" (\"Santa Claus Is a Stinker\"). An \"ordure\" is a very nasty person. It's a great Christmas classic.",
+   "The story takes place on the evening of Christmas Eve. Pierre and Thérèse stay at the office. They answer the phone. They want to help people who are lonely and sad. But visitors arrive, one after another. Everyone misunderstands everyone else. Soon, it's a disaster!",
+   "It isn't a cheerful story. Yet we laugh a lot. It's dark humour.",
+   "First, it was a stage play. The Splendid theatre company created this play. Then Jean-Marie Poiré shot the film. Josiane Balasko, Gérard Jugnot and Christian Clavier act in it.",
+   "For this return, the company Studiocanal has repaired the film. You can also watch it at home, on Prime Video. But you have to pay for the subscription. So, cinema or sofa?"
+  ],
+  "lemma": {
+   "revient": "revenir",
+   "restent": "rester",
+   "répondent": "répondre",
+   "veulent": "vouloir",
+   "aider": "aider",
+   "comprend": "comprendre",
+   "rit": "rire",
+   "a réparé": "réparer",
+   "regarder": "regarder",
+   "payer": "payer"
+  },
+  "examples": {
+   "drôle": [
+    [
+     "Ton frère est vraiment drôle.",
+     "Your brother is really funny."
+    ],
+    [
+     "Je cherche un livre drôle.",
+     "I'm looking for a funny book."
+    ]
+   ],
+   "revient": [
+    [
+     "Maman revient dans dix minutes.",
+     "Mum is coming back in ten minutes."
+    ],
+    [
+     "Je reviens tout de suite !",
+     "I'll be right back!"
+    ]
+   ],
+   "méchante": [
+    [
+     "Ne sois pas méchante avec ta sœur.",
+     "Don't be nasty to your sister."
+    ],
+    [
+     "La voisine n'est pas méchante.",
+     "The neighbour isn't nasty."
+    ]
+   ],
+   "soir": [
+    [
+     "Qu'est-ce qu'on mange ce soir ?",
+     "What are we eating this evening?"
+    ],
+    [
+     "Le soir, je lis au lit.",
+     "In the evening, I read in bed."
+    ]
+   ],
+   "restent": [
+    [
+     "Les enfants restent à la maison.",
+     "The children are staying at home."
+    ],
+    [
+     "Je reste au lit ce matin.",
+     "I'm staying in bed this morning."
+    ]
+   ],
+   "bureau": [
+    [
+     "Je vais au bureau en métro.",
+     "I go to the office by metro."
+    ],
+    [
+     "Elle mange souvent au bureau.",
+     "She often eats at the office."
+    ]
+   ],
+   "répondent": [
+    [
+     "Mes parents ne répondent pas au téléphone.",
+     "My parents aren't answering the phone."
+    ],
+    [
+     "Je réponds à ton message ce soir.",
+     "I'll answer your message this evening."
+    ]
+   ],
+   "veulent": [
+    [
+     "Les enfants veulent une glace.",
+     "The children want an ice cream."
+    ],
+    [
+     "Tu veux un café ?",
+     "Do you want a coffee?"
+    ]
+   ],
+   "aider": [
+    [
+     "Tu peux m'aider, s'il te plaît ?",
+     "Can you help me, please?"
+    ],
+    [
+     "J'aide mon père au jardin.",
+     "I help my father in the garden."
+    ]
+   ],
+   "seuls": [
+    [
+     "Mes voisins sont vieux et seuls.",
+     "My neighbours are old and lonely."
+    ],
+    [
+     "Les gens seuls aiment parler au marché.",
+     "Lonely people like to chat at the market."
+    ]
+   ],
+   "tristes": [
+    [
+     "Pourquoi êtes-vous si tristes ?",
+     "Why are you so sad?"
+    ],
+    [
+     "Je n'aime pas les films tristes.",
+     "I don't like sad films."
+    ]
+   ],
+   "comprend": [
+    [
+     "Il comprend un peu l'anglais.",
+     "He understands a little English."
+    ],
+    [
+     "Je ne comprends pas la question.",
+     "I don't understand the question."
+    ]
+   ],
+   "mal": [
+    [
+     "J'ai mal dormi cette nuit.",
+     "I slept badly last night."
+    ],
+    [
+     "Je vois mal sans mes lunettes.",
+     "I see badly without my glasses."
+    ]
+   ],
+   "rit": [
+    [
+     "Mon bébé rit tout le temps.",
+     "My baby laughs all the time."
+    ],
+    [
+     "Je ris toujours avec mes amis.",
+     "I always laugh with my friends."
+    ]
+   ],
+   "D'abord": [
+    [
+     "D'abord, je bois mon café.",
+     "First, I drink my coffee."
+    ],
+    [
+     "Lave-toi les mains d'abord !",
+     "Wash your hands first!"
+    ]
+   ],
+   "Ensuite": [
+    [
+     "Ensuite, tournez à gauche.",
+     "Then turn left."
+    ],
+    [
+     "On mange, et ensuite on sort.",
+     "We eat, and then we go out."
+    ]
+   ],
+   "a réparé": [
+    [
+     "Mon père a réparé mon vélo.",
+     "My father repaired my bike."
+    ],
+    [
+     "Je répare la porte de la cuisine.",
+     "I'm repairing the kitchen door."
+    ]
+   ],
+   "regarder": [
+    [
+     "On va regarder un film ce soir.",
+     "We're going to watch a film tonight."
+    ],
+    [
+     "Je regarde la télé après le dîner.",
+     "I watch TV after dinner."
+    ]
+   ],
+   "payer": [
+    [
+     "Je peux payer par carte ?",
+     "Can I pay by card?"
+    ],
+    [
+     "Aujourd'hui, c'est moi qui paie.",
+     "Today, I'm paying."
+    ]
+   ],
+   "canapé": [
+    [
+     "Le chat dort sur le canapé.",
+     "The cat is sleeping on the sofa."
+    ],
+    [
+     "Notre canapé est trop petit.",
+     "Our sofa is too small."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "méchante",
+    "gr": "méchante",
+    "en": "nasty",
+    "fr": ""
+   },
+   {
+    "word": "répondent",
+    "gr": "répondre",
+    "en": "to answer",
+    "fr": ""
+   },
+   {
+    "word": "seuls",
+    "gr": "seuls",
+    "en": "lonely",
+    "fr": ""
+   },
+   {
+    "word": "rit",
+    "gr": "rire",
+    "en": "to laugh",
+    "fr": ""
+   },
+   {
+    "word": "restent",
+    "gr": "rester",
+    "en": "to stay",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quand se passe l'histoire ?",
+    "choices": [
+     "Le soir du réveillon",
+     "Un matin d'août",
+     "Pendant un mariage à la plage"
+    ],
+    "quote": "L'histoire se passe le soir du réveillon.",
+    "quote_en": "The story takes place on the evening of Christmas Eve."
+   },
+   {
+    "q": "Que font Pierre et Thérèse ?",
+    "choices": [
+     "Ils répondent au téléphone",
+     "Ils lavent des éléphants",
+     "Ils conduisent un bateau"
+    ],
+    "quote": "Ils répondent au téléphone.",
+    "quote_en": "They answer the phone."
+   },
+   {
+    "q": "Avant le film, qu'est-ce que c'était ?",
+    "choices": [
+     "Une pièce de théâtre",
+     "Une recette de soupe",
+     "Un match de tennis"
+    ],
+    "quote": "D'abord, c'était une pièce de théâtre.",
+    "quote_en": "First, it was a stage play."
+   }
+  ]
+ }
+]

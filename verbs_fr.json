@@ -1,1 +1,42 @@
-{}
+{
+ "aider": {
+  "fr": "aider",
+  "en": "to help"
+ },
+ "comprendre": {
+  "fr": "comprendre",
+  "en": "to understand"
+ },
+ "payer": {
+  "fr": "payer",
+  "en": "to pay"
+ },
+ "regarder": {
+  "fr": "regarder",
+  "en": "to watch, to look at"
+ },
+ "rester": {
+  "fr": "rester",
+  "en": "to stay"
+ },
+ "revenir": {
+  "fr": "revenir",
+  "en": "to come back"
+ },
+ "rire": {
+  "fr": "rire",
+  "en": "to laugh"
+ },
+ "réparer": {
+  "fr": "réparer",
+  "en": "to repair, to fix"
+ },
+ "répondre": {
+  "fr": "répondre",
+  "en": "to answer, to reply"
+ },
+ "vouloir": {
+  "fr": "vouloir",
+  "en": "to want"
+ }
+}
