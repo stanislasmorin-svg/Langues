@@ -11,6 +11,10 @@
   "base": "Domenica",
   "level": "A1"
  },
+ "Fuori": {
+  "base": "Fuori",
+  "level": "A1"
+ },
  "Giornata": {
   "base": "Giornata",
   "level": "A1"
@@ -86,6 +90,10 @@
  "Ogni": {
   "base": "Ogni",
   "level": "A1"
+ },
+ "Perciò": {
+  "base": "Perciò",
+  "level": "A2"
  },
  "Resta": {
   "base": "restare",
@@ -343,6 +351,10 @@
   "base": "artista",
   "level": "A2"
  },
+ "asciutto": {
+  "base": "asciutto",
+  "level": "C2"
+ },
  "asino": {
   "base": "asino",
   "level": "C2+"
@@ -454,6 +466,10 @@
  "burro": {
   "base": "burro",
   "level": "B1"
+ },
+ "cadere": {
+  "base": "cadere",
+  "level": "A2"
  },
  "calcio": {
   "base": "calcio",
@@ -835,6 +851,10 @@
   "base": "dipintio",
   "level": "C2+"
  },
+ "dipinto": {
+  "base": "dipinto",
+  "level": "C2+"
+ },
  "direttore": {
   "base": "direttore",
   "level": "A1"
@@ -912,6 +932,10 @@
   "level": "A1"
  },
  "entrare": {
+  "base": "entrare",
+  "level": "A1"
+ },
+ "entreranno": {
   "base": "entrare",
   "level": "A1"
  },
@@ -1363,6 +1387,10 @@
   "base": "legno",
   "level": "B1"
  },
+ "lenti": {
+  "base": "lento",
+  "level": "B1"
+ },
  "lesse": {
   "base": "leggere",
   "level": "A1"
@@ -1643,6 +1671,10 @@
   "base": "occhio",
   "level": "A1"
  },
+ "ogni": {
+  "base": "ogni",
+  "level": "A1"
+ },
  "oltre": {
   "base": "oltre",
   "level": "A1"
@@ -1776,6 +1808,10 @@
   "level": "A1"
  },
  "passa": {
+  "base": "passare",
+  "level": "A1"
+ },
+ "passano": {
   "base": "passare",
   "level": "A1"
  },
@@ -2027,6 +2063,10 @@
   "base": "prossimo",
   "level": "A1"
  },
+ "proteggere": {
+  "base": "proteggere",
+  "level": "A2"
+ },
  "proteggono": {
   "base": "proteggere",
   "level": "A2"
@@ -2230,6 +2270,10 @@
  "rive": {
   "base": "riva",
   "level": "C1"
+ },
+ "rovinare": {
+  "base": "rovinare",
+  "level": "B2"
  },
  "saltare": {
   "base": "saltare",
@@ -2435,6 +2479,10 @@
   "base": "socio",
   "level": "A2"
  },
+ "soffitto": {
+  "base": "soffitto",
+  "level": "C1"
+ },
  "soffre": {
   "base": "soffrire",
   "level": "A2"
@@ -2549,6 +2597,10 @@
  },
  "storia": {
   "base": "storia",
+  "level": "A1"
+ },
+ "strada": {
+  "base": "strada",
   "level": "A1"
  },
  "strade": {
@@ -2674,6 +2726,10 @@
  "trasformare": {
   "base": "trasformare",
   "level": "A1"
+ },
+ "trema": {
+  "base": "tremare",
+  "level": "C2"
  },
  "treni": {
   "base": "treno",
@@ -2882,5 +2938,9 @@
  "zie": {
   "base": "zia",
   "level": "C2+"
+ },
+ "è rimasto": {
+  "base": "rimanere",
+  "level": "A1"
  }
 }
