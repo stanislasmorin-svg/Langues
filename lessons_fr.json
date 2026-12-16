@@ -1,5 +1,1492 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "Une pluie de peluches",
+  "title_en": "A shower of cuddly toys",
+  "source": {
+   "name": "Made in Marseille",
+   "url": "https://madeinmarseille.net/actualite/215542-les-spartiates-et-marseille-basketball-organisent-des-lancers-de-peluches-solidaires-pour-noel/"
+  },
+  "paragraphs": [
+   "**Près de** (near) Marseille, trois clubs de sport **préparent** (are preparing for) Noël. Ils **organisent** (are organising) des **lancers** (throws) de **peluches** (cuddly toys). Comment ça **marche** (works) ?",
+   "Les **supporters** (fans) **apportent** (bring) une peluche ou un **jouet** (toy) au match. **Pendant** (during) le match, tout le monde jette sa peluche sur le **terrain** (court). Il **pleut** (it's raining) des **nounours** (teddy bears) ! Puis le club **ramasse** (picks up) **tous** (all) les jouets.",
+   "Ce **vendredi** (Friday) **soir** (evening), le club de handball d'Aix **commence** (starts). Il **joue** (plays) **contre** (against) Saint-Raphaël, à 20 heures. Le 18 décembre, c'est le **tour** (turn) des Spartiates, l'**équipe** (team) de hockey. Là, les peluches **tombent** (fall) sur la **glace** (ice). Le club de basket de Marseille **récolte** (collects) **déjà** (already) des jouets ce soir. Son grand lancer **aura lieu** (will take place) le 16 décembre.",
+   "Les jouets ne restent pas au club. Ils **partent** (go) dans des **associations** (charities). Elles les **offrent** (give) à des enfants. Une association **soutient** (supports) aussi des **familles** (families) qui **ont perdu** (have lost) un enfant. **Grâce à** (thanks to) une **petite** (little) peluche, Noël est un peu plus **doux** (gentle)."
+  ],
+  "paragraphs_en": [
+   "Near Marseille, three sports clubs are getting ready for Christmas. They are organising cuddly-toy throws. How does it work?",
+   "The fans bring a cuddly toy or a toy to the match. During the match, everyone throws their cuddly toy onto the court. It's raining teddy bears! Then the club picks up all the toys.",
+   "This Friday evening, the Aix handball club goes first. It plays against Saint-Raphaël at 8 pm. On 18 December it's the turn of the Spartiates, the ice hockey team. There, the cuddly toys fall onto the ice. The Marseille basketball club is already collecting toys this evening. Its big throw will take place on 16 December.",
+   "The toys don't stay at the club. They go to charities, which give them to children. One charity also supports families who have lost a child. Thanks to a little cuddly toy, Christmas is a bit gentler."
+  ],
+  "lemma": {
+   "préparent": "préparer",
+   "apportent": "apporter",
+   "pleut": "pleuvoir",
+   "ramasse": "ramasser",
+   "commence": "commencer",
+   "joue": "jouer",
+   "tombent": "tomber",
+   "partent": "partir",
+   "offrent": "offrir",
+   "ont perdu": "perdre"
+  },
+  "examples": {
+   "préparent": [
+    [
+     "Les enfants préparent la fête.",
+     "The children are preparing the party."
+    ],
+    [
+     "Je prépare mon sac pour demain.",
+     "I'm packing my bag for tomorrow."
+    ]
+   ],
+   "peluches": [
+    [
+     "Ma fille dort avec trois peluches.",
+     "My daughter sleeps with three cuddly toys."
+    ],
+    [
+     "Il y a des peluches sur le lit.",
+     "There are cuddly toys on the bed."
+    ]
+   ],
+   "apportent": [
+    [
+     "Les invités apportent du vin.",
+     "The guests are bringing wine."
+    ],
+    [
+     "J'apporte le pain ce soir.",
+     "I'm bringing the bread tonight."
+    ]
+   ],
+   "jouet": [
+    [
+     "Ce jouet est cassé.",
+     "This toy is broken."
+    ],
+    [
+     "Range ton jouet, s'il te plaît.",
+     "Put your toy away, please."
+    ]
+   ],
+   "Pendant": [
+    [
+     "Pendant le repas, on parle beaucoup.",
+     "During the meal, we talk a lot."
+    ],
+    [
+     "Pendant les vacances, je lis.",
+     "During the holidays, I read."
+    ]
+   ],
+   "pleut": [
+    [
+     "Il pleut depuis ce matin.",
+     "It's been raining since this morning."
+    ],
+    [
+     "Prends un parapluie, il pleut.",
+     "Take an umbrella, it's raining."
+    ]
+   ],
+   "ramasse": [
+    [
+     "Il ramasse les feuilles dans le jardin.",
+     "He's picking up the leaves in the garden."
+    ],
+    [
+     "Je ramasse les jouets du salon.",
+     "I'm picking up the toys in the living room."
+    ]
+   ],
+   "vendredi": [
+    [
+     "On se voit vendredi ?",
+     "Shall we meet on Friday?"
+    ],
+    [
+     "Le marché est ouvert le vendredi.",
+     "The market is open on Fridays."
+    ]
+   ],
+   "commence": [
+    [
+     "Le film commence à huit heures.",
+     "The film starts at eight."
+    ],
+    [
+     "Je commence le travail à neuf heures.",
+     "I start work at nine."
+    ]
+   ],
+   "joue": [
+    [
+     "Mon fils joue au foot.",
+     "My son plays football."
+    ],
+    [
+     "Je joue aux cartes avec mamie.",
+     "I play cards with Grandma."
+    ]
+   ],
+   "contre": [
+    [
+     "Ce soir, Marseille joue contre Lyon.",
+     "Tonight Marseille are playing against Lyon."
+    ],
+    [
+     "Je suis contre cette idée.",
+     "I'm against this idea."
+    ]
+   ],
+   "équipe": [
+    [
+     "Notre équipe a gagné !",
+     "Our team won!"
+    ],
+    [
+     "C'est une bonne équipe.",
+     "It's a good team."
+    ]
+   ],
+   "tombent": [
+    [
+     "Les feuilles tombent en automne.",
+     "Leaves fall in autumn."
+    ],
+    [
+     "Attention, je tombe !",
+     "Careful, I'm falling!"
+    ]
+   ],
+   "glace": [
+    [
+     "Il y a de la glace sur la route.",
+     "There's ice on the road."
+    ],
+    [
+     "La glace du lac est fine.",
+     "The ice on the lake is thin."
+    ]
+   ],
+   "partent": [
+    [
+     "Mes voisins partent en vacances.",
+     "My neighbours are going on holiday."
+    ],
+    [
+     "Je pars au travail à huit heures.",
+     "I leave for work at eight."
+    ]
+   ],
+   "offrent": [
+    [
+     "Ils offrent des fleurs à leur mère.",
+     "They give their mother flowers."
+    ],
+    [
+     "J'offre un livre à mon frère.",
+     "I'm giving my brother a book."
+    ]
+   ],
+   "familles": [
+    [
+     "Les familles arrivent à la plage.",
+     "The families are arriving at the beach."
+    ],
+    [
+     "Beaucoup de familles habitent ici.",
+     "Many families live here."
+    ]
+   ],
+   "ont perdu": [
+    [
+     "Ils ont perdu leurs clés.",
+     "They've lost their keys."
+    ],
+    [
+     "Je perds toujours mes lunettes.",
+     "I always lose my glasses."
+    ]
+   ],
+   "Grâce à": [
+    [
+     "Grâce à toi, j'ai compris.",
+     "Thanks to you, I understood."
+    ],
+    [
+     "Grâce à la pluie, le jardin est vert.",
+     "Thanks to the rain, the garden is green."
+    ]
+   ],
+   "terrain": [
+    [
+     "Les enfants jouent sur le terrain de foot.",
+     "The children are playing on the football pitch."
+    ],
+    [
+     "Le terrain est mouillé ce matin.",
+     "The pitch is wet this morning."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "peluches",
+    "gr": "peluches",
+    "en": "cuddly toys",
+    "fr": ""
+   },
+   {
+    "word": "glace",
+    "gr": "glace",
+    "en": "ice",
+    "fr": ""
+   },
+   {
+    "word": "ramasse",
+    "gr": "ramasser",
+    "en": "to pick up",
+    "fr": ""
+   },
+   {
+    "word": "offrent",
+    "gr": "offrir",
+    "en": "to give (as a present)",
+    "fr": ""
+   },
+   {
+    "word": "tombent",
+    "gr": "tomber",
+    "en": "to fall",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que fait tout le monde pendant le match ?",
+    "choices": [
+     "Il jette sa peluche",
+     "Il mange une pizza géante",
+     "Il chante en chinois"
+    ],
+    "quote": "Pendant le match, tout le monde jette sa peluche sur le terrain.",
+    "quote_en": "During the match, everyone throws their cuddly toy onto the court."
+   },
+   {
+    "q": "Contre qui joue le club de handball d'Aix ?",
+    "choices": [
+     "Saint-Raphaël",
+     "Une équipe de pingouins",
+     "Les rennes du Père Noël"
+    ],
+    "quote": "Il joue contre Saint-Raphaël, à 20 heures.",
+    "quote_en": "It plays against Saint-Raphaël at 8 pm."
+   },
+   {
+    "q": "Où tombent les peluches des Spartiates ?",
+    "choices": [
+     "Sur la glace",
+     "Dans la mer",
+     "Sur la tour Eiffel"
+    ],
+    "quote": "Là, les peluches tombent sur la glace.",
+    "quote_en": "There, the cuddly toys fall onto the ice."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Patiner sous la lune",
+  "title_en": "Skating under the moon",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/fetes/noel/raclette-dj-sets-et-2-700-m2-de-glace-la-patinoire-du-grand-palais-fait-son-retour-a-paris-pour-noel-959dbac0-df65-11f1-8a68-1e9f9f2c4ff6"
+  },
+  "paragraphs": [
+   "**Aujourd'hui** (today), une **immense** (huge) **patinoire** (ice rink) **ouvre** (opens) à Paris. Elle est **sous** (under) le **toit** (roof) en **verre** (glass) du Grand Palais. La glace **mesure** (measures) 2 700 mètres carrés. C'est la plus grande patinoire **couverte** (indoor) du **monde** (world) !",
+   "**Au-dessus** (above) des patineurs, il y a une **lune** (moon) **géante** (giant). Le **décor** (set) **rappelle** (recalls) Harry Potter. Les **petits** (little ones) ont aussi un **coin** (corner) **rien que** (just) pour eux. Ils **apprennent** (learn) à patiner **sans danger** (safely).",
+   "Le **matin** (morning) et l'**après-midi** (afternoon), on **patine** (skate) **en famille** (as a family). Le soir, de 20 heures à 2 heures, c'est une **boîte de nuit** (nightclub) sur glace, avec des DJ et des **lumières** (lights). Cathy Guetta **s'occupe** (takes care) de la fête.",
+   "Le **billet** (ticket) **coûte** (costs) entre 15 et 39 euros. Les **patins** (skates) sont **compris** (included). **Après** (afterwards), on **se réchauffe** (warms up) avec une **boisson chaude** (hot drink). En haut, un restaurant sert même de la raclette ! La patinoire reste **ouverte** (open) **jusqu'au** (until) 6 janvier."
+  ],
+  "paragraphs_en": [
+   "Today a huge ice rink opens in Paris. It is under the glass roof of the Grand Palais. The ice measures 2,700 square metres. It is the biggest indoor ice rink in the world!",
+   "Above the skaters there is a giant moon. The set recalls Harry Potter. The little ones also have a corner just for them. They learn to skate safely.",
+   "In the morning and the afternoon, people skate as a family. In the evening, from 8 pm to 2 am, it becomes a nightclub on ice, with DJs and lights. Cathy Guetta takes care of the party.",
+   "A ticket costs between 15 and 39 euros. Skates are included. Afterwards, you warm up with a hot drink. Upstairs, a restaurant even serves raclette! The rink stays open until 6 January."
+  ],
+  "lemma": {
+   "ouvre": "ouvrir",
+   "apprennent": "apprendre",
+   "patine": "patiner",
+   "coûte": "coûter",
+   "se réchauffe": "se réchauffer"
+  },
+  "examples": {
+   "Aujourd'hui": [
+    [
+     "Aujourd'hui, il fait très beau.",
+     "Today the weather is lovely."
+    ],
+    [
+     "Aujourd'hui, je travaille à la maison.",
+     "Today I'm working from home."
+    ]
+   ],
+   "patinoire": [
+    [
+     "La patinoire est près de chez moi.",
+     "The ice rink is near my place."
+    ],
+    [
+     "On va à la patinoire samedi ?",
+     "Shall we go to the ice rink on Saturday?"
+    ]
+   ],
+   "ouvre": [
+    [
+     "La boulangerie ouvre à sept heures.",
+     "The bakery opens at seven."
+    ],
+    [
+     "J'ouvre la fenêtre, il fait chaud.",
+     "I'm opening the window, it's hot."
+    ]
+   ],
+   "sous": [
+    [
+     "Le chat dort sous la table.",
+     "The cat is sleeping under the table."
+    ],
+    [
+     "Mes chaussures sont sous le lit.",
+     "My shoes are under the bed."
+    ]
+   ],
+   "toit": [
+    [
+     "Il y a un chat sur le toit.",
+     "There's a cat on the roof."
+    ],
+    [
+     "Le toit de la maison est rouge.",
+     "The roof of the house is red."
+    ]
+   ],
+   "verre": [
+    [
+     "Cette table est en verre.",
+     "This table is made of glass."
+    ],
+    [
+     "Attention, la porte est en verre.",
+     "Careful, the door is made of glass."
+    ]
+   ],
+   "Au-dessus": [
+    [
+     "Au-dessus du lit, il y a une photo.",
+     "Above the bed there's a photo."
+    ],
+    [
+     "Au-dessus de chez nous, il y a une famille.",
+     "Above our flat there's a family."
+    ]
+   ],
+   "lune": [
+    [
+     "Ce soir, la lune est très belle.",
+     "Tonight the moon is very beautiful."
+    ],
+    [
+     "Regarde la lune, elle est pleine !",
+     "Look at the moon, it's full!"
+    ]
+   ],
+   "petits": [
+    [
+     "Les petits dorment déjà.",
+     "The little ones are already asleep."
+    ],
+    [
+     "Les petits adorent ce dessin animé.",
+     "The little ones love this cartoon."
+    ]
+   ],
+   "coin": [
+    [
+     "Mets la plante dans ce coin.",
+     "Put the plant in this corner."
+    ],
+    [
+     "Il y a un café au coin de la rue.",
+     "There's a café on the corner of the street."
+    ]
+   ],
+   "matin": [
+    [
+     "Le matin, je bois un café.",
+     "In the morning I drink a coffee."
+    ],
+    [
+     "Le bus part tôt le matin.",
+     "The bus leaves early in the morning."
+    ]
+   ],
+   "patine": [
+    [
+     "Ma sœur patine très bien.",
+     "My sister skates very well."
+    ],
+    [
+     "Je patine avec mes amis.",
+     "I skate with my friends."
+    ]
+   ],
+   "lumières": [
+    [
+     "Éteins les lumières, s'il te plaît.",
+     "Turn off the lights, please."
+    ],
+    [
+     "Les lumières de Noël sont jolies.",
+     "The Christmas lights are pretty."
+    ]
+   ],
+   "billet": [
+    [
+     "J'ai acheté mon billet de train.",
+     "I've bought my train ticket."
+    ],
+    [
+     "Ton billet est dans ton sac.",
+     "Your ticket is in your bag."
+    ]
+   ],
+   "coûte": [
+    [
+     "Ce pain coûte deux euros.",
+     "This bread costs two euros."
+    ],
+    [
+     "Combien coûte ce pull ?",
+     "How much does this jumper cost?"
+    ]
+   ],
+   "monde": [
+    [
+     "C'est le plus beau pays du monde !",
+     "It's the most beautiful country in the world!"
+    ],
+    [
+     "Il a fait le tour du monde.",
+     "He went around the world."
+    ]
+   ],
+   "apprennent": [
+    [
+     "Les enfants apprennent à nager.",
+     "The children are learning to swim."
+    ],
+    [
+     "J'apprends l'espagnol le soir.",
+     "I learn Spanish in the evenings."
+    ]
+   ],
+   "se réchauffe": [
+    [
+     "Il se réchauffe près du feu.",
+     "He's warming up by the fire."
+    ],
+    [
+     "Je me réchauffe avec un thé.",
+     "I'm warming up with a cup of tea."
+    ]
+   ],
+   "ouverte": [
+    [
+     "La porte est ouverte.",
+     "The door is open."
+    ],
+    [
+     "La pharmacie est ouverte dimanche.",
+     "The pharmacy is open on Sunday."
+    ]
+   ],
+   "jusqu'au": [
+    [
+     "Je reste ici jusqu'au soir.",
+     "I'm staying here until the evening."
+    ],
+    [
+     "Les soldes durent jusqu'au 31 janvier.",
+     "The sales last until 31 January."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "toit",
+    "gr": "toit",
+    "en": "roof",
+    "fr": ""
+   },
+   {
+    "word": "monde",
+    "gr": "monde",
+    "en": "world",
+    "fr": ""
+   },
+   {
+    "word": "apprennent",
+    "gr": "apprendre",
+    "en": "to learn",
+    "fr": ""
+   },
+   {
+    "word": "coûte",
+    "gr": "coûter",
+    "en": "to cost",
+    "fr": ""
+   },
+   {
+    "word": "se réchauffe",
+    "gr": "se réchauffer",
+    "en": "to warm up",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qu'est-ce qu'il y a au-dessus des patineurs ?",
+    "choices": [
+     "Une lune géante",
+     "Un éléphant rose",
+     "Un vrai avion"
+    ],
+    "quote": "Au-dessus des patineurs, il y a une lune géante.",
+    "quote_en": "Above the skaters there is a giant moon."
+   },
+   {
+    "q": "Combien coûte le billet ?",
+    "choices": [
+     "Entre 15 et 39 euros",
+     "Entre 1 et 2 centimes",
+     "Entre 800 et 900 euros"
+    ],
+    "quote": "Le billet coûte entre 15 et 39 euros.",
+    "quote_en": "A ticket costs between 15 and 39 euros."
+   },
+   {
+    "q": "Que sert le restaurant ?",
+    "choices": [
+     "De la raclette",
+     "Des sushis au chocolat",
+     "De la soupe de cailloux"
+    ],
+    "quote": "En haut, un restaurant sert même de la raclette !",
+    "quote_en": "Upstairs, a restaurant even serves raclette!"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Un rayon vert dans le ciel",
+  "title_en": "A green beam in the sky",
+  "source": {
+   "name": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/faisceau-vert-traverse-ciel-paris-210428532.html"
+  },
+  "paragraphs": [
+   "**Dimanche** (Sunday) soir, **beaucoup de** (lots of) Parisiens **ont vu** (saw) un **rayon** (beam) **vert** (green) dans le **ciel** (sky). Un mystère ? Non, c'était une **expérience** (experiment) de science, de 18 heures à 19 heures.",
+   "Le rayon **partait** (set off) d'une **coupole** (dome) à Meudon, **près de** (near) Paris. Il **traversait** (crossed) le ciel **jusqu'à** (as far as) l'Observatoire de Paris, à 8 kilomètres. Là, un **miroir** (mirror) le **renvoyait** (sent back) à son **point de départ** (starting point).",
+   "**Pourquoi** (why) ce rayon ? Pour **mesurer** (to measure) la **vitesse** (speed) de la **lumière** (light). La lumière **va** (goes) **très vite** (very fast), mais elle n'arrive pas **tout de suite** (straight away). Il y a 350 ans, un **savant** (scientist) **danois** (Danish), Ole Rømer, **a compris** (understood) ça. Il **regardait** (was watching) Io, une lune de Jupiter.",
+   "Le public était **invité** (invited) sur la terrasse du **château** (castle) de Meudon. Les **gens** (people) **pouvaient** (could) regarder le rayon et **parler** (talk) avec des **chercheurs** (researchers). Une **belle** (lovely) **sortie** (outing) de Noël, la **tête** (head) dans les **étoiles** (stars) !"
+  ],
+  "paragraphs_en": [
+   "On Sunday evening, lots of Parisians saw a green beam in the sky. A mystery? No, it was a science experiment, from 6 pm to 7 pm.",
+   "The beam set off from a dome in Meudon, near Paris. It crossed the sky as far as the Paris Observatory, 8 kilometres away. There, a mirror sent it back to its starting point.",
+   "Why this beam? To measure the speed of light. Light goes very fast, but it doesn't arrive straight away. 350 years ago, a Danish scientist, Ole Rømer, understood this. He was watching Io, a moon of Jupiter.",
+   "The public was invited onto the terrace of the Meudon castle. People could watch the beam and talk with researchers. A lovely Christmas outing, with your head in the stars!"
+  ],
+  "lemma": {
+   "ont vu": "voir",
+   "partait": "partir",
+   "traversait": "traverser",
+   "mesurer": "mesurer",
+   "a compris": "comprendre",
+   "regardait": "regarder",
+   "pouvaient": "pouvoir",
+   "parler": "parler"
+  },
+  "examples": {
+   "Dimanche": [
+    [
+     "Dimanche, on déjeune chez mamie.",
+     "On Sunday we're having lunch at Grandma's."
+    ],
+    [
+     "Dimanche, le marché est fermé.",
+     "On Sunday the market is closed."
+    ]
+   ],
+   "ont vu": [
+    [
+     "Ils ont vu un bon film hier.",
+     "They saw a good film yesterday."
+    ],
+    [
+     "Je vois la mer de ma fenêtre.",
+     "I can see the sea from my window."
+    ]
+   ],
+   "rayon": [
+    [
+     "Un rayon de soleil entre dans la cuisine.",
+     "A ray of sunshine comes into the kitchen."
+    ],
+    [
+     "Ce rayon de lumière est très fort.",
+     "This beam of light is very strong."
+    ]
+   ],
+   "vert": [
+    [
+     "Le feu est vert, tu peux passer.",
+     "The light is green, you can go."
+    ],
+    [
+     "J'aime ton pull vert.",
+     "I like your green jumper."
+    ]
+   ],
+   "ciel": [
+    [
+     "Le ciel est tout bleu ce matin.",
+     "The sky is all blue this morning."
+    ],
+    [
+     "Regarde le ciel, il va pleuvoir.",
+     "Look at the sky, it's going to rain."
+    ]
+   ],
+   "partait": [
+    [
+     "Le train partait à midi.",
+     "The train was leaving at noon."
+    ],
+    [
+     "Je pars à huit heures.",
+     "I leave at eight."
+    ]
+   ],
+   "traversait": [
+    [
+     "Un chat traversait la rue.",
+     "A cat was crossing the street."
+    ],
+    [
+     "Je traverse le parc pour aller au travail.",
+     "I cross the park to get to work."
+    ]
+   ],
+   "miroir": [
+    [
+     "Il y a un grand miroir dans l'entrée.",
+     "There's a big mirror in the hall."
+    ],
+    [
+     "Elle se regarde dans le miroir.",
+     "She looks at herself in the mirror."
+    ]
+   ],
+   "Pourquoi": [
+    [
+     "Pourquoi tu ris ?",
+     "Why are you laughing?"
+    ],
+    [
+     "Pourquoi le magasin est fermé ?",
+     "Why is the shop closed?"
+    ]
+   ],
+   "mesurer": [
+    [
+     "Il faut mesurer la cuisine.",
+     "We need to measure the kitchen."
+    ],
+    [
+     "Je mesure la table avant de l'acheter.",
+     "I measure the table before buying it."
+    ]
+   ],
+   "vitesse": [
+    [
+     "Attention à la vitesse en ville !",
+     "Watch your speed in town!"
+    ],
+    [
+     "Le train roule à grande vitesse.",
+     "The train runs at high speed."
+    ]
+   ],
+   "lumière": [
+    [
+     "Il n'y a pas assez de lumière ici.",
+     "There isn't enough light here."
+    ],
+    [
+     "J'aime la lumière du matin.",
+     "I love the morning light."
+    ]
+   ],
+   "très vite": [
+    [
+     "Il mange très vite.",
+     "He eats very fast."
+    ],
+    [
+     "Les vacances passent très vite.",
+     "The holidays go by very fast."
+    ]
+   ],
+   "tout de suite": [
+    [
+     "J'arrive tout de suite !",
+     "I'm coming right away!"
+    ],
+    [
+     "Appelle-moi tout de suite.",
+     "Call me straight away."
+    ]
+   ],
+   "a compris": [
+    [
+     "Elle a compris la blague.",
+     "She got the joke."
+    ],
+    [
+     "Je comprends bien l'anglais.",
+     "I understand English well."
+    ]
+   ],
+   "regardait": [
+    [
+     "Il regardait la télé avec son chien.",
+     "He was watching TV with his dog."
+    ],
+    [
+     "Je regarde les gens passer.",
+     "I watch people go by."
+    ]
+   ],
+   "pouvaient": [
+    [
+     "Les enfants pouvaient jouer dehors.",
+     "The children could play outside."
+    ],
+    [
+     "Je peux t'aider ?",
+     "Can I help you?"
+    ]
+   ],
+   "parler": [
+    [
+     "J'aime parler avec mes voisins.",
+     "I like talking with my neighbours."
+    ],
+    [
+     "Je parle un peu italien.",
+     "I speak a little Italian."
+    ]
+   ],
+   "tête": [
+    [
+     "J'ai mal à la tête.",
+     "I have a headache."
+    ],
+    [
+     "Il a toujours la tête dans les nuages.",
+     "He always has his head in the clouds."
+    ]
+   ],
+   "étoiles": [
+    [
+     "Ce soir, on voit les étoiles.",
+     "Tonight we can see the stars."
+    ],
+    [
+     "Les étoiles brillent dans le ciel.",
+     "The stars are shining in the sky."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ciel",
+    "gr": "ciel",
+    "en": "sky",
+    "fr": ""
+   },
+   {
+    "word": "vitesse",
+    "gr": "vitesse",
+    "en": "speed",
+    "fr": ""
+   },
+   {
+    "word": "traversait",
+    "gr": "traverser",
+    "en": "to cross",
+    "fr": ""
+   },
+   {
+    "word": "pouvaient",
+    "gr": "pouvoir",
+    "en": "to be able to",
+    "fr": ""
+   },
+   {
+    "word": "regardait",
+    "gr": "regarder",
+    "en": "to watch",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "De quelle couleur était le rayon ?",
+    "choices": [
+     "Vert",
+     "Rose à pois",
+     "Écossais"
+    ],
+    "quote": "Dimanche soir, beaucoup de Parisiens ont vu un rayon vert dans le ciel.",
+    "quote_en": "On Sunday evening, lots of Parisians saw a green beam in the sky."
+   },
+   {
+    "q": "Qu'est-ce qui renvoyait le rayon ?",
+    "choices": [
+     "Un miroir",
+     "Un pigeon",
+     "Une baguette de pain"
+    ],
+    "quote": "Là, un miroir le renvoyait à son point de départ.",
+    "quote_en": "There, a mirror sent it back to its starting point."
+   },
+   {
+    "q": "Qu'est-ce qu'on mesure avec ce rayon ?",
+    "choices": [
+     "La vitesse de la lumière",
+     "Le poids des nuages",
+     "La taille du Père Noël"
+    ],
+    "quote": "Pour mesurer la vitesse de la lumière.",
+    "quote_en": "To measure the speed of light."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Omar Sy, son chien et le contrôleur",
+  "title_en": "Omar Sy, his dog and the ticket inspector",
+  "source": {
+   "name": "Europe 1",
+   "url": "https://www.europe1.fr/police-justice/omar-sy-condamne-a-1000-euros-damende-apres-une-altercation-avec-un-controleur-sncf-1257821"
+  },
+  "paragraphs": [
+   "Omar Sy est un acteur très **connu** (well-known). Il a joué dans « Intouchables » et dans la **série** (series) « Lupin ». **Lundi** (Monday), un **tribunal** (court) de Paris l'**a condamné** (sentenced). Il **doit** (has to) **payer** (to pay) une **amende** (fine) de 1 000 euros.",
+   "Tout **commence** (starts) en mai 2025, à la **gare** (station) de Lyon, à Paris. L'acteur **veut** (wants) **monter** (to get on) dans un TGV pour Avignon, avec son **chien** (dog). Mais le chien n'a pas de **muselière** (muzzle). Et dans le train, c'est **obligatoire** (compulsory). Un **contrôleur** (ticket inspector) lui **demande** (asks) d'en **mettre** (to put on) une. Les deux **hommes** (men) **se disputent** (argue).",
+   "Omar Sy n'était pas **content** (happy). **Selon** (according to) lui, l'**ancien** (former) président François Hollande était **aussi** (also) sur le **quai** (platform), avec un chien. Et **personne** (nobody) ne lui a **rien** (anything) demandé !",
+   "Le tribunal **dit** (says) : Omar Sy a **insulté** (insulted) le contrôleur. Mais il n'y a pas **assez** (enough) de **preuves** (evidence) pour des **menaces** (threats) ou des **coups** (blows). L'acteur **devra** (will have to) aussi **donner** (to give) un euro symbolique à la SNCF. Lui, il dit que cette **histoire** (story) est « de la pure fiction »."
+  ],
+  "paragraphs_en": [
+   "Omar Sy is a very well-known actor. He played in \"Intouchables\" and in the series \"Lupin\". On Monday, a Paris court sentenced him. He has to pay a fine of 1,000 euros.",
+   "It all starts in May 2025, at the Gare de Lyon in Paris. The actor wants to get on a TGV to Avignon with his dog. But the dog has no muzzle. And on the train, it's compulsory. A ticket inspector asks him to put one on. The two men argue.",
+   "Omar Sy wasn't happy. According to him, the former president François Hollande was also on the platform, with a dog. And nobody asked him for anything!",
+   "The court says: Omar Sy insulted the ticket inspector. But there isn't enough evidence for threats or blows. The actor will also have to give one symbolic euro to the SNCF. He, for his part, says this story is \"pure fiction\"."
+  ],
+  "lemma": {
+   "a condamné": "condamner",
+   "doit": "devoir",
+   "veut": "vouloir",
+   "monter": "monter",
+   "demande": "demander",
+   "se disputent": "se disputer",
+   "devra": "devoir",
+   "donner": "donner"
+  },
+  "examples": {
+   "connu": [
+    [
+     "Ce restaurant est très connu.",
+     "This restaurant is very well-known."
+    ],
+    [
+     "Son père est connu dans le quartier.",
+     "His father is well-known in the neighbourhood."
+    ]
+   ],
+   "Lundi": [
+    [
+     "Lundi, je commence un nouveau travail.",
+     "On Monday I start a new job."
+    ],
+    [
+     "Lundi, la piscine est fermée.",
+     "On Monday the pool is closed."
+    ]
+   ],
+   "a condamné": [
+    [
+     "Le juge a condamné le voleur.",
+     "The judge sentenced the thief."
+    ],
+    [
+     "Le juge condamne l'homme à une amende.",
+     "The judge sentences the man to a fine."
+    ]
+   ],
+   "doit": [
+    [
+     "Il doit partir tôt demain.",
+     "He has to leave early tomorrow."
+    ],
+    [
+     "Je dois appeler ma mère.",
+     "I have to call my mother."
+    ]
+   ],
+   "amende": [
+    [
+     "J'ai eu une amende de parking.",
+     "I got a parking fine."
+    ],
+    [
+     "Cette amende coûte cher !",
+     "This fine is expensive!"
+    ]
+   ],
+   "gare": [
+    [
+     "La gare est à dix minutes.",
+     "The station is ten minutes away."
+    ],
+    [
+     "Je t'attends devant la gare.",
+     "I'll wait for you outside the station."
+    ]
+   ],
+   "veut": [
+    [
+     "Mon fils veut un chien.",
+     "My son wants a dog."
+    ],
+    [
+     "Je veux un café, s'il vous plaît.",
+     "I'd like a coffee, please."
+    ]
+   ],
+   "monter": [
+    [
+     "Tu peux monter dans la voiture.",
+     "You can get in the car."
+    ],
+    [
+     "Je monte dans le bus.",
+     "I'm getting on the bus."
+    ]
+   ],
+   "chien": [
+    [
+     "Le chien du voisin aboie.",
+     "The neighbour's dog is barking."
+    ],
+    [
+     "Mon chien adore la plage.",
+     "My dog loves the beach."
+    ]
+   ],
+   "demande": [
+    [
+     "Elle demande l'heure à un passant.",
+     "She asks a passer-by the time."
+    ],
+    [
+     "Je demande l'addition.",
+     "I'll ask for the bill."
+    ]
+   ],
+   "se disputent": [
+    [
+     "Mes enfants se disputent tout le temps.",
+     "My kids argue all the time."
+    ],
+    [
+     "Je me dispute rarement avec ma sœur.",
+     "I rarely argue with my sister."
+    ]
+   ],
+   "content": [
+    [
+     "Je suis content de te voir.",
+     "I'm happy to see you."
+    ],
+    [
+     "Papa n'est pas content.",
+     "Dad isn't happy."
+    ]
+   ],
+   "ancien": [
+    [
+     "C'est mon ancien voisin.",
+     "That's my former neighbour."
+    ],
+    [
+     "Voici mon ancien professeur.",
+     "This is my former teacher."
+    ]
+   ],
+   "quai": [
+    [
+     "Le train arrive sur le quai 3.",
+     "The train is arriving at platform 3."
+    ],
+    [
+     "Je t'attends sur le quai.",
+     "I'll wait for you on the platform."
+    ]
+   ],
+   "preuves": [
+    [
+     "Tu as des preuves ?",
+     "Do you have any proof?"
+    ],
+    [
+     "La police cherche des preuves.",
+     "The police are looking for evidence."
+    ]
+   ],
+   "devra": [
+    [
+     "Il devra travailler samedi.",
+     "He will have to work on Saturday."
+    ],
+    [
+     "Je dois finir ce travail.",
+     "I have to finish this work."
+    ]
+   ],
+   "donner": [
+    [
+     "Tu peux me donner le sel ?",
+     "Can you give me the salt?"
+    ],
+    [
+     "Je donne mes vieux habits.",
+     "I give away my old clothes."
+    ]
+   ],
+   "Selon": [
+    [
+     "Selon la météo, il va neiger.",
+     "According to the forecast, it's going to snow."
+    ],
+    [
+     "Selon ma mère, c'est trop cher.",
+     "According to my mother, it's too expensive."
+    ]
+   ],
+   "personne": [
+    [
+     "Il n'y a personne à la maison.",
+     "There's nobody at home."
+    ],
+    [
+     "Je ne connais personne ici.",
+     "I don't know anybody here."
+    ]
+   ],
+   "histoire": [
+    [
+     "Raconte-moi une histoire.",
+     "Tell me a story."
+    ],
+    [
+     "C'est une drôle d'histoire.",
+     "It's a strange story."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "amende",
+    "gr": "amende",
+    "en": "fine",
+    "fr": ""
+   },
+   {
+    "word": "quai",
+    "gr": "quai",
+    "en": "platform",
+    "fr": ""
+   },
+   {
+    "word": "se disputent",
+    "gr": "se disputer",
+    "en": "to argue",
+    "fr": ""
+   },
+   {
+    "word": "monter",
+    "gr": "monter",
+    "en": "to get on",
+    "fr": ""
+   },
+   {
+    "word": "devra",
+    "gr": "devoir",
+    "en": "to have to",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien Omar Sy doit-il payer ?",
+    "choices": [
+     "1 000 euros",
+     "2 centimes",
+     "Un milliard d'euros"
+    ],
+    "quote": "Il doit payer une amende de 1 000 euros.",
+    "quote_en": "He has to pay a fine of 1,000 euros."
+   },
+   {
+    "q": "Où commence l'histoire ?",
+    "choices": [
+     "À la gare de Lyon",
+     "Sur la Lune",
+     "Au pôle Nord"
+    ],
+    "quote": "Tout commence en mai 2025, à la gare de Lyon, à Paris.",
+    "quote_en": "It all starts in May 2025, at the Gare de Lyon in Paris."
+   },
+   {
+    "q": "Qu'est-ce que le chien n'a pas ?",
+    "choices": [
+     "Une muselière",
+     "Un chapeau",
+     "Des lunettes de soleil"
+    ],
+    "quote": "Mais le chien n'a pas de muselière.",
+    "quote_en": "But the dog has no muzzle."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "125 000 euros pour avoir critiqué le vin",
+  "title_en": "125,000 euros for criticising wine",
+  "source": {
+   "name": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/grotesque-r%C3%A9agit-lanceuse-d-alerte-202248836.html"
+  },
+  "paragraphs": [
+   "**Mardi** (Tuesday), la **cour d'appel** (appeal court) de Bordeaux **a confirmé** (upheld) une **condamnation** (conviction). Valérie Murat **doit** (has to) **verser** (to pay) 125 000 euros. **Pourquoi** (why) ? Elle **a critiqué** (criticised) les **vins** (wines) de Bordeaux.",
+   "Valérie Murat **dirige** (runs) une association **contre** (against) les pesticides. Ce sont des **produits chimiques** (chemicals) pour les **vignes** (vines). Son **père** (father) était **viticulteur** (wine grower). Il **est mort** (died) d'un cancer. Ce cancer est reconnu comme une **maladie** (illness) du travail.",
+   "En 2020, son association **a trouvé** (found) des traces de pesticides dans 22 vins. Dix-neuf **venaient** (came) de Bordeaux. Les professionnels du vin de Bordeaux **sont allés** (went) au tribunal.",
+   "En 2021, un **premier** (first) tribunal l'**a condamnée** (convicted her). Elle **a fait appel** (appealed). Pour faire appel, elle **devait** (had to) **déjà** (already) payer. **Alors** (so), 3 000 **personnes** (people) l'**ont aidée** (helped her) à **réunir** (to raise) l'**argent** (money). Mardi, les **juges** (judges) **ont gardé** (kept) la **même** (same) **somme** (sum).",
+   "Valérie Murat **trouve** (finds) cette décision « grotesque ». Mais elle **ne va pas s'arrêter** (isn't going to stop)."
+  ],
+  "paragraphs_en": [
+   "On Tuesday, the Bordeaux appeal court upheld a conviction. Valérie Murat has to pay 125,000 euros. Why? She criticised Bordeaux wines.",
+   "Valérie Murat runs an association against pesticides. These are chemicals for vines. Her father was a wine grower. He died of cancer. This cancer is recognised as a work-related illness.",
+   "In 2020, her association found traces of pesticides in 22 wines. Nineteen came from Bordeaux. Bordeaux wine professionals went to court.",
+   "In 2021, a first court convicted her. She appealed. To appeal, she already had to pay. So 3,000 people helped her raise the money. On Tuesday, the judges kept the same sum.",
+   "Valérie Murat finds this decision \"grotesque\". But she isn't going to stop."
+  ],
+  "lemma": {
+   "a critiqué": "critiquer",
+   "dirige": "diriger",
+   "est mort": "mourir",
+   "a trouvé": "trouver",
+   "venaient": "venir",
+   "sont allés": "aller",
+   "a fait appel": "faire appel",
+   "ont aidée": "aider",
+   "ont gardé": "garder"
+  },
+  "examples": {
+   "Mardi": [
+    [
+     "Mardi, j'ai rendez-vous chez le médecin.",
+     "On Tuesday I have a doctor's appointment."
+    ],
+    [
+     "Mardi, il y a du poisson à la cantine.",
+     "On Tuesday there's fish in the canteen."
+    ]
+   ],
+   "a critiqué": [
+    [
+     "Il a critiqué mon gâteau !",
+     "He criticised my cake!"
+    ],
+    [
+     "Je critique rarement mes amis.",
+     "I rarely criticise my friends."
+    ]
+   ],
+   "vins": [
+    [
+     "Ce magasin vend des vins italiens.",
+     "This shop sells Italian wines."
+    ],
+    [
+     "On goûte les vins de la région ?",
+     "Shall we taste the local wines?"
+    ]
+   ],
+   "dirige": [
+    [
+     "Ma tante dirige une petite école.",
+     "My aunt runs a small school."
+    ],
+    [
+     "Je dirige une équipe de cinq personnes.",
+     "I manage a team of five people."
+    ]
+   ],
+   "vignes": [
+    [
+     "Les vignes sont belles en automne.",
+     "The vines are beautiful in autumn."
+    ],
+    [
+     "Mon oncle a des vignes en Bourgogne.",
+     "My uncle has vines in Burgundy."
+    ]
+   ],
+   "père": [
+    [
+     "Mon père cuisine très bien.",
+     "My father cooks very well."
+    ],
+    [
+     "Ton père est à la maison ?",
+     "Is your father at home?"
+    ]
+   ],
+   "est mort": [
+    [
+     "Son vieux chat est mort hier.",
+     "His old cat died yesterday."
+    ],
+    [
+     "Sans eau, la plante meurt.",
+     "Without water, the plant dies."
+    ]
+   ],
+   "a trouvé": [
+    [
+     "Elle a trouvé un portefeuille dans la rue.",
+     "She found a wallet in the street."
+    ],
+    [
+     "Je trouve toujours une place ici.",
+     "I always find a parking space here."
+    ]
+   ],
+   "venaient": [
+    [
+     "Les touristes venaient de Lyon.",
+     "The tourists came from Lyon."
+    ],
+    [
+     "Je viens de Marseille.",
+     "I come from Marseille."
+    ]
+   ],
+   "sont allés": [
+    [
+     "Ils sont allés au cinéma hier.",
+     "They went to the cinema yesterday."
+    ],
+    [
+     "Je vais au marché le samedi.",
+     "I go to the market on Saturdays."
+    ]
+   ],
+   "a fait appel": [
+    [
+     "L'avocat a fait appel de la décision.",
+     "The lawyer appealed against the decision."
+    ],
+    [
+     "Le voisin fait appel du jugement.",
+     "The neighbour is appealing against the ruling."
+    ]
+   ],
+   "ont aidée": [
+    [
+     "Mes amis m'ont aidée à déménager.",
+     "My friends helped me move."
+    ],
+    [
+     "J'aide ma voisine avec ses courses.",
+     "I help my neighbour with her shopping."
+    ]
+   ],
+   "argent": [
+    [
+     "Je n'ai plus d'argent sur moi.",
+     "I don't have any money on me."
+    ],
+    [
+     "Tu as assez d'argent pour le bus ?",
+     "Do you have enough money for the bus?"
+    ]
+   ],
+   "juges": [
+    [
+     "Les juges entrent dans la salle.",
+     "The judges are coming into the room."
+    ],
+    [
+     "Les juges de l'émission sont sévères.",
+     "The judges on the show are strict."
+    ]
+   ],
+   "ont gardé": [
+    [
+     "Ils ont gardé la vieille voiture.",
+     "They kept the old car."
+    ],
+    [
+     "Je garde toujours mes tickets.",
+     "I always keep my tickets."
+    ]
+   ],
+   "somme": [
+    [
+     "C'est une grosse somme pour moi.",
+     "That's a large sum for me."
+    ],
+    [
+     "Il a payé la somme en une fois.",
+     "He paid the sum in one go."
+    ]
+   ],
+   "maladie": [
+    [
+     "Cette maladie est rare.",
+     "This illness is rare."
+    ],
+    [
+     "Il est en congé maladie.",
+     "He's on sick leave."
+    ]
+   ],
+   "même": [
+    [
+     "On a le même pull !",
+     "We've got the same jumper!"
+    ],
+    [
+     "J'habite dans la même rue que toi.",
+     "I live on the same street as you."
+    ]
+   ],
+   "Alors": [
+    [
+     "Alors, on mange où ce soir ?",
+     "So, where are we eating tonight?"
+    ],
+    [
+     "Il pleut. Alors, je prends le bus.",
+     "It's raining. So I'm taking the bus."
+    ]
+   ],
+   "personnes": [
+    [
+     "Il y a trois personnes devant moi.",
+     "There are three people in front of me."
+    ],
+    [
+     "Ces personnes attendent le bus.",
+     "These people are waiting for the bus."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "vignes",
+    "gr": "vignes",
+    "en": "vines",
+    "fr": ""
+   },
+   {
+    "word": "somme",
+    "gr": "somme",
+    "en": "sum",
+    "fr": ""
+   },
+   {
+    "word": "a critiqué",
+    "gr": "critiquer",
+    "en": "to criticise",
+    "fr": ""
+   },
+   {
+    "word": "ont gardé",
+    "gr": "garder",
+    "en": "to keep",
+    "fr": ""
+   },
+   {
+    "word": "dirige",
+    "gr": "diriger",
+    "en": "to run, to manage",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qu'est-ce que Valérie Murat a critiqué ?",
+    "choices": [
+     "Les vins de Bordeaux",
+     "Les croissants de Paris",
+     "La couleur de la mer"
+    ],
+    "quote": "Elle a critiqué les vins de Bordeaux.",
+    "quote_en": "She criticised Bordeaux wines."
+   },
+   {
+    "q": "Combien de personnes l'ont aidée ?",
+    "choices": [
+     "3 000",
+     "Deux",
+     "Dix millions"
+    ],
+    "quote": "Alors, 3 000 personnes l'ont aidée à réunir l'argent.",
+    "quote_en": "So 3,000 people helped her raise the money."
+   },
+   {
+    "q": "Combien de ces vins venaient de Bordeaux ?",
+    "choices": [
+     "Dix-neuf",
+     "Cinq cents",
+     "Un million"
+    ],
+    "quote": "Dix-neuf venaient de Bordeaux.",
+    "quote_en": "Nineteen came from Bordeaux."
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "title": "Un drôle de Père Noël au cinéma",
   "title_en": "A funny kind of Santa at the cinema",

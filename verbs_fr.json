@@ -3,13 +3,121 @@
   "fr": "aider",
   "en": "to help"
  },
+ "aller": {
+  "fr": "aller",
+  "en": "to go"
+ },
+ "apporter": {
+  "fr": "apporter",
+  "en": "to bring"
+ },
+ "apprendre": {
+  "fr": "apprendre",
+  "en": "to learn"
+ },
+ "commencer": {
+  "fr": "commencer",
+  "en": "to start, to begin"
+ },
  "comprendre": {
   "fr": "comprendre",
   "en": "to understand"
  },
+ "condamner": {
+  "fr": "condamner",
+  "en": "to sentence, to convict"
+ },
+ "coûter": {
+  "fr": "coûter",
+  "en": "to cost"
+ },
+ "critiquer": {
+  "fr": "critiquer",
+  "en": "to criticise"
+ },
+ "demander": {
+  "fr": "demander",
+  "en": "to ask"
+ },
+ "devoir": {
+  "fr": "devoir",
+  "en": "to have to, must"
+ },
+ "diriger": {
+  "fr": "diriger",
+  "en": "to run, to manage"
+ },
+ "donner": {
+  "fr": "donner",
+  "en": "to give"
+ },
+ "faire appel": {
+  "fr": "faire appel",
+  "en": "to appeal"
+ },
+ "garder": {
+  "fr": "garder",
+  "en": "to keep"
+ },
+ "jouer": {
+  "fr": "jouer",
+  "en": "to play"
+ },
+ "mesurer": {
+  "fr": "mesurer",
+  "en": "to measure"
+ },
+ "monter": {
+  "fr": "monter",
+  "en": "to go up, to get on"
+ },
+ "mourir": {
+  "fr": "mourir",
+  "en": "to die"
+ },
+ "offrir": {
+  "fr": "offrir",
+  "en": "to give (as a present), to offer"
+ },
+ "ouvrir": {
+  "fr": "ouvrir",
+  "en": "to open"
+ },
+ "parler": {
+  "fr": "parler",
+  "en": "to speak, to talk"
+ },
+ "partir": {
+  "fr": "partir",
+  "en": "to leave, to go"
+ },
+ "patiner": {
+  "fr": "patiner",
+  "en": "to skate"
+ },
  "payer": {
   "fr": "payer",
   "en": "to pay"
+ },
+ "perdre": {
+  "fr": "perdre",
+  "en": "to lose"
+ },
+ "pleuvoir": {
+  "fr": "pleuvoir",
+  "en": "to rain"
+ },
+ "pouvoir": {
+  "fr": "pouvoir",
+  "en": "to be able to, can"
+ },
+ "préparer": {
+  "fr": "préparer",
+  "en": "to prepare"
+ },
+ "ramasser": {
+  "fr": "ramasser",
+  "en": "to pick up"
  },
  "regarder": {
   "fr": "regarder",
@@ -34,6 +142,34 @@
  "répondre": {
   "fr": "répondre",
   "en": "to answer, to reply"
+ },
+ "se disputer": {
+  "fr": "se disputer",
+  "en": "to argue"
+ },
+ "se réchauffer": {
+  "fr": "se réchauffer",
+  "en": "to warm up"
+ },
+ "tomber": {
+  "fr": "tomber",
+  "en": "to fall"
+ },
+ "traverser": {
+  "fr": "traverser",
+  "en": "to cross"
+ },
+ "trouver": {
+  "fr": "trouver",
+  "en": "to find"
+ },
+ "venir": {
+  "fr": "venir",
+  "en": "to come"
+ },
+ "voir": {
+  "fr": "voir",
+  "en": "to see"
  },
  "vouloir": {
   "fr": "vouloir",
