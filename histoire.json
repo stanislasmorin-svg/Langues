@@ -2574,5 +2574,1291 @@
    "faits": [],
    "deja_fait_en_un_cours": "2026-12-05"
   }
+ ],
+ "fr": [
+  {
+   "sujet": "Lascaux, la grotte",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Vercingétorix et les Gaulois",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Clovis",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Charlemagne",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 6,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Les Vikings en Normandie",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Guillaume le Conquérant",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Aliénor d'Aquitaine",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Carcassonne",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Saint Louis",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Les Templiers",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Mont-Saint-Michel",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Notre-Dame de Paris",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Azincourt",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Jeanne d'Arc",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 6,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "François Ier et la Renaissance",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Chambord",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Rabelais",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Catherine de Médicis",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Henri IV",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Richelieu",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "D'Artagnan et les mousquetaires",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Descartes",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Pascal",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Louis XIV",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 10,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Versailles",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Molière",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Fontaine et ses fables",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le canal du Midi",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Perrault et ses contes",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Dom Pérignon et le champagne",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Montesquieu",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Voltaire",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Rousseau",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Les frères Montgolfier",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Louis XVI",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Marie-Antoinette",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Lafayette",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Révolution française",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 10,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Marseillaise",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le 14 Juillet",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Robespierre",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Marianne",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le coq gaulois",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Napoléon",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 10,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Joséphine de Beauharnais",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Talleyrand",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Balzac",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Alexandre Dumas",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "George Sand",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Victor Hugo",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 6,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Baudelaire",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Louis Pasteur",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Haussmann et le nouveau Paris",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Bizet et Carmen",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Jules Verne",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Commune de Paris",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Claude Monet et les impressionnistes",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 6,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Rimbaud",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Bartholdi et la statue de la Liberté",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Rodin",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Cézanne",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La tour Eiffel",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Toulouse-Lautrec",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "L'affaire Dreyfus",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Zola",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Les frères Lumière",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Escoffier",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Marie Curie",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Debussy",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Blériot traverse la Manche",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le vol de la Joconde (1911)",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Proust",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Grande Guerre (Verdun)",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Coco Chanel",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Matisse",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La baguette",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Les JO de Paris (1924 et 2024)",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Joséphine Baker",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Corbusier",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Beaujolais nouveau",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Saint-Exupéry et le Petit Prince",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Seconde Guerre mondiale en France",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 6,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Jean Moulin",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Débarquement en Normandie",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Libération de Paris",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Charles de Gaulle",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 10,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Édith Piaf",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 5,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Christian Dior et le New Look",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Camus",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Sartre et Beauvoir",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Jacques Cousteau",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Astérix",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Louis de Funès",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Aznavour",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Paul Bocuse",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Mai 68",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Gainsbourg",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Concorde",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Johnny Hallyday",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Yves Saint Laurent",
+   "type": "artiste",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Simone Veil",
+   "type": "personnage",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 4,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le Minitel",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Fête de la musique",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Le TGV",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Yannick Noah à Roland-Garros (1983)",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 1,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "La Coupe du monde 1998",
+   "type": "événement",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 2,
+   "plan": [],
+   "faits": []
+  },
+  {
+   "sujet": "Zidane",
+   "type": "célébrité",
+   "fait": null,
+   "sources": [
+    "fr.wikipedia.org",
+    "herodote.net"
+   ],
+   "episodes": 3,
+   "plan": [],
+   "faits": []
+  }
  ]
 }

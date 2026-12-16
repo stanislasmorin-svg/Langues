@@ -32,6 +32,8 @@ LANGS = {
            "list": "Masimera - Greek", "button": "ΤΟ ΜΑΘΗΜΑ ΤΗΣ ΗΜΕΡΑΣ"},
     "it": {"file": "lessons_it.json", "path": "it", "label": "Italian",
            "list": "Masimera - Italian", "button": "LA LEZIONE DEL GIORNO"},
+    "fr": {"file": "lessons_fr.json", "path": "fr", "label": "French",
+           "list": "Masimera - French", "button": "LA LEÇON DU JOUR"},
 }
 TEST_LIST = "Masimera - Test"
 
@@ -121,7 +123,10 @@ def main():
     lists = None
     names = None
     for lang, L in LANGS.items():
-        lessons = json.load(open(os.path.join(ROOT, L["file"]), encoding="utf-8"))
+        fp = os.path.join(ROOT, L["file"])
+        if not os.path.exists(fp):
+            continue
+        lessons = json.load(open(fp, encoding="utf-8"))
         lesson = max(lessons, key=lambda s: s["date"]) if lessons else None
         if not lesson or lesson["date"] != today:
             print(f"{lang}: pas de cours daté du {today}.")
@@ -140,7 +145,8 @@ def main():
             lists = list_ids()
         target = TEST_LIST if mode(today) == "test" else L["list"]
         if norm(target) not in lists:
-            raise SystemExit(f"Liste Brevo « {target} » introuvable.")
+            print(f"{lang}: liste Brevo « {target} » introuvable, pas d'envoi.", file=sys.stderr)
+            continue
         link = page + "?utm_source=newsletter&utm_medium=email&utm_campaign=daily_lesson"
         body = {
             "name": name,
