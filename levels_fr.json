@@ -1,1 +1,82 @@
-{}
+{
+ "D'abord": {
+  "base": "D'abord",
+  "level": "A1"
+ },
+ "Ensuite": {
+  "base": "Ensuite",
+  "level": "A1"
+ },
+ "a réparé": {
+  "base": "réparer",
+  "level": "B1"
+ },
+ "aider": {
+  "base": "aider",
+  "level": "A1"
+ },
+ "bureau": {
+  "base": "bureau",
+  "level": "A1"
+ },
+ "canapé": {
+  "base": "canapé",
+  "level": "B2"
+ },
+ "comprend": {
+  "base": "comprendre",
+  "level": "A1"
+ },
+ "drôle": {
+  "base": "drôle",
+  "level": "A1"
+ },
+ "mal": {
+  "base": "mal",
+  "level": "A1"
+ },
+ "méchante": {
+  "base": "méchant",
+  "level": "B1"
+ },
+ "payer": {
+  "base": "payer",
+  "level": "A2"
+ },
+ "regarder": {
+  "base": "regarder",
+  "level": "A1"
+ },
+ "restent": {
+  "base": "rester",
+  "level": "A1"
+ },
+ "revient": {
+  "base": "revenir",
+  "level": "A1"
+ },
+ "rit": {
+  "base": "rire",
+  "level": "A1"
+ },
+ "répondent": {
+  "base": "répondre",
+  "level": "A1"
+ },
+ "seuls": {
+  "base": "seul",
+  "level": "A1"
+ },
+ "soir": {
+  "base": "soir",
+  "level": "A1"
+ },
+ "tristes": {
+  "base": "triste",
+  "level": "A1"
+ },
+ "veulent": {
+  "base": "vouloir",
+  "level": "A1"
+ }
+}
