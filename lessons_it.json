@@ -17345,5 +17345,382 @@
     "quote_en": "But the ticket will cost more: 25 euros, not 15."
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Auto a benzina anche dopo il 2035?",
+  "title_fr": "Des voitures à essence même après 2035 ?",
+  "title_en": "Petrol cars even after 2035?",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/15/parlamento-ue-revisione-stop-auto-benzina-diesel-2035/"
+  },
+  "paragraphs": [
+   "In Europa c'è una **regola** (rule) sulle auto. Dal 2035 le **fabbriche** (factories) non possono più **vendere** (to sell) auto **nuove** (new) a **benzina** (petrol) o diesel. **Perché** (why)? Queste auto fanno un gas che **scalda** (heats) la **Terra** (Earth). Ma ora il Parlamento europeo **vuole** (wants) **cambiare** (to change) la regola.",
+   "Questa **settimana** (week) i deputati **votano** (vote) a Strasburgo. 363 dicono sì e 189 dicono no. **Altri** (others) 102 non **scelgono** (choose).",
+   "Che cosa cambia? Con la **vecchia** (old) regola, le auto nuove devono fare zero gas. Con la nuova regola, possono fare **ancora** (still) un po' di gas. **Così** (so) le fabbriche **potranno** (will be able to) vendere **qualche** (a few) auto a benzina anche **dopo** (after) il 2035. C'è anche un **aiuto** (help) per le **piccole** (small) auto elettriche **fatte** (made) in Europa.",
+   "Non **tutti** (all) i **Paesi** (countries) sono d'accordo. L'Italia e la Germania vogliono la nuova regola. Lì ci sono **molte** (many) fabbriche di auto. **Invece** (on the other hand) la Danimarca, la Svezia e i Paesi Bassi sono **contrari** (against).",
+   "**Per ora** (for now) non cambia **niente** (nothing). **Prima** (first) il Parlamento deve **parlare** (to talk) con i **governi** (governments) dei Paesi. **Insieme** (together) devono **trovare** (to find) un **accordo** (agreement)."
+  ],
+  "paragraphs_en": [
+   "In Europe there is a rule about cars. From 2035, factories can no longer sell new petrol or diesel cars. Why? These cars produce a gas that heats the Earth. But now the European Parliament wants to change the rule.",
+   "This week the members of parliament vote in Strasbourg. 363 say yes and 189 say no. Another 102 do not choose.",
+   "What changes? With the old rule, new cars must produce zero gas. With the new rule, they can still produce a little gas. So factories will be able to sell a few petrol cars even after 2035. There is also some help for small electric cars made in Europe.",
+   "Not all the countries agree. Italy and Germany want the new rule. There are many car factories there. Denmark, Sweden and the Netherlands, on the other hand, are against it.",
+   "For now, nothing changes. First, the Parliament has to talk with the governments of the countries. Together they have to find an agreement."
+  ],
+  "fr": {
+   "regola": "règle",
+   "fabbriche": "usines",
+   "vendere": "vendre",
+   "nuove": "neuves",
+   "benzina": "essence",
+   "Perché": "pourquoi",
+   "scalda": "réchauffe",
+   "Terra": "Terre",
+   "vuole": "veut",
+   "cambiare": "changer",
+   "settimana": "semaine",
+   "votano": "votent",
+   "Altri": "autres",
+   "scelgono": "choisissent",
+   "vecchia": "ancienne",
+   "ancora": "encore",
+   "Così": "ainsi",
+   "potranno": "pourront",
+   "qualche": "quelques",
+   "dopo": "après",
+   "aiuto": "aide",
+   "piccole": "petites",
+   "fatte": "faites, fabriquées",
+   "tutti": "tous",
+   "Paesi": "pays",
+   "molte": "beaucoup de",
+   "Invece": "en revanche",
+   "contrari": "contre, opposés",
+   "Per ora": "pour l'instant",
+   "niente": "rien",
+   "Prima": "d'abord",
+   "parlare": "parler",
+   "governi": "gouvernements",
+   "Insieme": "ensemble",
+   "trovare": "trouver",
+   "accordo": "accord"
+  },
+  "lemma": {
+   "vendere": "vendere",
+   "scalda": "scaldare",
+   "cambiare": "cambiare",
+   "votano": "votare",
+   "scelgono": "scegliere",
+   "parlare": "parlare",
+   "trovare": "trovare"
+  },
+  "examples": {
+   "regola": [
+    [
+     "A casa nostra c'è una regola.",
+     "There's one rule in our house.",
+     "Chez nous, il y a une règle."
+    ],
+    [
+     "Non capisco questa regola del gioco.",
+     "I don't understand this rule of the game.",
+     "Je ne comprends pas cette règle du jeu."
+    ]
+   ],
+   "fabbriche": [
+    [
+     "In questa zona ci sono molte fabbriche.",
+     "There are many factories in this area.",
+     "Il y a beaucoup d'usines dans ce secteur."
+    ],
+    [
+     "Le fabbriche chiudono ad agosto.",
+     "The factories close in August.",
+     "Les usines ferment en août."
+    ]
+   ],
+   "vendere": [
+    [
+     "Voglio vendere la mia vecchia bici.",
+     "I want to sell my old bike.",
+     "Je veux vendre mon vieux vélo."
+    ],
+    [
+     "Mia zia vende fiori al mercato.",
+     "My aunt sells flowers at the market.",
+     "Ma tante vend des fleurs au marché."
+    ]
+   ],
+   "benzina": [
+    [
+     "La benzina costa troppo.",
+     "Petrol costs too much.",
+     "L'essence coûte trop cher."
+    ],
+    [
+     "Siamo quasi senza benzina.",
+     "We're almost out of petrol.",
+     "On n'a presque plus d'essence."
+    ]
+   ],
+   "scalda": [
+    [
+     "Il sole scalda la terrazza.",
+     "The sun warms the terrace.",
+     "Le soleil chauffe la terrasse."
+    ],
+    [
+     "Scaldo la zuppa per cena.",
+     "I'm heating up the soup for dinner.",
+     "Je réchauffe la soupe pour le dîner."
+    ]
+   ],
+   "cambiare": [
+    [
+     "Devo cambiare treno a Bologna.",
+     "I have to change trains in Bologna.",
+     "Je dois changer de train à Bologne."
+    ],
+    [
+     "Cambio le lenzuola ogni domenica.",
+     "I change the sheets every Sunday.",
+     "Je change les draps tous les dimanches."
+    ]
+   ],
+   "settimana": [
+    [
+     "Vado in palestra due volte a settimana.",
+     "I go to the gym twice a week.",
+     "Je vais à la salle de sport deux fois par semaine."
+    ],
+    [
+     "La prossima settimana sono in vacanza.",
+     "Next week I'm on holiday.",
+     "La semaine prochaine, je suis en vacances."
+    ]
+   ],
+   "votano": [
+    [
+     "Gli italiani votano di domenica.",
+     "Italians vote on Sundays.",
+     "Les Italiens votent le dimanche."
+    ],
+    [
+     "Io voto nella scuola vicino a casa.",
+     "I vote at the school near my home.",
+     "Je vote à l'école près de chez moi."
+    ]
+   ],
+   "scelgono": [
+    [
+     "I bambini scelgono sempre il cioccolato.",
+     "The children always choose chocolate.",
+     "Les enfants choisissent toujours le chocolat."
+    ],
+    [
+     "Oggi scelgo io il ristorante.",
+     "Today I'm choosing the restaurant.",
+     "Aujourd'hui, c'est moi qui choisis le restaurant."
+    ]
+   ],
+   "vecchia": [
+    [
+     "La mia vecchia macchina funziona bene.",
+     "My old car runs well.",
+     "Ma vieille voiture marche bien."
+    ],
+    [
+     "Abito in una vecchia casa in centro.",
+     "I live in an old house in the centre.",
+     "J'habite une vieille maison dans le centre."
+    ]
+   ],
+   "qualche": [
+    [
+     "Resto a Roma qualche giorno.",
+     "I'm staying in Rome for a few days.",
+     "Je reste quelques jours à Rome."
+    ],
+    [
+     "Ho ancora qualche domanda.",
+     "I still have a few questions.",
+     "J'ai encore quelques questions."
+    ]
+   ],
+   "dopo": [
+    [
+     "Ci vediamo dopo il lavoro?",
+     "Shall we meet after work?",
+     "On se voit après le travail ?"
+    ],
+    [
+     "Dopo pranzo bevo sempre un caffè.",
+     "I always have a coffee after lunch.",
+     "Après le déjeuner, je bois toujours un café."
+    ]
+   ],
+   "aiuto": [
+    [
+     "Ho bisogno di aiuto in cucina.",
+     "I need help in the kitchen.",
+     "J'ai besoin d'aide dans la cuisine."
+    ],
+    [
+     "Grazie mille per il tuo aiuto!",
+     "Thanks a lot for your help!",
+     "Merci beaucoup pour ton aide !"
+    ]
+   ],
+   "piccole": [
+    [
+     "Queste scarpe sono troppo piccole.",
+     "These shoes are too small.",
+     "Ces chaussures sont trop petites."
+    ],
+    [
+     "Mi piacciono le piccole librerie.",
+     "I like small bookshops.",
+     "J'aime les petites librairies."
+    ]
+   ],
+   "Invece": [
+    [
+     "Io prendo il tè, lui invece un caffè.",
+     "I'm having tea, but he's having a coffee.",
+     "Je prends un thé, lui par contre un café."
+    ],
+    [
+     "Marta invece resta a casa stasera.",
+     "Marta, however, is staying home tonight.",
+     "Marta, par contre, reste à la maison ce soir."
+    ]
+   ],
+   "niente": [
+    [
+     "Non c'è niente in frigo.",
+     "There's nothing in the fridge.",
+     "Il n'y a rien dans le frigo."
+    ],
+    [
+     "Stasera non faccio niente.",
+     "I'm not doing anything tonight.",
+     "Ce soir, je ne fais rien."
+    ]
+   ],
+   "Prima": [
+    [
+     "Prima mangiamo, poi usciamo.",
+     "First we eat, then we go out.",
+     "D'abord on mange, ensuite on sort."
+    ],
+    [
+     "Prima finisci i compiti, per favore.",
+     "Finish your homework first, please.",
+     "Finis d'abord tes devoirs, s'il te plaît."
+    ]
+   ],
+   "parlare": [
+    [
+     "Posso parlare con Giulia?",
+     "Can I speak to Giulia?",
+     "Je peux parler à Giulia ?"
+    ],
+    [
+     "Parlo con mia madre ogni giorno.",
+     "I talk to my mother every day.",
+     "Je parle à ma mère tous les jours."
+    ]
+   ],
+   "trovare": [
+    [
+     "È difficile trovare parcheggio qui.",
+     "It's hard to find parking here.",
+     "C'est difficile de trouver une place pour se garer ici."
+    ],
+    [
+     "Non trovo le chiavi di casa.",
+     "I can't find my house keys.",
+     "Je ne trouve pas les clés de la maison."
+    ]
+   ],
+   "accordo": [
+    [
+     "Abbiamo trovato un accordo sul prezzo.",
+     "We reached an agreement on the price.",
+     "Nous avons trouvé un accord sur le prix."
+    ],
+    [
+     "Cerchiamo un accordo con i vicini.",
+     "We're trying to reach an agreement with the neighbours.",
+     "Nous cherchons un accord avec les voisins."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "aiuto",
+    "gr": "aiuto",
+    "en": "help",
+    "fr": "aide"
+   },
+   {
+    "word": "Invece",
+    "gr": "Invece",
+    "en": "on the other hand, instead",
+    "fr": "en revanche, par contre"
+   },
+   {
+    "word": "scalda",
+    "gr": "scaldare",
+    "en": "to heat, to warm",
+    "fr": "chauffer, réchauffer"
+   },
+   {
+    "word": "scelgono",
+    "gr": "scegliere",
+    "en": "to choose",
+    "fr": "choisir"
+   },
+   {
+    "word": "trovare",
+    "gr": "trovare",
+    "en": "to find",
+    "fr": "trouver"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove votano i deputati?",
+    "choices": [
+     "A Strasburgo",
+     "In una pizzeria",
+     "Sotto il mare"
+    ],
+    "quote": "Questa settimana i deputati votano a Strasburgo.",
+    "quote_en": "This week the members of parliament vote in Strasbourg."
+   },
+   {
+    "q": "Per quali auto c'è un aiuto?",
+    "choices": [
+     "Le piccole auto elettriche",
+     "Le auto di cioccolato",
+     "Le auto dei pirati"
+    ],
+    "quote": "C'è anche un aiuto per le piccole auto elettriche fatte in Europa.",
+    "quote_en": "There is also some help for small electric cars made in Europe."
+   },
+   {
+    "q": "Con chi deve parlare il Parlamento?",
+    "choices": [
+     "Con i governi dei Paesi",
+     "Con i pinguini",
+     "Con Babbo Natale"
+    ],
+    "quote": "Prima il Parlamento deve parlare con i governi dei Paesi.",
+    "quote_en": "First, the Parliament has to talk with the governments of the countries."
+   }
+  ]
  }
 ]

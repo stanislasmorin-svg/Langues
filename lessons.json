@@ -25294,5 +25294,384 @@
     "quote_en": "Children and grown-ups will make a small label."
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Ψεύτικες συνταγές για φάρμακα;",
+  "title_fr": "De fausses ordonnances de médicaments ?",
+  "title_en": "Fake prescriptions for medicines?",
+  "source": {
+   "name": "Το Βήμα",
+   "url": "https://www.tovima.gr/2026/12/16/society/apati-ston-eopyy-ti-apanta-i-farmakoviomixania-bennett-gia-tis-syntagografiseis/"
+  },
+  "paragraphs": [
+   "Όταν είμαστε άρρωστοι, ο **γιατρός** (doctor) **γράφει** (writes) μια **συνταγή** (prescription). Μετά **παίρνουμε** (we get) το **φάρμακο** (medicine) από το **φαρμακείο** (pharmacy). Ο ΕΟΠΥΥ **πληρώνει** (pays) ένα μέρος. Ο ΕΟΠΥΥ είναι το δημόσιο **ταμείο** (fund) για την **υγεία** (health).",
+   "Τώρα η **αστυνομία** (police) **ερευνά** (is investigating) μια μεγάλη **υπόθεση** (case). **Ίσως** (maybe) κάποιοι γιατροί έγραφαν φάρμακα **χωρίς** (without) λόγο. Ίσως μια **εταιρεία** (company) φαρμάκων τους έδινε **λεφτά** (money). Η αστυνομία λέει ότι αυτό **ξεκίνησε** (started) το 2018. Λέει **επίσης** (also) ότι ο ΕΟΠΥΥ **έχασε** (lost) πάνω από δύο **εκατομμύρια** (million) ευρώ.",
+   "Η αστυνομία **βρήκε** (found) μια λίστα στην εταιρεία. Η λίστα έχει περίπου 1.300 **ονόματα** (names) γιατρών. **Δίπλα** (next to) στα ονόματα υπάρχουν **ποσά** (amounts). **Όμως** (but) προσοχή: ένα όνομα στη λίστα δεν **σημαίνει** (means) ότι ο γιατρός έκανε κάτι **κακό** (bad).",
+   "Τριάντα άνθρωποι πήγαν στον **εισαγγελέα** (prosecutor). Η εταιρεία λέει ότι δεν έκανε τίποτα **παράνομο** (illegal). Λέει ακόμα ότι το **κράτος** (state) δεν έχασε λεφτά. Όμως **θα δώσει** (it will give) τα δύο εκατομμύρια **μέχρι** (by) τη Δευτέρα.",
+   "Ποιος **έχει δίκιο** (is right); Δεν το **ξέρουμε** (we know) ακόμα. Το **δικαστήριο** (court) **θα αποφασίσει** (will decide)."
+  ],
+  "paragraphs_en": [
+   "When we are ill, the doctor writes a prescription. Then we get the medicine from the pharmacy. EOPYY pays part of it. EOPYY is the public health fund.",
+   "Now the police are investigating a big case. Maybe some doctors were prescribing medicines for no reason. Maybe a medicine company was giving them money. The police say that this started in 2018. They also say that EOPYY lost more than two million euros.",
+   "The police found a list at the company. The list has about 1,300 names of doctors. Next to the names there are amounts of money. But be careful: a name on the list does not mean that the doctor did something bad.",
+   "Thirty people went before the prosecutor. The company says that it did nothing illegal. It also says that the state did not lose any money. However, it will give the two million by Monday.",
+   "Who is right? We don't know yet. The court will decide."
+  ],
+  "fr": {
+   "γιατρός": "médecin",
+   "γράφει": "écrit",
+   "συνταγή": "ordonnance",
+   "παίρνουμε": "nous prenons",
+   "φάρμακο": "médicament",
+   "φαρμακείο": "pharmacie",
+   "πληρώνει": "paie",
+   "ταμείο": "caisse",
+   "υγεία": "santé",
+   "αστυνομία": "police",
+   "ερευνά": "enquête sur",
+   "υπόθεση": "affaire",
+   "Ίσως": "peut-être",
+   "χωρίς": "sans",
+   "εταιρεία": "entreprise",
+   "λεφτά": "argent",
+   "ξεκίνησε": "a commencé",
+   "επίσης": "aussi",
+   "έχασε": "a perdu",
+   "εκατομμύρια": "millions",
+   "βρήκε": "a trouvé",
+   "ονόματα": "noms",
+   "Δίπλα": "à côté",
+   "ποσά": "sommes, montants",
+   "Όμως": "mais, cependant",
+   "σημαίνει": "signifie",
+   "κακό": "mal, mauvais",
+   "εισαγγελέα": "procureur",
+   "παράνομο": "illégal",
+   "κράτος": "État",
+   "θα δώσει": "elle donnera",
+   "μέχρι": "d'ici, jusqu'à",
+   "έχει δίκιο": "a raison",
+   "ξέρουμε": "nous savons",
+   "δικαστήριο": "tribunal",
+   "θα αποφασίσει": "décidera"
+  },
+  "lemma": {
+   "γράφει": "γράφω",
+   "παίρνουμε": "παίρνω",
+   "πληρώνει": "πληρώνω",
+   "ξεκίνησε": "ξεκινάω",
+   "έχασε": "χάνω",
+   "βρήκε": "βρίσκω",
+   "θα δώσει": "δίνω",
+   "ξέρουμε": "ξέρω",
+   "θα αποφασίσει": "αποφασίζω"
+  },
+  "examples": {
+   "γράφει": [
+    [
+     "Το παιδί γράφει στο τετράδιο.",
+     "The child is writing in the notebook.",
+     "L'enfant écrit dans le cahier."
+    ],
+    [
+     "Γράφω ένα μήνυμα στη μαμά μου.",
+     "I'm writing a message to my mum.",
+     "J'écris un message à ma mère."
+    ]
+   ],
+   "συνταγή": [
+    [
+     "Ξέχασα τη συνταγή στο σπίτι.",
+     "I left the prescription at home.",
+     "J'ai oublié l'ordonnance à la maison."
+    ],
+    [
+     "Χρειάζομαι συνταγή για αυτό το χάπι;",
+     "Do I need a prescription for this pill?",
+     "Il me faut une ordonnance pour ce comprimé ?"
+    ]
+   ],
+   "παίρνουμε": [
+    [
+     "Κάθε πρωί παίρνουμε το μετρό.",
+     "Every morning we take the metro.",
+     "Chaque matin, nous prenons le métro."
+    ],
+    [
+     "Παίρνω ψωμί από τον φούρνο.",
+     "I get bread from the bakery.",
+     "Je prends du pain à la boulangerie."
+    ]
+   ],
+   "φαρμακείο": [
+    [
+     "Το φαρμακείο ανοίγει στις οκτώ.",
+     "The pharmacy opens at eight.",
+     "La pharmacie ouvre à huit heures."
+    ],
+    [
+     "Υπάρχει φαρμακείο εδώ κοντά;",
+     "Is there a pharmacy near here?",
+     "Il y a une pharmacie près d'ici ?"
+    ]
+   ],
+   "πληρώνει": [
+    [
+     "Σήμερα ο Πέτρος πληρώνει τους καφέδες.",
+     "Today Petros is paying for the coffees.",
+     "Aujourd'hui, c'est Petros qui paie les cafés."
+    ],
+    [
+     "Πληρώνω το νοίκι κάθε μήνα.",
+     "I pay the rent every month.",
+     "Je paie le loyer tous les mois."
+    ]
+   ],
+   "υγεία": [
+    [
+     "Το περπάτημα κάνει καλό στην υγεία.",
+     "Walking is good for your health.",
+     "La marche est bonne pour la santé."
+    ],
+    [
+     "Ο παππούς έχει καλή υγεία.",
+     "Grandpa is in good health.",
+     "Papi est en bonne santé."
+    ]
+   ],
+   "αστυνομία": [
+    [
+     "Η αστυνομία έκλεισε τον δρόμο.",
+     "The police have closed the road.",
+     "La police a fermé la rue."
+    ],
+    [
+     "Έχασα το πορτοφόλι μου, πάω στην αστυνομία.",
+     "I lost my wallet, I'm going to the police.",
+     "J'ai perdu mon portefeuille, je vais à la police."
+    ]
+   ],
+   "χωρίς": [
+    [
+     "Πίνω τον καφέ χωρίς ζάχαρη.",
+     "I drink my coffee without sugar.",
+     "Je bois mon café sans sucre."
+    ],
+    [
+     "Μη βγεις χωρίς ομπρέλα σήμερα.",
+     "Don't go out without an umbrella today.",
+     "Ne sors pas sans parapluie aujourd'hui."
+    ]
+   ],
+   "εταιρεία": [
+    [
+     "Η αδερφή μου δουλεύει σε μεγάλη εταιρεία.",
+     "My sister works at a big company.",
+     "Ma sœur travaille dans une grande entreprise."
+    ],
+    [
+     "Η εταιρεία έχει γραφεία στο κέντρο.",
+     "The company has offices in the centre.",
+     "L'entreprise a des bureaux dans le centre."
+    ]
+   ],
+   "λεφτά": [
+    [
+     "Δεν έχω λεφτά μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Μαζεύω λεφτά για τις διακοπές.",
+     "I'm saving money for the holidays.",
+     "Je mets de l'argent de côté pour les vacances."
+    ]
+   ],
+   "ξεκίνησε": [
+    [
+     "Η ταινία ξεκίνησε στις εννιά.",
+     "The film started at nine.",
+     "Le film a commencé à neuf heures."
+    ],
+    [
+     "Ξεκινάω δουλειά νωρίς το πρωί.",
+     "I start work early in the morning.",
+     "Je commence le travail tôt le matin."
+    ]
+   ],
+   "επίσης": [
+    [
+     "Θέλω επίσης ένα μπουκάλι νερό.",
+     "I'd also like a bottle of water.",
+     "Je voudrais aussi une bouteille d'eau."
+    ],
+    [
+     "Η Μαρία μιλάει επίσης ιταλικά.",
+     "Maria also speaks Italian.",
+     "Maria parle aussi italien."
+    ]
+   ],
+   "έχασε": [
+    [
+     "Ο Γιώργος έχασε το κινητό του.",
+     "Giorgos lost his phone.",
+     "Giorgos a perdu son téléphone."
+    ],
+    [
+     "Χάνω συχνά τα κλειδιά μου.",
+     "I often lose my keys.",
+     "Je perds souvent mes clés."
+    ]
+   ],
+   "βρήκε": [
+    [
+     "Η Άννα βρήκε καινούργιο σπίτι.",
+     "Anna found a new home.",
+     "Anna a trouvé un nouveau logement."
+    ],
+    [
+     "Δεν βρίσκω τα γυαλιά μου.",
+     "I can't find my glasses.",
+     "Je ne trouve pas mes lunettes."
+    ]
+   ],
+   "ονόματα": [
+    [
+     "Ξεχνάω εύκολα τα ονόματα.",
+     "I forget names easily.",
+     "J'oublie facilement les noms."
+    ],
+    [
+     "Γράψε εδώ τα ονόματα των παιδιών.",
+     "Write the children's names here.",
+     "Écris ici les noms des enfants."
+    ]
+   ],
+   "Δίπλα": [
+    [
+     "Δίπλα στο σπίτι μου έχει φούρνο.",
+     "There's a bakery next to my house.",
+     "Il y a une boulangerie à côté de chez moi."
+    ],
+    [
+     "Κάτσε δίπλα μου στον καναπέ.",
+     "Sit next to me on the sofa.",
+     "Assieds-toi à côté de moi sur le canapé."
+    ]
+   ],
+   "θα δώσει": [
+    [
+     "Η Ελένη θα δώσει τα κλειδιά αύριο.",
+     "Eleni will hand over the keys tomorrow.",
+     "Eleni donnera les clés demain."
+    ],
+    [
+     "Δίνω φαγητό στη γάτα.",
+     "I give the cat some food.",
+     "Je donne à manger au chat."
+    ]
+   ],
+   "μέχρι": [
+    [
+     "Δουλεύω μέχρι τις πέντε.",
+     "I work until five.",
+     "Je travaille jusqu'à cinq heures."
+    ],
+    [
+     "Πάμε με τα πόδια μέχρι την πλατεία;",
+     "Shall we walk to the square?",
+     "On va à pied jusqu'à la place ?"
+    ]
+   ],
+   "ξέρουμε": [
+    [
+     "Δεν ξέρουμε ακόμα την ώρα.",
+     "We don't know the time yet.",
+     "Nous ne savons pas encore l'heure."
+    ],
+    [
+     "Ξέρω μια καλή ταβέρνα εδώ κοντά.",
+     "I know a good taverna near here.",
+     "Je connais une bonne taverne près d'ici."
+    ]
+   ],
+   "θα αποφασίσει": [
+    [
+     "Ο Γιάννης θα αποφασίσει αύριο.",
+     "Giannis will decide tomorrow.",
+     "Giannis décidera demain."
+    ],
+    [
+     "Εγώ αποφασίζω τι θα φάμε απόψε.",
+     "I decide what we're eating tonight.",
+     "C'est moi qui décide ce qu'on mange ce soir."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "συνταγή",
+    "gr": "συνταγή",
+    "en": "prescription",
+    "fr": "ordonnance"
+   },
+   {
+    "word": "υγεία",
+    "gr": "υγεία",
+    "en": "health",
+    "fr": "santé"
+   },
+   {
+    "word": "βρήκε",
+    "gr": "βρίσκω",
+    "en": "to find",
+    "fr": "trouver"
+   },
+   {
+    "word": "θα δώσει",
+    "gr": "δίνω",
+    "en": "to give",
+    "fr": "donner"
+   },
+   {
+    "word": "θα αποφασίσει",
+    "gr": "αποφασίζω",
+    "en": "to decide",
+    "fr": "décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Από πού παίρνουμε το φάρμακο;",
+    "choices": [
+     "Από το φαρμακείο",
+     "Από το ζαχαροπλαστείο",
+     "Από το περίπτερο της παραλίας"
+    ],
+    "quote": "Μετά παίρνουμε το φάρμακο από το φαρμακείο.",
+    "quote_en": "Then we get the medicine from the pharmacy."
+   },
+   {
+    "q": "Πόσα ονόματα έχει η λίστα;",
+    "choices": [
+     "Περίπου 1.300",
+     "Μόνο ένα",
+     "Δέκα δισεκατομμύρια"
+    ],
+    "quote": "Η λίστα έχει περίπου 1.300 ονόματα γιατρών.",
+    "quote_en": "The list has about 1,300 names of doctors."
+   },
+   {
+    "q": "Μέχρι πότε θα δώσει η εταιρεία τα δύο εκατομμύρια;",
+    "choices": [
+     "Μέχρι τη Δευτέρα",
+     "Μέχρι το έτος 3000",
+     "Σε δύο δευτερόλεπτα"
+    ],
+    "quote": "Όμως θα δώσει τα δύο εκατομμύρια μέχρι τη Δευτέρα.",
+    "quote_en": "However, it will give the two million by Monday."
+   }
+  ]
  }
 ]
