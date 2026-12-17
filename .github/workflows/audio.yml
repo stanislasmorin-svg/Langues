@@ -3,7 +3,7 @@ name: Audio des cours
 on:
   push:
     branches: [main]
-    paths: [lessons.json, lessons_it.json, lessons_fr.json, tools/**, .github/workflows/audio.yml]
+    paths: [lessons.json, lessons_it.json, lessons_fr.json, lessons_es.json, tools/**, .github/workflows/audio.yml]
   workflow_dispatch:
 
 permissions:

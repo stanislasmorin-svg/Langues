@@ -1,0 +1,42 @@
+{
+ "abrir": {
+  "fr": "abrir",
+  "en": "to open"
+ },
+ "cambiar": {
+  "fr": "cambiar",
+  "en": "to change"
+ },
+ "compartir": {
+  "fr": "compartir",
+  "en": "to share"
+ },
+ "durar": {
+  "fr": "durar",
+  "en": "to last"
+ },
+ "empezar": {
+  "fr": "empezar",
+  "en": "to start, to begin"
+ },
+ "escribir": {
+  "fr": "escribir",
+  "en": "to write"
+ },
+ "leer": {
+  "fr": "leer",
+  "en": "to read"
+ },
+ "pedir": {
+  "fr": "pedir",
+  "en": "to ask for, to order"
+ },
+ "querer": {
+  "fr": "querer",
+  "en": "to want"
+ },
+ "reunirse": {
+  "fr": "reunirse",
+  "en": "to get together, to meet"
+ }
+}

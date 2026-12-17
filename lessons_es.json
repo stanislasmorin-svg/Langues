@@ -1,0 +1,303 @@
+[
+ {
+  "date": "2026-12-17",
+  "title": "Nueve noches para esperar la Navidad",
+  "title_en": "Nine nights to wait for Christmas",
+  "source": {
+   "name": "RTVC Noticias",
+   "url": "https://www.rtvcnoticias.com/actualidad/cultura/novena-de-aguinaldos-su-origen-y-quien-creo-esta-tradicion"
+  },
+  "paragraphs": [
+   "En Colombia, la **Navidad** (Christmas) **empieza** (starts) **temprano** (early). Del 16 al 24 de diciembre, las familias **se reúnen** (get together) cada **noche** (night). Esta **costumbre** (custom) **se llama** (is called) la Novena de Aguinaldos. **Dura** (lasts) nueve **días** (days).",
+   "¿Qué **hace** (does) la **gente** (people)? **Primero** (first), **lee** (reads) una oración. **Luego** (then), **canta** (sings) villancicos. Son **canciones** (songs) de Navidad. **También** (also) **comparte** (shares) **comida** (food) tradicional. Hoy es una **fiesta** (celebration) para la familia y para el **barrio** (neighbourhood).",
+   "¿Quién **escribió** (wrote) la novena? Fue Fernando de Jesús Larrea, un religioso de Ecuador. Él **vivió** (lived) en el **siglo** (century) XVIII. Una **mujer** (woman) de Bogotá le **pidió** (asked for) ese texto. Ella **abrió** (opened) un **colegio** (school) en la ciudad.",
+   "**Más tarde** (later), otra mujer **cambió** (changed) el texto. Era Bertilda Samper Acosta, una **monja** (nun) de Bogotá. Su versión **salió** (came out) en 1910. Desde **entonces** (then), la novena es mucho más popular.",
+   "**Esta noche** (tonight), muchas familias **van a cantar** (are going to sing) otra vez. Y tú, ¿**quieres** (do you want) cantar con ellas?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, Christmas starts early. From 16 to 24 December, families get together every night. This custom is called the Novena de Aguinaldos. It lasts nine days.",
+   "What do people do? First, they read a prayer. Then they sing villancicos. These are Christmas songs. They also share traditional food. Today it is a celebration for the family and for the neighbourhood.",
+   "Who wrote the novena? It was Fernando de Jesús Larrea, a friar from Ecuador. He lived in the 18th century. A woman from Bogotá asked him for this text. She opened a school in the city.",
+   "Later, another woman changed the text. She was Bertilda Samper Acosta, a nun from Bogotá. Her version came out in 1910. Since then, the novena has been much more popular.",
+   "Tonight, many families are going to sing again. And you, do you want to sing with them?"
+  ],
+  "lemma": {
+   "empieza": "empezar",
+   "se reúnen": "reunirse",
+   "Dura": "durar",
+   "lee": "leer",
+   "comparte": "compartir",
+   "escribió": "escribir",
+   "pidió": "pedir",
+   "abrió": "abrir",
+   "cambió": "cambiar",
+   "quieres": "querer"
+  },
+  "examples": {
+   "empieza": [
+    [
+     "La película empieza a las ocho.",
+     "The film starts at eight."
+    ],
+    [
+     "Empiezo a trabajar a las nueve.",
+     "I start work at nine."
+    ]
+   ],
+   "temprano": [
+    [
+     "Mañana me levanto temprano.",
+     "Tomorrow I'm getting up early."
+    ],
+    [
+     "Llegamos temprano al aeropuerto.",
+     "We got to the airport early."
+    ]
+   ],
+   "se reúnen": [
+    [
+     "Mis primos se reúnen los domingos.",
+     "My cousins get together on Sundays."
+    ],
+    [
+     "Nos reunimos en mi casa hoy.",
+     "We're getting together at my place today."
+    ]
+   ],
+   "noche": [
+    [
+     "Hace frío en la noche.",
+     "It's cold at night."
+    ],
+    [
+     "Fue una noche muy larga.",
+     "It was a very long night."
+    ]
+   ],
+   "costumbre": [
+    [
+     "Es una costumbre de mi familia.",
+     "It's a custom in my family."
+    ],
+    [
+     "Aquí tenemos otra costumbre.",
+     "We have a different custom here."
+    ]
+   ],
+   "Dura": [
+    [
+     "Dura dos horas, más o menos.",
+     "It lasts two hours, more or less."
+    ],
+    [
+     "El viaje dura todo el día.",
+     "The trip lasts all day."
+    ]
+   ],
+   "gente": [
+    [
+     "Hay mucha gente en el bus.",
+     "There are a lot of people on the bus."
+    ],
+    [
+     "La gente aquí es muy amable.",
+     "People here are very friendly."
+    ]
+   ],
+   "lee": [
+    [
+     "Mi abuela lee todas las noches.",
+     "My grandmother reads every night."
+    ],
+    [
+     "Leo las noticias en el celular.",
+     "I read the news on my phone."
+    ]
+   ],
+   "canciones": [
+    [
+     "Me gustan las canciones lentas.",
+     "I like slow songs."
+    ],
+    [
+     "Conozco todas sus canciones.",
+     "I know all her songs."
+    ]
+   ],
+   "comparte": [
+    [
+     "Ella comparte el apartamento con Ana.",
+     "She shares the apartment with Ana."
+    ],
+    [
+     "¿Compartimos un postre?",
+     "Shall we share a dessert?"
+    ]
+   ],
+   "comida": [
+    [
+     "La comida está lista.",
+     "The food is ready."
+    ],
+    [
+     "Hay comida en la nevera.",
+     "There's food in the fridge."
+    ]
+   ],
+   "fiesta": [
+    [
+     "La fiesta es el sábado.",
+     "The party is on Saturday."
+    ],
+    [
+     "¿Vienes a mi fiesta?",
+     "Are you coming to my party?"
+    ]
+   ],
+   "barrio": [
+    [
+     "Vivo en un barrio tranquilo.",
+     "I live in a quiet neighbourhood."
+    ],
+    [
+     "Hay un parque en mi barrio.",
+     "There's a park in my neighbourhood."
+    ]
+   ],
+   "escribió": [
+    [
+     "Mi hermana me escribió ayer.",
+     "My sister wrote to me yesterday."
+    ],
+    [
+     "Te escribo más tarde.",
+     "I'll write to you later."
+    ]
+   ],
+   "mujer": [
+    [
+     "Esa mujer es mi profesora.",
+     "That woman is my teacher."
+    ],
+    [
+     "La mujer del vestido rojo canta.",
+     "The woman in the red dress is singing."
+    ]
+   ],
+   "pidió": [
+    [
+     "Juan pidió un café con leche.",
+     "Juan asked for a coffee with milk."
+    ],
+    [
+     "Siempre pido la sopa.",
+     "I always ask for the soup."
+    ]
+   ],
+   "abrió": [
+    [
+     "Ella abrió la ventana.",
+     "She opened the window."
+    ],
+    [
+     "La tienda abre a las diez.",
+     "The shop opens at ten."
+    ]
+   ],
+   "colegio": [
+    [
+     "Los niños están en el colegio.",
+     "The children are at school."
+    ],
+    [
+     "Mi colegio queda cerca.",
+     "My school is nearby."
+    ]
+   ],
+   "cambió": [
+    [
+     "Pedro cambió de trabajo.",
+     "Pedro changed jobs."
+    ],
+    [
+     "El clima cambia muy rápido.",
+     "The weather changes very quickly."
+    ]
+   ],
+   "quieres": [
+    [
+     "¿Quieres un jugo de mango?",
+     "Do you want a mango juice?"
+    ],
+    [
+     "Quiero dormir un poco más.",
+     "I want to sleep a little longer."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "costumbre",
+    "gr": "costumbre",
+    "en": "custom",
+    "fr": ""
+   },
+   {
+    "word": "temprano",
+    "gr": "temprano",
+    "en": "early",
+    "fr": ""
+   },
+   {
+    "word": "se reúnen",
+    "gr": "reunirse",
+    "en": "to get together",
+    "fr": ""
+   },
+   {
+    "word": "pidió",
+    "gr": "pedir",
+    "en": "to ask for",
+    "fr": ""
+   },
+   {
+    "word": "comparte",
+    "gr": "compartir",
+    "en": "to share",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuántos días dura la novena?",
+    "choices": [
+     "Nueve días",
+     "Cien días",
+     "Tres minutos"
+    ],
+    "quote": "Dura nueve días.",
+    "quote_en": "It lasts nine days."
+   },
+   {
+    "q": "¿Qué canta la gente?",
+    "choices": [
+     "Villancicos",
+     "Recetas de cocina",
+     "Números de teléfono"
+    ],
+    "quote": "Luego, canta villancicos.",
+    "quote_en": "Then they sing villancicos."
+   },
+   {
+    "q": "¿De qué país era Larrea?",
+    "choices": [
+     "De Ecuador",
+     "De Japón",
+     "De la Luna"
+    ],
+    "quote": "Fue Fernando de Jesús Larrea, un religioso de Ecuador.",
+    "quote_en": "It was Fernando de Jesús Larrea, a friar from Ecuador."
+   }
+  ]
+ }
+]

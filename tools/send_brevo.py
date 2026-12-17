@@ -34,6 +34,8 @@ LANGS = {
            "list": "Masimera - Italian", "button": "LA LEZIONE DEL GIORNO"},
     "fr": {"file": "lessons_fr.json", "path": "fr", "label": "French",
            "list": "Masimera - French", "button": "LA LEÇON DU JOUR"},
+    "es": {"file": "lessons_es.json", "path": "es", "label": "Spanish",
+           "list": "Masimera - Spanish", "button": "LA LECCIÓN DEL DÍA"},
 }
 TEST_LIST = "Masimera - Test"
 
