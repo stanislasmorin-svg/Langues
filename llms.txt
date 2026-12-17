@@ -1,10 +1,10 @@
 # Masimera
 
-> Masimera is a free website for learning Greek, Italian and French with short daily stories. Every morning it publishes one short lesson per language: a story from the local news or from the country's history, rewritten in simple language, with audio, 24 key words translated (into English and French for Greek and Italian, into English for French), example sentences and a short quiz with words and questions about the text. It takes about 15 minutes a day and keeps you informed about local life.
+> Masimera is a free website for learning Greek, Italian, French and Spanish with short daily stories. Every morning it publishes one short lesson per language: a story from the local news or from the country's history, rewritten in simple language, with audio, 24 key words translated (into English and French for Greek and Italian, into English for French and Spanish), example sentences and a short quiz with words and questions about the text. It takes about 15 minutes a day and keeps you informed about local life.
 
 Site: https://masimera.com/
-Languages taught: Greek (Modern Greek), Italian and French. Explanations in English; word translations in English and French (in English for the French lessons).
-Price: free. A new lesson is published every morning (Greek, Italian and French), with an optional daily email.
+Languages taught: Greek (Modern Greek), Italian, French and Spanish (South American). Explanations in English; word translations in English and French (in English for the French and Spanish lessons).
+Price: free. A new lesson is published every morning (Greek, Italian, French and Spanish), with an optional daily email.
 
 ## Method
 - About 3,000 words cover around 96% of everyday conversation, roughly level B1 (Nation 2006).
@@ -19,6 +19,8 @@ Price: free. A new lesson is published every morning (Greek, Italian and French)
 - [Italian vocabulary](https://masimera.com/it/mots.html): every Italian word from the lessons, in English and French, with example sentences and audio
 - [French of the day](https://masimera.com/fr/): all French lessons, newest first
 - [French vocabulary](https://masimera.com/fr/mots.html): every French word from the lessons, in English, with example sentences and audio
+- [Spanish of the day](https://masimera.com/es/): all Spanish lessons (South American Spanish), newest first
+- [Spanish vocabulary](https://masimera.com/es/mots.html): every Spanish word from the lessons, in English, with example sentences and audio
 - [Most common Greek words](https://masimera.com/gr/common-greek-words.html): the most frequent Greek words from level A1 to B1, with English and French, example sentences and audio
 - [Greek verbs list](https://masimera.com/gr/greek-verbs.html): common Greek verbs in their dictionary form, with English and French, a present-tense example and audio
 - [Masimera vs Duolingo for Greek](https://masimera.com/gr/masimera-vs-duolingo.html): what each one does, levels, audio, price, and how to use both
