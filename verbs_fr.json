@@ -15,6 +15,14 @@
   "fr": "apprendre",
   "en": "to learn"
  },
+ "augmenter": {
+  "fr": "augmenter",
+  "en": "to go up, to increase"
+ },
+ "choisir": {
+  "fr": "choisir",
+  "en": "to choose"
+ },
  "commencer": {
   "fr": "commencer",
   "en": "to start, to begin"
@@ -54,6 +62,10 @@
  "faire appel": {
   "fr": "faire appel",
   "en": "to appeal"
+ },
+ "gagner": {
+  "fr": "gagner",
+  "en": "to win, to earn"
  },
  "garder": {
   "fr": "garder",
@@ -142,6 +154,14 @@
  "répondre": {
   "fr": "répondre",
   "en": "to answer, to reply"
+ },
+ "s'arrêter": {
+  "fr": "s'arrêter",
+  "en": "to stop"
+ },
+ "s'occuper": {
+  "fr": "s'occuper",
+  "en": "to look after, to take care of"
  },
  "se disputer": {
   "fr": "se disputer",

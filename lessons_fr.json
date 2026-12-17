@@ -1786,5 +1786,305 @@
     "quote_en": "First, it was a stage play."
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Péages : qui va payer ?",
+  "title_en": "Motorway tolls: who is going to pay?",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/transports/autoroute/apres-avoir-menace-dune-hausse-de-30-a-60-pourcent-du-prix-des-peages-vinci-autoroutes-demande-a-letat-de-prolonger-ses-concessions-80d3e2a0-f896-11f1-bc35-f5b0b2963f67"
+  },
+  "paragraphs": [
+   "En France, beaucoup d'**autoroutes** (motorways) ne sont pas **gratuites** (free). Les **conducteurs** (drivers) **s'arrêtent** (stop) au **péage** (toll booth) et ils **paient** (pay). Vinci **s'occupe** (looks after) de **plusieurs** (several) grandes autoroutes. C'est une très grande **entreprise** (company).",
+   "Le 1er **février** (February), les **prix** (prices) **vont augmenter** (will go up). L'État **a choisi** (chose) une **hausse** (rise) de 2,5 %. Pour Vinci, ce n'est pas **assez** (enough). **Samedi** (Saturday) dernier, un **journal** (newspaper) **a parlé** (talked) d'une hausse de 30 à 60 %. Mais Vinci n'a jamais confirmé ces **chiffres** (figures).",
+   "Pourquoi cette **dispute** (argument) ? L'État **veut** (wants) une taxe **plus haute** (higher) pour les sociétés d'autoroutes. Vinci n'est pas **d'accord** (in agreement). Un ministre **répond** (answers). Pour lui, les conducteurs ne **doivent** (must) pas payer cette taxe **à la place** (instead) de Vinci.",
+   "Vinci a une **autre** (other) idée. L'entreprise doit rendre ses autoroutes à l'État entre 2032 et 2036. Elle demande à les **garder** (to keep) un **an** (year) **de plus** (more). Elle **peut** (can) aussi aller **devant** (before) un **juge** (judge).",
+   "**Pour l'instant** (for now), le budget de la France n'est pas **encore** (yet) voté. Alors, qui **va gagner** (is going to win) ?"
+  ],
+  "paragraphs_en": [
+   "In France, many motorways are not free. Drivers stop at the toll booth and pay. Vinci looks after several big motorways. It is a very large company.",
+   "On 1 February, prices will go up. The French state chose a rise of 2.5%. For Vinci, that is not enough. Last Saturday, a newspaper talked about a rise of 30 to 60%. But Vinci has never confirmed these figures.",
+   "Why this argument? The state wants a higher tax for motorway companies. Vinci does not agree. A minister answers. In his view, drivers must not pay this tax instead of Vinci.",
+   "Vinci has another idea. The company has to give its motorways back to the state between 2032 and 2036. It is asking to keep them for one more year. It can also go before a judge.",
+   "For now, France's budget has not been voted on yet. So, who is going to win?"
+  ],
+  "lemma": {
+   "s'arrêtent": "s'arrêter",
+   "paient": "payer",
+   "s'occupe": "s'occuper",
+   "vont augmenter": "augmenter",
+   "a choisi": "choisir",
+   "a parlé": "parler",
+   "doivent": "devoir",
+   "garder": "garder",
+   "va gagner": "gagner"
+  },
+  "examples": {
+   "autoroutes": [
+    [
+     "Les autoroutes sont pleines en août.",
+     "The motorways are packed in August."
+    ],
+    [
+     "Je n'aime pas conduire sur les autoroutes.",
+     "I don't like driving on motorways."
+    ]
+   ],
+   "gratuites": [
+    [
+     "Les toilettes sont gratuites ici.",
+     "The toilets are free here."
+    ],
+    [
+     "Les visites sont gratuites le dimanche.",
+     "The tours are free on Sundays."
+    ]
+   ],
+   "conducteurs": [
+    [
+     "Les conducteurs de bus commencent tôt.",
+     "Bus drivers start early."
+    ],
+    [
+     "Certains conducteurs roulent trop vite.",
+     "Some drivers go too fast."
+    ]
+   ],
+   "s'arrêtent": [
+    [
+     "Les voitures s'arrêtent au feu rouge.",
+     "The cars stop at the red light."
+    ],
+    [
+     "Le bus s'arrête devant l'école.",
+     "The bus stops in front of the school."
+    ]
+   ],
+   "paient": [
+    [
+     "Mes amis paient toujours en espèces.",
+     "My friends always pay in cash."
+    ],
+    [
+     "Je paie le café, d'accord ?",
+     "I'll pay for the coffee, OK?"
+    ]
+   ],
+   "s'occupe": [
+    [
+     "Papa s'occupe du dîner ce soir.",
+     "Dad is looking after dinner tonight."
+    ],
+    [
+     "Je m'occupe du chat des voisins.",
+     "I'm looking after the neighbours' cat."
+    ]
+   ],
+   "plusieurs": [
+    [
+     "J'ai plusieurs amis à Lyon.",
+     "I have several friends in Lyon."
+    ],
+    [
+     "Il y a plusieurs cafés dans ma rue.",
+     "There are several cafés on my street."
+    ]
+   ],
+   "entreprise": [
+    [
+     "Elle travaille dans une petite entreprise.",
+     "She works for a small company."
+    ],
+    [
+     "Son entreprise est près de la gare.",
+     "Her company is near the station."
+    ]
+   ],
+   "prix": [
+    [
+     "Les prix sont affichés à l'entrée.",
+     "The prices are displayed at the entrance."
+    ],
+    [
+     "Les prix sont plus bas au marché.",
+     "Prices are lower at the market."
+    ]
+   ],
+   "vont augmenter": [
+    [
+     "Les loyers vont augmenter en janvier.",
+     "Rents will go up in January."
+    ],
+    [
+     "Le prix du pain augmente encore.",
+     "The price of bread is going up again."
+    ]
+   ],
+   "a choisi": [
+    [
+     "Elle a choisi la robe rouge.",
+     "She chose the red dress."
+    ],
+    [
+     "Je choisis un gâteau pour ce soir.",
+     "I'm choosing a cake for tonight."
+    ]
+   ],
+   "assez": [
+    [
+     "Tu as assez mangé ?",
+     "Have you eaten enough?"
+    ],
+    [
+     "Je ne dors pas assez.",
+     "I don't sleep enough."
+    ]
+   ],
+   "journal": [
+    [
+     "Papi lit le journal au café.",
+     "Grandpa reads the newspaper at the café."
+    ],
+    [
+     "Où est le journal d'hier ?",
+     "Where is yesterday's newspaper?"
+    ]
+   ],
+   "a parlé": [
+    [
+     "Il a parlé de ses vacances.",
+     "He talked about his holidays."
+    ],
+    [
+     "Je parle souvent avec ma voisine.",
+     "I often talk with my neighbour."
+    ]
+   ],
+   "d'accord": [
+    [
+     "Je suis d'accord avec toi.",
+     "I agree with you."
+    ],
+    [
+     "Mes parents ne sont pas d'accord.",
+     "My parents don't agree."
+    ]
+   ],
+   "doivent": [
+    [
+     "Les enfants doivent dormir maintenant.",
+     "The children must sleep now."
+    ],
+    [
+     "Je dois partir dans cinq minutes.",
+     "I must leave in five minutes."
+    ]
+   ],
+   "autre": [
+    [
+     "Tu veux un autre café ?",
+     "Do you want another coffee?"
+    ],
+    [
+     "On prend une autre route.",
+     "We're taking another road."
+    ]
+   ],
+   "garder": [
+    [
+     "Tu peux garder la monnaie.",
+     "You can keep the change."
+    ],
+    [
+     "Je garde toujours mes vieux livres.",
+     "I always keep my old books."
+    ]
+   ],
+   "an": [
+    [
+     "Elle part un an au Japon.",
+     "She's going to Japan for a year."
+    ],
+    [
+     "Leur bébé a déjà un an.",
+     "Their baby is already one year old."
+    ]
+   ],
+   "va gagner": [
+    [
+     "Notre équipe va gagner ce soir.",
+     "Our team is going to win tonight."
+    ],
+    [
+     "Je gagne toujours aux cartes.",
+     "I always win at cards."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "gratuites",
+    "gr": "gratuites",
+    "en": "free",
+    "fr": ""
+   },
+   {
+    "word": "conducteurs",
+    "gr": "conducteurs",
+    "en": "drivers",
+    "fr": ""
+   },
+   {
+    "word": "s'arrêtent",
+    "gr": "s'arrêter",
+    "en": "to stop",
+    "fr": ""
+   },
+   {
+    "word": "s'occupe",
+    "gr": "s'occuper",
+    "en": "to look after",
+    "fr": ""
+   },
+   {
+    "word": "va gagner",
+    "gr": "gagner",
+    "en": "to win",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Où s'arrêtent les conducteurs ?",
+    "choices": [
+     "Au péage",
+     "À la piscine",
+     "Sur la Lune"
+    ],
+    "quote": "Les conducteurs s'arrêtent au péage et ils paient.",
+    "quote_en": "Drivers stop at the toll booth and pay."
+   },
+   {
+    "q": "Quelle hausse l'État a-t-il choisie ?",
+    "choices": [
+     "2,5 %",
+     "500 %",
+     "900 %"
+    ],
+    "quote": "L'État a choisi une hausse de 2,5 %.",
+    "quote_en": "The French state chose a rise of 2.5%."
+   },
+   {
+    "q": "Combien de temps de plus veut l'entreprise ?",
+    "choices": [
+     "Un an",
+     "Dix minutes",
+     "Mille ans"
+    ],
+    "quote": "Elle demande à les garder un an de plus.",
+    "quote_en": "It is asking to keep them for one more year."
+   }
+  ]
  }
 ]
