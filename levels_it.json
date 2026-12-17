@@ -35,6 +35,10 @@
   "base": "Insieme",
   "level": "A1"
  },
+ "Invece": {
+  "base": "Invece",
+  "level": "A1"
+ },
  "Lasciò": {
   "base": "lasciare",
   "level": "A1"
@@ -95,6 +99,10 @@
   "base": "Perciò",
   "level": "A2"
  },
+ "Prima": {
+  "base": "Prima",
+  "level": "A1"
+ },
  "Resta": {
   "base": "restare",
   "level": "A1"
@@ -153,6 +161,10 @@
  },
  "accoglie": {
   "base": "accogliere",
+  "level": "A1"
+ },
+ "accordo": {
+  "base": "accordo",
   "level": "A1"
  },
  "acquisti": {
@@ -418,6 +430,10 @@
  "bella": {
   "base": "bello",
   "level": "A1"
+ },
+ "benzina": {
+  "base": "benzina",
+  "level": "C1"
  },
  "bianco": {
   "base": "bianco",
@@ -907,6 +923,10 @@
   "base": "domenica",
   "level": "A1"
  },
+ "dopo": {
+  "base": "dopo",
+  "level": "A1"
+ },
  "dura": {
   "base": "durare",
   "level": "A2"
@@ -968,6 +988,10 @@
   "level": "A1"
  },
  "fabbrica": {
+  "base": "fabbrica",
+  "level": "B1"
+ },
+ "fabbriche": {
   "base": "fabbrica",
   "level": "B1"
  },
@@ -1623,6 +1647,10 @@
   "base": "neonato",
   "level": "C2"
  },
+ "niente": {
+  "base": "niente",
+  "level": "A1"
+ },
  "noci": {
   "base": "noce",
   "level": "C2"
@@ -2095,6 +2123,10 @@
   "base": "quadro",
   "level": "A1"
  },
+ "qualche": {
+  "base": "qualche",
+  "level": "A1"
+ },
  "quartiere": {
   "base": "quartiere",
   "level": "A2"
@@ -2150,6 +2182,10 @@
  "regista": {
   "base": "regista",
   "level": "A2"
+ },
+ "regola": {
+  "base": "regola",
+  "level": "A1"
  },
  "regole": {
   "base": "regola",
@@ -2286,6 +2322,10 @@
  "sbaglia": {
   "base": "sbagliare",
   "level": "A2"
+ },
+ "scalda": {
+  "base": "scaldare",
+  "level": "C2+"
  },
  "scarpe": {
   "base": "scarpa",
@@ -2743,6 +2783,10 @@
   "base": "trovare",
   "level": "A1"
  },
+ "trovare": {
+  "base": "trovare",
+  "level": "A1"
+ },
  "trovarono": {
   "base": "trovare",
   "level": "A1"
@@ -2820,6 +2864,10 @@
   "level": "C1"
  },
  "vende": {
+  "base": "vendere",
+  "level": "A2"
+ },
+ "vendere": {
   "base": "vendere",
   "level": "A2"
  },
@@ -2922,6 +2970,10 @@
  "volta": {
   "base": "volta",
   "level": "A1"
+ },
+ "votano": {
+  "base": "votare",
+  "level": "A2"
  },
  "votato": {
   "base": "votare",
