@@ -47,6 +47,10 @@
   "base": "Selon",
   "level": "A1"
  },
+ "a choisi": {
+  "base": "choisir",
+  "level": "A1"
+ },
  "a compris": {
   "base": "comprendre",
   "level": "A1"
@@ -62,6 +66,10 @@
  "a fait appel": {
   "base": "faire appel",
   "level": "C2+"
+ },
+ "a parlé": {
+  "base": "parler",
+  "level": "A1"
  },
  "a réparé": {
   "base": "réparer",
@@ -79,6 +87,10 @@
   "base": "amende",
   "level": "B2"
  },
+ "an": {
+  "base": "an",
+  "level": "A1"
+ },
  "ancien": {
   "base": "ancien",
   "level": "A1"
@@ -93,6 +105,18 @@
  },
  "argent": {
   "base": "argent",
+  "level": "A1"
+ },
+ "assez": {
+  "base": "assez",
+  "level": "A1"
+ },
+ "autoroutes": {
+  "base": "autoroute",
+  "level": "A2"
+ },
+ "autre": {
+  "base": "autre",
   "level": "A1"
  },
  "billet": {
@@ -127,6 +151,10 @@
   "base": "comprendre",
   "level": "A1"
  },
+ "conducteurs": {
+  "base": "conducteur",
+  "level": "A2"
+ },
  "connu": {
   "base": "connu",
   "level": "B2"
@@ -141,6 +169,10 @@
  },
  "coûte": {
   "base": "coûter",
+  "level": "A1"
+ },
+ "d'accord": {
+  "base": "d'accord",
   "level": "A1"
  },
  "demande": {
@@ -159,12 +191,20 @@
   "base": "devoir",
   "level": "A1"
  },
+ "doivent": {
+  "base": "devoir",
+  "level": "A1"
+ },
  "donner": {
   "base": "donner",
   "level": "A1"
  },
  "drôle": {
   "base": "drôle",
+  "level": "A1"
+ },
+ "entreprise": {
+  "base": "entreprise",
   "level": "A1"
  },
  "est mort": {
@@ -175,12 +215,20 @@
   "base": "famille",
   "level": "A1"
  },
+ "garder": {
+  "base": "garder",
+  "level": "A1"
+ },
  "gare": {
   "base": "gare",
   "level": "A1"
  },
  "glace": {
   "base": "glace",
+  "level": "A1"
+ },
+ "gratuites": {
+  "base": "gratuit",
   "level": "A1"
  },
  "histoire": {
@@ -194,6 +242,10 @@
  "jouet": {
   "base": "jouet",
   "level": "A2"
+ },
+ "journal": {
+  "base": "journal",
+  "level": "A1"
  },
  "juges": {
   "base": "juge",
@@ -279,6 +331,10 @@
   "base": "ouvrir",
   "level": "A1"
  },
+ "paient": {
+  "base": "payer",
+  "level": "A2"
+ },
  "parler": {
   "base": "parler",
   "level": "A1"
@@ -323,6 +379,10 @@
   "base": "pleuvoir",
   "level": "A1"
  },
+ "plusieurs": {
+  "base": "plusieurs",
+  "level": "A1"
+ },
  "pouvaient": {
   "base": "pouvoir",
   "level": "A1"
@@ -330,6 +390,10 @@
  "preuves": {
   "base": "preuve",
   "level": "B1"
+ },
+ "prix": {
+  "base": "prix",
+  "level": "A1"
  },
  "préparent": {
   "base": "préparer",
@@ -374,6 +438,14 @@
  "répondent": {
   "base": "répondre",
   "level": "A1"
+ },
+ "s'arrêtent": {
+  "base": "s'arrêter",
+  "level": "C2+"
+ },
+ "s'occupe": {
+  "base": "s'occuper",
+  "level": "C2+"
  },
  "se disputent": {
   "base": "se disputer",
@@ -435,6 +507,10 @@
   "base": "tête",
   "level": "A1"
  },
+ "va gagner": {
+  "base": "gagner",
+  "level": "A1"
+ },
  "venaient": {
   "base": "venir",
   "level": "A1"
@@ -469,6 +545,10 @@
  },
  "vitesse": {
   "base": "vitesse",
+  "level": "B1"
+ },
+ "vont augmenter": {
+  "base": "augmenter",
   "level": "B1"
  },
  "équipe": {
