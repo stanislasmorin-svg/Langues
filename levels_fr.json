@@ -71,6 +71,14 @@
   "base": "parler",
   "level": "A1"
  },
+ "a prêté": {
+  "base": "prêter",
+  "level": "A1"
+ },
+ "a raconté": {
+  "base": "raconter",
+  "level": "A1"
+ },
  "a réparé": {
   "base": "réparer",
   "level": "B1"
@@ -123,6 +131,10 @@
   "base": "billet",
   "level": "A1"
  },
+ "bruit": {
+  "base": "bruit",
+  "level": "A1"
+ },
  "bureau": {
   "base": "bureau",
   "level": "A1"
@@ -154,6 +166,10 @@
  "conducteurs": {
   "base": "conducteur",
   "level": "A2"
+ },
+ "connaît": {
+  "base": "connaître",
+  "level": "A1"
  },
  "connu": {
   "base": "connu",
@@ -203,6 +219,10 @@
   "base": "drôle",
   "level": "A1"
  },
+ "enfants": {
+  "base": "enfant",
+  "level": "A1"
+ },
  "entreprise": {
   "base": "entreprise",
   "level": "A1"
@@ -211,8 +231,32 @@
   "base": "mourir",
   "level": "A1"
  },
+ "est morte": {
+  "base": "mourir",
+  "level": "A1"
+ },
+ "est revenue": {
+  "base": "revenir",
+  "level": "A1"
+ },
  "familles": {
   "base": "famille",
+  "level": "A1"
+ },
+ "fils": {
+  "base": "fil",
+  "level": "B1"
+ },
+ "fière": {
+  "base": "fièr",
+  "level": "B1"
+ },
+ "frère": {
+  "base": "frère",
+  "level": "A1"
+ },
+ "gardait": {
+  "base": "garder",
   "level": "A1"
  },
  "garder": {
@@ -233,6 +277,14 @@
  },
  "histoire": {
   "base": "histoire",
+  "level": "A1"
+ },
+ "immeuble": {
+  "base": "immeuble",
+  "level": "A1"
+ },
+ "jouait": {
+  "base": "jouer",
   "level": "A1"
  },
  "joue": {
@@ -266,6 +318,10 @@
  "lune": {
   "base": "lune",
   "level": "A2"
+ },
+ "lunettes": {
+  "base": "lunette",
+  "level": "C1"
  },
  "mal": {
   "base": "mal",
@@ -317,6 +373,10 @@
  },
  "ont perdu": {
   "base": "perdre",
+  "level": "A1"
+ },
+ "ont répété": {
+  "base": "répéter",
   "level": "A1"
  },
  "ont vu": {
@@ -399,6 +459,10 @@
   "base": "préparer",
   "level": "A1"
  },
+ "publie": {
+  "base": "publier",
+  "level": "A1"
+ },
  "père": {
   "base": "père",
   "level": "A1"
@@ -455,6 +519,10 @@
   "base": "se réchauffer",
   "level": "C2+"
  },
+ "seule": {
+  "base": "seul",
+  "level": "A1"
+ },
  "seuls": {
   "base": "seul",
   "level": "A1"
@@ -469,6 +537,10 @@
  },
  "sont allés": {
   "base": "aller",
+  "level": "A1"
+ },
+ "sourit": {
+  "base": "sourire",
   "level": "A1"
  },
  "sous": {
@@ -550,6 +622,10 @@
  "vont augmenter": {
   "base": "augmenter",
   "level": "B1"
+ },
+ "écoles": {
+  "base": "école",
+  "level": "A1"
  },
  "équipe": {
   "base": "équipe",
