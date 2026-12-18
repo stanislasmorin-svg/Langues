@@ -27,6 +27,10 @@
   "base": "guardare",
   "level": "A1"
  },
+ "Ha vinto": {
+  "base": "vincere",
+  "level": "A1"
+ },
  "Hanno cominciato": {
   "base": "cominciare",
   "level": "A1"
@@ -240,6 +244,10 @@
   "level": "B1"
  },
  "ama": {
+  "base": "amare",
+  "level": "A1"
+ },
+ "amano": {
   "base": "amare",
   "level": "A1"
  },
@@ -1155,6 +1163,10 @@
   "base": "gentile",
   "level": "B2"
  },
+ "ghiaccio": {
+  "base": "ghiaccio",
+  "level": "C1"
+ },
  "giardini": {
   "base": "giardino",
   "level": "B1"
@@ -1289,6 +1301,10 @@
  },
  "ha chiamato": {
   "base": "chiamare",
+  "level": "A1"
+ },
+ "ha giocato": {
+  "base": "giocare",
   "level": "A1"
  },
  "ha letto": {
@@ -1987,6 +2003,10 @@
   "base": "povero",
   "level": "A2"
  },
+ "preferisce": {
+  "base": "preferire",
+  "level": "A2"
+ },
  "preferivano": {
   "base": "preferire",
   "level": "A2"
@@ -2543,6 +2563,10 @@
   "base": "solo",
   "level": "A1"
  },
+ "sono andate": {
+  "base": "andare",
+  "level": "A1"
+ },
  "sopra": {
   "base": "sopra",
   "level": "A1"
@@ -2607,6 +2631,10 @@
   "base": "sposare",
   "level": "B1"
  },
+ "squadra": {
+  "base": "squadra",
+  "level": "A2"
+ },
  "squadre": {
   "base": "squadra",
   "level": "A2"
@@ -2630,6 +2658,10 @@
  "statue": {
   "base": "statua",
   "level": "C1"
+ },
+ "stesso": {
+  "base": "stesso",
+  "level": "A1"
  },
  "stipendi": {
   "base": "stipendio",
@@ -2968,6 +3000,10 @@
   "level": "B1"
  },
  "volta": {
+  "base": "volta",
+  "level": "A1"
+ },
+ "volte": {
   "base": "volta",
   "level": "A1"
  },
