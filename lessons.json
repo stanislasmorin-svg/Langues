@@ -25673,5 +25673,383 @@
     "quote_en": "However, it will give the two million by Monday."
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Το Μαρτίν της Κυψέλης άνοιξε ξανά",
+  "title_fr": "Le Martin de Kypseli a rouvert",
+  "title_en": "Martin in Kypseli has reopened",
+  "source": {
+   "name": "Το Βήμα",
+   "url": "https://www.tovima.gr/2026/12/17/elliniki-kouzina/to-martin-tis-kypselis-ena-apo-ta-pio-glyka-kommatia-tis-zois-mas/"
+  },
+  "paragraphs": [
+   "Στην Κυψέλη, στην **πλατεία** (square) Αμερικής, υπάρχει ένα παλιό **ζαχαροπλαστείο** (pastry shop). **Λέγεται** (it is called) Μαρτίν. **Άνοιξε** (it opened) το 1969. Το άνοιξε ο κύριος Δημήτρης Πειρουνίδης. **Μεγάλωσε** (he grew up) στην Ξάνθη. Εκεί **έμαθε** (he learned) να κάνει **γλυκά** (sweets).",
+   "Πολλοί **διάσημοι** (famous) **πελάτες** (customers) **αγόραζαν** (used to buy) γλυκά εδώ. Η Ρένα Βλαχοπούλου και ο Στέλιος Καζαντζίδης ήταν δύο από αυτούς. Το μαγαζί είχε **καριόκα** (karioka, a chocolate sweet) και **τσουρέκι** (sweet Easter bread).",
+   "Τον **Αύγουστο** (August) ο κύριος Δημήτρης **πέθανε** (died) **ξαφνικά** (suddenly). Το μαγαζί **έκλεισε** (closed). Η **κόρη** (daughter) του, η Ειρήνη, **ζούσε** (lived) στην Ικαρία. Γύρισε στην Αθήνα. Στις 26 Οκτωβρίου, τη **γιορτή** (name day) του πατέρα της, το Μαρτίν άνοιξε **ξανά** (again).",
+   "Η Ειρήνη **κράτησε** (kept) τα παλιά **χρώματα** (colours) και τον παλιό **φούρνο** (oven). Δεν **θέλει** (she wants) **καινούργιο** (new) **μίξερ** (mixer). «Αυτό το μηχάνημα είναι σκυλί», **λέει** (she says). Θέλει να πει ότι είναι πολύ **δυνατό** (strong).",
+   "Τώρα **φτιάχνει** (she makes) καριόκες, τσουρέκια και **σοκολατάκια** (little chocolates). Για τα **Χριστούγεννα** (Christmas) έχει **μελομακάρονα** (honey cookies) και **κουραμπιέδες** (butter cookies). **Αργότερα** (later) **θα φτιάξει** (she will make) ξανά και **νουγκά** (nougat)."
+  ],
+  "paragraphs_en": [
+   "In Kypseli, on Amerikis Square, there is an old pastry shop. It is called Martin. It opened in 1969. Mr Dimitris Peirounidis opened it. He grew up in Xanthi. There he learned to make sweets.",
+   "Many famous customers used to buy sweets here. Rena Vlachopoulou and Stelios Kazantzidis were two of them. The shop had karioka and tsoureki.",
+   "In August Mr Dimitris died suddenly. The shop closed. His daughter, Eirini, lived on Ikaria. She came back to Athens. On 26 October, her father's name day, Martin opened again.",
+   "Eirini kept the old colours and the old oven. She does not want a new mixer. \"This machine is a dog,\" she says. She means that it is very strong.",
+   "Now she makes kariokas, tsourekia and little chocolates. For Christmas she has melomakarona and kourabiedes. Later she will make nougat again too."
+  ],
+  "fr": {
+   "πλατεία": "place",
+   "ζαχαροπλαστείο": "pâtisserie",
+   "Λέγεται": "il s'appelle",
+   "Άνοιξε": "il a ouvert",
+   "Μεγάλωσε": "il a grandi",
+   "έμαθε": "il a appris",
+   "γλυκά": "gâteaux, douceurs",
+   "διάσημοι": "célèbres",
+   "πελάτες": "clients",
+   "αγόραζαν": "ils achetaient",
+   "καριόκα": "karioka (douceur au chocolat)",
+   "τσουρέκι": "tsoureki (brioche tressée)",
+   "Αύγουστο": "août",
+   "πέθανε": "il est mort",
+   "ξαφνικά": "soudain, brusquement",
+   "έκλεισε": "il a fermé",
+   "κόρη": "fille",
+   "ζούσε": "elle vivait",
+   "γιορτή": "fête (du prénom)",
+   "ξανά": "de nouveau",
+   "κράτησε": "elle a gardé",
+   "χρώματα": "couleurs",
+   "φούρνο": "four",
+   "θέλει": "elle veut",
+   "καινούργιο": "nouveau, neuf",
+   "μίξερ": "batteur, mixeur",
+   "λέει": "elle dit",
+   "δυνατό": "solide, puissant",
+   "φτιάχνει": "elle fait, elle prépare",
+   "σοκολατάκια": "petits chocolats",
+   "Χριστούγεννα": "Noël",
+   "μελομακάρονα": "melomakarona (biscuits au miel)",
+   "κουραμπιέδες": "kourabiedes (sablés au beurre)",
+   "Αργότερα": "plus tard",
+   "θα φτιάξει": "elle fera",
+   "νουγκά": "nougat"
+  },
+  "lemma": {
+   "Άνοιξε": "ανοίγω",
+   "Μεγάλωσε": "μεγαλώνω",
+   "έμαθε": "μαθαίνω",
+   "αγόραζαν": "αγοράζω",
+   "έκλεισε": "κλείνω",
+   "ζούσε": "ζω",
+   "κράτησε": "κρατάω",
+   "φτιάχνει": "φτιάχνω"
+  },
+  "examples": {
+   "ζαχαροπλαστείο": [
+    [
+     "Το ζαχαροπλαστείο κλείνει στις δέκα.",
+     "The pastry shop closes at ten.",
+     "La pâtisserie ferme à dix heures."
+    ],
+    [
+     "Πάμε στο ζαχαροπλαστείο για γλυκό;",
+     "Shall we go to the pastry shop for something sweet?",
+     "On va à la pâtisserie prendre un gâteau ?"
+    ]
+   ],
+   "Άνοιξε": [
+    [
+     "Άνοιξε ένα νέο καφέ στη γειτονιά.",
+     "A new café opened in the neighbourhood.",
+     "Un nouveau café a ouvert dans le quartier."
+    ],
+    [
+     "Κάθε πρωί ανοίγω το παράθυρο.",
+     "Every morning I open the window.",
+     "Chaque matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "Μεγάλωσε": [
+    [
+     "Μεγάλωσε σε ένα μικρό χωριό.",
+     "He grew up in a small village.",
+     "Il a grandi dans un petit village."
+    ],
+    [
+     "Τώρα μεγαλώνω δύο παιδιά μόνη μου.",
+     "Now I'm raising two children on my own.",
+     "En ce moment, j'élève seule deux enfants."
+    ]
+   ],
+   "έμαθε": [
+    [
+     "Ο Νίκος έμαθε να οδηγεί φέτος.",
+     "Nikos learned to drive this year.",
+     "Nikos a appris à conduire cette année."
+    ],
+    [
+     "Τώρα μαθαίνω ιταλικά στο σπίτι.",
+     "Now I am learning Italian at home.",
+     "En ce moment, j'apprends l'italien à la maison."
+    ]
+   ],
+   "γλυκά": [
+    [
+     "Τα γλυκά είναι στο τραπέζι.",
+     "The sweets are on the table.",
+     "Les gâteaux sont sur la table."
+    ],
+    [
+     "Δεν τρώω γλυκά το βράδυ.",
+     "I don't eat sweets in the evening.",
+     "Je ne mange pas de sucreries le soir."
+    ]
+   ],
+   "πελάτες": [
+    [
+     "Οι πελάτες περιμένουν στην ουρά.",
+     "The customers are waiting in line.",
+     "Les clients font la queue."
+    ],
+    [
+     "Το καφενείο έχει πολλούς πελάτες.",
+     "The café has a lot of customers.",
+     "Le café a beaucoup de clients."
+    ]
+   ],
+   "αγόραζαν": [
+    [
+     "Οι γονείς μου αγόραζαν ψωμί εδώ.",
+     "My parents used to buy bread here.",
+     "Mes parents achetaient leur pain ici."
+    ],
+    [
+     "Κάθε μέρα αγοράζω φρέσκο ψωμί.",
+     "Every day I buy fresh bread.",
+     "Tous les jours, j'achète du pain frais."
+    ]
+   ],
+   "έκλεισε": [
+    [
+     "Το σούπερ μάρκετ έκλεισε νωρίς σήμερα.",
+     "The supermarket closed early today.",
+     "Le supermarché a fermé tôt aujourd'hui."
+    ],
+    [
+     "Πάντα κλείνω την πόρτα με κλειδί.",
+     "I always lock the door.",
+     "Je ferme toujours la porte à clé."
+    ]
+   ],
+   "κόρη": [
+    [
+     "Η κόρη μου πάει σχολείο.",
+     "My daughter goes to school.",
+     "Ma fille va à l'école."
+    ],
+    [
+     "Η κόρη της γειτόνισσας είναι γιατρός.",
+     "The neighbour's daughter is a doctor.",
+     "La fille de la voisine est médecin."
+    ]
+   ],
+   "ζούσε": [
+    [
+     "Η γιαγιά μου ζούσε σε χωριό.",
+     "My grandmother lived in a village.",
+     "Ma grand-mère vivait dans un village."
+    ],
+    [
+     "Τώρα ζω στην Αθήνα.",
+     "Now I live in Athens.",
+     "Maintenant, je vis à Athènes."
+    ]
+   ],
+   "γιορτή": [
+    [
+     "Σήμερα είναι η γιορτή μου!",
+     "Today is my name day!",
+     "Aujourd'hui, c'est ma fête !"
+    ],
+    [
+     "Χρόνια πολλά για τη γιορτή σου!",
+     "Happy name day!",
+     "Bonne fête !"
+    ]
+   ],
+   "ξανά": [
+    [
+     "Έλα ξανά αύριο το πρωί.",
+     "Come again tomorrow morning.",
+     "Reviens demain matin."
+    ],
+    [
+     "Το λεωφορείο άργησε ξανά σήμερα.",
+     "The bus was late again today.",
+     "Le bus était encore en retard aujourd'hui."
+    ]
+   ],
+   "κράτησε": [
+    [
+     "Η Άννα κράτησε μια θέση για μένα.",
+     "Anna kept a seat for me.",
+     "Anna m'a gardé une place."
+    ],
+    [
+     "Πάντα κρατάω ομπρέλα στην τσάντα.",
+     "I always keep an umbrella in my bag.",
+     "Je garde toujours un parapluie dans mon sac."
+    ]
+   ],
+   "χρώματα": [
+    [
+     "Μου αρέσουν τα ζωηρά χρώματα.",
+     "I like bright colours.",
+     "J'aime les couleurs vives."
+    ],
+    [
+     "Τα χρώματα του δωματίου είναι ωραία.",
+     "The colours of the room are nice.",
+     "Les couleurs de la chambre sont jolies."
+    ]
+   ],
+   "φούρνο": [
+    [
+     "Βάλε το φαγητό στον φούρνο.",
+     "Put the food in the oven.",
+     "Mets le plat au four."
+    ],
+    [
+     "Ψήνω ψάρι στον φούρνο.",
+     "I'm baking fish in the oven.",
+     "Je fais cuire du poisson au four."
+    ]
+   ],
+   "καινούργιο": [
+    [
+     "Θέλω καινούργιο κινητό τηλέφωνο.",
+     "I want a new mobile phone.",
+     "Je veux un nouveau téléphone portable."
+    ],
+    [
+     "Αυτό το παλτό είναι καινούργιο.",
+     "This coat is new.",
+     "Ce manteau est neuf."
+    ]
+   ],
+   "φτιάχνει": [
+    [
+     "Η μαμά φτιάχνει καφέ για όλους.",
+     "Mum is making coffee for everyone.",
+     "Maman fait du café pour tout le monde."
+    ],
+    [
+     "Το Σάββατο φτιάχνω πίτσα στο σπίτι.",
+     "On Saturday I make pizza at home.",
+     "Le samedi, je fais une pizza à la maison."
+    ]
+   ],
+   "Χριστούγεννα": [
+    [
+     "Τα Χριστούγεννα πάμε στο χωριό.",
+     "At Christmas we go to the village.",
+     "À Noël, on va au village."
+    ],
+    [
+     "Καλά Χριστούγεννα σε όλους σας!",
+     "Merry Christmas to all of you!",
+     "Joyeux Noël à vous tous !"
+    ]
+   ],
+   "Αργότερα": [
+    [
+     "Αργότερα θα πάμε για φαγητό.",
+     "Later we will go out to eat.",
+     "Plus tard, on ira manger."
+    ],
+    [
+     "Αργότερα θα σε πάρω τηλέφωνο.",
+     "I'll call you later.",
+     "Je t'appellerai plus tard."
+    ]
+   ],
+   "ξαφνικά": [
+    [
+     "Άρχισε να βρέχει ξαφνικά.",
+     "It suddenly started to rain.",
+     "Il s'est mis à pleuvoir tout à coup."
+    ],
+    [
+     "Το φως έσβησε ξαφνικά.",
+     "The light suddenly went out.",
+     "La lumière s'est éteinte d'un coup."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ζαχαροπλαστείο",
+    "gr": "ζαχαροπλαστείο",
+    "en": "pastry shop",
+    "fr": "pâtisserie"
+   },
+   {
+    "word": "φούρνο",
+    "gr": "φούρνο",
+    "en": "oven",
+    "fr": "four"
+   },
+   {
+    "word": "κράτησε",
+    "gr": "κρατάω",
+    "en": "to keep",
+    "fr": "garder"
+   },
+   {
+    "word": "έμαθε",
+    "gr": "μαθαίνω",
+    "en": "to learn",
+    "fr": "apprendre"
+   },
+   {
+    "word": "έκλεισε",
+    "gr": "κλείνω",
+    "en": "to close",
+    "fr": "fermer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε άνοιξε το Μαρτίν;",
+    "choices": [
+     "Το 1969",
+     "Το 1492",
+     "Το 2090"
+    ],
+    "quote": "Άνοιξε το 1969.",
+    "quote_en": "It opened in 1969."
+   },
+   {
+    "q": "Πού ζούσε η Ειρήνη;",
+    "choices": [
+     "Στην Ικαρία",
+     "Στο φεγγάρι",
+     "Μέσα στον φούρνο"
+    ],
+    "quote": "Η κόρη του, η Ειρήνη, ζούσε στην Ικαρία.",
+    "quote_en": "His daughter, Eirini, lived on Ikaria."
+   },
+   {
+    "q": "Τι έχει το Μαρτίν για τα Χριστούγεννα;",
+    "choices": [
+     "Μελομακάρονα και κουραμπιέδες",
+     "Τηγανητές πατάτες",
+     "Σούσι με ψάρι"
+    ],
+    "quote": "Για τα Χριστούγεννα έχει μελομακάρονα και κουραμπιέδες.",
+    "quote_en": "For Christmas she has melomakarona and kourabiedes."
+   }
+  ]
  }
 ]

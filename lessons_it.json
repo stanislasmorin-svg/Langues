@@ -17722,5 +17722,381 @@
     "quote_en": "First, the Parliament has to talk with the governments of the countries."
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Bolzano, la città dell'hockey",
+  "title_fr": "Bolzano, la ville du hockey",
+  "title_en": "Bolzano, the hockey city",
+  "source": {
+   "name": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/16/bolzano-hockeytown-val-pusteria-ice/"
+  },
+  "paragraphs": [
+   "Bolzano è una **città** (city) nel **nord** (north) dell'Italia. In Italia **quasi** (almost) tutti **amano** (love) il **calcio** (football). Ma a Bolzano la gente **preferisce** (prefers) l'hockey su **ghiaccio** (ice).",
+   "**Domenica** (Sunday) 13 dicembre il Bolzano **ha giocato** (played) contro il Val Pusteria. **Ha vinto** (it won) 5 a 3. Nel **palazzetto** (indoor arena) c'erano quasi 7.000 **tifosi** (fans). Lo **stesso** (same) giorno, circa 5.000 **persone** (people) **sono andate** (went) allo **stadio** (stadium) per una **partita** (match) di calcio.",
+   "La **squadra** (team) di hockey è nata nel 1933. È la squadra italiana con più vittorie. **Gioca** (it plays) in un **campionato** (league) con molte squadre **austriache** (Austrian). L'ha vinto due **volte** (times), nel 2014 e nel 2018.",
+   "A Bolzano si parlano due **lingue** (languages): il tedesco e l'italiano. Negli anni Sessanta l'hockey **univa** (brought together) le persone. Chi parlava tedesco e chi parlava italiano **tifavano** (cheered) **insieme** (together).",
+   "I tifosi **preparano** (prepare) **cori** (chants) e grandi **disegni** (pictures) colorati. **Fuori** (outside) dal palazzetto c'è un **murale** (mural) per Gino Pasqualotto, un **giocatore** (player) molto **amato** (loved). La **passione** (passion) per l'hockey passa dai **genitori** (parents) ai **figli** (children)."
+  ],
+  "paragraphs_en": [
+   "Bolzano is a city in the north of Italy. In Italy almost everyone loves football. But in Bolzano people prefer ice hockey.",
+   "On Sunday 13 December Bolzano played against Val Pusteria. It won 5 to 3. In the arena there were almost 7,000 fans. On the same day, about 5,000 people went to the stadium for a football match.",
+   "The hockey team was founded in 1933. It is the Italian team with the most wins. It plays in a league with many Austrian teams. The club has won it twice, in 2014 and in 2018.",
+   "In Bolzano two languages are spoken: German and Italian. In the 1960s hockey brought people together. People who spoke German and people who spoke Italian cheered together.",
+   "The fans prepare chants and big colourful pictures. Outside the arena there is a mural for Gino Pasqualotto, a much-loved player. The passion for hockey passes from parents to children."
+  ],
+  "fr": {
+   "città": "ville",
+   "nord": "nord",
+   "quasi": "presque",
+   "amano": "ils aiment",
+   "calcio": "football",
+   "preferisce": "préfère",
+   "ghiaccio": "glace",
+   "Domenica": "dimanche",
+   "ha giocato": "a joué",
+   "Ha vinto": "il a gagné",
+   "palazzetto": "patinoire, salle des sports",
+   "tifosi": "supporters",
+   "stesso": "même",
+   "persone": "personnes, gens",
+   "sono andate": "sont allées",
+   "stadio": "stade",
+   "partita": "match",
+   "squadra": "équipe",
+   "Gioca": "elle joue",
+   "campionato": "championnat",
+   "austriache": "autrichiennes",
+   "volte": "fois",
+   "lingue": "langues",
+   "univa": "rassemblait",
+   "tifavano": "encourageaient (leur équipe)",
+   "insieme": "ensemble",
+   "preparano": "ils préparent",
+   "cori": "chants",
+   "disegni": "dessins, images",
+   "Fuori": "dehors, devant",
+   "murale": "fresque murale",
+   "giocatore": "joueur",
+   "amato": "aimé",
+   "passione": "passion",
+   "genitori": "parents",
+   "figli": "enfants"
+  },
+  "lemma": {
+   "amano": "amare",
+   "preferisce": "preferire",
+   "ha giocato": "giocare",
+   "Ha vinto": "vincere",
+   "sono andate": "andare",
+   "preparano": "preparare"
+  },
+  "examples": {
+   "città": [
+    [
+     "La mia città è molto tranquilla.",
+     "My city is very quiet.",
+     "Ma ville est très calme."
+    ],
+    [
+     "Vivo in una città piccola.",
+     "I live in a small town.",
+     "J'habite dans une petite ville."
+    ]
+   ],
+   "quasi": [
+    [
+     "Sono quasi le otto.",
+     "It's almost eight o'clock.",
+     "Il est presque huit heures."
+    ],
+    [
+     "Il treno è quasi pieno.",
+     "The train is almost full.",
+     "Le train est presque plein."
+    ]
+   ],
+   "amano": [
+    [
+     "I bambini amano il gelato.",
+     "Children love ice cream.",
+     "Les enfants adorent la glace."
+    ],
+    [
+     "Io amo il caffè la mattina.",
+     "I love coffee in the morning.",
+     "J'adore le café le matin."
+    ]
+   ],
+   "calcio": [
+    [
+     "Stasera guardiamo il calcio in TV.",
+     "Tonight we're watching football on TV.",
+     "Ce soir, on regarde le foot à la télé."
+    ],
+    [
+     "Mio figlio gioca a calcio.",
+     "My son plays football.",
+     "Mon fils joue au foot."
+    ]
+   ],
+   "preferisce": [
+    [
+     "Mia madre preferisce il tè.",
+     "My mother prefers tea.",
+     "Ma mère préfère le thé."
+    ],
+    [
+     "Io preferisco andare a piedi.",
+     "I prefer to walk.",
+     "Je préfère y aller à pied."
+    ]
+   ],
+   "ghiaccio": [
+    [
+     "Un caffè con ghiaccio, per favore.",
+     "An iced coffee, please.",
+     "Un café avec des glaçons, s'il vous plaît."
+    ],
+    [
+     "Attenzione, c'è ghiaccio sulla strada.",
+     "Careful, there's ice on the road.",
+     "Attention, il y a du verglas sur la route."
+    ]
+   ],
+   "ha giocato": [
+    [
+     "Ieri Marco ha giocato a tennis.",
+     "Yesterday Marco played tennis.",
+     "Hier, Marco a joué au tennis."
+    ],
+    [
+     "Il sabato gioco a carte con gli amici.",
+     "On Saturdays I play cards with friends.",
+     "Le samedi, je joue aux cartes avec des amis."
+    ]
+   ],
+   "Ha vinto": [
+    [
+     "Ha vinto un premio a scuola.",
+     "He won a prize at school.",
+     "Il a gagné un prix à l'école."
+    ],
+    [
+     "Non vinco mai alla lotteria.",
+     "I never win the lottery.",
+     "Je ne gagne jamais à la loterie."
+    ]
+   ],
+   "tifosi": [
+    [
+     "I tifosi cantano davanti allo stadio.",
+     "The fans are singing outside the stadium.",
+     "Les supporters chantent devant le stade."
+    ],
+    [
+     "Ci sono tanti tifosi al bar.",
+     "There are lots of fans at the bar.",
+     "Il y a plein de supporters au bar."
+    ]
+   ],
+   "stesso": [
+    [
+     "Abbiamo lo stesso telefono.",
+     "We have the same phone.",
+     "On a le même téléphone."
+    ],
+    [
+     "Prendo sempre lo stesso autobus.",
+     "I always take the same bus.",
+     "Je prends toujours le même bus."
+    ]
+   ],
+   "sono andate": [
+    [
+     "Le mie amiche sono andate al mare.",
+     "My friends went to the seaside.",
+     "Mes amies sont allées à la mer."
+    ],
+    [
+     "Oggi vado al lavoro in bici.",
+     "Today I'm cycling to work.",
+     "Aujourd'hui, je vais au travail à vélo."
+    ]
+   ],
+   "partita": [
+    [
+     "La partita comincia alle otto.",
+     "The match starts at eight.",
+     "Le match commence à huit heures."
+    ],
+    [
+     "Guardiamo la partita al bar?",
+     "Shall we watch the match at the bar?",
+     "On regarde le match au bar ?"
+    ]
+   ],
+   "squadra": [
+    [
+     "Qual è la tua squadra preferita?",
+     "What's your favourite team?",
+     "C'est quoi, ton équipe préférée ?"
+    ],
+    [
+     "La squadra si allena il martedì.",
+     "The team trains on Tuesdays.",
+     "L'équipe s'entraîne le mardi."
+    ]
+   ],
+   "volte": [
+    [
+     "Ti ho chiamato tre volte oggi.",
+     "I called you three times today.",
+     "Je t'ai appelé trois fois aujourd'hui."
+    ],
+    [
+     "Vado in palestra due volte a settimana.",
+     "I go to the gym twice a week.",
+     "Je vais à la salle de sport deux fois par semaine."
+    ]
+   ],
+   "insieme": [
+    [
+     "Stasera mangiamo insieme a casa?",
+     "Shall we eat together at home tonight?",
+     "Ce soir, on mange ensemble à la maison ?"
+    ],
+    [
+     "Andiamo insieme al supermercato.",
+     "Let's go to the supermarket together.",
+     "Allons ensemble au supermarché."
+    ]
+   ],
+   "preparano": [
+    [
+     "I nonni preparano il pranzo della domenica.",
+     "The grandparents make Sunday lunch.",
+     "Les grands-parents préparent le déjeuner du dimanche."
+    ],
+    [
+     "Ogni sera preparo la cena.",
+     "Every evening I make dinner.",
+     "Chaque soir, je prépare le dîner."
+    ]
+   ],
+   "Fuori": [
+    [
+     "Fuori fa molto freddo oggi.",
+     "It's very cold outside today.",
+     "Il fait très froid dehors aujourd'hui."
+    ],
+    [
+     "Fuori dal bar c'è un tavolo libero.",
+     "There's a free table outside the bar.",
+     "Il y a une table libre devant le bar."
+    ]
+   ],
+   "giocatore": [
+    [
+     "Quel giocatore è molto veloce.",
+     "That player is very fast.",
+     "Ce joueur est très rapide."
+    ],
+    [
+     "Il giocatore firma autografi ai bambini.",
+     "The player signs autographs for the children.",
+     "Le joueur signe des autographes pour les enfants."
+    ]
+   ],
+   "genitori": [
+    [
+     "I miei genitori vivono a Roma.",
+     "My parents live in Rome.",
+     "Mes parents habitent à Rome."
+    ],
+    [
+     "Domenica pranzo dai miei genitori.",
+     "On Sunday I'm having lunch at my parents'.",
+     "Dimanche, je déjeune chez mes parents."
+    ]
+   ],
+   "figli": [
+    [
+     "Hanno due figli piccoli.",
+     "They have two young children.",
+     "Ils ont deux jeunes enfants."
+    ],
+    [
+     "I figli di Anna vanno a scuola.",
+     "Anna's children go to school.",
+     "Les enfants d'Anna vont à l'école."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "squadra",
+    "gr": "squadra",
+    "en": "team",
+    "fr": "équipe"
+   },
+   {
+    "word": "ghiaccio",
+    "gr": "ghiaccio",
+    "en": "ice",
+    "fr": "glace"
+   },
+   {
+    "word": "preferisce",
+    "gr": "preferire",
+    "en": "to prefer",
+    "fr": "préférer"
+   },
+   {
+    "word": "Ha vinto",
+    "gr": "vincere",
+    "en": "to win",
+    "fr": "gagner"
+   },
+   {
+    "word": "ha giocato",
+    "gr": "giocare",
+    "en": "to play",
+    "fr": "jouer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanti tifosi c'erano nel palazzetto?",
+    "choices": [
+     "Quasi 7.000",
+     "Due",
+     "Dieci milioni"
+    ],
+    "quote": "Nel palazzetto c'erano quasi 7.000 tifosi.",
+    "quote_en": "In the arena there were almost 7,000 fans."
+   },
+   {
+    "q": "Quando è nata la squadra di hockey?",
+    "choices": [
+     "Nel 1933",
+     "Nel 1200",
+     "Ieri mattina"
+    ],
+    "quote": "La squadra di hockey è nata nel 1933.",
+    "quote_en": "The hockey team was founded in 1933."
+   },
+   {
+    "q": "Dove c'è il murale per Gino Pasqualotto?",
+    "choices": [
+     "Fuori dal palazzetto",
+     "Sulla luna",
+     "In fondo al mare"
+    ],
+    "quote": "Fuori dal palazzetto c'è un murale per Gino Pasqualotto, un giocatore molto amato.",
+    "quote_en": "Outside the arena there is a mural for Gino Pasqualotto, a much-loved player."
+   }
+  ]
  }
 ]
