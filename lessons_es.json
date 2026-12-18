@@ -299,5 +299,303 @@
     "quote_en": "It was Fernando de Jesús Larrea, a friar from Ecuador."
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "El primer sol del verano en Caral",
+  "title_en": "The first sun of summer at Caral",
+  "source": {
+   "name": "Andina",
+   "url": "https://andina.pe/agencia/noticia-caral-ofrece-vivir-experiencia-del-solsicio-verano-y-ultimo-viaje-cultural-del-2026-1103986.aspx"
+  },
+  "paragraphs": [
+   "En Perú, hay un **viaje** (trip) **especial** (special) este **fin de semana** (weekend). Es el sábado 19 y el domingo 20 de diciembre. El viaje **visita** (visits) Caral. Es una **ciudad** (city) muy **antigua** (ancient), de unos 5000 **años** (years).",
+   "¿Por qué ahora? El lunes 21 **llega** (arrives) el **solsticio** (solstice). En el **sur** (south) del **mundo** (world), ese día **empieza** (begins) el **verano** (summer). Algunos **edificios** (buildings) de Caral **miran** (face) hacia el sol de ese día. El viaje **explica** (explains) cómo la gente de Caral **vivía** (lived) con el sol y las **estrellas** (stars).",
+   "Los visitantes **van a ver** (are going to see) la Ciudad Sagrada. **También** (also) van a Áspero, una antigua ciudad de **pescadores** (fishermen) junto al **mar** (sea). Un físico, José Ricra, **va a dar** (is going to give) una **charla** (talk). Con **telescopios** (telescopes), todos van a mirar el sol, la **luna** (moon) y las estrellas. **Además** (also), van a ver el **amanecer** (sunrise) en Caral.",
+   "El viaje **cuesta** (costs) 250 soles por **persona** (person). **Incluye** (includes) el **transporte** (transport) y las **entradas** (entrance tickets). Pero la **comida** (food) no **está incluida** (is included). Y tú, ¿**vas a ir** (are you going to go)?"
+  ],
+  "paragraphs_en": [
+   "In Peru, there is a special trip this weekend. It is on Saturday 19 and Sunday 20 December. The trip visits Caral. It is a very ancient city, about 5,000 years old.",
+   "Why now? On Monday the 21st, the solstice arrives. In the south of the world, summer begins on that day. Some buildings in Caral face the sun of that day. The trip explains how the people of Caral lived with the sun and the stars.",
+   "Visitors are going to see the Sacred City. They also go to Áspero, an ancient fishing town by the sea. A physicist, José Ricra, is going to give a talk. With telescopes, everyone is going to look at the sun, the moon and the stars. They are also going to watch the sunrise at Caral.",
+   "The trip costs 250 soles per person. It includes transport and entrance tickets. But food is not included. And you, are you going to go?"
+  ],
+  "lemma": {
+   "visita": "visitar",
+   "llega": "llegar",
+   "empieza": "empezar",
+   "vivía": "vivir",
+   "van a ver": "ver",
+   "va a dar": "dar",
+   "cuesta": "costar",
+   "Incluye": "incluir",
+   "vas a ir": "ir"
+  },
+  "examples": {
+   "viaje": [
+    [
+     "Mi viaje a Lima fue muy bonito.",
+     "My trip to Lima was really nice."
+    ],
+    [
+     "Este viaje es largo pero bonito.",
+     "This trip is long but beautiful."
+    ]
+   ],
+   "fin de semana": [
+    [
+     "Este fin de semana voy a descansar.",
+     "This weekend I'm going to rest."
+    ],
+    [
+     "¿Qué haces el fin de semana?",
+     "What are you doing at the weekend?"
+    ]
+   ],
+   "visita": [
+    [
+     "Mi tía visita a su mamá hoy.",
+     "My aunt is visiting her mom today."
+    ],
+    [
+     "Mi hermano visita un museo nuevo.",
+     "My brother is visiting a new museum."
+    ]
+   ],
+   "ciudad": [
+    [
+     "Esta ciudad tiene muchos parques.",
+     "This city has a lot of parks."
+    ],
+    [
+     "Vivo en una ciudad pequeña.",
+     "I live in a small city."
+    ]
+   ],
+   "antigua": [
+    [
+     "Mi abuela tiene una casa antigua.",
+     "My grandma has an old house."
+    ],
+    [
+     "Es una iglesia muy antigua.",
+     "It's a very old church."
+    ]
+   ],
+   "llega": [
+    [
+     "El bus llega a las diez.",
+     "The bus arrives at ten."
+    ],
+    [
+     "Mi papá llega tarde hoy.",
+     "My dad is getting home late today."
+    ]
+   ],
+   "empieza": [
+    [
+     "La clase empieza a las ocho.",
+     "Class starts at eight."
+    ],
+    [
+     "¿Cuándo empieza la película?",
+     "When does the movie start?"
+    ]
+   ],
+   "verano": [
+    [
+     "En verano vamos a la playa.",
+     "In summer we go to the beach."
+    ],
+    [
+     "El verano aquí es muy caluroso.",
+     "Summer here is very hot."
+    ]
+   ],
+   "edificios": [
+    [
+     "En el centro hay edificios altos.",
+     "There are tall buildings downtown."
+    ],
+    [
+     "Estos edificios son muy viejos.",
+     "These buildings are very old."
+    ]
+   ],
+   "vivía": [
+    [
+     "De niño, vivía cerca del mar.",
+     "As a child, I lived near the sea."
+    ],
+    [
+     "Mi familia vive en Cusco.",
+     "My family lives in Cusco."
+    ]
+   ],
+   "estrellas": [
+    [
+     "Esta noche se ven las estrellas.",
+     "You can see the stars tonight."
+    ],
+    [
+     "Me gusta mirar las estrellas.",
+     "I like looking at the stars."
+    ]
+   ],
+   "van a ver": [
+    [
+     "Mañana van a ver una película.",
+     "Tomorrow they're going to see a movie."
+    ],
+    [
+     "Veo a mis primos los domingos.",
+     "I see my cousins on Sundays."
+    ]
+   ],
+   "mar": [
+    [
+     "El agua del mar está fría.",
+     "The sea water is cold."
+    ],
+    [
+     "Quiero una casa cerca del mar.",
+     "I want a house near the sea."
+    ]
+   ],
+   "va a dar": [
+    [
+     "Mi profesora va a dar la clase hoy.",
+     "My teacher is going to teach the class today."
+    ],
+    [
+     "Siempre le doy agua al perro.",
+     "I always give the dog water."
+    ]
+   ],
+   "charla": [
+    [
+     "La charla dura una hora.",
+     "The talk lasts an hour."
+    ],
+    [
+     "Fue una charla muy interesante.",
+     "It was a very interesting talk."
+    ]
+   ],
+   "amanecer": [
+    [
+     "Me levanto antes del amanecer.",
+     "I get up before sunrise."
+    ],
+    [
+     "El amanecer en la playa es precioso.",
+     "Sunrise at the beach is beautiful."
+    ]
+   ],
+   "cuesta": [
+    [
+     "¿Cuánto cuesta este jugo?",
+     "How much is this juice?"
+    ],
+    [
+     "El pan cuesta poco aquí.",
+     "Bread is cheap here."
+    ]
+   ],
+   "Incluye": [
+    [
+     "El precio incluye el desayuno.",
+     "The price includes breakfast."
+    ],
+    [
+     "La caja incluye dos baterías.",
+     "The box includes two batteries."
+    ]
+   ],
+   "entradas": [
+    [
+     "Ya compré las entradas del concierto.",
+     "I already bought the concert tickets."
+    ],
+    [
+     "Las entradas son gratis hoy.",
+     "Entry is free today."
+    ]
+   ],
+   "vas a ir": [
+    [
+     "¿Vas a ir a la fiesta?",
+     "Are you going to go to the party?"
+    ],
+    [
+     "Voy al mercado los sábados.",
+     "I go to the market on Saturdays."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "amanecer",
+    "gr": "amanecer",
+    "en": "sunrise",
+    "fr": ""
+   },
+   {
+    "word": "verano",
+    "gr": "verano",
+    "en": "summer",
+    "fr": ""
+   },
+   {
+    "word": "cuesta",
+    "gr": "costar",
+    "en": "to cost",
+    "fr": ""
+   },
+   {
+    "word": "visita",
+    "gr": "visitar",
+    "en": "to visit",
+    "fr": ""
+   },
+   {
+    "word": "Incluye",
+    "gr": "incluir",
+    "en": "to include",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuántos años tiene Caral?",
+    "choices": [
+     "Unos 5000 años",
+     "Unos cinco años",
+     "Unos dos días"
+    ],
+    "quote": "Es una ciudad muy antigua, de unos 5000 años.",
+    "quote_en": "It is a very ancient city, about 5,000 years old."
+   },
+   {
+    "q": "¿Qué empieza el 21 en el sur del mundo?",
+    "choices": [
+     "El verano",
+     "Un partido de tenis eterno",
+     "La noche de un mes"
+    ],
+    "quote": "En el sur del mundo, ese día empieza el verano.",
+    "quote_en": "In the south of the world, summer begins on that day."
+   },
+   {
+    "q": "¿Cuánto cuesta el viaje?",
+    "choices": [
+     "250 soles por persona",
+     "Tres papas",
+     "Un millón de soles"
+    ],
+    "quote": "El viaje cuesta 250 soles por persona.",
+    "quote_en": "The trip costs 250 soles per person."
+   }
+  ]
  }
 ]

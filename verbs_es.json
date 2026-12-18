@@ -11,6 +11,14 @@
   "fr": "compartir",
   "en": "to share"
  },
+ "costar": {
+  "fr": "costar",
+  "en": "to cost"
+ },
+ "dar": {
+  "fr": "dar",
+  "en": "to give"
+ },
  "durar": {
   "fr": "durar",
   "en": "to last"
@@ -23,9 +31,21 @@
   "fr": "escribir",
   "en": "to write"
  },
+ "incluir": {
+  "fr": "incluir",
+  "en": "to include"
+ },
+ "ir": {
+  "fr": "ir",
+  "en": "to go"
+ },
  "leer": {
   "fr": "leer",
   "en": "to read"
+ },
+ "llegar": {
+  "fr": "llegar",
+  "en": "to arrive"
  },
  "pedir": {
   "fr": "pedir",
@@ -38,5 +58,17 @@
  "reunirse": {
   "fr": "reunirse",
   "en": "to get together, to meet"
+ },
+ "ver": {
+  "fr": "ver",
+  "en": "to see"
+ },
+ "visitar": {
+  "fr": "visitar",
+  "en": "to visit"
+ },
+ "vivir": {
+  "fr": "vivir",
+  "en": "to live"
  }
 }
