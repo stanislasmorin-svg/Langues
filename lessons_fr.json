@@ -2086,5 +2086,306 @@
     "quote_en": "It is asking to keep them for one more year."
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "« Pardon pour le bruit »",
+  "title_en": "\"Sorry for the noise\"",
+  "source": {
+   "name": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/pardon-bruit-ginette-kolinka-t%C3%A9moin-071800855.html"
+  },
+  "paragraphs": [
+   "Ginette Kolinka **est morte** (died) le 9 décembre. Elle **avait** (was) 101 ans. **Jeudi** (Thursday), la France lui a dit **au revoir** (goodbye) aux Invalides, à Paris.",
+   "À 19 ans, Ginette **a été envoyée** (was sent) au camp d'Auschwitz avec son **père** (father) et son petit **frère** (brother). Elle **est revenue** (came back) **seule** (alone). **Plus tard** (later), elle **a raconté** (told) son **histoire** (story) aux **enfants** (children) des **écoles** (schools).",
+   "Son **fils** (son), Richard, **jouait** (played) de la **batterie** (drums) dans le **groupe** (band) Téléphone. Ginette **a prêté** (lent) la **cave** (cellar) de son **immeuble** (apartment building) aux **jeunes** (young) musiciens. Ils **ont répété** (rehearsed) là, avant leur **premier** (first) concert, en 1976.",
+   "Ginette était très **fière** (proud) de son fils. Chez elle, elle **gardait** (kept) les **disques d'or** (gold records) du groupe.",
+   "Jean-Louis Aubert est le **chanteur** (singer) de Téléphone. Il **connaît** (has known) la famille depuis **presque** (almost) 50 ans. Sur Instagram, il **publie** (posts) une photo de Ginette. Elle **sourit** (is smiling) **derrière** (behind) ses **lunettes** (glasses). Il la remercie pour tout. Puis il **ajoute** (adds) : « Pardon pour le **bruit** (noise) ! »"
+  ],
+  "paragraphs_en": [
+   "Ginette Kolinka died on 9 December. She was 101 years old. On Thursday, France said goodbye to her at Les Invalides, in Paris.",
+   "At 19, Ginette was sent to the Auschwitz camp with her father and her little brother. She came back alone. Later, she told her story to schoolchildren.",
+   "Her son, Richard, played the drums in the band Téléphone. Ginette lent the cellar of her apartment building to the young musicians. They rehearsed there before their first concert, in 1976.",
+   "Ginette was very proud of her son. At home, she kept the band's gold records.",
+   "Jean-Louis Aubert is the singer of Téléphone. He has known the family for almost 50 years. On Instagram, he posts a photo of Ginette. She is smiling behind her glasses. He thanks her for everything. Then he adds: \"Sorry for the noise!\""
+  ],
+  "lemma": {
+   "est morte": "mourir",
+   "est revenue": "revenir",
+   "a raconté": "raconter",
+   "jouait": "jouer",
+   "a prêté": "prêter",
+   "ont répété": "répéter",
+   "gardait": "garder",
+   "connaît": "connaître",
+   "publie": "publier",
+   "sourit": "sourire"
+  },
+  "examples": {
+   "est morte": [
+    [
+     "Ma grand-mère est morte l'an dernier.",
+     "My grandmother died last year."
+    ],
+    [
+     "Cette plante meurt sans eau.",
+     "This plant dies without water."
+    ]
+   ],
+   "père": [
+    [
+     "Mon père fait la cuisine ce soir.",
+     "My father is cooking tonight."
+    ],
+    [
+     "Ton père est encore au bureau ?",
+     "Is your father still at the office?"
+    ]
+   ],
+   "frère": [
+    [
+     "Mon frère habite à Lyon.",
+     "My brother lives in Lyon."
+    ],
+    [
+     "Tu as un frère ou une sœur ?",
+     "Do you have a brother or a sister?"
+    ]
+   ],
+   "est revenue": [
+    [
+     "Ma sœur est revenue de vacances hier.",
+     "My sister came back from holiday yesterday."
+    ],
+    [
+     "Je reviens dans cinq minutes.",
+     "I'll be back in five minutes."
+    ]
+   ],
+   "seule": [
+    [
+     "Elle prend le métro seule.",
+     "She takes the metro alone."
+    ],
+    [
+     "Ma voisine vit seule avec son chat.",
+     "My neighbour lives alone with her cat."
+    ]
+   ],
+   "a raconté": [
+    [
+     "Il m'a raconté sa journée.",
+     "He told me about his day."
+    ],
+    [
+     "Ma mère raconte une histoire au petit.",
+     "My mother tells the little one a story."
+    ]
+   ],
+   "enfants": [
+    [
+     "Les enfants jouent dans le parc.",
+     "The children are playing in the park."
+    ],
+    [
+     "Ils ont trois enfants.",
+     "They have three children."
+    ]
+   ],
+   "écoles": [
+    [
+     "Les écoles ferment à Noël.",
+     "Schools close at Christmas."
+    ],
+    [
+     "Il y a deux écoles dans ma rue.",
+     "There are two schools on my street."
+    ]
+   ],
+   "fils": [
+    [
+     "Mon fils a dix ans.",
+     "My son is ten."
+    ],
+    [
+     "Son fils travaille à la boulangerie.",
+     "Her son works at the bakery."
+    ]
+   ],
+   "jouait": [
+    [
+     "Mon oncle jouait de la guitare.",
+     "My uncle played the guitar."
+    ],
+    [
+     "Je joue au foot le samedi.",
+     "I play football on Saturdays."
+    ]
+   ],
+   "a prêté": [
+    [
+     "Mon voisin m'a prêté sa perceuse.",
+     "My neighbour lent me his drill."
+    ],
+    [
+     "Je te prête mon parapluie.",
+     "I'll lend you my umbrella."
+    ]
+   ],
+   "immeuble": [
+    [
+     "Mon immeuble n'a pas d'ascenseur.",
+     "My building has no lift."
+    ],
+    [
+     "Cet immeuble est très vieux.",
+     "This building is very old."
+    ]
+   ],
+   "ont répété": [
+    [
+     "Les acteurs ont répété toute la soirée.",
+     "The actors rehearsed all evening."
+    ],
+    [
+     "La chorale répète le mardi soir.",
+     "The choir rehearses on Tuesday evenings."
+    ]
+   ],
+   "fière": [
+    [
+     "Ma mère est fière de moi.",
+     "My mother is proud of me."
+    ],
+    [
+     "Elle est fière de son jardin.",
+     "She is proud of her garden."
+    ]
+   ],
+   "gardait": [
+    [
+     "Ma grand-mère gardait toutes ses lettres.",
+     "My grandmother kept all her letters."
+    ],
+    [
+     "Je garde les clés de la maison.",
+     "I keep the house keys."
+    ]
+   ],
+   "connaît": [
+    [
+     "Il connaît bien ce quartier.",
+     "He knows this neighbourhood well."
+    ],
+    [
+     "Tu connais ce restaurant ?",
+     "Do you know this restaurant?"
+    ]
+   ],
+   "publie": [
+    [
+     "Elle publie une photo de son chat.",
+     "She posts a photo of her cat."
+    ],
+    [
+     "Le journal publie la météo chaque jour.",
+     "The newspaper publishes the weather every day."
+    ]
+   ],
+   "sourit": [
+    [
+     "Le bébé sourit à sa maman.",
+     "The baby smiles at his mum."
+    ],
+    [
+     "Je souris toujours au boulanger.",
+     "I always smile at the baker."
+    ]
+   ],
+   "lunettes": [
+    [
+     "Je ne trouve pas mes lunettes.",
+     "I can't find my glasses."
+    ],
+    [
+     "Mets tes lunettes pour lire.",
+     "Put on your glasses to read."
+    ]
+   ],
+   "bruit": [
+    [
+     "Les voisins font du bruit.",
+     "The neighbours are making noise."
+    ],
+    [
+     "Il y a trop de bruit dans ce café.",
+     "There's too much noise in this café."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "immeuble",
+    "gr": "immeuble",
+    "en": "apartment building",
+    "fr": ""
+   },
+   {
+    "word": "lunettes",
+    "gr": "lunettes",
+    "en": "glasses",
+    "fr": ""
+   },
+   {
+    "word": "a prêté",
+    "gr": "prêter",
+    "en": "to lend",
+    "fr": ""
+   },
+   {
+    "word": "gardait",
+    "gr": "garder",
+    "en": "to keep",
+    "fr": ""
+   },
+   {
+    "word": "ont répété",
+    "gr": "répéter",
+    "en": "to rehearse, to repeat",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Que joue Richard dans le groupe ?",
+    "choices": [
+     "De la batterie",
+     "Du triangle géant",
+     "De l'aspirateur"
+    ],
+    "quote": "Son fils, Richard, jouait de la batterie dans le groupe Téléphone.",
+    "quote_en": "Her son, Richard, played the drums in the band Téléphone."
+   },
+   {
+    "q": "Qu'est-ce que Ginette prête aux musiciens ?",
+    "choices": [
+     "La cave de son immeuble",
+     "Sa trottinette",
+     "Un château en Espagne"
+    ],
+    "quote": "Ginette a prêté la cave de son immeuble aux jeunes musiciens.",
+    "quote_en": "Ginette lent the cellar of her apartment building to the young musicians."
+   },
+   {
+    "q": "Pour quoi Jean-Louis Aubert demande-t-il pardon ?",
+    "choices": [
+     "Pour le bruit",
+     "Pour la pluie",
+     "Pour les chaussettes"
+    ],
+    "quote": "Puis il ajoute : « Pardon pour le bruit ! »",
+    "quote_en": "Then he adds: \"Sorry for the noise!\""
+   }
+  ]
  }
 ]

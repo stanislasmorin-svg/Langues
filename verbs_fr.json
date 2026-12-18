@@ -35,6 +35,10 @@
   "fr": "condamner",
   "en": "to sentence, to convict"
  },
+ "connaître": {
+  "fr": "connaître",
+  "en": "to know"
+ },
  "coûter": {
   "fr": "coûter",
   "en": "to cost"
@@ -127,6 +131,18 @@
   "fr": "préparer",
   "en": "to prepare"
  },
+ "prêter": {
+  "fr": "prêter",
+  "en": "to lend"
+ },
+ "publier": {
+  "fr": "publier",
+  "en": "to post, to publish"
+ },
+ "raconter": {
+  "fr": "raconter",
+  "en": "to tell"
+ },
  "ramasser": {
   "fr": "ramasser",
   "en": "to pick up"
@@ -155,6 +171,10 @@
   "fr": "répondre",
   "en": "to answer, to reply"
  },
+ "répéter": {
+  "fr": "répéter",
+  "en": "to rehearse, to repeat"
+ },
  "s'arrêter": {
   "fr": "s'arrêter",
   "en": "to stop"
@@ -170,6 +190,10 @@
  "se réchauffer": {
   "fr": "se réchauffer",
   "en": "to warm up"
+ },
+ "sourire": {
+  "fr": "sourire",
+  "en": "to smile"
  },
  "tomber": {
   "fr": "tomber",
