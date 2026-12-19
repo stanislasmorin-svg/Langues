@@ -2387,5 +2387,302 @@
     "quote_en": "Then he adds: \"Sorry for the noise!\""
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Un grand show comique ce soir",
+  "title_en": "A big comedy show tonight",
+  "source": {
+   "name": "Europe 1",
+   "url": "https://www.europe1.fr/culture/saturday-night-live-debarque-en-version-francaise-sur-canal-avec-manu-payet-1260212"
+  },
+  "paragraphs": [
+   "Ce **soir** (evening), à 21 heures, la **chaîne** (channel) Canal+ **lance** (is launching) une **nouvelle** (new) **émission** (show). Elle **s'appelle** (is called) « Saturday Night Live ». C'est une émission américaine très **célèbre** (famous). Aux États-Unis, cette émission **existe** (has existed) **depuis** (for) cinquante ans. La France a **maintenant** (now) sa **propre** (own) version.",
+   "Manu Payet **va présenter** (will host) le premier **numéro** (episode). C'est un **humoriste** (comedian) **connu** (well-known). Il a **déjà** (already) présenté la soirée des César en 2018. Avec lui, il y a une **bande** (gang) de dix **comédiens** (actors). Ils **viennent** (come) du théâtre, du cinéma ou d'internet.",
+   "Dans l'émission, il y a de **petites** (short) **scènes** (sketches) **drôles** (funny). Certaines sont **en direct** (live). D'autres sont **enregistrées** (recorded) **avant** (before). Des **chanteurs** (singers) **chantent** (sing) **aussi** (too). Les comédiens **se moquent** (make fun) de l'**actualité** (news).",
+   "Attention : ce n'est pas une émission de **chaque** (every) **semaine** (week). C'est une **soirée** (evening) **spéciale** (special). Alors, **prêts** (ready) à **rire** (to laugh) ce soir ?"
+  ],
+  "paragraphs_en": [
+   "Tonight at 9 pm, the channel Canal+ is launching a new show. It is called \"Saturday Night Live\". It is a very famous American show. In the United States, this show has existed for fifty years. France now has its own version.",
+   "Manu Payet will host the first episode. He is a well-known comedian. He already hosted the César awards night in 2018. With him, there is a gang of ten actors. They come from theatre, cinema or the internet.",
+   "In the show, there are short funny sketches. Some are live. Others are recorded beforehand. Singers sing too. The actors make fun of the news.",
+   "Careful: this is not a weekly show. It is a special evening. So, ready to laugh tonight?"
+  ],
+  "lemma": {
+   "lance": "lancer",
+   "s'appelle": "s'appeler",
+   "existe": "exister",
+   "va présenter": "présenter",
+   "viennent": "venir",
+   "chantent": "chanter",
+   "se moquent": "se moquer",
+   "rire": "rire"
+  },
+  "examples": {
+   "soir": [
+    [
+     "On dîne chez Paul ce soir.",
+     "We're having dinner at Paul's tonight."
+    ],
+    [
+     "Le soir, je lis un livre.",
+     "In the evening, I read a book."
+    ]
+   ],
+   "chaîne": [
+    [
+     "Change de chaîne, s'il te plaît.",
+     "Change the channel, please."
+    ],
+    [
+     "Cette chaîne passe des films.",
+     "This channel shows films."
+    ]
+   ],
+   "lance": [
+    [
+     "La boulangerie lance un nouveau gâteau.",
+     "The bakery is launching a new cake."
+    ],
+    [
+     "Ce café lance une carte de Noël.",
+     "This café is launching a Christmas menu."
+    ]
+   ],
+   "nouvelle": [
+    [
+     "J'ai une nouvelle voiture.",
+     "I have a new car."
+    ],
+    [
+     "La nouvelle voisine est sympa.",
+     "The new neighbour is nice."
+    ]
+   ],
+   "émission": [
+    [
+     "Cette émission est très drôle.",
+     "This show is very funny."
+    ],
+    [
+     "Je regarde une émission de cuisine.",
+     "I'm watching a cooking show."
+    ]
+   ],
+   "s'appelle": [
+    [
+     "Mon chat s'appelle Biscuit.",
+     "My cat is called Biscuit."
+    ],
+    [
+     "Ce café s'appelle Le Soleil.",
+     "This café is called Le Soleil."
+    ]
+   ],
+   "existe": [
+    [
+     "Ce magasin existe encore ?",
+     "Does this shop still exist?"
+    ],
+    [
+     "Ce restaurant existe depuis 1950.",
+     "This restaurant has been around since 1950."
+    ]
+   ],
+   "depuis": [
+    [
+     "J'attends le bus depuis dix minutes.",
+     "I've been waiting for the bus for ten minutes."
+    ],
+    [
+     "Il habite ici depuis un an.",
+     "He has lived here for a year."
+    ]
+   ],
+   "maintenant": [
+    [
+     "On part maintenant ?",
+     "Shall we leave now?"
+    ],
+    [
+     "Il pleut maintenant.",
+     "It's raining now."
+    ]
+   ],
+   "va présenter": [
+    [
+     "Paul va présenter la fête de l'école.",
+     "Paul will host the school party."
+    ],
+    [
+     "Je présente la soirée du club.",
+     "I'm hosting the club's evening."
+    ]
+   ],
+   "connu": [
+    [
+     "Ce café est très connu.",
+     "This café is very well known."
+    ],
+    [
+     "C'est un acteur connu.",
+     "He's a well-known actor."
+    ]
+   ],
+   "déjà": [
+    [
+     "Tu as déjà mangé ?",
+     "Have you already eaten?"
+    ],
+    [
+     "Il est déjà midi !",
+     "It's already noon!"
+    ]
+   ],
+   "viennent": [
+    [
+     "Mes parents viennent dimanche.",
+     "My parents are coming on Sunday."
+    ],
+    [
+     "Je viens avec toi.",
+     "I'm coming with you."
+    ]
+   ],
+   "drôles": [
+    [
+     "Tes histoires sont drôles.",
+     "Your stories are funny."
+    ],
+    [
+     "Ces dessins sont très drôles.",
+     "These drawings are very funny."
+    ]
+   ],
+   "avant": [
+    [
+     "Lave-toi les mains avant.",
+     "Wash your hands first."
+    ],
+    [
+     "Appelle-moi avant de partir.",
+     "Call me before you leave."
+    ]
+   ],
+   "chantent": [
+    [
+     "Les enfants chantent dans la voiture.",
+     "The kids are singing in the car."
+    ],
+    [
+     "Je chante sous la douche.",
+     "I sing in the shower."
+    ]
+   ],
+   "se moquent": [
+    [
+     "Mes amis se moquent de mon pull.",
+     "My friends make fun of my sweater."
+    ],
+    [
+     "Tu te moques de moi ?",
+     "Are you making fun of me?"
+    ]
+   ],
+   "chaque": [
+    [
+     "Je bois un café chaque matin.",
+     "I drink a coffee every morning."
+    ],
+    [
+     "Je vais à la piscine chaque samedi.",
+     "I go to the pool every Saturday."
+    ]
+   ],
+   "semaine": [
+    [
+     "Je fais les courses cette semaine.",
+     "I'm doing the shopping this week."
+    ],
+    [
+     "La semaine prochaine, on part.",
+     "Next week, we're leaving."
+    ]
+   ],
+   "rire": [
+    [
+     "Ce film me fait rire.",
+     "This film makes me laugh."
+    ],
+    [
+     "Je ris avec mes amis.",
+     "I laugh with my friends."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "chaîne",
+    "gr": "chaîne",
+    "en": "channel",
+    "fr": ""
+   },
+   {
+    "word": "drôles",
+    "gr": "drôles",
+    "en": "funny",
+    "fr": ""
+   },
+   {
+    "word": "s'appelle",
+    "gr": "s'appeler",
+    "en": "to be called",
+    "fr": ""
+   },
+   {
+    "word": "viennent",
+    "gr": "venir",
+    "en": "to come",
+    "fr": ""
+   },
+   {
+    "word": "se moquent",
+    "gr": "se moquer",
+    "en": "to make fun of",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "À quelle heure commence l'émission ?",
+    "choices": [
+     "À 21 heures",
+     "À 4 heures du matin",
+     "À midi pile"
+    ],
+    "quote": "Ce soir, à 21 heures, la chaîne Canal+ lance une nouvelle émission.",
+    "quote_en": "Tonight at 9 pm, the channel Canal+ is launching a new show."
+   },
+   {
+    "q": "Depuis combien de temps l'émission existe-t-elle aux États-Unis ?",
+    "choices": [
+     "Cinquante ans",
+     "Trois jours",
+     "Mille ans"
+    ],
+    "quote": "Aux États-Unis, cette émission existe depuis cinquante ans.",
+    "quote_en": "In the United States, this show has existed for fifty years."
+   },
+   {
+    "q": "Combien de comédiens y a-t-il dans la bande ?",
+    "choices": [
+     "Dix",
+     "Deux cents",
+     "Mille"
+    ],
+    "quote": "Avec lui, il y a une bande de dix comédiens.",
+    "quote_en": "With him, there is a gang of ten actors."
+   }
+  ]
  }
 ]

@@ -19,6 +19,10 @@
   "fr": "augmenter",
   "en": "to go up, to increase"
  },
+ "chanter": {
+  "fr": "chanter",
+  "en": "to sing"
+ },
  "choisir": {
   "fr": "choisir",
   "en": "to choose"
@@ -63,6 +67,10 @@
   "fr": "donner",
   "en": "to give"
  },
+ "exister": {
+  "fr": "exister",
+  "en": "to exist"
+ },
  "faire appel": {
   "fr": "faire appel",
   "en": "to appeal"
@@ -78,6 +86,10 @@
  "jouer": {
   "fr": "jouer",
   "en": "to play"
+ },
+ "lancer": {
+  "fr": "lancer",
+  "en": "to launch, to start"
  },
  "mesurer": {
   "fr": "mesurer",
@@ -131,6 +143,10 @@
   "fr": "préparer",
   "en": "to prepare"
  },
+ "présenter": {
+  "fr": "présenter",
+  "en": "to present, to host"
+ },
  "prêter": {
   "fr": "prêter",
   "en": "to lend"
@@ -175,6 +191,10 @@
   "fr": "répéter",
   "en": "to rehearse, to repeat"
  },
+ "s'appeler": {
+  "fr": "s'appeler",
+  "en": "to be called"
+ },
  "s'arrêter": {
   "fr": "s'arrêter",
   "en": "to stop"
@@ -186,6 +206,10 @@
  "se disputer": {
   "fr": "se disputer",
   "en": "to argue"
+ },
+ "se moquer": {
+  "fr": "se moquer",
+  "en": "to make fun of"
  },
  "se réchauffer": {
   "fr": "se réchauffer",
