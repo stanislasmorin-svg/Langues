@@ -299,6 +299,10 @@
   "base": "antico",
   "level": "A1"
  },
+ "antichi": {
+  "base": "antico",
+  "level": "A1"
+ },
  "antico": {
   "base": "antico",
   "level": "A1"
@@ -1027,6 +1031,10 @@
   "base": "famoso",
   "level": "A2"
  },
+ "fanno": {
+  "base": "fare",
+  "level": "A1"
+ },
  "fermarsi": {
   "base": "fermarsi",
   "level": "B2"
@@ -1483,6 +1491,10 @@
   "base": "lungo",
   "level": "A1"
  },
+ "lungo": {
+  "base": "lungo",
+  "level": "A1"
+ },
  "macchina": {
   "base": "macchina",
   "level": "A2"
@@ -1747,6 +1759,10 @@
   "base": "organizzare",
   "level": "A1"
  },
+ "organizzano": {
+  "base": "organizzare",
+  "level": "A1"
+ },
  "ospiterà": {
   "base": "ospitare",
   "level": "A2"
@@ -1862,6 +1878,10 @@
  "passi": {
   "base": "passo",
   "level": "A1"
+ },
+ "pattinare": {
+  "base": "pattinare",
+  "level": "C2+"
  },
  "paura": {
   "base": "paura",
@@ -2339,6 +2359,10 @@
   "base": "sarto",
   "level": "C2+"
  },
+ "sassi": {
+  "base": "sasso",
+  "level": "B2"
+ },
  "sbaglia": {
   "base": "sbagliare",
   "level": "A2"
@@ -2346,6 +2370,10 @@
  "scalda": {
   "base": "scaldare",
   "level": "C2+"
+ },
+ "scale": {
+  "base": "scala",
+  "level": "A2"
  },
  "scarpe": {
   "base": "scarpa",
@@ -2875,6 +2903,10 @@
   "base": "vasca",
   "level": "B2"
  },
+ "vasetti": {
+  "base": "vasetti",
+  "level": "C2+"
+ },
  "vecchia": {
   "base": "vecchio",
   "level": "A1"
@@ -2926,6 +2958,10 @@
  "vestiti": {
   "base": "vestire",
   "level": "B1"
+ },
+ "vetro": {
+  "base": "vetro",
+  "level": "B2"
  },
  "viaggi": {
   "base": "viaggio",
