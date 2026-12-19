@@ -127,6 +127,10 @@
   "base": "autre",
   "level": "A1"
  },
+ "avant": {
+  "base": "avant",
+  "level": "A1"
+ },
  "billet": {
   "base": "billet",
   "level": "A1"
@@ -142,6 +146,18 @@
  "canapé": {
   "base": "canapé",
   "level": "B2"
+ },
+ "chantent": {
+  "base": "chanter",
+  "level": "A1"
+ },
+ "chaque": {
+  "base": "chaque",
+  "level": "A1"
+ },
+ "chaîne": {
+  "base": "chaîne",
+  "level": "A2"
  },
  "chien": {
   "base": "chien",
@@ -195,6 +211,10 @@
   "base": "demander",
   "level": "A1"
  },
+ "depuis": {
+  "base": "depuis",
+  "level": "A1"
+ },
  "devra": {
   "base": "devoir",
   "level": "A1"
@@ -219,6 +239,14 @@
   "base": "drôle",
   "level": "A1"
  },
+ "drôles": {
+  "base": "drôle",
+  "level": "A1"
+ },
+ "déjà": {
+  "base": "déjà",
+  "level": "A1"
+ },
  "enfants": {
   "base": "enfant",
   "level": "A1"
@@ -237,6 +265,10 @@
  },
  "est revenue": {
   "base": "revenir",
+  "level": "A1"
+ },
+ "existe": {
+  "base": "exister",
   "level": "A1"
  },
  "familles": {
@@ -307,6 +339,10 @@
   "base": "jusqu'au",
   "level": "C2+"
  },
+ "lance": {
+  "base": "lancer",
+  "level": "A2"
+ },
  "lumière": {
   "base": "lumière",
   "level": "A1"
@@ -322,6 +358,10 @@
  "lunettes": {
   "base": "lunette",
   "level": "C1"
+ },
+ "maintenant": {
+  "base": "maintenant",
+  "level": "A1"
  },
  "mal": {
   "base": "mal",
@@ -357,6 +397,10 @@
  },
  "même": {
   "base": "même",
+  "level": "A1"
+ },
+ "nouvelle": {
+  "base": "nouvelle",
   "level": "A1"
  },
  "offrent": {
@@ -495,6 +539,10 @@
   "base": "revenir",
   "level": "A1"
  },
+ "rire": {
+  "base": "rire",
+  "level": "A1"
+ },
  "rit": {
   "base": "rire",
   "level": "A1"
@@ -502,6 +550,10 @@
  "répondent": {
   "base": "répondre",
   "level": "A1"
+ },
+ "s'appelle": {
+  "base": "appel",
+  "level": "B1"
  },
  "s'arrêtent": {
   "base": "s'arrêter",
@@ -515,9 +567,17 @@
   "base": "se disputer",
   "level": "C2+"
  },
+ "se moquent": {
+  "base": "se moquer",
+  "level": "C2+"
+ },
  "se réchauffe": {
   "base": "se réchauffer",
   "level": "C2+"
+ },
+ "semaine": {
+  "base": "semaine",
+  "level": "A1"
  },
  "seule": {
   "base": "seul",
@@ -583,6 +643,10 @@
   "base": "gagner",
   "level": "A1"
  },
+ "va présenter": {
+  "base": "présenter",
+  "level": "A1"
+ },
  "venaient": {
   "base": "venir",
   "level": "A1"
@@ -607,6 +671,10 @@
   "base": "vouloir",
   "level": "A1"
  },
+ "viennent": {
+  "base": "venir",
+  "level": "A1"
+ },
  "vignes": {
   "base": "vigne",
   "level": "B1"
@@ -626,6 +694,10 @@
  "écoles": {
   "base": "école",
   "level": "A1"
+ },
+ "émission": {
+  "base": "émission",
+  "level": "A2"
  },
  "équipe": {
   "base": "équipe",
