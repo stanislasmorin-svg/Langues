@@ -424,6 +424,74 @@ def bonus_item(s, lang, outdir):
     return dict(q=b["q"], q_en=b.get("q_en", ""), answer=b["answer"], quote=b.get("quote", ""), quote_en=b.get("quote_en", ""),
                 yes=yes, no=no, au=au)
 
+# Niveaux (grec, depuis le 20/12) : un cours peut avoir "levels": {"1": {...}, "3": {...}} (même histoire, autre niveau).
+# Le cours lui-même est le niveau 2. Chaque niveau a sa page cours/DATE<suffixe>.html et son quiz quiz/DATE<suffixe>.html.
+LVL = {"1": ("-easy", "Easier", "A2+"), "2": ("", "Normal", "B1"), "3": ("-hard", "Harder", "B1+")}
+LVL_FIELDS = ("paragraphs", "paragraphs_en", "fr", "lemma", "examples", "quiz", "questions", "audio_q")
+LVL_DAYWORDS = {"1": 5, "2": 4, "3": 3}  # mots du jour dans le quiz ; + 1 mot de révision + 3 questions + 1/2/3 questions audio = 10
+
+def fname(s):
+    return s["date"] + s.get("_suffix", "")
+
+def level_lessons(s):
+    """Le cours (niveau 2) puis ses autres niveaux, comme des cours à part entière."""
+    lv = s.get("levels") or {}
+    if not lv:
+        return [s]
+    keys = sorted(set(lv) | {"2"})
+    out = [dict(s, _lv="2", _suffix="", _levels=keys)]
+    for k in sorted(lv):
+        if k not in LVL or k == "2":
+            continue
+        d = dict(s)
+        for f in LVL_FIELDS:
+            d[f] = lv[k].get(f, [] if f in ("paragraphs", "paragraphs_en", "quiz", "questions", "audio_q") else {})
+        for f in ("title", "title_fr", "title_en"):
+            if lv[k].get(f):
+                d[f] = lv[k][f]
+        d.update(_lv=k, _suffix=LVL[k][0], _levels=keys)
+        out.append(d)
+    return out
+
+def audio_q_items(s, lang, outdir):
+    """Questions audio oui/non d'un cours à niveaux (dans le score)."""
+    yes, no = YESNO.get(lang, ("Yes", "No"))
+    out = []
+    for b in s.get("audio_q") or []:
+        if not b.get("q") or b.get("answer") not in ("yes", "no"):
+            continue
+        au = ""
+        n = ex_audio_name(lang, b["q"]); f = os.path.join(outdir, "audio", "ex", n)
+        if os.path.exists(f):
+            au = "../audio/ex/" + n + "?v=" + hashlib.md5(open(f, "rb").read()).hexdigest()[:8]
+        out.append(dict(kind="a", q=b["q"], q_en=b.get("q_en", ""), answer=b["answer"], quote=b.get("quote", ""),
+                        quote_en=b.get("quote_en", ""), yes=yes, no=no, au=au, gr=yes if b["answer"] == "yes" else no,
+                        en=b.get("q_en", ""), fr="", pool=[], ex=["", "", ""]))
+    return out
+
+def lvl_selector(s):
+    if not s.get("_levels"):
+        return ""
+    cur = s.get("_lv", "2")
+    b = "".join(f'<a href="{s["date"]}{LVL[k][0]}.html" data-l="{k}" aria-current="{"true" if k == cur else "false"}">{LVL[k][1]}<small>{LVL[k][2]}</small></a>'
+                for k in ("1", "2", "3") if k in s["_levels"])
+    files = json.dumps({k: s["date"] + LVL[k][0] + ".html" for k in s["_levels"]})
+    return (f'<div class="lvl"><span class="lab">Level</span><nav class="seg" aria-label="Level">{b}</nav></div>'
+            '<p class="lvlnote">Same story, three levels. We remember your choice.</p>'
+            '<script>(function(){var K="masimera_level",F=' + files + ',C=' + json.dumps(cur) + ';'
+            'document.querySelectorAll(".seg a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem(K,a.dataset.l)}catch(e){}})});'
+            'if(C!=="2")return;var p=null;try{p=localStorage.getItem(K)}catch(e){}'
+            'if(p&&p!=="2"&&F[p])location.replace(F[p]+location.search+location.hash);})();</script>')
+
+LVL_CSS = """
+.lvl{margin:14px 0 2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lvl .lab{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.seg{display:inline-flex;border:1.5px solid var(--accent,#1a56b4);border-radius:999px;overflow:hidden}
+.seg a{font-size:16px;color:var(--accent,#1a56b4);background:var(--surface,#fff);padding:7px 16px;line-height:1.15;text-decoration:none;text-align:center}
+.seg a small{display:block;font-size:11px;opacity:.75}.seg a+a{border-left:1.5px solid var(--accent,#1a56b4)}.seg a[aria-current=true]{background:var(--accent,#1a56b4);color:#fff}
+.lvlnote{font-size:13px;color:var(--muted);margin:2px 0 0}
+.lvsug{background:var(--soft);border-radius:12px;padding:12px;margin:12px 0 0;font-size:17px;color:var(--fg)}.lvsug a{display:inline-block;margin-top:8px}
+"""
+
 def quiz_items(s, lang, outdir, all_lemmas):
     """Up to 10 quiz questions. Uses s["quiz"] (written by the daily task) if present,
     otherwise picks non-verb words of the lesson automatically (older lessons)."""
@@ -447,12 +515,15 @@ def quiz_items(s, lang, outdir, all_lemmas):
                 extra.append((r["word"], r["lem"], v.get("en") or r["en"], v.get("fr") or r["fr"]))
             else:
                 extra.append((r["word"], r["word"], r["en"], r["fr"]))
-        base = base[:5] + extra
+        base = base[:LVL_DAYWORDS[s["_lv"]]] + extra[:1] if s.get("_lv") else base[:5] + extra
     nouns = [w for w, _ in words if w not in lem]
     verbs = sorted(set(lem.values()))
     out = []
     qs = [q for q in s.get("questions", []) if q.get("q") and len(q.get("choices", [])) in (3, 4)][:3]
-    for w, gr, en, fr in base[:10 - len(qs)]:
+    aq = audio_q_items(s, lang, outdir) if s.get("_lv") else []
+    if s.get("_lv") and not rev:
+        base = base[:LVL_DAYWORDS[s["_lv"]] + 1]
+    for w, gr, en, fr in base[:10 - len(qs) - len(aq)]:
         is_verb = w in lem
         pool = [v for v in (verbs if is_verb else nouns) if v != gr]
         if is_verb and len(pool) < 3:
@@ -473,6 +544,15 @@ def quiz_items(s, lang, outdir, all_lemmas):
     for k, q in enumerate(qs):
         out.insert(min(2 + 3 * k, len(out)), dict(kind="q", gr=q["choices"][0], en=q["q"], fr="", pool=q["choices"][1:],
                         ex=[q.get("quote", ""), q.get("quote_en", ""), ""], au=""))
+    if aq:  # cours à niveaux : ordre fixe des mots (w), questions sur le texte (Q) et questions audio (A)
+        W = [x for x in out if not x.get("kind")]; Q = [x for x in out if x.get("kind") == "q"]; A = list(aq)
+        pat = {1: "wwQwwQwwQA", 2: "wwQwAwQwQA", 3: "wAQwwQAwQA"}.get(len(A), "")
+        res = []
+        for c in pat:
+            src = {"w": W, "Q": Q, "A": A}[c]
+            if src:
+                res.append(src.pop(0))
+        out = res + W + Q + A
     return out
 
 QUIZ_JS = r"""
@@ -482,7 +562,19 @@ var CH=parseInt(new URLSearchParams(location.search).get('challenge'),10);if(!(C
 if(CH!==null){$('chal').hidden=false;$('chal').textContent='A friend scored '+CH+'/'+N+' on this quiz. Can you beat them?';}
 function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
 function play(){if(!D[i].au)return;AU.src=D[i].au;AU.currentTime=0;AU.play().catch(function(){})}
-function show(){var it=D[i];$('q').classList.remove('isb');$('n').textContent='Question '+(i+1)+' / '+N;$('bar').style.width=(i/N*100)+'%';
+function showA(){var it=D[i];$('q').classList.remove('isq');$('q').classList.add('isb');$('n').textContent='Question '+(i+1)+' / '+N;$('bar').style.width=(i/N*100)+'%';
+ $('tag').textContent='🎧 Listen and answer';$('en').innerHTML=it.au?'<button class="play bplay" type="button" onclick="play()">▶ Listen again</button>':'';
+ $('fr').textContent=(it.au?'':'The audio is on its way. ')+'Answer '+it.yes+' (yes) or '+it.no+' (no).';$('fb').innerHTML='';$('next').hidden=true;$('opts').innerHTML='';
+ [[it.yes,'yes'],[it.no,'no']].forEach(function(o){var b=document.createElement('button');b.className='opt';b.type='button';b.dataset.v=o[1];b.innerHTML=esc(o[0])+'<small>'+o[1]+'</small>';b.onclick=function(){pickA(b,o[1])};$('opts').appendChild(b)});
+ play()}
+function pickA(btn,v){var it=D[i],ok=v===it.answer;[].forEach.call($('opts').children,function(b){b.disabled=true;if(b.dataset.v===it.answer)b.classList.add('ok')});
+ if(ok){score++}else{btn.classList.add('ko');miss.push({gr:it.gr,en:it.q+' · '+it.q_en,fr:''})}
+ $('pts').textContent=score+(score===1?' point':' points');
+ $('fb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')
+ +'<div class="exg">'+esc(it.q)+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="play()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.q_en)+'</div>'
+ +(it.quote?'<div class="exe" style="margin-top:8px">In the story: <i>'+esc(it.quote)+'</i>'+(it.quote_en?' · '+esc(it.quote_en):'')+'</div>':'');
+ $('next').hidden=false;$('next').textContent=i==N-1?(B?'Bonus question →':'See my score'):'Next →';$('next').focus()}
+function show(){var it=D[i];if(it.kind==='a'){showA();return}$('q').classList.remove('isb');$('n').textContent='Question '+(i+1)+' / '+N;$('bar').style.width=(i/N*100)+'%';
  $('q').classList.toggle('isq',it.kind==='q');$('tag').textContent=it.kind==='q'?'Question about the text':'Choose the '+LANG+' word';
  $('en').textContent=it.en;$('fr').textContent=it.fr;$('fb').innerHTML='';$('next').hidden=true;
  var o=sh([it.gr].concat(sh(it.pool.slice()).slice(0,3)));$('opts').innerHTML='';
@@ -506,9 +598,13 @@ function pickB(btn,v){BD=true;BOK=v===B.answer;[].forEach.call($('opts').childre
  $('next').hidden=false;$('next').textContent='See my score';$('next').focus()}
 function end(){$('q').hidden=true;$('end').hidden=false;$('sc').textContent=score+' / '+N;$('bon').hidden=!(B&&BD);$('bon').textContent=BOK?'🎧 Bonus: correct ✓':'🎧 Bonus: missed ✗';
  $('msg').textContent=score==N?'Perfect! '+BRAVO:score>=N*0.7?'Very good! See you tomorrow.':score>=N*0.4?'Not bad. Read the lesson again and retry.':'Keep going: a little every day goes a long way.';
+ if(typeof LVQ!=='undefined'&&LVQ){var nx=null;if(score==N&&LVQ.lv<'3')nx=[String(+LVQ.lv+1),'Perfect score! Too easy?','Try '+(LVQ.lv==='1'?'Normal':'Harder')+' →'];
+  else if(score<N/2&&LVQ.lv>'1')nx=[String(+LVQ.lv-1),'A bit hard today?','Try '+(LVQ.lv==='3'?'Normal':'Easier')+' →'];
+  $('lvs').hidden=!(nx&&LVQ.f[nx[0]]);if(nx&&LVQ.f[nx[0]]){$('lvs').innerHTML=esc(nx[1])+'<br><a class="play" href="../cours/'+LVQ.f[nx[0]]+'">'+esc(nx[2])+'</a>';
+  $('lvs').querySelector('a').onclick=function(){try{localStorage.setItem('masimera_level',nx[0])}catch(e){}}}}
  if(CH!==null)$('msg').textContent=score>CH?'You beat your friend ('+CH+'/'+N+')!':score==CH?'Tie with your friend ('+CH+'/'+N+')!':'Your friend wins this time ('+CH+'/'+N+'). Try again!';
  $('rev').hidden=!miss.length;$('miss').innerHTML=miss.map(function(m){return '<li><b>'+esc(m.gr)+'</b><span>'+esc(m.en)+(m.fr?' · '+esc(m.fr):'')+'</span></li>'}).join('')}
-$('again').onclick=function(){i=0;score=0;miss=[];BD=false;BOK=null;var W=sh(D.filter(function(x){return x.kind!=='q'}));D=D.map(function(x){return x.kind==='q'?x:W.shift()});$('end').hidden=true;$('q').hidden=false;$('pts').textContent='0 points';show()};
+$('again').onclick=function(){i=0;score=0;miss=[];BD=false;BOK=null;var W=sh(D.filter(function(x){return !x.kind}));D=D.map(function(x){return x.kind?x:W.shift()});$('end').hidden=true;$('q').hidden=false;$('pts').textContent='0 points';show()};
 $('share').onclick=function(){var t='I got '+score+'/'+N+' on today\'s '+LANG+' lesson on Masimera. Read it and try to beat me!',u=location.href.split('?')[0].split('#')[0].replace('/quiz/','/defi/')+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=quiz';
  msShare($('share'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
@@ -571,7 +667,10 @@ def signup_box(L):
 
 def nq_txt(items):
     nq = sum(1 for x in items if x.get("kind") == "q")
-    nw = len(items) - nq
+    na = sum(1 for x in items if x.get("kind") == "a")
+    nw = len(items) - nq - na
+    if na:
+        return f"{nw} words, {nq} questions about the text and {na} listening question{'s' if na > 1 else ''}"
     return f"{nw} words" + (f" and {nq} question{'s' if nq > 1 else ''}" if nq else "")
 
 def quiz_page(s, items, lang, L):
@@ -579,9 +678,9 @@ def quiz_page(s, items, lang, L):
     data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
     t = html.escape(s["title"])
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + s["date"] + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's story." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}</style></head><body><div class="wrap">
+<title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + fname(s) + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's story." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}{LVL_CSS}</style></head><body><div class="wrap">
 <header>{brand_mini()}<br><span class="eyebrow">{L["name"]} quiz · {fr_date(s["date"])}</span><h1>Quiz of the day</h1>
-<p class="sub">{nq_txt(items)}{" + 1 audio bonus" if s.get("_bonus") else ""} from the lesson: <a href="../cours/{s["date"]}.html">{t}</a></p>{pitch(L)}
+<p class="sub">{nq_txt(items)}{" + 1 audio bonus" if s.get("_bonus") else ""} from the lesson: <a href="../cours/{fname(s)}.html">{t}</a>{(" · level: " + LVL[s["_lv"]][1]) if s.get("_lv") else ""}</p>{pitch(L)}
 <p class="chal" id="chal" hidden></p></header>
 <div id="q">
 <div class="qhead"><span id="n"></span><span id="pts">0 points</span></div>
@@ -592,15 +691,15 @@ def quiz_page(s, items, lang, L):
 <div class="row" style="justify-content:center"><button class="play" id="next" type="button" hidden>Next →</button></div>
 </div>
 <div id="end" class="center" hidden>
-<h2>Your score</h2><div class="score" id="sc"></div><p class="bonus" id="bon" hidden></p><p class="sub" id="msg"></p>
+<h2>Your score</h2><div class="score" id="sc"></div><p class="bonus" id="bon" hidden></p><p class="sub" id="msg"></p><div class="lvsug" id="lvs" hidden></div>
 <p style="margin:14px 0 4px;color:var(--fg)">Think someone needs a challenge?<br>Just send them the link, no account needed!</p>
 <div class="row"><button class="play" id="share" type="button">Send the challenge</button><button class="chip" id="again" type="button">Try again</button></div>
 <section id="rev" style="text-align:left;margin-top:12px" hidden><h2>Words to review</h2><ul class="miss" id="miss"></ul></section>
 {signup_box(L)}
-<p class="row"><a href="../cours/{s["date"]}.html">← Back to the lesson</a> · <a href="../mots.html">All words</a></p>
+<p class="row"><a href="../cours/{fname(s)}.html">← Back to the lesson</a> · <a href="../mots.html">All words</a></p>
 </div>
 {footer(lang)}
-</div><script>var B={json.dumps(s.get("_bonus"), ensure_ascii=False).replace("</", "<\\/")},D={data},SPK={json.dumps(SPEAKER)},LANG={json.dumps(L["name"])},BRAVO={json.dumps(bravo)};{QUIZ_JS}</script></body></html>"""
+</div><script>var LVQ={json.dumps({"lv": s["_lv"], "f": {k: s["date"] + LVL[k][0] + ".html" for k in s["_levels"]}}) if s.get("_lv") else "null"},B={json.dumps(s.get("_bonus"), ensure_ascii=False).replace("</", "<\\/")},D={data},SPK={json.dumps(SPEAKER)},LANG={json.dumps(L["name"])},BRAVO={json.dumps(bravo)};{QUIZ_JS}</script></body></html>"""
 
 def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     words, paras_html, plain = [], [], []
@@ -624,10 +723,10 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
         plain.append(RX.sub(r"\1", p))
     chunks = [s["title"] + "."] + plain
     gt = f"https://translate.google.com/?sl={lang}&tl=en&op=translate&text=" + __import__("urllib.parse").parse.quote("\n\n".join(chunks))
-    mp3 = os.path.join(outdir, "audio", s["date"] + ".mp3")
+    mp3 = os.path.join(outdir, "audio", fname(s) + ".mp3")
     if os.path.exists(mp3):
         ver = __import__("hashlib").md5(open(mp3, "rb").read()).hexdigest()[:8]
-        player = (f'<audio id="voice" controls preload="metadata" src="../audio/{s["date"]}.mp3?v={ver}"></audio>'
+        player = (f'<audio id="voice" controls preload="metadata" src="../audio/{fname(s)}.mp3?v={ver}"></audio>'
                   '<div class="row"><span class="label">Speed</span>'
                   '<button class="chip" data-rate="0.85" aria-pressed="false">0.85×</button>'
                   '<button class="chip" data-rate="1" aria-pressed="true">1×</button></div>')
@@ -668,23 +767,23 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     if nxt: nav.append(f'<a href="{nxt["date"]}.html">Next lesson →</a>')
     src = s.get("source")
     quiz_card = (f'<section class="qcard"><span class="k">Quiz of the day</span><span class="t">Ready to test yourself?</span>'
-                 f'<span class="sub">{"7 words and 3 questions about the text" if s.get("questions") else "10 words from this lesson"} · about 2 minutes</span><div class="row"><a class="play" id="quizLink" href="../quiz/{s["date"]}.html">Start the quiz →</a></div></section>\n'
+                 f'<span class="sub">{s["_qtxt"] if s.get("_qtxt") else "7 words and 3 questions about the text" if s.get("questions") else "10 words from this lesson"} · about 2 minutes</span><div class="row"><a class="play" id="quizLink" href="../quiz/{fname(s)}.html">Start the quiz →</a></div></section>\n'
                  '<script>(function(){var c=parseInt(new URLSearchParams(location.search).get("challenge"),10);if(!(c>=0&&c<=10))return;'
                  'var a=document.getElementById("quizLink"),b=document.getElementById("chalTop");if(a)a.href+="?challenge="+c;'
                  'if(b){b.hidden=false;b.textContent="A friend scored "+c+"/10 on today\'s quiz. Read the lesson, then try to beat them!";}})();</script>\n')
     src_html = f'<p class="note">Source: <a href="{html.escape(src["url"])}" target="_blank" rel="noopener">{html.escape(src["name"])}</a></p>' if src else ""
     return f"""<!doctype html><html lang="en" translate="no" data-learn="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(s["title"])} · Easy {L["name"]} reading with audio · Masimera</title>{seo(L["out"] + "cours/" + s["date"] + ".html", s["title"] + " · Easy " + L["name"] + " with audio", (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into " + tr_langs(L) + ".", "article", image=L["out"] + "og/" + s["date"] + ".png")}{ld({
+<title>{html.escape(s["title"])} · Easy {L["name"]} reading with audio · Masimera</title>{seo(L["out"] + "cours/" + fname(s) + ".html", s["title"] + " · Easy " + L["name"] + " with audio", (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into " + tr_langs(L) + ".", "article", image=L["out"] + "og/" + s["date"] + ".png")}{ld({
     "@type": ["Article", "LearningResource"], "headline": s["title"], "name": s["title"],
     "alternativeHeadline": s.get("title_en") or s.get("title_fr", ""),
     "description": (s.get("title_en") or s.get("title_fr","")) + ". A short story from " + L["place"] + " in simple " + L["name"] + ", with audio and " + str(len(words)) + " words translated into " + tr_langs(L) + ".",
-    "url": BASE + L["out"] + "cours/" + s["date"] + ".html", "datePublished": s["date"], "inLanguage": lang,
+    "url": BASE + L["out"] + "cours/" + fname(s) + ".html", "datePublished": s["date"], "inLanguage": lang,
     "learningResourceType": "Reading lesson with audio", "teaches": L["name"] + " vocabulary and reading",
-    "educationalUse": "Language learning", "educationalLevel": "B1 (CEFR), simple " + L["name"] + " for learners", "timeRequired": "PT15M",
+    "educationalUse": "Language learning", "educationalLevel": (LVL[s["_lv"]][2] if s.get("_lv") else "B1") + " (CEFR), simple " + L["name"] + " for learners", "timeRequired": "PT15M",
     "isAccessibleForFree": True, "image": BASE + L["out"] + "og/" + s["date"] + ".png",
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
-    **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}</style></head><body><div class="wrap">
-<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p><p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, {news_or_history(L, " or from " + ("Greek history" if lang == "el" else L["place"] + "'s history"))}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
+    **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}{LVL_CSS}</style></head><body><div class="wrap">
+<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p>{lvl_selector(s)}<p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, {news_or_history(L, " or from " + ("Greek history" if lang == "el" else L["place"] + "'s history"))}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
 <section class="player">
   {player}
 </section>
@@ -1057,12 +1156,12 @@ def challenge_page(s, L):
     """Lien envoyé par « Send this quiz to a friend » : seulement un aperçu de partage « A friend challenges your Greek! »,
     puis renvoi immédiat vers le cours en gardant ?challenge=N."""
     d = s["date"]
-    lesson = "../cours/" + d + ".html"
+    lesson = "../cours/" + fname(s) + ".html"
     title = "A friend challenges your " + L["name"] + "!"
     desc = "Read today's lesson (" + (s.get("title_en") or s.get("title_fr", "")) + "), take the 2-minute quiz and try to beat their score."
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="google" content="notranslate">
-<title>{html.escape(title)} · Masimera</title>{seo(L["out"] + "defi/" + d + ".html", title, desc, "website", image=L["out"] + "og/defi-" + d + ".png")}
+<title>{html.escape(title)} · Masimera</title>{seo(L["out"] + "defi/" + fname(s) + ".html", title, desc, "website", image=L["out"] + "og/defi-" + d + ".png")}
 <script>location.replace('{lesson}' + location.search + location.hash);</script>
 <noscript><meta http-equiv="refresh" content="0; url={lesson}"></noscript>
 </head><body style="font-family:'Times New Roman',serif;padding:24px"><p><a href="{lesson}">{html.escape(s["title"])}</a></p></body></html>"""
@@ -1112,15 +1211,18 @@ def build(lang, L):
     verbs = json.load(open(vp, encoding="utf-8")) if L.get("verbs") and os.path.exists(vp) else {}
     for i, s in enumerate(lessons):
         s["_review"] = pick_review(i, lessons); s["_verbs"] = verbs
-    for i, s in enumerate(lessons):
+    for i, s0 in enumerate(lessons):
         prev = lessons[i + 1] if i + 1 < len(lessons) else None
         nxt = lessons[i - 1] if i > 0 else None
-        items = quiz_items(s, lang, outdir, all_lemmas)
-        s["_bonus"] = bonus_item(s, lang, outdir)
-        if items:
-            open(os.path.join(outdir, "quiz", s["date"] + ".html"), "w", encoding="utf-8").write(quiz_page(s, items, lang, L))
-            open(os.path.join(outdir, "defi", s["date"] + ".html"), "w", encoding="utf-8").write(challenge_page(s, L))
-        open(os.path.join(outdir, "cours", s["date"] + ".html"), "w", encoding="utf-8").write(lesson_page(s, prev, nxt, lang, L, outdir, bool(items)))
+        for s in level_lessons(s0):  # le cours, puis ses niveaux 1 et 3 s'il en a
+            items = quiz_items(s, lang, outdir, all_lemmas)
+            s["_bonus"] = None if s.get("_lv") else bonus_item(s, lang, outdir)
+            if s.get("_lv") and items:
+                s["_qtxt"] = nq_txt(items)
+            if items:
+                open(os.path.join(outdir, "quiz", fname(s) + ".html"), "w", encoding="utf-8").write(quiz_page(s, items, lang, L))
+                open(os.path.join(outdir, "defi", fname(s) + ".html"), "w", encoding="utf-8").write(challenge_page(s, L))
+            open(os.path.join(outdir, "cours", fname(s) + ".html"), "w", encoding="utf-8").write(lesson_page(s, prev, nxt, lang, L, outdir, bool(items)))
     open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(index_page(lessons, lang, L))
     open(os.path.join(outdir, "mots.html"), "w", encoding="utf-8").write(gloss_page(lessons, lang, L))
     open(os.path.join(outdir, "feed.xml"), "w", encoding="utf-8").write(feed_xml(lessons, L, outdir))
@@ -1588,6 +1690,7 @@ def main():
         urls += [(BASE + L["out"], last), (BASE + L["out"] + "mots.html", last)]
         urls += [(BASE + L["out"] + f, last) for f in L.get("seo", {}).values()]
         urls += [(f'{BASE}{L["out"]}cours/{s["date"]}.html', s["date"]) for s in ls]
+        urls += [(f'{BASE}{L["out"]}cours/{s["date"]}{LVL[k][0]}.html', s["date"]) for s in ls for k in sorted(s.get("levels") or {}) if k in ("1", "3")]
     sm = "".join(f"<url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>" for u, d in urls)
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>\n")

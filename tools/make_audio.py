@@ -76,13 +76,28 @@ async def main():
             who = await speak(text, out, L, "-10%")
             print(f"audio {'créé (' + who + ')' if who else 'ÉCHEC'} :", out)
             failed |= not who
+        # 1 bis. texte des autres niveaux (grec) : cours/DATE-easy et -hard ; le niveau 1 un peu plus lent
+        for s in lessons:
+            for k, lv in sorted((s.get("levels") or {}).items()):
+                suf, rate = {"1": ("-easy", "-25%"), "3": ("-hard", "-10%")}.get(k, (None, None))
+                if not suf or not lv.get("paragraphs"):
+                    continue
+                out = os.path.join(outdir, s["date"] + suf + ".mp3")
+                if os.path.exists(out):
+                    continue
+                text = (lv.get("title") or s["title"]) + ".\n\n" + "\n\n".join(RX.sub(r"\1", p) for p in lv["paragraphs"])
+                who = await speak(text, out, L, rate)
+                print(f"audio {'créé (' + who + ')' if who else 'ÉCHEC'} :", out)
+                failed |= not who
         # 2. phrases d'exemple (avec 1 s de silence au début)
         stats = {"ex": 0, "ex_fail": 0}
         jobs, seen = [], set()
         with tempfile.TemporaryDirectory() as tmpdir:
             for s in lessons:
                 bq = (s.get("bonus") or {}).get("q")  # question bonus audio du quiz
-                for pairs in list(s.get("examples", {}).values()) + ([[[bq]]] if bq else []):
+                vs = [s] + list((s.get("levels") or {}).values())  # cours + ses niveaux 1 et 3
+                aq = [[[x["q"]]] for v in vs for x in (v.get("audio_q") or []) if x.get("q")]  # questions audio oui/non
+                for pairs in [pr for v in vs for pr in v.get("examples", {}).values()] + ([[[bq]]] if bq else []) + aq:
                     for p in pairs:
                         if not p or not p[0].strip():
                             continue

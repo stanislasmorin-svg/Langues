@@ -26429,6 +26429,787 @@
     "quote": "Ο Αλέξανδρος πρόσεξε ότι το άλογο φοβόταν τη σκιά του.",
     "quote_en": "Alexander noticed that the horse was afraid of its own shadow."
    }
-  ]
+  ],
+  "audio_q": [
+   {
+    "q": "Το άλογο φοβόταν το νερό;",
+    "q_en": "Was the horse afraid of water?",
+    "answer": "no",
+    "quote": "Ο Αλέξανδρος πρόσεξε ότι το άλογο φοβόταν τη σκιά του.",
+    "quote_en": "Alexander noticed that the horse was afraid of its shadow."
+   },
+   {
+    "q": "Ο Φίλιππος φίλησε τον γιο του;",
+    "q_en": "Did Philip kiss his son?",
+    "answer": "yes",
+    "quote": "Ο Φίλιππος φίλησε τον γιο του.",
+    "quote_en": "Philip kissed his son."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Ο Αλέξανδρος και το άγριο άλογο (1/10)",
+    "title_fr": "Alexandre et le cheval sauvage (1/10)",
+    "title_en": "Alexander and the wild horse (1/10)",
+    "paragraphs": [
+     "Ο Αλέξανδρος **γεννήθηκε** (was born) το 356 π.Χ. στην Πέλλα. Η Πέλλα ήταν η **πρωτεύουσα** (capital) της Μακεδονίας. Ο **πατέρας** (father) του ήταν ο **βασιλιάς** (king) Φίλιππος. Η **μητέρα** (mother) του **λεγόταν** (was called) Ολυμπιάδα.",
+     "Ο μικρός Αλέξανδρος είχε **δασκάλους** (teachers). Οι δάσκαλοι ήταν **αυστηροί** (strict).",
+     "Μια **μέρα** (day) ένας **έμπορος** (merchant) **έφερε** (brought) ένα **άλογο** (horse). Ήθελε **να το πουλήσει** (to sell it) στον Φίλιππο. Το άλογο **κόστιζε** (cost) πολλά **χρήματα** (money). Αλλά ήταν **άγριο** (wild). **Κανείς** (nobody) δεν **μπορούσε** (could) να ανέβει **πάνω** (on) του. Ο Φίλιππος **θύμωσε** (got angry).",
+     "Ο Αλέξανδρος **είπε** (said): «**Θα το προσπαθήσω** (I will try it) εγώ!» Μετά **κοίταξε** (looked at) το άλογο. Το άλογο **φοβόταν** (was afraid of) τη **σκιά** (shadow) του. Ο Αλέξανδρος **γύρισε** (turned) το άλογο προς τον **ήλιο** (sun). **Τώρα** (now) η σκιά ήταν **πίσω** (behind) του. Το άλογο **ηρέμησε** (calmed down). Ο Αλέξανδρος **ανέβηκε** (got on) πάνω του.",
+     "Ο Φίλιππος **φίλησε** (kissed) τον **γιο** (son) του. Είπε: «Η Μακεδονία είναι **μικρή** (small) για σένα!» Το άλογο **πήρε** (got) το **όνομα** (name) Βουκεφάλας."
+    ],
+    "paragraphs_en": [
+     "Alexander was born in 356 BC in Pella. Pella was the capital of Macedonia. His father was King Philip. His mother was called Olympias.",
+     "Young Alexander had teachers. The teachers were strict.",
+     "One day a merchant brought a horse. He wanted to sell it to Philip. The horse cost a lot of money. But it was wild. Nobody could get on it. Philip got angry.",
+     "Alexander said: \"I will try it!\" Then he looked at the horse. The horse was afraid of its shadow. Alexander turned the horse towards the sun. Now the shadow was behind it. The horse calmed down. Alexander got on it.",
+     "Philip kissed his son. He said: \"Macedonia is small for you!\" The horse got the name Bucephalus."
+    ],
+    "fr": {
+     "γεννήθηκε": "est né",
+     "πρωτεύουσα": "capitale",
+     "πατέρας": "père",
+     "βασιλιάς": "roi",
+     "μητέρα": "mère",
+     "λεγόταν": "s'appelait",
+     "δασκάλους": "professeurs",
+     "αυστηροί": "sévères",
+     "μέρα": "jour",
+     "έμπορος": "marchand",
+     "έφερε": "a apporté",
+     "άλογο": "cheval",
+     "να το πουλήσει": "le vendre",
+     "κόστιζε": "coûtait",
+     "χρήματα": "argent",
+     "άγριο": "sauvage",
+     "Κανείς": "personne",
+     "μπορούσε": "pouvait",
+     "πάνω": "dessus",
+     "θύμωσε": "s'est fâché",
+     "είπε": "a dit",
+     "Θα το προσπαθήσω": "je vais essayer",
+     "κοίταξε": "a regardé",
+     "φοβόταν": "avait peur de",
+     "σκιά": "ombre",
+     "γύρισε": "a tourné",
+     "ήλιο": "soleil",
+     "Τώρα": "maintenant",
+     "πίσω": "derrière",
+     "ηρέμησε": "s'est calmé",
+     "ανέβηκε": "est monté",
+     "φίλησε": "a embrassé",
+     "γιο": "fils",
+     "μικρή": "petite",
+     "πήρε": "a reçu",
+     "όνομα": "nom"
+    },
+    "lemma": {
+     "φοβόταν": "φοβάμαι",
+     "γύρισε": "γυρίζω",
+     "ηρέμησε": "ηρεμώ",
+     "έφερε": "φέρνω",
+     "θύμωσε": "θυμώνω",
+     "είπε": "λέω",
+     "κοίταξε": "κοιτάζω",
+     "φίλησε": "φιλάω"
+    },
+    "examples": {
+     "άλογο": [
+      [
+       "Το άλογο τρώει χόρτο.",
+       "The horse eats grass.",
+       "Le cheval mange de l'herbe."
+      ],
+      [
+       "Θέλω να δω ένα άλογο.",
+       "I want to see a horse.",
+       "Je veux voir un cheval."
+      ]
+     ],
+     "χρήματα": [
+      [
+       "Δεν έχω πολλά χρήματα.",
+       "I don't have much money.",
+       "Je n'ai pas beaucoup d'argent."
+      ],
+      [
+       "Τα χρήματα είναι στην τσάντα.",
+       "The money is in the bag.",
+       "L'argent est dans le sac."
+      ]
+     ],
+     "σκιά": [
+      [
+       "Βλέπω τη σκιά μου στον τοίχο.",
+       "I see my shadow on the wall.",
+       "Je vois mon ombre sur le mur."
+      ],
+      [
+       "Το απόγευμα η σκιά μεγαλώνει.",
+       "In the afternoon the shadow grows.",
+       "L'après-midi, l'ombre grandit."
+      ]
+     ],
+     "φοβόταν": [
+      [
+       "Το παιδί φοβόταν το σκοτάδι.",
+       "The child was afraid of the dark.",
+       "L'enfant avait peur du noir."
+      ],
+      [
+       "Δεν φοβάμαι τα σκυλιά.",
+       "I'm not afraid of dogs.",
+       "Je n'ai pas peur des chiens."
+      ]
+     ],
+     "γύρισε": [
+      [
+       "Η Άννα γύρισε το κεφάλι της.",
+       "Anna turned her head.",
+       "Anna a tourné la tête."
+      ],
+      [
+       "Τώρα γυρίζω τη σελίδα.",
+       "Now I turn the page.",
+       "Maintenant je tourne la page."
+      ]
+     ],
+     "ηρέμησε": [
+      [
+       "Το μωρό ηρέμησε γρήγορα.",
+       "The baby calmed down quickly.",
+       "Le bébé s'est vite calmé."
+      ],
+      [
+       "Με τη μουσική ηρεμώ.",
+       "Music calms me down.",
+       "Avec la musique, je me calme."
+      ]
+     ],
+     "δασκάλους": [
+      [
+       "Έχουμε πολύ καλούς δασκάλους.",
+       "We have very good teachers.",
+       "Nous avons de très bons professeurs."
+      ],
+      [
+       "Οι μαθητές αγαπούν τους δασκάλους.",
+       "The pupils love the teachers.",
+       "Les élèves aiment les professeurs."
+      ]
+     ],
+     "πατέρας": [
+      [
+       "Ο πατέρας μου μαγειρεύει.",
+       "My father cooks.",
+       "Mon père cuisine."
+      ],
+      [
+       "Ο πατέρας πίνει καφέ.",
+       "Father is drinking coffee.",
+       "Papa boit un café."
+      ]
+     ],
+     "μητέρα": [
+      [
+       "Η μητέρα μου είναι γιατρός.",
+       "My mother is a doctor.",
+       "Ma mère est médecin."
+      ],
+      [
+       "Η μητέρα φτιάχνει κέικ.",
+       "Mother is making a cake.",
+       "Maman fait un gâteau."
+      ]
+     ],
+     "έμπορος": [
+      [
+       "Ο έμπορος πουλάει φρούτα.",
+       "The merchant sells fruit.",
+       "Le marchand vend des fruits."
+      ],
+      [
+       "Ο έμπορος έχει μεγάλο μαγαζί.",
+       "The merchant has a big shop.",
+       "Le marchand a une grande boutique."
+      ]
+     ],
+     "έφερε": [
+      [
+       "Η γιαγιά έφερε γλυκά.",
+       "Grandma brought sweets.",
+       "Mamie a apporté des gâteaux."
+      ],
+      [
+       "Σου φέρνω έναν καφέ.",
+       "I'm bringing you a coffee.",
+       "Je t'apporte un café."
+      ]
+     ],
+     "άγριο": [
+      [
+       "Το άγριο γατάκι δαγκώνει.",
+       "The wild kitten bites.",
+       "Le chaton sauvage mord."
+      ],
+      [
+       "Είδαμε ένα άγριο ζώο.",
+       "We saw a wild animal.",
+       "Nous avons vu un animal sauvage."
+      ]
+     ],
+     "Κανείς": [
+      [
+       "Κανείς δεν είναι σπίτι.",
+       "Nobody is home.",
+       "Personne n'est à la maison."
+      ],
+      [
+       "Κανείς δεν ξέρει την απάντηση.",
+       "Nobody knows the answer.",
+       "Personne ne connaît la réponse."
+      ]
+     ],
+     "θύμωσε": [
+      [
+       "Η δασκάλα θύμωσε σήμερα.",
+       "The teacher got angry today.",
+       "La maîtresse s'est fâchée aujourd'hui."
+      ],
+      [
+       "Εγώ δεν θυμώνω εύκολα.",
+       "I don't get angry easily.",
+       "Moi, je ne me fâche pas facilement."
+      ]
+     ],
+     "είπε": [
+      [
+       "Τι είπε ο γιατρός;",
+       "What did the doctor say?",
+       "Qu'a dit le médecin ?"
+      ],
+      [
+       "Πάντα λέω την αλήθεια.",
+       "I always tell the truth.",
+       "Je dis toujours la vérité."
+      ]
+     ],
+     "κοίταξε": [
+      [
+       "Ο Νίκος κοίταξε το ρολόι.",
+       "Nikos looked at the clock.",
+       "Nikos a regardé l'horloge."
+      ],
+      [
+       "Συχνά κοιτάζω τη θάλασσα.",
+       "I often look at the sea.",
+       "Je regarde souvent la mer."
+      ]
+     ],
+     "ήλιο": [
+      [
+       "Δεν βλέπω τον ήλιο σήμερα.",
+       "I can't see the sun today.",
+       "Je ne vois pas le soleil aujourd'hui."
+      ],
+      [
+       "Οι γάτες αγαπούν τον ήλιο.",
+       "Cats love the sun.",
+       "Les chats aiment le soleil."
+      ]
+     ],
+     "πίσω": [
+      [
+       "Το πάρκο είναι πίσω από το σχολείο.",
+       "The park is behind the school.",
+       "Le parc est derrière l'école."
+      ],
+      [
+       "Κάθεται πίσω μου στο λεωφορείο.",
+       "He sits behind me on the bus.",
+       "Il est assis derrière moi dans le bus."
+      ]
+     ],
+     "φίλησε": [
+      [
+       "Η μαμά φίλησε το μωρό.",
+       "Mum kissed the baby.",
+       "Maman a embrassé le bébé."
+      ],
+      [
+       "Κάθε βράδυ φιλάω τα παιδιά.",
+       "Every evening I kiss the children.",
+       "Chaque soir, j'embrasse les enfants."
+      ]
+     ],
+     "μικρή": [
+      [
+       "Η κουζίνα είναι μικρή.",
+       "The kitchen is small.",
+       "La cuisine est petite."
+      ],
+      [
+       "Έχω μια μικρή τσάντα.",
+       "I have a small bag.",
+       "J'ai un petit sac."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "άλογο",
+      "gr": "άλογο",
+      "en": "horse",
+      "fr": "cheval"
+     },
+     {
+      "word": "χρήματα",
+      "gr": "χρήματα",
+      "en": "money",
+      "fr": "argent"
+     },
+     {
+      "word": "σκιά",
+      "gr": "σκιά",
+      "en": "shadow",
+      "fr": "ombre"
+     },
+     {
+      "word": "φοβόταν",
+      "gr": "φοβάμαι",
+      "en": "to be afraid",
+      "fr": "avoir peur"
+     },
+     {
+      "word": "γύρισε",
+      "gr": "γυρίζω",
+      "en": "to turn",
+      "fr": "tourner"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πού γεννήθηκε ο Αλέξανδρος;",
+      "choices": [
+       "Στην Πέλλα",
+       "Στο φεγγάρι",
+       "Σε ένα αυτοκίνητο"
+      ],
+      "quote": "Ο Αλέξανδρος γεννήθηκε το 356 π.Χ. στην Πέλλα.",
+      "quote_en": "Alexander was born in 356 BC in Pella."
+     },
+     {
+      "q": "Τι ήθελε να κάνει ο έμπορος;",
+      "choices": [
+       "Να πουλήσει ένα άλογο",
+       "Να φάει μια πίτσα",
+       "Να δει τηλεόραση"
+      ],
+      "quote": "Ήθελε να το πουλήσει στον Φίλιππο.",
+      "quote_en": "He wanted to sell it to Philip."
+     },
+     {
+      "q": "Τι φοβόταν το άλογο;",
+      "choices": [
+       "Τη σκιά του",
+       "Τα μπισκότα",
+       "Το κινητό"
+      ],
+      "quote": "Το άλογο φοβόταν τη σκιά του.",
+      "quote_en": "The horse was afraid of its shadow."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Ο πατέρας του Αλέξανδρου ήταν βασιλιάς;",
+      "q_en": "Was Alexander's father a king?",
+      "answer": "yes",
+      "quote": "Ο πατέρας του ήταν ο βασιλιάς Φίλιππος.",
+      "quote_en": "His father was King Philip."
+     }
+    ]
+   },
+   "3": {
+    "title": "Ο Μέγας Αλέξανδρος και ο Βουκεφάλας (1/10)",
+    "title_fr": "Alexandre le Grand et Bucéphale (1/10)",
+    "title_en": "Alexander the Great and Bucephalus (1/10)",
+    "paragraphs": [
+     "Ο Αλέξανδρος **γεννήθηκε** (was born) το 356 π.Χ. στην Πέλλα, την **πρωτεύουσα** (capital) της Μακεδονίας. Η μητέρα του, η Ολυμπιάδα, ήταν κόρη ενός βασιλιά της Ηπείρου.",
+     "Ο πρώτος του δάσκαλος ήταν ο Λεωνίδας, ένας **αυστηρός** (strict) **συγγενής** (relative) της Ολυμπιάδας. Ένας άλλος δάσκαλος, ο Λυσίμαχος, του **έμαθε** (taught) να **αγαπά** (to love) τα **έπη** (epic poems) του Ομήρου.",
+     "Ένας **έμπορος** (merchant) από τη Θεσσαλία, ο Φιλόνικος, έφερε στον βασιλιά Φίλιππο ένα **σπάνιο** (rare) άλογο. Ζητούσε 13 τάλαντα, ένα **τεράστιο** (huge) **ποσό** (amount). Όμως το άλογο ήταν άγριο και κανείς δεν **κατάφερε** (managed) να το **ιππεύσει** (ride). Ο Φίλιππος **θύμωσε** (got angry) και **διέταξε** (ordered) να το πάρουν μακριά.",
+     "Ο Αλέξανδρος είπε ότι χάνουν ένα **υπέροχο** (wonderful) άλογο, επειδή δεν ξέρουν **να το χειριστούν** (to handle it). **Υποσχέθηκε** (he promised) να πληρώσει την **αξία** (value) του, αν **αποτύχει** (he fails).",
+     "Ο Αλέξανδρος **είχε παρατηρήσει** (had noticed) κάτι που οι άλλοι δεν είδαν: το άλογο φοβόταν τη **σκιά** (shadow) του. Γι' αυτό το γύρισε προς τον ήλιο και το **χάιδεψε** (stroked). Μετά **πέταξε** (threw off) τον **μανδύα** (cloak) του και ανέβηκε πάνω του.",
+     "Ο πατέρας του τον φίλησε και του είπε: «Ψάξε ένα βασίλειο **αντάξιό** (worthy) σου. Η Μακεδονία δεν σε **χωράει** (is big enough for).» Το όνομα Βουκεφάλας σημαίνει «κεφάλι βοδιού», ίσως επειδή το άλογο είχε ένα **σημάδι** (mark) σε αυτό το **σχήμα** (shape)."
+    ],
+    "paragraphs_en": [
+     "Alexander was born in 356 BC in Pella, the capital of Macedonia. His mother, Olympias, was the daughter of a king of Epirus.",
+     "His first teacher was Leonidas, a strict relative of Olympias. Another teacher, Lysimachus, taught him to love Homer's epic poems.",
+     "A merchant from Thessaly, Philonikos, brought King Philip a rare horse. He was asking 13 talents, a huge amount. But the horse was wild and nobody managed to ride it. Philip got angry and ordered them to take it away.",
+     "Alexander said that they were losing a wonderful horse because they did not know how to handle it. He promised to pay its value if he failed.",
+     "Alexander had noticed something the others did not see: the horse was afraid of its own shadow. So he turned it towards the sun and stroked it. Then he threw off his cloak and got on it.",
+     "His father kissed him and told him: \"Look for a kingdom worthy of you. Macedonia is not big enough for you.\" The name Bucephalus means \"ox head\", perhaps because the horse had a mark in that shape."
+    ],
+    "fr": {
+     "γεννήθηκε": "est né",
+     "πρωτεύουσα": "capitale",
+     "αυστηρός": "sévère",
+     "συγγενής": "parent",
+     "έμαθε": "a appris (à)",
+     "αγαπά": "aimer",
+     "έπη": "épopées",
+     "έμπορος": "marchand",
+     "σπάνιο": "rare",
+     "τεράστιο": "énorme",
+     "ποσό": "somme",
+     "κατάφερε": "a réussi",
+     "ιππεύσει": "monter (à cheval)",
+     "θύμωσε": "s'est fâché",
+     "διέταξε": "a ordonné",
+     "υπέροχο": "magnifique",
+     "να το χειριστούν": "le maîtriser",
+     "Υποσχέθηκε": "il a promis",
+     "αξία": "valeur",
+     "αποτύχει": "il échoue",
+     "είχε παρατηρήσει": "avait remarqué",
+     "σκιά": "ombre",
+     "χάιδεψε": "a caressé",
+     "πέταξε": "a jeté",
+     "μανδύα": "manteau",
+     "αντάξιό": "digne",
+     "χωράει": "est assez grand pour",
+     "σημάδι": "marque",
+     "σχήμα": "forme"
+    },
+    "lemma": {
+     "ιππεύσει": "ιππεύω",
+     "Υποσχέθηκε": "υπόσχομαι",
+     "διέταξε": "διατάζω",
+     "αποτύχει": "αποτυγχάνω",
+     "έμαθε": "μαθαίνω",
+     "αγαπά": "αγαπώ",
+     "κατάφερε": "καταφέρνω",
+     "είχε παρατηρήσει": "παρατηρώ",
+     "χάιδεψε": "χαϊδεύω",
+     "πέταξε": "πετάω"
+    },
+    "examples": {
+     "ιππεύσει": [
+      [
+       "Θέλει να ιππεύσει στην παραλία.",
+       "She wants to ride on the beach.",
+       "Elle veut monter à cheval sur la plage."
+      ],
+      [
+       "Κάθε Σάββατο ιππεύω στο κτήμα.",
+       "Every Saturday I ride at the farm.",
+       "Chaque samedi, je monte à cheval à la ferme."
+      ]
+     ],
+     "Υποσχέθηκε": [
+      [
+       "Υποσχέθηκε να έρθει νωρίς.",
+       "He promised to come early.",
+       "Il a promis de venir tôt."
+      ],
+      [
+       "Σου υπόσχομαι να τηλεφωνήσω.",
+       "I promise you I'll call.",
+       "Je te promets d'appeler."
+      ]
+     ],
+     "διέταξε": [
+      [
+       "Ο αρχηγός διέταξε σιωπή.",
+       "The chief ordered silence.",
+       "Le chef a ordonné le silence."
+      ],
+      [
+       "Εγώ δεν διατάζω κανέναν εδώ.",
+       "I don't order anyone around here.",
+       "Ici, je ne donne d'ordres à personne."
+      ]
+     ],
+     "σπάνιο": [
+      [
+       "Είναι ένα σπάνιο λουλούδι.",
+       "It is a rare flower.",
+       "C'est une fleur rare."
+      ],
+      [
+       "Αυτό το βιβλίο είναι σπάνιο.",
+       "This book is rare.",
+       "Ce livre est rare."
+      ]
+     ],
+     "σκιά": [
+      [
+       "Το παιδί παίζει με τη σκιά του.",
+       "The child plays with his shadow.",
+       "L'enfant joue avec son ombre."
+      ],
+      [
+       "Η σκιά του δέντρου είναι μεγάλη.",
+       "The tree's shadow is big.",
+       "L'ombre de l'arbre est grande."
+      ]
+     ],
+     "αυστηρός": [
+      [
+       "Ο προπονητής είναι αυστηρός.",
+       "The coach is strict.",
+       "L'entraîneur est sévère."
+      ],
+      [
+       "Ο μπαμπάς μου δεν είναι αυστηρός.",
+       "My dad isn't strict.",
+       "Mon père n'est pas sévère."
+      ]
+     ],
+     "έμπορος": [
+      [
+       "Ο έμπορος πουλάει υφάσματα.",
+       "The merchant sells fabrics.",
+       "Le marchand vend des tissus."
+      ],
+      [
+       "Ο έμπορος άνοιξε νέο μαγαζί.",
+       "The merchant opened a new shop.",
+       "Le marchand a ouvert une nouvelle boutique."
+      ]
+     ],
+     "αποτύχει": [
+      [
+       "Αν αποτύχει, θα ξαναπροσπαθήσει.",
+       "If he fails, he will try again.",
+       "S'il échoue, il réessaiera."
+      ],
+      [
+       "Συχνά αποτυγχάνω στην αρχή.",
+       "I often fail at first.",
+       "J'échoue souvent au début."
+      ]
+     ],
+     "συγγενής": [
+      [
+       "Είναι στενός συγγενής μου.",
+       "He is a close relative of mine.",
+       "C'est un proche parent."
+      ],
+      [
+       "Ένας συγγενής μένει στην Κρήτη.",
+       "A relative lives in Crete.",
+       "Un parent vit en Crète."
+      ]
+     ],
+     "έμαθε": [
+      [
+       "Η γιαγιά μού έμαθε να πλέκω.",
+       "Grandma taught me to knit.",
+       "Mamie m'a appris à tricoter."
+      ],
+      [
+       "Τώρα μαθαίνω ελληνικά στο σχολείο.",
+       "Now I'm learning Greek at school.",
+       "En ce moment, j'apprends le grec à l'école."
+      ]
+     ],
+     "αγαπά": [
+      [
+       "Ο Νίκος αγαπά τη θάλασσα.",
+       "Nikos loves the sea.",
+       "Nikos aime la mer."
+      ],
+      [
+       "Σ' αγαπώ πολύ, μαμά.",
+       "I love you very much, Mum.",
+       "Je t'aime beaucoup, maman."
+      ]
+     ],
+     "τεράστιο": [
+      [
+       "Έχουν ένα τεράστιο σπίτι.",
+       "They have a huge house.",
+       "Ils ont une immense maison."
+      ],
+      [
+       "Το πάρκο είναι τεράστιο.",
+       "The park is huge.",
+       "Le parc est immense."
+      ]
+     ],
+     "ποσό": [
+      [
+       "Πλήρωσα ένα μεγάλο ποσό.",
+       "I paid a large amount.",
+       "J'ai payé une grosse somme."
+      ],
+      [
+       "Το ποσό είναι στον λογαριασμό.",
+       "The amount is on the bill.",
+       "Le montant est sur l'addition."
+      ]
+     ],
+     "κατάφερε": [
+      [
+       "Τελικά κατάφερε να περάσει.",
+       "In the end he managed to pass.",
+       "Finalement, il a réussi à passer."
+      ],
+      [
+       "Δεν καταφέρνω να κοιμηθώ.",
+       "I can't manage to sleep.",
+       "Je n'arrive pas à dormir."
+      ]
+     ],
+     "υπέροχο": [
+      [
+       "Είναι ένα υπέροχο βράδυ.",
+       "It's a wonderful evening.",
+       "C'est une soirée merveilleuse."
+      ],
+      [
+       "Το φαγητό ήταν υπέροχο.",
+       "The food was wonderful.",
+       "Le repas était merveilleux."
+      ]
+     ],
+     "αξία": [
+      [
+       "Η αξία του σπιτιού ανέβηκε.",
+       "The value of the house went up.",
+       "La valeur de la maison a augmenté."
+      ],
+      [
+       "Αυτό το δαχτυλίδι έχει μεγάλη αξία.",
+       "This ring is worth a lot.",
+       "Cette bague a une grande valeur."
+      ]
+     ],
+     "είχε παρατηρήσει": [
+      [
+       "Κανείς δεν είχε παρατηρήσει το λάθος.",
+       "Nobody had noticed the mistake.",
+       "Personne n'avait remarqué l'erreur."
+      ],
+      [
+       "Συχνά παρατηρώ τα πουλιά.",
+       "I often watch the birds.",
+       "J'observe souvent les oiseaux."
+      ]
+     ],
+     "χάιδεψε": [
+      [
+       "Το παιδί χάιδεψε τον σκύλο.",
+       "The child stroked the dog.",
+       "L'enfant a caressé le chien."
+      ],
+      [
+       "Κάθε πρωί χαϊδεύω τη γάτα.",
+       "Every morning I stroke the cat.",
+       "Chaque matin, je caresse le chat."
+      ]
+     ],
+     "πέταξε": [
+      [
+       "Η Μαρία πέταξε τα παλιά παπούτσια.",
+       "Maria threw away the old shoes.",
+       "Maria a jeté les vieilles chaussures."
+      ],
+      [
+       "Πού πετάω τα σκουπίδια;",
+       "Where do I throw the rubbish?",
+       "Où est-ce que je jette les déchets ?"
+      ]
+     ],
+     "σημάδι": [
+      [
+       "Έχει ένα σημάδι στο χέρι.",
+       "He has a mark on his hand.",
+       "Il a une marque sur la main."
+      ],
+      [
+       "Το σημάδι φαίνεται ακόμα.",
+       "The mark still shows.",
+       "La marque se voit encore."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ιππεύσει",
+      "gr": "ιππεύω",
+      "en": "to ride",
+      "fr": "monter à cheval"
+     },
+     {
+      "word": "Υποσχέθηκε",
+      "gr": "υπόσχομαι",
+      "en": "to promise",
+      "fr": "promettre"
+     },
+     {
+      "word": "σπάνιο",
+      "gr": "σπάνιο",
+      "en": "rare",
+      "fr": "rare"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι έμαθε ο Λυσίμαχος στον Αλέξανδρο;",
+      "choices": [
+       "Να αγαπά τα έπη του Ομήρου",
+       "Να ιππεύει άλογα",
+       "Να πολεμά με σπαθί"
+      ],
+      "quote": "Ένας άλλος δάσκαλος, ο Λυσίμαχος, του έμαθε να αγαπά τα έπη του Ομήρου.",
+      "quote_en": "Another teacher, Lysimachus, taught him to love Homer's epic poems."
+     },
+     {
+      "q": "Ποιος ήταν ο Φιλόνικος;",
+      "choices": [
+       "Ένας έμπορος από τη Θεσσαλία",
+       "Ένας δάσκαλος από την Ήπειρο",
+       "Ένας στρατιώτης από την Πέλλα"
+      ],
+      "quote": "Ένας έμπορος από τη Θεσσαλία, ο Φιλόνικος, έφερε στον βασιλιά Φίλιππο ένα σπάνιο άλογο.",
+      "quote_en": "A merchant from Thessaly, Philonikos, brought King Philip a rare horse."
+     },
+     {
+      "q": "Τι έκανε ο Αλέξανδρος πριν ανέβει στο άλογο;",
+      "choices": [
+       "Το γύρισε προς τον ήλιο",
+       "Του έδωσε νερό",
+       "Το έδεσε σε ένα δέντρο"
+      ],
+      "quote": "Γι' αυτό το γύρισε προς τον ήλιο και το χάιδεψε.",
+      "quote_en": "So he turned it towards the sun and stroked it."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η Ολυμπιάδα ήταν κόρη βασιλιά;",
+      "q_en": "Was Olympias the daughter of a king?",
+      "answer": "yes",
+      "quote": "Η μητέρα του, η Ολυμπιάδα, ήταν κόρη ενός βασιλιά της Ηπείρου.",
+      "quote_en": "His mother, Olympias, was the daughter of a king of Epirus."
+     },
+     {
+      "q": "Ο Φίλιππος αγόρασε αμέσως το άλογο;",
+      "q_en": "Did Philip buy the horse straight away?",
+      "answer": "no",
+      "quote": "Ο Φίλιππος θύμωσε και διέταξε να το πάρουν μακριά.",
+      "quote_en": "Philip got angry and ordered them to take it away."
+     },
+     {
+      "q": "Ο Αλέξανδρος είπε ότι θα πληρώσει αν αποτύχει;",
+      "q_en": "Did Alexander say he would pay if he failed?",
+      "answer": "yes",
+      "quote": "Υποσχέθηκε να πληρώσει την αξία του, αν αποτύχει.",
+      "quote_en": "He even promised to pay its value if he failed."
+     }
+    ]
+   }
+  }
  }
 ]

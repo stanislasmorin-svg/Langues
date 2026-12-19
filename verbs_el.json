@@ -7,6 +7,10 @@
   "fr": "aimer",
   "en": "to love"
  },
+ "αγαπώ": {
+  "fr": "aimer",
+  "en": "to love"
+ },
  "αγοράζω": {
   "fr": "acheter",
   "en": "to buy"
@@ -70,6 +74,10 @@
  "απεργώ": {
   "fr": "faire grève",
   "en": "to go on strike"
+ },
+ "αποτυγχάνω": {
+  "fr": "échouer",
+  "en": "to fail"
  },
  "αποφασίζω": {
   "fr": "décider",
@@ -179,6 +187,10 @@
   "fr": "choisir",
   "en": "to choose"
  },
+ "διατάζω": {
+  "fr": "ordonner",
+  "en": "to order"
+ },
  "δοκιμάζω": {
   "fr": "goûter, essayer",
   "en": "to taste, to try"
@@ -255,6 +267,10 @@
   "fr": "se fâcher",
   "en": "to get angry"
  },
+ "ιππεύω": {
+  "fr": "monter à cheval",
+  "en": "to ride"
+ },
  "κάθομαι": {
   "fr": "s'asseoir, être assis",
   "en": "to sit"
@@ -282,6 +298,10 @@
  "καταλαβαίνω": {
   "fr": "comprendre",
   "en": "to understand"
+ },
+ "καταφέρνω": {
+  "fr": "réussir, arriver à",
+  "en": "to manage"
  },
  "κατεβαίνω": {
   "fr": "descendre",
@@ -446,6 +466,10 @@
  "παίρνω": {
   "fr": "prendre, recevoir",
   "en": "to take, to get"
+ },
+ "παρατηρώ": {
+  "fr": "remarquer, observer",
+  "en": "to notice, to observe"
  },
  "παρκάρω": {
   "fr": "se garer",
@@ -674,6 +698,10 @@
  "χάνω": {
   "fr": "perdre",
   "en": "to lose"
+ },
+ "χαϊδεύω": {
+  "fr": "caresser",
+  "en": "to stroke"
  },
  "χρειάζομαι": {
   "fr": "avoir besoin de",
