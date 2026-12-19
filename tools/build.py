@@ -381,6 +381,8 @@ QUIZ_CSS = """
 .center{text-align:center}.center .row{justify-content:center}
 .miss{list-style:none;padding:0;margin:0}.miss li{border-bottom:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:10px}
 .miss b{font-size:18px}
+.isb .opt{font-size:24px;font-weight:600;padding:18px 10px}.opt small{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.bplay{align-self:center;font-size:18px}.bonus{font-size:17px;color:var(--fg);margin:4px 0 0}
 """
 
 def pick_review(i, lessons):
@@ -405,6 +407,22 @@ def pick_review(i, lessons):
             pool.append(dict(word=w, en=gl.get(w, ""), fr=e.get("fr", {}).get(w, ""), lem=el.get(w, ""), pairs=pairs, date=e["date"]))
     rng = random.Random(s["date"] + "|" + str(len(pool)))
     return rng.sample(pool, min(4, len(pool)))
+
+# Question bonus audio (oui / non), écrite par la tâche du matin dans s["bonus"] :
+# {"q": question dans la langue du cours, "q_en": traduction, "answer": "yes"|"no", "quote": phrase du texte, "quote_en": sa traduction}
+YESNO = {"el": ("Ναι", "Όχι"), "it": ("Sì", "No"), "fr": ("Oui", "Non"), "es": ("Sí", "No")}
+
+def bonus_item(s, lang, outdir):
+    b = s.get("bonus") or {}
+    if not b.get("q") or b.get("answer") not in ("yes", "no"):
+        return None
+    yes, no = YESNO.get(lang, ("Yes", "No"))
+    au = ""
+    n = ex_audio_name(lang, b["q"]); f = os.path.join(outdir, "audio", "ex", n)
+    if os.path.exists(f):
+        au = "../audio/ex/" + n + "?v=" + hashlib.md5(open(f, "rb").read()).hexdigest()[:8]
+    return dict(q=b["q"], q_en=b.get("q_en", ""), answer=b["answer"], quote=b.get("quote", ""), quote_en=b.get("quote_en", ""),
+                yes=yes, no=no, au=au)
 
 def quiz_items(s, lang, outdir, all_lemmas):
     """Up to 10 quiz questions. Uses s["quiz"] (written by the daily task) if present,
@@ -459,12 +477,12 @@ def quiz_items(s, lang, outdir, all_lemmas):
 
 QUIZ_JS = r"""
 function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var i=0,score=0,miss=[],$=function(x){return document.getElementById(x)},AU=new Audio(),N=D.length;
+var BD=false,BOK=null,i=0,score=0,miss=[],$=function(x){return document.getElementById(x)},AU=new Audio(),N=D.length;
 var CH=parseInt(new URLSearchParams(location.search).get('challenge'),10);if(!(CH>=0&&CH<=N))CH=null;
 if(CH!==null){$('chal').hidden=false;$('chal').textContent='A friend scored '+CH+'/'+N+' on this quiz. Can you beat them?';}
 function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
 function play(){if(!D[i].au)return;AU.src=D[i].au;AU.currentTime=0;AU.play().catch(function(){})}
-function show(){var it=D[i];$('n').textContent='Question '+(i+1)+' / '+N;$('bar').style.width=(i/N*100)+'%';
+function show(){var it=D[i];$('q').classList.remove('isb');$('n').textContent='Question '+(i+1)+' / '+N;$('bar').style.width=(i/N*100)+'%';
  $('q').classList.toggle('isq',it.kind==='q');$('tag').textContent=it.kind==='q'?'Question about the text':'Choose the '+LANG+' word';
  $('en').textContent=it.en;$('fr').textContent=it.fr;$('fb').innerHTML='';$('next').hidden=true;
  var o=sh([it.gr].concat(sh(it.pool.slice()).slice(0,3)));$('opts').innerHTML='';
@@ -473,13 +491,24 @@ function pick(btn,w){var it=D[i],ok=w===it.gr;[].forEach.call($('opts').children
  if(ok){score++}else{btn.classList.add('ko');miss.push(it)}
  $('pts').textContent=score+(score===1?' point':' points');
  $('fb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.ex[0]?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="play()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
- $('next').hidden=false;$('next').textContent=i==N-1?'See my score':'Next →';$('next').focus()}
-$('next').onclick=function(){AU.pause();i++;if(i<N)show();else end()};
-function end(){$('q').hidden=true;$('end').hidden=false;$('sc').textContent=score+' / '+N;
+ $('next').hidden=false;$('next').textContent=i==N-1?(B?'Bonus question →':'See my score'):'Next →';$('next').focus()}
+$('next').onclick=function(){AU.pause();if(i>=N){end();return}i++;if(i<N)show();else if(B)showB();else end()};
+function playB(){if(!B.au)return;AU.src=B.au;AU.currentTime=0;AU.play().catch(function(){})}
+function showB(){$('n').textContent='Bonus';$('bar').style.width='100%';$('q').classList.remove('isq');$('q').classList.add('isb');
+ $('tag').textContent='🎧 Bonus · listen and answer';$('en').innerHTML=B.au?'<button class="play bplay" type="button" onclick="playB()">▶ Listen again</button>':'';
+ $('fr').textContent=(B.au?'':'The audio is on its way. ')+'Answer '+B.yes+' (yes) or '+B.no+' (no).';$('fb').innerHTML='';$('next').hidden=true;$('opts').innerHTML='';
+ [[B.yes,'yes'],[B.no,'no']].forEach(function(o){var b=document.createElement('button');b.className='opt';b.type='button';b.dataset.v=o[1];b.innerHTML=esc(o[0])+'<small>'+o[1]+'</small>';b.onclick=function(){pickB(b,o[1])};$('opts').appendChild(b)});
+ playB()}
+function pickB(btn,v){BD=true;BOK=v===B.answer;[].forEach.call($('opts').children,function(b){b.disabled=true;if(b.dataset.v===B.answer)b.classList.add('ok')});if(!BOK)btn.classList.add('ko');
+ $('fb').innerHTML=(BOK?'<strong>Correct!</strong>':'<strong>The answer: '+esc(B.answer==='yes'?B.yes:B.no)+'</strong>')
+ +'<div class="exg">'+esc(B.q)+(B.au?'<button class="say" type="button" aria-label="Listen" onclick="playB()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(B.q_en)+'</div>'
+ +(B.quote?'<div class="exe" style="margin-top:8px">In the story: <i>'+esc(B.quote)+'</i>'+(B.quote_en?' · '+esc(B.quote_en):'')+'</div>':'');
+ $('next').hidden=false;$('next').textContent='See my score';$('next').focus()}
+function end(){$('q').hidden=true;$('end').hidden=false;$('sc').textContent=score+' / '+N;$('bon').hidden=!(B&&BD);$('bon').textContent=BOK?'🎧 Bonus: correct ✓':'🎧 Bonus: missed ✗';
  $('msg').textContent=score==N?'Perfect! '+BRAVO:score>=N*0.7?'Very good! See you tomorrow.':score>=N*0.4?'Not bad. Read the lesson again and retry.':'Keep going: a little every day goes a long way.';
  if(CH!==null)$('msg').textContent=score>CH?'You beat your friend ('+CH+'/'+N+')!':score==CH?'Tie with your friend ('+CH+'/'+N+')!':'Your friend wins this time ('+CH+'/'+N+'). Try again!';
  $('rev').hidden=!miss.length;$('miss').innerHTML=miss.map(function(m){return '<li><b>'+esc(m.gr)+'</b><span>'+esc(m.en)+(m.fr?' · '+esc(m.fr):'')+'</span></li>'}).join('')}
-$('again').onclick=function(){i=0;score=0;miss=[];var W=sh(D.filter(function(x){return x.kind!=='q'}));D=D.map(function(x){return x.kind==='q'?x:W.shift()});$('end').hidden=true;$('q').hidden=false;$('pts').textContent='0 points';show()};
+$('again').onclick=function(){i=0;score=0;miss=[];BD=false;BOK=null;var W=sh(D.filter(function(x){return x.kind!=='q'}));D=D.map(function(x){return x.kind==='q'?x:W.shift()});$('end').hidden=true;$('q').hidden=false;$('pts').textContent='0 points';show()};
 $('share').onclick=function(){var t='I got '+score+'/'+N+' on today\'s '+LANG+' lesson on Masimera. Read it and try to beat me!',u=location.href.split('?')[0].split('#')[0].replace('/quiz/','/defi/')+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=quiz';
  msShare($('share'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
@@ -552,7 +581,7 @@ def quiz_page(s, items, lang, L):
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + s["date"] + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's story." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}</style></head><body><div class="wrap">
 <header>{brand_mini()}<br><span class="eyebrow">{L["name"]} quiz · {fr_date(s["date"])}</span><h1>Quiz of the day</h1>
-<p class="sub">{nq_txt(items)} from the lesson: <a href="../cours/{s["date"]}.html">{t}</a></p>{pitch(L)}
+<p class="sub">{nq_txt(items)}{" + 1 audio bonus" if s.get("_bonus") else ""} from the lesson: <a href="../cours/{s["date"]}.html">{t}</a></p>{pitch(L)}
 <p class="chal" id="chal" hidden></p></header>
 <div id="q">
 <div class="qhead"><span id="n"></span><span id="pts">0 points</span></div>
@@ -563,7 +592,7 @@ def quiz_page(s, items, lang, L):
 <div class="row" style="justify-content:center"><button class="play" id="next" type="button" hidden>Next →</button></div>
 </div>
 <div id="end" class="center" hidden>
-<h2>Your score</h2><div class="score" id="sc"></div><p class="sub" id="msg"></p>
+<h2>Your score</h2><div class="score" id="sc"></div><p class="bonus" id="bon" hidden></p><p class="sub" id="msg"></p>
 <p style="margin:14px 0 4px;color:var(--fg)">Think someone needs a challenge?<br>Just send them the link, no account needed!</p>
 <div class="row"><button class="play" id="share" type="button">Send the challenge</button><button class="chip" id="again" type="button">Try again</button></div>
 <section id="rev" style="text-align:left;margin-top:12px" hidden><h2>Words to review</h2><ul class="miss" id="miss"></ul></section>
@@ -571,7 +600,7 @@ def quiz_page(s, items, lang, L):
 <p class="row"><a href="../cours/{s["date"]}.html">← Back to the lesson</a> · <a href="../mots.html">All words</a></p>
 </div>
 {footer(lang)}
-</div><script>var D={data},SPK={json.dumps(SPEAKER)},LANG={json.dumps(L["name"])},BRAVO={json.dumps(bravo)};{QUIZ_JS}</script></body></html>"""
+</div><script>var B={json.dumps(s.get("_bonus"), ensure_ascii=False).replace("</", "<\\/")},D={data},SPK={json.dumps(SPEAKER)},LANG={json.dumps(L["name"])},BRAVO={json.dumps(bravo)};{QUIZ_JS}</script></body></html>"""
 
 def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     words, paras_html, plain = [], [], []
@@ -1087,6 +1116,7 @@ def build(lang, L):
         prev = lessons[i + 1] if i + 1 < len(lessons) else None
         nxt = lessons[i - 1] if i > 0 else None
         items = quiz_items(s, lang, outdir, all_lemmas)
+        s["_bonus"] = bonus_item(s, lang, outdir)
         if items:
             open(os.path.join(outdir, "quiz", s["date"] + ".html"), "w", encoding="utf-8").write(quiz_page(s, items, lang, L))
             open(os.path.join(outdir, "defi", s["date"] + ".html"), "w", encoding="utf-8").write(challenge_page(s, L))

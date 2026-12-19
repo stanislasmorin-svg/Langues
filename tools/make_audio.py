@@ -81,7 +81,8 @@ async def main():
         jobs, seen = [], set()
         with tempfile.TemporaryDirectory() as tmpdir:
             for s in lessons:
-                for pairs in s.get("examples", {}).values():
+                bq = (s.get("bonus") or {}).get("q")  # question bonus audio du quiz
+                for pairs in list(s.get("examples", {}).values()) + ([[[bq]]] if bq else []):
                     for p in pairs:
                         if not p or not p[0].strip():
                             continue
