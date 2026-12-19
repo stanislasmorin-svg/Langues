@@ -18098,5 +18098,381 @@
     "quote_en": "Outside the arena there is a mural for Gino Pasqualotto, a much-loved player."
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Natale nei borghi: Gesù arriva dal mare",
+  "title_fr": "Noël dans les villages : Jésus arrive par la mer",
+  "title_en": "Christmas in the villages: Jesus arrives from the sea",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/natale-borghi-piu-belli-italia-2026/613300/"
+  },
+  "paragraphs": [
+   "In Italia c'è un'associazione dei Borghi più belli d'Italia. I borghi sono piccoli **paesi** (villages) **antichi** (old). A Natale molti borghi **organizzano** (organise) **feste** (celebrations) speciali.",
+   "A Tellaro, in Liguria, la **notte** (night) della **Vigilia** (Christmas Eve) è magica. Ci sono centinaia di **lumini** (small candles) in **vasetti** (jars) di **vetro** (glass). Sono lungo le **strade** (streets), le **scale** (stairs) e gli **scogli** (rocks).",
+   "Alle 23 alcuni **subacquei** (divers) **escono** (come out) dal **mare** (sea). In mano **portano** (they carry) una **statuetta** (small statue) di Gesù Bambino. Il **parroco** (parish priest) la **riceve** (receives) davanti alla **chiesa** (church). Poi c'è una processione. Dopo ci sono i **fuochi d'artificio** (fireworks) e la **Messa** (Mass) di mezzanotte. Questa tradizione **è nata** (began) negli anni Sessanta.",
+   "A Castiglione del Lago, in Umbria, c'è un **albero** (tree) di luci sul **lago** (lake) Trasimeno. È **lungo** (long) 1.080 metri e ha più di 2.500 **luci** (lights). Intorno ci sono **mercatini** (markets) e si può **pattinare** (skate) sul **ghiaccio** (ice).",
+   "A Ossana, in Trentino, ci sono più di 1.600 **presepi** (nativity scenes). Li **fanno** (make) **famiglie** (families), **scuole** (schools) e artisti. A Oratino, in Molise, il presepe è fatto di **sassi** (stones) di **fiume** (river) e di mare."
+  ],
+  "paragraphs_en": [
+   "In Italy there is an association of the Most Beautiful Villages of Italy. The villages are small, old towns. At Christmas many villages organise special celebrations.",
+   "In Tellaro, in Liguria, Christmas Eve night is magical. There are hundreds of small candles in glass jars. They line the streets, the stairs and the rocks.",
+   "At 11 pm some divers come out of the sea. In their hands they carry a small statue of the baby Jesus. The parish priest receives it in front of the church. Then there is a procession. After that come the fireworks and midnight Mass. This tradition began in the 1960s.",
+   "In Castiglione del Lago, in Umbria, there is a tree of lights on Lake Trasimeno. It is 1,080 metres long and has more than 2,500 lights. Around it there are markets and you can skate on the ice.",
+   "In Ossana, in Trentino, there are more than 1,600 nativity scenes. Families, schools and artists make them. In Oratino, in Molise, the nativity scene is made of river and sea stones."
+  ],
+  "fr": {
+   "paesi": "villages",
+   "antichi": "anciens",
+   "organizzano": "organisent",
+   "feste": "fêtes",
+   "notte": "nuit",
+   "Vigilia": "veille de Noël",
+   "lumini": "petites bougies",
+   "vasetti": "petits pots",
+   "vetro": "verre",
+   "strade": "rues",
+   "scale": "escaliers",
+   "scogli": "rochers",
+   "subacquei": "plongeurs",
+   "escono": "sortent",
+   "mare": "mer",
+   "portano": "portent",
+   "statuetta": "statuette",
+   "parroco": "curé",
+   "riceve": "reçoit",
+   "chiesa": "église",
+   "fuochi d'artificio": "feux d'artifice",
+   "Messa": "messe",
+   "è nata": "est née",
+   "albero": "arbre",
+   "lago": "lac",
+   "lungo": "long",
+   "luci": "lumières",
+   "mercatini": "marchés",
+   "pattinare": "patiner",
+   "ghiaccio": "glace",
+   "presepi": "crèches",
+   "fanno": "font",
+   "famiglie": "familles",
+   "scuole": "écoles",
+   "sassi": "cailloux",
+   "fiume": "rivière"
+  },
+  "lemma": {
+   "organizzano": "organizzare",
+   "escono": "uscire",
+   "portano": "portare",
+   "riceve": "ricevere",
+   "pattinare": "pattinare",
+   "fanno": "fare"
+  },
+  "examples": {
+   "paesi": [
+    [
+     "D'estate visitiamo i paesi di montagna.",
+     "In summer we visit mountain villages.",
+     "L'été, nous visitons les villages de montagne."
+    ],
+    [
+     "Nei paesi piccoli tutti si conoscono.",
+     "In small villages everyone knows each other.",
+     "Dans les petits villages, tout le monde se connaît."
+    ]
+   ],
+   "antichi": [
+    [
+     "Mi piacciono i mobili antichi.",
+     "I like antique furniture.",
+     "J'aime les meubles anciens."
+    ],
+    [
+     "A Roma ci sono molti palazzi antichi.",
+     "In Rome there are many old buildings.",
+     "À Rome, il y a beaucoup de bâtiments anciens."
+    ]
+   ],
+   "organizzano": [
+    [
+     "I vicini organizzano una cena in cortile.",
+     "The neighbours are organising a dinner in the courtyard.",
+     "Les voisins organisent un dîner dans la cour."
+    ],
+    [
+     "Organizzo io la festa di compleanno.",
+     "I'm organising the birthday party.",
+     "C'est moi qui organise la fête d'anniversaire."
+    ]
+   ],
+   "notte": [
+    [
+     "Buona notte, a domani!",
+     "Good night, see you tomorrow!",
+     "Bonne nuit, à demain !"
+    ],
+    [
+     "Il bar resta aperto tutta la notte.",
+     "The bar stays open all night.",
+     "Le bar reste ouvert toute la nuit."
+    ]
+   ],
+   "vasetti": [
+    [
+     "Metto la marmellata nei vasetti.",
+     "I'm putting the jam into jars.",
+     "Je mets la confiture dans des pots."
+    ],
+    [
+     "La nonna conserva i vasetti vuoti.",
+     "Grandma keeps the empty jars.",
+     "Grand-mère garde les pots vides."
+    ]
+   ],
+   "vetro": [
+    [
+     "Il vetro va nel bidone verde.",
+     "Glass goes in the green bin.",
+     "Le verre va dans la poubelle verte."
+    ],
+    [
+     "Ho comprato una bottiglia di vetro.",
+     "I bought a glass bottle.",
+     "J'ai acheté une bouteille en verre."
+    ]
+   ],
+   "strade": [
+    [
+     "Le strade sono piene di traffico.",
+     "The roads are full of traffic.",
+     "Il y a beaucoup de circulation dans les rues."
+    ],
+    [
+     "Di sera le strade sono tranquille.",
+     "In the evening the streets are quiet.",
+     "Le soir, les rues sont calmes."
+    ]
+   ],
+   "scale": [
+    [
+     "L'ascensore è rotto, prendiamo le scale.",
+     "The lift is broken, let's take the stairs.",
+     "L'ascenseur est en panne, prenons l'escalier."
+    ],
+    [
+     "Il gatto dorme sulle scale.",
+     "The cat is sleeping on the stairs.",
+     "Le chat dort dans l'escalier."
+    ]
+   ],
+   "escono": [
+    [
+     "I bambini escono da scuola alle quattro.",
+     "The children get out of school at four.",
+     "Les enfants sortent de l'école à quatre heures."
+    ],
+    [
+     "Io esco sempre con il cane.",
+     "I always go out with the dog.",
+     "Je sors toujours avec le chien."
+    ]
+   ],
+   "portano": [
+    [
+     "I ragazzi portano le borse della spesa.",
+     "The boys are carrying the shopping bags.",
+     "Les garçons portent les sacs de courses."
+    ],
+    [
+     "Porto sempre l'ombrello in borsa.",
+     "I always carry an umbrella in my bag.",
+     "J'ai toujours un parapluie dans mon sac."
+    ]
+   ],
+   "riceve": [
+    [
+     "Mia madre riceve tanti messaggi.",
+     "My mother gets lots of messages.",
+     "Ma mère reçoit beaucoup de messages."
+    ],
+    [
+     "Ricevo la posta ogni giorno.",
+     "I get post every day.",
+     "Je reçois du courrier tous les jours."
+    ]
+   ],
+   "chiesa": [
+    [
+     "La chiesa è in piazza.",
+     "The church is on the square.",
+     "L'église est sur la place."
+    ],
+    [
+     "Domenica andiamo in chiesa.",
+     "On Sunday we go to church.",
+     "Dimanche, nous allons à l'église."
+    ]
+   ],
+   "albero": [
+    [
+     "Facciamo l'albero di Natale domani.",
+     "We're putting up the Christmas tree tomorrow.",
+     "Nous faisons le sapin de Noël demain."
+    ],
+    [
+     "Il gatto è salito sull'albero.",
+     "The cat has climbed the tree.",
+     "Le chat est monté dans l'arbre."
+    ]
+   ],
+   "lungo": [
+    [
+     "Il viaggio in treno è lungo.",
+     "The train journey is long.",
+     "Le trajet en train est long."
+    ],
+    [
+     "Questo cappotto è troppo lungo.",
+     "This coat is too long.",
+     "Ce manteau est trop long."
+    ]
+   ],
+   "luci": [
+    [
+     "Spegni le luci, per favore.",
+     "Turn off the lights, please.",
+     "Éteins les lumières, s'il te plaît."
+    ],
+    [
+     "In centro ci sono le luci di Natale.",
+     "There are Christmas lights in the centre.",
+     "Il y a les illuminations de Noël au centre-ville."
+    ]
+   ],
+   "pattinare": [
+    [
+     "Vuoi pattinare con me sabato?",
+     "Do you want to go skating with me on Saturday?",
+     "Tu veux aller patiner avec moi samedi ?"
+    ],
+    [
+     "D'inverno pattino al palaghiaccio.",
+     "In winter I skate at the ice rink.",
+     "L'hiver, je patine à la patinoire."
+    ]
+   ],
+   "ghiaccio": [
+    [
+     "Un'aranciata con ghiaccio, per favore.",
+     "An orange soda with ice, please.",
+     "Une orangeade avec des glaçons, s'il vous plaît."
+    ],
+    [
+     "Attenzione, c'è ghiaccio sulla strada.",
+     "Careful, there's ice on the road.",
+     "Attention, il y a du verglas sur la route."
+    ]
+   ],
+   "fanno": [
+    [
+     "I miei nonni fanno il pane in casa.",
+     "My grandparents make bread at home.",
+     "Mes grands-parents font leur pain eux-mêmes."
+    ],
+    [
+     "Io faccio la spesa il sabato.",
+     "I do the shopping on Saturdays.",
+     "Je fais les courses le samedi."
+    ]
+   ],
+   "sassi": [
+    [
+     "I bambini tirano sassi nel lago.",
+     "The children throw stones into the lake.",
+     "Les enfants lancent des cailloux dans le lac."
+    ],
+    [
+     "Sulla spiaggia ci sono tanti sassi.",
+     "There are lots of pebbles on the beach.",
+     "Il y a beaucoup de galets sur la plage."
+    ]
+   ],
+   "fiume": [
+    [
+     "Camminiamo lungo il fiume.",
+     "We walk along the river.",
+     "Nous marchons le long de la rivière."
+    ],
+    [
+     "Il fiume passa in mezzo alla città.",
+     "The river runs through the middle of the city.",
+     "La rivière traverse la ville."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "escono",
+    "gr": "uscire",
+    "en": "to go out",
+    "fr": "sortir"
+   },
+   {
+    "word": "portano",
+    "gr": "portare",
+    "en": "to carry",
+    "fr": "porter"
+   },
+   {
+    "word": "riceve",
+    "gr": "ricevere",
+    "en": "to receive",
+    "fr": "recevoir"
+   },
+   {
+    "word": "vasetti",
+    "gr": "vasetti",
+    "en": "jars",
+    "fr": "petits pots"
+   },
+   {
+    "word": "sassi",
+    "gr": "sassi",
+    "en": "stones",
+    "fr": "cailloux"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A che ora escono i subacquei dal mare?",
+    "choices": [
+     "Alle 23",
+     "Alle sei di mattina",
+     "A mezzogiorno"
+    ],
+    "quote": "Alle 23 alcuni subacquei escono dal mare.",
+    "quote_en": "At 11 pm some divers come out of the sea."
+   },
+   {
+    "q": "Quanto è lungo l'albero di luci?",
+    "choices": [
+     "1.080 metri",
+     "Due centimetri",
+     "Dieci chilometri"
+    ],
+    "quote": "È lungo 1.080 metri e ha più di 2.500 luci.",
+    "quote_en": "It is 1,080 metres long and has more than 2,500 lights."
+   },
+   {
+    "q": "Di che cosa è fatto il presepe di Oratino?",
+    "choices": [
+     "Di sassi",
+     "Di cioccolato",
+     "Di spaghetti"
+    ],
+    "quote": "A Oratino, in Molise, il presepe è fatto di sassi di fiume e di mare.",
+    "quote_en": "In Oratino, in Molise, the nativity scene is made of river and sea stones."
+   }
+  ]
  }
 ]

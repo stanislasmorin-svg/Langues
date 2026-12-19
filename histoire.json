@@ -11,8 +11,25 @@
    ],
    "verifie": false,
    "episodes": 10,
-   "plan": [],
-   "faits": []
+   "plan": [
+    "Alexandre : l'enfant de Pella et le cheval Bucéphale",
+    "Alexandre : l'élève d'Aristote à Mieza",
+    "Alexandre : Chéronée et la mort de Philippe, roi à 20 ans",
+    "Alexandre : le départ pour l'Asie et la bataille du Granique",
+    "Alexandre : Issos, la fuite de Darius",
+    "Alexandre : l'Égypte et la fondation d'Alexandrie",
+    "Alexandre : Gaugamèles et la chute de l'Empire perse",
+    "Alexandre : Roxane, la princesse de Bactriane",
+    "Alexandre : l'Inde, le roi Poros et le demi-tour de l'armée",
+    "Alexandre : la mort à Babylone et le partage de l'empire"
+   ],
+   "faits": [
+    {
+     "n": 1,
+     "titre": "Alexandre : l'enfant de Pella et le cheval Bucéphale",
+     "date": "2026-12-19"
+    }
+   ]
   },
   {
    "sujet": "Aliki Vougiouklaki",

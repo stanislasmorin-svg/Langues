@@ -26051,5 +26051,384 @@
     "quote_en": "For Christmas she has melomakarona and kourabiedes."
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Ο Μέγας Αλέξανδρος και ο Βουκεφάλας (1/10)",
+  "title_fr": "Alexandre le Grand et Bucéphale (1/10)",
+  "title_en": "Alexander the Great and Bucephalus (1/10)",
+  "source": {
+   "name": "Πρώτο Θέμα",
+   "url": "https://www.protothema.gr/stories/article/1605160/o-alexandros-prin-ginei-megas-apo-ti-gennisi-tou-to-356-ph-os-ti-mahi-tis-haironeias-to-338-ph/"
+  },
+  "paragraphs": [
+   "Ο Αλέξανδρος **γεννήθηκε** (was born) το 356 π.Χ. στην Πέλλα, την **πρωτεύουσα** (capital) της Μακεδονίας. Ο **πατέρας** (father) του ήταν ο **βασιλιάς** (king) Φίλιππος ο Β΄. Η **μητέρα** (mother) του λεγόταν Ολυμπιάδα. Ήταν **κόρη** (daughter) ενός βασιλιά της Ηπείρου.",
+   "Ο μικρός Αλέξανδρος είχε **αυστηρούς** (strict) **δασκάλους** (teachers). Ο πρώτος ήταν ο Λεωνίδας, ένας **συγγενής** (relative) της μητέρας του.",
+   "Μια μέρα ένας **έμπορος** (merchant) από τη Θεσσαλία ήθελε **να πουλήσει** (to sell) ένα **άλογο** (horse) στον Φίλιππο. Ζητούσε 13 τάλαντα, πολλά **χρήματα** (money). Όμως το άλογο ήταν **άγριο** (wild). **Κανείς** (nobody) δεν μπορούσε να ανέβει πάνω του. Ο Φίλιππος **είπε** (said) να το πάρουν **μακριά** (away).",
+   "Ο Αλέξανδρος **μίλησε** (spoke): «Χάνουμε ένα **ωραίο** (fine) άλογο! Αν δεν τα **καταφέρω** (manage), **θα πληρώσω** (I will pay) εγώ.» Ο Αλέξανδρος **πρόσεξε** (noticed) ότι το άλογο **φοβόταν** (was afraid of) τη **σκιά** (shadow) του. Έτσι **γύρισε** (turned) το **κεφάλι** (head) του προς τον **ήλιο** (sun). Μετά **ανέβηκε** (got on) πάνω του και το άφησε **να τρέξει** (run). Το άλογο **ηρέμησε** (calmed down).",
+   "Ο Φίλιππος **φίλησε** (kissed) τον γιο του. Του είπε: «Βρες ένα **βασίλειο** (kingdom) για σένα. Η Μακεδονία είναι πολύ **μικρή** (small) για σένα!» Το άλογο **ονομάστηκε** (was named) Βουκεφάλας. Το **όνομα** (name) **σημαίνει** (means) «κεφάλι βοδιού»."
+  ],
+  "paragraphs_en": [
+   "Alexander was born in 356 BC in Pella, the capital of Macedonia. His father was King Philip II. His mother was called Olympias. She was the daughter of a king from Epirus.",
+   "Young Alexander had strict teachers. The first one was Leonidas, a relative of his mother.",
+   "One day a merchant from Thessaly wanted to sell a horse to Philip. He was asking 13 talents, a lot of money. But the horse was wild. Nobody could get on it. Philip said to take it away.",
+   "Alexander spoke up: \"We are losing a fine horse! If I don't manage it, I will pay myself.\" Alexander noticed that the horse was afraid of its own shadow. So he turned its head towards the sun. Then he got on it and let it run. The horse calmed down.",
+   "Philip kissed his son. He told him: \"Find a kingdom for yourself. Macedonia is too small for you!\" The horse was named Bucephalus. The name means \"ox head\"."
+  ],
+  "fr": {
+   "γεννήθηκε": "est né",
+   "πρωτεύουσα": "capitale",
+   "πατέρας": "père",
+   "βασιλιάς": "roi",
+   "μητέρα": "mère",
+   "κόρη": "fille",
+   "αυστηρούς": "sévères",
+   "δασκάλους": "professeurs",
+   "συγγενής": "parent (de la famille)",
+   "έμπορος": "marchand",
+   "να πουλήσει": "vendre",
+   "άλογο": "cheval",
+   "χρήματα": "argent",
+   "άγριο": "sauvage",
+   "Κανείς": "personne",
+   "είπε": "a dit",
+   "μακριά": "loin",
+   "μίλησε": "a parlé",
+   "ωραίο": "beau",
+   "καταφέρω": "réussis",
+   "θα πληρώσω": "je paierai",
+   "πρόσεξε": "a remarqué",
+   "φοβόταν": "avait peur de",
+   "σκιά": "ombre",
+   "γύρισε": "a tourné",
+   "κεφάλι": "tête",
+   "ήλιο": "soleil",
+   "ανέβηκε": "est monté",
+   "να τρέξει": "courir",
+   "ηρέμησε": "s'est calmé",
+   "φίλησε": "a embrassé",
+   "βασίλειο": "royaume",
+   "μικρή": "petite",
+   "ονομάστηκε": "a été appelé",
+   "όνομα": "nom",
+   "σημαίνει": "signifie"
+  },
+  "lemma": {
+   "να πουλήσει": "πουλάω",
+   "είπε": "λέω",
+   "θα πληρώσω": "πληρώνω",
+   "πρόσεξε": "προσέχω",
+   "φοβόταν": "φοβάμαι",
+   "γύρισε": "γυρίζω",
+   "να τρέξει": "τρέχω",
+   "ηρέμησε": "ηρεμώ",
+   "φίλησε": "φιλάω"
+  },
+  "examples": {
+   "κόρη": [
+    [
+     "Η κόρη μου πάει σχολείο.",
+     "My daughter goes to school.",
+     "Ma fille va à l'école."
+    ],
+    [
+     "Έχουν μία κόρη και δύο γιους.",
+     "They have one daughter and two sons.",
+     "Ils ont une fille et deux fils."
+    ]
+   ],
+   "αυστηρούς": [
+    [
+     "Είχαμε πολύ αυστηρούς γονείς.",
+     "We had very strict parents.",
+     "Nous avions des parents très sévères."
+    ],
+    [
+     "Το σχολείο έχει αυστηρούς κανόνες.",
+     "The school has strict rules.",
+     "L'école a des règles strictes."
+    ]
+   ],
+   "δασκάλους": [
+    [
+     "Τα παιδιά αγαπούν τους δασκάλους τους.",
+     "The children love their teachers.",
+     "Les enfants aiment leurs maîtres."
+    ],
+    [
+     "Το σχολείο ψάχνει νέους δασκάλους.",
+     "The school is looking for new teachers.",
+     "L'école cherche de nouveaux enseignants."
+    ]
+   ],
+   "να πουλήσει": [
+    [
+     "Θέλει να πουλήσει το αυτοκίνητό του.",
+     "He wants to sell his car.",
+     "Il veut vendre sa voiture."
+    ],
+    [
+     "Τώρα πουλάω το παλιό μου ποδήλατο.",
+     "I'm selling my old bike now.",
+     "Je vends mon vieux vélo."
+    ]
+   ],
+   "άλογο": [
+    [
+     "Το άλογο τρέχει στο χωράφι.",
+     "The horse is running in the field.",
+     "Le cheval court dans le champ."
+    ],
+    [
+     "Ο παππούς είχε ένα άλογο.",
+     "Grandpa had a horse.",
+     "Grand-père avait un cheval."
+    ]
+   ],
+   "χρήματα": [
+    [
+     "Δεν έχω χρήματα μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Τα χρήματα είναι στο πορτοφόλι.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "είπε": [
+    [
+     "Η μαμά είπε να γυρίσω νωρίς.",
+     "Mum said to come back early.",
+     "Maman a dit de rentrer tôt."
+    ],
+    [
+     "Πάντα λέω καλημέρα στον γείτονα.",
+     "I always say good morning to the neighbour.",
+     "Je dis toujours bonjour au voisin."
+    ]
+   ],
+   "μακριά": [
+    [
+     "Κράτα τον σκύλο μακριά από την κουζίνα.",
+     "Keep the dog away from the kitchen.",
+     "Garde le chien loin de la cuisine."
+    ],
+    [
+     "Μένουμε μακριά από το κέντρο.",
+     "We live far from the centre.",
+     "Nous habitons loin du centre."
+    ]
+   ],
+   "θα πληρώσω": [
+    [
+     "Σήμερα θα πληρώσω εγώ τον καφέ.",
+     "Today I'll pay for the coffee.",
+     "Aujourd'hui, c'est moi qui paierai le café."
+    ],
+    [
+     "Εγώ πληρώνω πάντα με κάρτα.",
+     "I always pay by card.",
+     "Je paie toujours par carte."
+    ]
+   ],
+   "πρόσεξε": [
+    [
+     "Ο Νίκος πρόσεξε ένα λάθος στον λογαριασμό.",
+     "Nikos noticed a mistake on the bill.",
+     "Nikos a remarqué une erreur sur l'addition."
+    ],
+    [
+     "Στο σούπερ μάρκετ προσέχω πάντα τις τιμές.",
+     "I always pay attention to prices at the supermarket.",
+     "Je fais toujours attention aux prix au supermarché."
+    ]
+   ],
+   "φοβόταν": [
+    [
+     "Η γάτα φοβόταν τον σκύλο.",
+     "The cat was afraid of the dog.",
+     "Le chat avait peur du chien."
+    ],
+    [
+     "Εγώ φοβάμαι λίγο τα αεροπλάνα.",
+     "I'm a bit scared of planes.",
+     "J'ai un peu peur de l'avion."
+    ]
+   ],
+   "σκιά": [
+    [
+     "Ο σκύλος φοβάται τη σκιά του.",
+     "The dog is afraid of its shadow.",
+     "Le chien a peur de son ombre."
+    ],
+    [
+     "Το παιδί κυνηγάει τη σκιά του.",
+     "The child is chasing his shadow.",
+     "L'enfant court après son ombre."
+    ]
+   ],
+   "γύρισε": [
+    [
+     "Η Μαρία γύρισε το κλειδί στην πόρτα.",
+     "Maria turned the key in the door.",
+     "Maria a tourné la clé dans la serrure."
+    ],
+    [
+     "Πάντα γυρίζω το κλειδί δύο φορές.",
+     "I always turn the key twice.",
+     "Je tourne toujours la clé deux fois."
+    ]
+   ],
+   "κεφάλι": [
+    [
+     "Με πονάει το κεφάλι μου.",
+     "My head hurts.",
+     "J'ai mal à la tête."
+    ],
+    [
+     "Βάλε σκούφο στο κεφάλι, κάνει κρύο.",
+     "Put a hat on your head, it's cold.",
+     "Mets un bonnet sur la tête, il fait froid."
+    ]
+   ],
+   "ήλιο": [
+    [
+     "Οι γάτες κοιμούνται στον ήλιο.",
+     "Cats sleep in the sun.",
+     "Les chats dorment au soleil."
+    ],
+    [
+     "Σήμερα έχει ήλιο στην Αθήνα.",
+     "It's sunny in Athens today.",
+     "Il y a du soleil à Athènes aujourd'hui."
+    ]
+   ],
+   "να τρέξει": [
+    [
+     "Πρέπει να τρέξει για το λεωφορείο.",
+     "He has to run for the bus.",
+     "Il doit courir pour attraper le bus."
+    ],
+    [
+     "Κάθε πρωί τρέχω στο πάρκο.",
+     "Every morning I run in the park.",
+     "Chaque matin, je cours au parc."
+    ]
+   ],
+   "ηρέμησε": [
+    [
+     "Το μωρό ηρέμησε και κοιμήθηκε.",
+     "The baby calmed down and fell asleep.",
+     "Le bébé s'est calmé et s'est endormi."
+    ],
+    [
+     "Με λίγη μουσική ηρεμώ αμέσως.",
+     "A little music calms me down right away.",
+     "Avec un peu de musique, je me calme tout de suite."
+    ]
+   ],
+   "φίλησε": [
+    [
+     "Η γιαγιά φίλησε τα εγγόνια της.",
+     "Grandma kissed her grandchildren.",
+     "Grand-mère a embrassé ses petits-enfants."
+    ],
+    [
+     "Πάντα φιλάω τα παιδιά πριν κοιμηθούν.",
+     "I kiss the children before they go to sleep.",
+     "J'embrasse les enfants avant qu'ils s'endorment."
+    ]
+   ],
+   "μικρή": [
+    [
+     "Η κουζίνα μας είναι μικρή.",
+     "Our kitchen is small.",
+     "Notre cuisine est petite."
+    ],
+    [
+     "Μένουμε σε μια μικρή πόλη.",
+     "We live in a small town.",
+     "Nous habitons dans une petite ville."
+    ]
+   ],
+   "όνομα": [
+    [
+     "Ποιο είναι το όνομα του σκύλου;",
+     "What's the dog's name?",
+     "Comment s'appelle le chien ?"
+    ],
+    [
+     "Το καφέ έχει ένα αστείο όνομα.",
+     "The café has a funny name.",
+     "Le café a un nom amusant."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "φοβόταν",
+    "gr": "φοβάμαι",
+    "en": "to be afraid",
+    "fr": "avoir peur"
+   },
+   {
+    "word": "πρόσεξε",
+    "gr": "προσέχω",
+    "en": "to notice",
+    "fr": "remarquer"
+   },
+   {
+    "word": "ηρέμησε",
+    "gr": "ηρεμώ",
+    "en": "to calm down",
+    "fr": "se calmer"
+   },
+   {
+    "word": "σκιά",
+    "gr": "σκιά",
+    "en": "shadow",
+    "fr": "ombre"
+   },
+   {
+    "word": "αυστηρούς",
+    "gr": "αυστηρούς",
+    "en": "strict",
+    "fr": "sévères"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πού γεννήθηκε ο Αλέξανδρος;",
+    "choices": [
+     "Στην Πέλλα",
+     "Στη Νέα Υόρκη",
+     "Σε ένα πλοίο"
+    ],
+    "quote": "Ο Αλέξανδρος γεννήθηκε το 356 π.Χ. στην Πέλλα, την πρωτεύουσα της Μακεδονίας.",
+    "quote_en": "Alexander was born in 356 BC in Pella, the capital of Macedonia."
+   },
+   {
+    "q": "Πόσα χρήματα ζητούσε ο έμπορος;",
+    "choices": [
+     "13 τάλαντα",
+     "Δύο ευρώ",
+     "Ένα εκατομμύριο δολάρια"
+    ],
+    "quote": "Ζητούσε 13 τάλαντα, πολλά χρήματα.",
+    "quote_en": "He was asking 13 talents, a lot of money."
+   },
+   {
+    "q": "Τι φοβόταν το άλογο;",
+    "choices": [
+     "Τη σκιά του",
+     "Τα κινητά τηλέφωνα",
+     "Τα μπισκότα"
+    ],
+    "quote": "Ο Αλέξανδρος πρόσεξε ότι το άλογο φοβόταν τη σκιά του.",
+    "quote_en": "Alexander noticed that the horse was afraid of its own shadow."
+   }
+  ]
  }
 ]
