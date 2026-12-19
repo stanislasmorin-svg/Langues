@@ -3,9 +3,17 @@
   "fr": "abrir",
   "en": "to open"
  },
+ "ayudar": {
+  "fr": "ayudar",
+  "en": "to help"
+ },
  "cambiar": {
   "fr": "cambiar",
   "en": "to change"
+ },
+ "cerrar": {
+  "fr": "cerrar",
+  "en": "to close"
  },
  "compartir": {
   "fr": "compartir",
@@ -51,6 +59,10 @@
   "fr": "pedir",
   "en": "to ask for, to order"
  },
+ "poder": {
+  "fr": "poder",
+  "en": "to be able to, can"
+ },
  "querer": {
   "fr": "querer",
   "en": "to want"
@@ -58,6 +70,10 @@
  "reunirse": {
   "fr": "reunirse",
   "en": "to get together, to meet"
+ },
+ "vender": {
+  "fr": "vender",
+  "en": "to sell"
  },
  "ver": {
   "fr": "ver",
@@ -70,5 +86,9 @@
  "vivir": {
   "fr": "vivir",
   "en": "to live"
+ },
+ "volver": {
+  "fr": "volver",
+  "en": "to come back, to return"
  }
 }

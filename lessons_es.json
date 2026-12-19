@@ -597,5 +597,304 @@
     "quote_en": "The trip costs 250 soles per person."
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Cali abre de noche por su feria",
+  "title_en": "Cali stays open at night for its fair",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/17/la-alcaldia-de-cali-extiende-los-horarios-de-bares-y-discotecas-durante-la-feria-de-la-cana-asi-funcionaran/"
+  },
+  "paragraphs": [
+   "En Colombia, la ciudad de Cali **se prepara** (is getting ready) para su gran **fiesta** (party). Es la Feria de Cali, **número** (number) 69. La feria es del 25 al 30 de diciembre. Pero la ciudad **cambia** (changes) **antes** (before).",
+   "La **alcaldía** (city hall) **tomó** (made) una **decisión** (decision). Desde el viernes 18 de diciembre, los **bares** (bars) **pueden** (can) **abrir** (open) más **horas** (hours). Abren a las diez de la **mañana** (morning). **Cierran** (they close) a las cinco de la **madrugada** (early morning). Las **tiendas** (shops) y los **supermercados** (supermarkets) **venden** (sell) **alcohol** (alcohol) hasta las dos.",
+   "¿Por qué? El **alcalde** (mayor), Alejandro Eder, **quiere** (wants) **ayudar** (to help) a la **economía** (economy) de la ciudad. A fin de año **llegan** (arrive) muchos **turistas** (tourists).",
+   "Pero hay **reglas** (rules). Las reglas sobre el **ruido** (noise) no cambian. Las autoridades **van a revisar** (are going to check) los bares. Una **multa** (fine) puede **costar** (cost) hasta 933.000 pesos.",
+   "Las **luces** (lights) de Navidad **siguen** (stay) **encendidas** (on) hasta el 6 de enero. El **horario** (opening hours) normal **vuelve** (comes back) el 11 de enero. Y tú, ¿**vas a visitar** (are you going to visit) Cali en estas fiestas?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, the city of Cali is getting ready for its big party. It is the Cali Fair, number 69. The fair runs from 25 to 30 December. But the city changes before that.",
+   "City hall made a decision. Since Friday 18 December, bars can open for more hours. They open at ten in the morning. They close at five in the early morning. Shops and supermarkets sell alcohol until two.",
+   "Why? The mayor, Alejandro Eder, wants to help the city's economy. At the end of the year, lots of tourists arrive.",
+   "But there are rules. The rules about noise do not change. The authorities are going to check the bars. A fine can cost up to 933,000 pesos.",
+   "The Christmas lights stay on until 6 January. Normal opening hours come back on 11 January. And you, are you going to visit Cali during these holidays?"
+  ],
+  "lemma": {
+   "cambia": "cambiar",
+   "pueden": "poder",
+   "abrir": "abrir",
+   "Cierran": "cerrar",
+   "venden": "vender",
+   "quiere": "querer",
+   "ayudar": "ayudar",
+   "vuelve": "volver"
+  },
+  "examples": {
+   "fiesta": [
+    [
+     "Mañana hay una fiesta en mi casa.",
+     "There's a party at my house tomorrow."
+    ],
+    [
+     "La fiesta de Ana es muy divertida.",
+     "Ana's party is really fun."
+    ]
+   ],
+   "cambia": [
+    [
+     "El clima cambia mucho en diciembre.",
+     "The weather changes a lot in December."
+    ],
+    [
+     "Mi hermana cambia de trabajo.",
+     "My sister is changing jobs."
+    ]
+   ],
+   "antes": [
+    [
+     "Lávate las manos antes de comer.",
+     "Wash your hands before you eat."
+    ],
+    [
+     "Llego antes de las nueve.",
+     "I'll get there before nine."
+    ]
+   ],
+   "decisión": [
+    [
+     "Es una decisión muy difícil.",
+     "It's a really hard decision."
+    ],
+    [
+     "Mi papá tomó una buena decisión.",
+     "My dad made a good decision."
+    ]
+   ],
+   "pueden": [
+    [
+     "Los niños pueden jugar en el parque.",
+     "The kids can play in the park."
+    ],
+    [
+     "¿Ustedes pueden venir el sábado?",
+     "Can you all come on Saturday?"
+    ]
+   ],
+   "abrir": [
+    [
+     "¿Puedes abrir la ventana, por favor?",
+     "Can you open the window, please?"
+    ],
+    [
+     "La tienda abre a las ocho.",
+     "The shop opens at eight."
+    ]
+   ],
+   "horas": [
+    [
+     "Trabajo ocho horas cada día.",
+     "I work eight hours every day."
+    ],
+    [
+     "El viaje dura tres horas.",
+     "The trip takes three hours."
+    ]
+   ],
+   "mañana": [
+    [
+     "Tomo café en la mañana.",
+     "I drink coffee in the morning."
+    ],
+    [
+     "Esta mañana hace mucho frío.",
+     "It's very cold this morning."
+    ]
+   ],
+   "Cierran": [
+    [
+     "Cierran la tienda a las seis.",
+     "They close the shop at six."
+    ],
+    [
+     "Los bancos cierran temprano hoy.",
+     "The banks close early today."
+    ]
+   ],
+   "tiendas": [
+    [
+     "Las tiendas del centro son caras.",
+     "The shops downtown are expensive."
+    ],
+    [
+     "Hay dos tiendas cerca de mi casa.",
+     "There are two shops near my house."
+    ]
+   ],
+   "venden": [
+    [
+     "Aquí venden jugo de mango.",
+     "They sell mango juice here."
+    ],
+    [
+     "En el mercado venden frutas frescas.",
+     "They sell fresh fruit at the market."
+    ]
+   ],
+   "alcalde": [
+    [
+     "El alcalde habla en la plaza.",
+     "The mayor is speaking in the square."
+    ],
+    [
+     "El nuevo alcalde es joven.",
+     "The new mayor is young."
+    ]
+   ],
+   "quiere": [
+    [
+     "Mi hijo quiere un helado.",
+     "My son wants an ice cream."
+    ],
+    [
+     "Ella quiere aprender a manejar.",
+     "She wants to learn to drive."
+    ]
+   ],
+   "ayudar": [
+    [
+     "¿Me puedes ayudar con esto?",
+     "Can you help me with this?"
+    ],
+    [
+     "Siempre ayudo a mi mamá.",
+     "I always help my mom."
+    ]
+   ],
+   "turistas": [
+    [
+     "Muchos turistas visitan la playa.",
+     "Lots of tourists visit the beach."
+    ],
+    [
+     "Los turistas toman muchas fotos.",
+     "The tourists take lots of photos."
+    ]
+   ],
+   "reglas": [
+    [
+     "En mi casa hay reglas claras.",
+     "There are clear rules in my house."
+    ],
+    [
+     "El juego tiene reglas fáciles.",
+     "The game has easy rules."
+    ]
+   ],
+   "ruido": [
+    [
+     "Hay mucho ruido en la calle.",
+     "There's a lot of noise in the street."
+    ],
+    [
+     "El ruido no me deja dormir.",
+     "The noise won't let me sleep."
+    ]
+   ],
+   "multa": [
+    [
+     "Pagué una multa por estacionar mal.",
+     "I paid a fine for bad parking."
+    ],
+    [
+     "La multa es muy cara.",
+     "The fine is very expensive."
+    ]
+   ],
+   "luces": [
+    [
+     "Apaga las luces, por favor.",
+     "Turn off the lights, please."
+    ],
+    [
+     "Las luces de la calle son bonitas.",
+     "The street lights are pretty."
+    ]
+   ],
+   "vuelve": [
+    [
+     "Mi papá vuelve a las siete.",
+     "My dad comes back at seven."
+    ],
+    [
+     "El bus vuelve cada hora.",
+     "The bus comes back every hour."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "fiesta",
+    "gr": "fiesta",
+    "en": "party",
+    "fr": ""
+   },
+   {
+    "word": "multa",
+    "gr": "multa",
+    "en": "fine",
+    "fr": ""
+   },
+   {
+    "word": "venden",
+    "gr": "vender",
+    "en": "to sell",
+    "fr": ""
+   },
+   {
+    "word": "ayudar",
+    "gr": "ayudar",
+    "en": "to help",
+    "fr": ""
+   },
+   {
+    "word": "vuelve",
+    "gr": "volver",
+    "en": "to come back",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuándo es la Feria de Cali?",
+    "choices": [
+     "Del 25 al 30 de diciembre",
+     "Del 1 al 3 de agosto",
+     "Todos los martes del año"
+    ],
+    "quote": "La feria es del 25 al 30 de diciembre.",
+    "quote_en": "The fair runs from 25 to 30 December."
+   },
+   {
+    "q": "¿A qué hora cierran los bares?",
+    "choices": [
+     "A las cinco de la madrugada",
+     "A las tres de la tarde",
+     "Nunca, ni en el año 3000"
+    ],
+    "quote": "Cierran a las cinco de la madrugada.",
+    "quote_en": "They close at five in the early morning."
+   },
+   {
+    "q": "¿Hasta cuándo siguen las luces de Navidad?",
+    "choices": [
+     "Hasta el 6 de enero",
+     "Hasta el 31 de julio",
+     "Hasta que llegue la luna"
+    ],
+    "quote": "Las luces de Navidad siguen encendidas hasta el 6 de enero.",
+    "quote_en": "The Christmas lights stay on until 6 January."
+   }
+  ]
  }
 ]
