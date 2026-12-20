@@ -15,6 +15,10 @@
   "fr": "apprendre",
   "en": "to learn"
  },
+ "arrêter": {
+  "fr": "arrêter",
+  "en": "to stop, to arrest"
+ },
  "augmenter": {
   "fr": "augmenter",
   "en": "to go up, to increase"
@@ -34,6 +38,10 @@
  "comprendre": {
   "fr": "comprendre",
   "en": "to understand"
+ },
+ "compter": {
+  "fr": "compter",
+  "en": "to count"
  },
  "condamner": {
   "fr": "condamner",
@@ -67,6 +75,10 @@
   "fr": "donner",
   "en": "to give"
  },
+ "envoyer": {
+  "fr": "envoyer",
+  "en": "to send"
+ },
  "exister": {
   "fr": "exister",
   "en": "to exist"
@@ -90,6 +102,14 @@
  "lancer": {
   "fr": "lancer",
   "en": "to launch, to start"
+ },
+ "manifester": {
+  "fr": "manifester",
+  "en": "to demonstrate, to show"
+ },
+ "marcher": {
+  "fr": "marcher",
+  "en": "to walk, to march"
  },
  "mesurer": {
   "fr": "mesurer",
