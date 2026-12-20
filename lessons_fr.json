@@ -2684,5 +2684,307 @@
     "quote_en": "With him, there is a gang of ten actors."
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Moins de monde dans la rue",
+  "title_en": "Fewer people in the streets",
+  "source": {
+   "name": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/mobilisation-19-d%C3%A9cembre-malgr%C3%A9-craintes-173256434.html"
+  },
+  "paragraphs": [
+   "**Samedi** (Saturday), c'était le **premier** (first) jour des **vacances** (holidays) de Noël. Ce jour-là, des gens **ont manifesté** (demonstrated) **partout** (everywhere) en France. Ils sont **contre** (against) la **vie chère** (high cost of living). Les **appels** (calls) sont venus des **réseaux sociaux** (social media).",
+   "**Selon** (according to) le **gouvernement** (government), 73 000 **personnes** (people) **ont marché** (marched). À Paris, elles étaient 5 500. Le 17 octobre, la police **a compté** (counted) 565 000 personnes. **Cette fois** (this time), il y avait beaucoup **moins de monde** (fewer people).",
+   "Dans la **foule** (crowd), il y avait des **lycéens** (high-school students) et des **professeurs** (teachers). Il y avait **aussi** (also) des artistes. Josiane a 70 ans. C'est une **ancienne** (former) **maîtresse d'école** (schoolteacher). Elle **parle** (talks) du **logement** (housing), des **salaires** (wages) et de la **santé** (health).",
+   "Le **ministre** (minister) **a envoyé** (sent) 70 000 **policiers** (police officers) et **gendarmes** (military police officers). Pour lui, c'était une **journée** (day) d'appel au **désordre** (disorder). Dans **quelques** (a few) **villes** (cities), il y a eu des tensions. À Paris, la police **a arrêté** (arrested) 44 personnes. Mais elle n'a pas vu de **dégâts** (damage)."
+  ],
+  "paragraphs_en": [
+   "Saturday was the first day of the Christmas holidays. That day, people demonstrated all over France. They are against the high cost of living. The calls came from social media.",
+   "According to the government, 73,000 people marched. In Paris, there were 5,500 of them. On 17 October, the police counted 565,000 people. This time, there were far fewer people.",
+   "In the crowd, there were high-school students and teachers. There were also artists. Josiane is 70 years old. She is a former schoolteacher. She talks about housing, wages and health.",
+   "The minister sent 70,000 police officers and gendarmes. For him, it was a day of calls to disorder. In a few cities, there was some tension. In Paris, the police arrested 44 people. But they saw no damage."
+  ],
+  "lemma": {
+   "ont manifesté": "manifester",
+   "ont marché": "marcher",
+   "a compté": "compter",
+   "parle": "parler",
+   "a envoyé": "envoyer",
+   "a arrêté": "arrêter"
+  },
+  "examples": {
+   "Samedi": [
+    [
+     "Samedi, je dors tard.",
+     "On Saturday, I sleep in."
+    ],
+    [
+     "Samedi, le café est plein.",
+     "On Saturday, the café is full."
+    ]
+   ],
+   "premier": [
+    [
+     "C'est mon premier café.",
+     "It's my first coffee."
+    ],
+    [
+     "Le premier bus part à six heures.",
+     "The first bus leaves at six."
+    ]
+   ],
+   "vacances": [
+    [
+     "Les vacances commencent demain.",
+     "The holidays start tomorrow."
+    ],
+    [
+     "On part en vacances en août.",
+     "We're going on holiday in August."
+    ]
+   ],
+   "ont manifesté": [
+    [
+     "Les voisins ont manifesté devant la mairie.",
+     "The neighbours demonstrated outside the town hall."
+    ],
+    [
+     "Les profs manifestent aujourd'hui.",
+     "The teachers are demonstrating today."
+    ]
+   ],
+   "partout": [
+    [
+     "Il y a du monde partout.",
+     "There are people everywhere."
+    ],
+    [
+     "Je cherche mes clés partout.",
+     "I'm looking everywhere for my keys."
+    ]
+   ],
+   "contre": [
+    [
+     "Je suis contre cette idée.",
+     "I'm against this idea."
+    ],
+    [
+     "Mon frère vote contre le projet.",
+     "My brother is voting against the plan."
+    ]
+   ],
+   "Selon": [
+    [
+     "Selon la météo, il va pleuvoir.",
+     "According to the forecast, it's going to rain."
+    ],
+    [
+     "Selon Marie, la boulangerie est fermée.",
+     "According to Marie, the bakery is closed."
+    ]
+   ],
+   "personnes": [
+    [
+     "Dix personnes attendent le bus.",
+     "Ten people are waiting for the bus."
+    ],
+    [
+     "Il y a trois personnes devant moi.",
+     "There are three people in front of me."
+    ]
+   ],
+   "ont marché": [
+    [
+     "Les enfants ont marché jusqu'à l'école.",
+     "The children walked to school."
+    ],
+    [
+     "Je marche au travail chaque matin.",
+     "I walk to work every morning."
+    ]
+   ],
+   "a compté": [
+    [
+     "Le serveur a compté la monnaie.",
+     "The waiter counted the change."
+    ],
+    [
+     "Je compte les jours avant Noël.",
+     "I'm counting the days until Christmas."
+    ]
+   ],
+   "foule": [
+    [
+     "Il y a foule au marché.",
+     "The market is crowded."
+    ],
+    [
+     "Je n'aime pas la foule du métro.",
+     "I don't like the crowd in the metro."
+    ]
+   ],
+   "aussi": [
+    [
+     "Moi aussi, je veux un café.",
+     "I want a coffee too."
+    ],
+    [
+     "Elle parle aussi italien.",
+     "She also speaks Italian."
+    ]
+   ],
+   "parle": [
+    [
+     "Ma voisine parle très fort.",
+     "My neighbour talks very loudly."
+    ],
+    [
+     "Il parle avec le boulanger.",
+     "He's talking with the baker."
+    ]
+   ],
+   "logement": [
+    [
+     "Le logement coûte cher à Paris.",
+     "Housing is expensive in Paris."
+    ],
+    [
+     "Je cherche un logement près de la gare.",
+     "I'm looking for a place to live near the station."
+    ]
+   ],
+   "salaires": [
+    [
+     "Les salaires augmentent en janvier.",
+     "Wages go up in January."
+    ],
+    [
+     "Ici, les salaires sont bas.",
+     "Wages are low here."
+    ]
+   ],
+   "santé": [
+    [
+     "Le sport, c'est bon pour la santé.",
+     "Sport is good for your health."
+    ],
+    [
+     "Ma grand-mère est en bonne santé.",
+     "My grandmother is in good health."
+    ]
+   ],
+   "a envoyé": [
+    [
+     "Ma mère a envoyé une carte.",
+     "My mother sent a card."
+    ],
+    [
+     "J'envoie un message à mon frère.",
+     "I'm sending a message to my brother."
+    ]
+   ],
+   "quelques": [
+    [
+     "J'ai quelques euros sur moi.",
+     "I have a few euros on me."
+    ],
+    [
+     "Attends quelques minutes, s'il te plaît.",
+     "Wait a few minutes, please."
+    ]
+   ],
+   "villes": [
+    [
+     "Les grandes villes sont bruyantes.",
+     "Big cities are noisy."
+    ],
+    [
+     "J'aime visiter les petites villes.",
+     "I like visiting small towns."
+    ]
+   ],
+   "a arrêté": [
+    [
+     "La police a arrêté le voleur.",
+     "The police arrested the thief."
+    ],
+    [
+     "Le policier arrête un voleur.",
+     "The police officer arrests a thief."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "logement",
+    "gr": "logement",
+    "en": "housing",
+    "fr": ""
+   },
+   {
+    "word": "foule",
+    "gr": "foule",
+    "en": "crowd",
+    "fr": ""
+   },
+   {
+    "word": "a envoyé",
+    "gr": "envoyer",
+    "en": "to send",
+    "fr": ""
+   },
+   {
+    "word": "a arrêté",
+    "gr": "arrêter",
+    "en": "to arrest, to stop",
+    "fr": ""
+   },
+   {
+    "word": "a compté",
+    "gr": "compter",
+    "en": "to count",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Contre quoi sont les gens ?",
+    "choices": [
+     "La vie chère",
+     "Les chaussettes rouges",
+     "La pluie de lundi"
+    ],
+    "quote": "Ils sont contre la vie chère.",
+    "quote_en": "They are against the high cost of living."
+   },
+   {
+    "q": "D'où sont venus les appels ?",
+    "choices": [
+     "Des réseaux sociaux",
+     "D'un pigeon voyageur",
+     "De la Lune"
+    ],
+    "quote": "Les appels sont venus des réseaux sociaux.",
+    "quote_en": "The calls came from social media."
+   },
+   {
+    "q": "Combien de personnes la police a-t-elle arrêtées à Paris ?",
+    "choices": [
+     "44",
+     "Un million",
+     "Zéro, et un chat"
+    ],
+    "quote": "À Paris, la police a arrêté 44 personnes.",
+    "quote_en": "In Paris, the police arrested 44 people."
+   }
+  ],
+  "bonus": {
+   "q": "Josiane parle-t-elle du logement ?",
+   "q_en": "Does Josiane talk about housing?",
+   "answer": "yes",
+   "quote": "Elle parle du logement, des salaires et de la santé.",
+   "quote_en": "She talks about housing, wages and health."
+  }
  }
 ]
