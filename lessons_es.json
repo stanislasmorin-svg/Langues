@@ -896,5 +896,312 @@
     "quote_en": "The Christmas lights stay on until 6 January."
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Alerta por el agua del río Mapocho",
+  "title_en": "An alert over the water of the Mapocho River",
+  "source": {
+   "name": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-declara-alerta-sanitaria-tras-nuevos-derrames-de-material-peligroso-al-mapocho.shtml"
+  },
+  "paragraphs": [
+   "En Chile, el **gobierno** (government) **declaró** (declared) una **alerta** (alert) sanitaria. Es para la Región Metropolitana, la **zona** (area) de Santiago. El problema **está** (is) en el **río** (river) Mapocho.",
+   "Arriba, en la **montaña** (mountain), hay una **mina** (mine) de **cobre** (copper). Se llama Los Bronces y es de la **empresa** (company) Anglo American. En noviembre, la **nieve** (snow) de la montaña **se derrite** (melts). El 25 de noviembre, una **falla** (failure) eléctrica **causó** (caused) un problema. Unas **piscinas** (pools) de la mina **se llenaron** (filled up) demasiado. Un **líquido** (liquid) **peligroso** (dangerous) **llegó** (reached) al río.",
+   "La empresa **informó** (reported) el problema a las **autoridades** (authorities). El 17 de diciembre, hubo otro **derrame** (spill). Ese día, una agencia del Estado **presentó** (filed) tres **cargos** (charges) contra la empresa.",
+   "¿Qué **cambia** (changes) ahora? Con la alerta, los **municipios** (town councils) **pueden** (can) **pagar** (pay for) **camiones** (trucks) con agua **potable** (drinking) muy rápido. Esto es **importante** (important) en Lo Barnechea. Allí, muchas **familias** (families) usan agua de **pozos** (wells).",
+   "Además, la mina **va a parar** (is going to stop) diez días. Y tú, ¿**sabes** (do you know) de dónde **viene** (comes) el agua de tu casa?"
+  ],
+  "paragraphs_en": [
+   "In Chile, the government declared a health alert. It is for the Metropolitan Region, the Santiago area. The problem is in the Mapocho River.",
+   "Up in the mountains, there is a copper mine. It is called Los Bronces and it belongs to the company Anglo American. In November, the snow on the mountain melts. On 25 November, an electrical failure caused a problem. Some pools at the mine filled up too much. A dangerous liquid reached the river.",
+   "The company reported the problem to the authorities. On 17 December, there was another spill. That day, a state agency filed three charges against the company.",
+   "What changes now? With the alert, town councils can pay for trucks with drinking water very quickly. This is important in Lo Barnechea. There, many families use water from wells.",
+   "Also, the mine is going to stop for ten days. And you, do you know where the water in your home comes from?"
+  ],
+  "lemma": {
+   "se derrite": "derretirse",
+   "llegó": "llegar",
+   "informó": "informar",
+   "cambia": "cambiar",
+   "pueden": "poder",
+   "pagar": "pagar",
+   "va a parar": "parar",
+   "sabes": "saber",
+   "viene": "venir"
+  },
+  "examples": {
+   "gobierno": [
+    [
+     "El gobierno anuncia nuevas reglas.",
+     "The government is announcing new rules."
+    ],
+    [
+     "Ese gobierno tiene muchos ministros.",
+     "That government has a lot of ministers."
+    ]
+   ],
+   "alerta": [
+    [
+     "Hoy hay alerta por calor.",
+     "There's a heat alert today."
+    ],
+    [
+     "Mi celular tiene una alerta nueva.",
+     "My phone has a new alert."
+    ]
+   ],
+   "río": [
+    [
+     "Los niños nadan en el río.",
+     "The kids are swimming in the river."
+    ],
+    [
+     "Mi casa está cerca del río.",
+     "My house is near the river."
+    ]
+   ],
+   "montaña": [
+    [
+     "Vamos a la montaña en enero.",
+     "We're going to the mountains in January."
+    ],
+    [
+     "Esa montaña es muy alta.",
+     "That mountain is really high."
+    ]
+   ],
+   "mina": [
+    [
+     "Mi abuelo trabajó en una mina.",
+     "My grandpa worked in a mine."
+    ],
+    [
+     "La mina está lejos de la ciudad.",
+     "The mine is far from the city."
+    ]
+   ],
+   "empresa": [
+    [
+     "Mi tío tiene una empresa pequeña.",
+     "My uncle has a small company."
+    ],
+    [
+     "Esa empresa vende jugo de naranja.",
+     "That company sells orange juice."
+    ]
+   ],
+   "nieve": [
+    [
+     "Los niños juegan en la nieve.",
+     "The kids are playing in the snow."
+    ],
+    [
+     "Hay mucha nieve en julio.",
+     "There's a lot of snow in July."
+    ]
+   ],
+   "se derrite": [
+    [
+     "El helado se derrite con el sol.",
+     "The ice cream melts in the sun."
+    ],
+    [
+     "El chocolate se derrite en mi mano.",
+     "The chocolate is melting in my hand."
+    ]
+   ],
+   "peligroso": [
+    [
+     "Este camino es muy peligroso.",
+     "This road is really dangerous."
+    ],
+    [
+     "Manejar rápido es peligroso.",
+     "Driving fast is dangerous."
+    ]
+   ],
+   "llegó": [
+    [
+     "Mi tía llegó ayer de Lima.",
+     "My aunt got here from Lima yesterday."
+    ],
+    [
+     "El bus llega a las ocho.",
+     "The bus gets here at eight."
+    ]
+   ],
+   "informó": [
+    [
+     "La escuela informó el cambio de horario.",
+     "The school announced the schedule change."
+    ],
+    [
+     "La radio informa el clima cada mañana.",
+     "The radio reports the weather every morning."
+    ]
+   ],
+   "cambia": [
+    [
+     "El precio cambia cada semana.",
+     "The price changes every week."
+    ],
+    [
+     "Mi hermano cambia de escuela.",
+     "My brother is changing schools."
+    ]
+   ],
+   "pueden": [
+    [
+     "¿Ustedes pueden ayudarme, por favor?",
+     "Can you all help me, please?"
+    ],
+    [
+     "Mis amigos pueden venir mañana.",
+     "My friends can come tomorrow."
+    ]
+   ],
+   "pagar": [
+    [
+     "Quiero pagar con tarjeta.",
+     "I want to pay by card."
+    ],
+    [
+     "¿Cuánto pagas por el celular?",
+     "How much do you pay for your phone?"
+    ]
+   ],
+   "camiones": [
+    [
+     "Los camiones llevan frutas al mercado.",
+     "The trucks take fruit to the market."
+    ],
+    [
+     "Hay muchos camiones en la calle.",
+     "There are lots of trucks on the street."
+    ]
+   ],
+   "importante": [
+    [
+     "Mañana tengo un examen importante.",
+     "I have an important exam tomorrow."
+    ],
+    [
+     "Dormir bien es muy importante.",
+     "Sleeping well is very important."
+    ]
+   ],
+   "familias": [
+    [
+     "Muchas familias viajan en diciembre.",
+     "Lots of families travel in December."
+    ],
+    [
+     "Las familias comen juntas el domingo.",
+     "Families eat together on Sunday."
+    ]
+   ],
+   "va a parar": [
+    [
+     "El bus va a parar aquí.",
+     "The bus is going to stop here."
+    ],
+    [
+     "La lluvia para en la tarde.",
+     "The rain stops in the afternoon."
+    ]
+   ],
+   "viene": [
+    [
+     "Mi prima viene a cenar hoy.",
+     "My cousin is coming to dinner today."
+    ],
+    [
+     "¿De dónde viene este café?",
+     "Where does this coffee come from?"
+    ]
+   ],
+   "sabes": [
+    [
+     "¿Sabes dónde está mi celular?",
+     "Do you know where my phone is?"
+    ],
+    [
+     "Tú sabes cocinar muy bien.",
+     "You know how to cook really well."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "mina",
+    "gr": "mina",
+    "en": "mine",
+    "fr": ""
+   },
+   {
+    "word": "peligroso",
+    "gr": "peligroso",
+    "en": "dangerous",
+    "fr": ""
+   },
+   {
+    "word": "llegó",
+    "gr": "llegar",
+    "en": "to arrive",
+    "fr": ""
+   },
+   {
+    "word": "pagar",
+    "gr": "pagar",
+    "en": "to pay",
+    "fr": ""
+   },
+   {
+    "word": "viene",
+    "gr": "venir",
+    "en": "to come",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué hay en la montaña?",
+    "choices": [
+     "Una mina de cobre",
+     "Una fábrica de helados",
+     "Un zoológico de pingüinos"
+    ],
+    "quote": "Arriba, en la montaña, hay una mina de cobre.",
+    "quote_en": "Up in the mountains, there is a copper mine."
+   },
+   {
+    "q": "¿Cuántos cargos presentó la agencia del Estado?",
+    "choices": [
+     "Tres cargos",
+     "Tres mil cargos",
+     "Cero cargos y un pastel"
+    ],
+    "quote": "Ese día, una agencia del Estado presentó tres cargos contra la empresa.",
+    "quote_en": "That day, a state agency filed three charges against the company."
+   },
+   {
+    "q": "¿Cuántos días va a parar la mina?",
+    "choices": [
+     "Diez días",
+     "Cien años",
+     "Dos minutos"
+    ],
+    "quote": "Además, la mina va a parar diez días.",
+    "quote_en": "Also, the mine is going to stop for ten days."
+   }
+  ],
+  "bonus": {
+   "q": "¿El líquido peligroso llegó al río?",
+   "q_en": "Did the dangerous liquid reach the river?",
+   "answer": "yes",
+   "quote": "Un líquido peligroso llegó al río.",
+   "quote_en": "A dangerous liquid reached the river."
+  }
  }
 ]
