@@ -355,6 +355,10 @@
   "fr": "dire",
   "en": "to say"
  },
+ "λειτουργώ": {
+  "fr": "fonctionner, marcher",
+  "en": "to work, to function"
+ },
  "μένω": {
   "fr": "rester",
   "en": "to stay"
@@ -523,9 +527,17 @@
   "fr": "se vendre",
   "en": "to be sold"
  },
+ "προκαλώ": {
+  "fr": "provoquer, causer",
+  "en": "to cause"
+ },
  "προσέχω": {
   "fr": "prendre soin de",
   "en": "to take care of"
+ },
+ "προτείνω": {
+  "fr": "proposer, recommander",
+  "en": "to suggest, to recommend"
  },
  "προτιμώ": {
   "fr": "préférer",
@@ -583,6 +595,10 @@
   "fr": "décorer",
   "en": "to decorate"
  },
+ "συγκρίνω": {
+  "fr": "comparer",
+  "en": "to compare"
+ },
  "συζητάω": {
   "fr": "discuter",
   "en": "to discuss, to talk"
@@ -598,6 +614,10 @@
  "συνεχίζω": {
   "fr": "continuer",
   "en": "to continue"
+ },
+ "συστήνω": {
+  "fr": "recommander, conseiller",
+  "en": "to recommend, to advise"
  },
  "σχεδιάζω": {
   "fr": "concevoir, prévoir",

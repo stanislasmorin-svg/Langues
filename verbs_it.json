@@ -47,6 +47,10 @@
   "fr": "goûter",
   "en": "to taste"
  },
+ "avere": {
+  "fr": "avoir",
+  "en": "to have"
+ },
  "ballare": {
   "fr": "danser",
   "en": "to dance"
@@ -375,6 +379,10 @@
   "fr": "protéger",
   "en": "to protect"
  },
+ "protestare": {
+  "fr": "protester",
+  "en": "to protest"
+ },
  "provare": {
   "fr": "essayer",
   "en": "to try"
@@ -450,6 +458,10 @@
  "rovinare": {
   "fr": "abîmer, gâcher",
   "en": "to damage, to ruin"
+ },
+ "salire": {
+  "fr": "monter",
+  "en": "to go up, to get on"
  },
  "saltare": {
   "fr": "sauter, être annulé",

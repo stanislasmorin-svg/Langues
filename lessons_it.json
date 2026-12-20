@@ -18474,5 +18474,388 @@
     "quote_en": "In Oratino, in Molise, the nativity scene is made of river and sea stones."
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Le novità della Manovra",
+  "title_fr": "Les nouveautés du budget",
+  "title_en": "What's new in the Budget",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/18/manovra-2026-correttivi-governo-giovani-assunti-exit-tax/"
+  },
+  "paragraphs": [
+   "Il **governo** (government) **cambia** (changes) alcune **regole** (rules) della Manovra. La Manovra è la **legge** (law) sui **soldi** (money) dello Stato per il prossimo **anno** (year). Le **opposizioni** (opposition parties) **protestano** (protest): dicono che c'è poco **tempo** (time) per **discutere** (to discuss).",
+   "Ci sono **novità** (new things) per i **giovani** (young people). Chi **trova** (finds) un **lavoro** (job) **fisso** (permanent) in un'**azienda** (company) privata nel 2026 o nel 2027 **pagherà** (will pay) meno **tasse** (taxes) sugli **aumenti** (raises) di **stipendio** (salary). Così **avrà** (will have) più soldi in **busta paga** (pay packet).",
+   "Cambia qualcosa anche per il **dentista** (dentist). Chi va a **curarsi** (to get treatment) i **denti** (teeth) fuori dall'Unione europea non avrà più lo **sconto** (discount) sulle tasse.",
+   "Poi c'è la exit tax. È una tassa per le persone molto **ricche** (rich) che **vanno a vivere** (go to live) in un **Paese** (country) con tasse più **basse** (low). Vale per chi ha **vissuto** (lived) in Italia otto anni su dieci.",
+   "Infine, dal 2027 il **bollo** (stamp duty) sui **conti** (bank accounts) delle **società** (companies) e dei **condomini** (apartment buildings) **sale** (goes up) a 250 euro all'anno."
+  ],
+  "paragraphs_en": [
+   "The government is changing some rules of the Budget. The Budget is the law about the State's money for next year. The opposition parties are protesting: they say there is little time to discuss it.",
+   "There is news for young people. Anyone who finds a permanent job in a private company in 2026 or 2027 will pay less tax on their pay rises. That way they will have more money in their pay packet.",
+   "Something is changing for the dentist too. People who go to have their teeth treated outside the European Union will no longer get the tax discount.",
+   "Then there is the exit tax. It is a tax for very rich people who go to live in a country with lower taxes. It applies to people who have lived in Italy eight years out of ten.",
+   "Finally, from 2027 the stamp duty on the bank accounts of companies and apartment buildings goes up to 250 euros a year."
+  ],
+  "fr": {
+   "governo": "gouvernement",
+   "cambia": "change",
+   "regole": "règles",
+   "legge": "loi",
+   "anno": "année",
+   "soldi": "argent",
+   "opposizioni": "oppositions",
+   "protestano": "protestent",
+   "tempo": "temps",
+   "discutere": "discuter",
+   "novità": "nouveautés",
+   "giovani": "jeunes",
+   "trova": "trouve",
+   "lavoro": "travail",
+   "fisso": "fixe (CDI)",
+   "azienda": "entreprise",
+   "pagherà": "paiera",
+   "tasse": "impôts",
+   "aumenti": "augmentations",
+   "stipendio": "salaire",
+   "avrà": "aura",
+   "busta paga": "fiche de paie",
+   "dentista": "dentiste",
+   "curarsi": "se soigner",
+   "denti": "dents",
+   "sconto": "réduction",
+   "ricche": "riches",
+   "vanno a vivere": "vont vivre",
+   "Paese": "pays",
+   "basse": "basses",
+   "vissuto": "vécu",
+   "bollo": "droit de timbre",
+   "conti": "comptes",
+   "società": "sociétés",
+   "condomini": "copropriétés",
+   "sale": "monte"
+  },
+  "lemma": {
+   "cambia": "cambiare",
+   "protestano": "protestare",
+   "trova": "trovare",
+   "pagherà": "pagare",
+   "avrà": "avere",
+   "sale": "salire"
+  },
+  "examples": {
+   "governo": [
+    [
+     "Il governo parla in televisione stasera.",
+     "The government is speaking on TV tonight.",
+     "Le gouvernement parle à la télévision ce soir."
+    ],
+    [
+     "Il governo ha una nuova idea.",
+     "The government has a new idea.",
+     "Le gouvernement a une nouvelle idée."
+    ]
+   ],
+   "cambia": [
+    [
+     "Domani il tempo cambia di nuovo.",
+     "Tomorrow the weather changes again.",
+     "Demain, le temps change encore."
+    ],
+    [
+     "Ogni anno cambio casa.",
+     "Every year I move house.",
+     "Chaque année, je change de maison."
+    ]
+   ],
+   "regole": [
+    [
+     "In casa nostra ci sono regole.",
+     "There are rules in our house.",
+     "Chez nous, il y a des règles."
+    ],
+    [
+     "Le regole del gioco sono semplici.",
+     "The rules of the game are simple.",
+     "Les règles du jeu sont simples."
+    ]
+   ],
+   "legge": [
+    [
+     "La nuova legge parte a gennaio.",
+     "The new law starts in January.",
+     "La nouvelle loi commence en janvier."
+    ],
+    [
+     "Questa legge aiuta le famiglie.",
+     "This law helps families.",
+     "Cette loi aide les familles."
+    ]
+   ],
+   "soldi": [
+    [
+     "Non ho soldi per il taxi.",
+     "I don't have money for a taxi.",
+     "Je n'ai pas d'argent pour le taxi."
+    ],
+    [
+     "I soldi sono nel portafoglio.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "protestano": [
+    [
+     "I vicini protestano per il rumore.",
+     "The neighbours complain about the noise.",
+     "Les voisins protestent contre le bruit."
+    ],
+    [
+     "Io protesto sempre per il traffico.",
+     "I always complain about the traffic.",
+     "Je proteste toujours contre la circulation."
+    ]
+   ],
+   "tempo": [
+    [
+     "Non ho tempo per un caffè.",
+     "I don't have time for a coffee.",
+     "Je n'ai pas le temps pour un café."
+    ],
+    [
+     "Il tempo passa in fretta.",
+     "Time goes by quickly.",
+     "Le temps passe vite."
+    ]
+   ],
+   "giovani": [
+    [
+     "I giovani escono il sabato sera.",
+     "Young people go out on Saturday night.",
+     "Les jeunes sortent le samedi soir."
+    ],
+    [
+     "In piazza ci sono molti giovani.",
+     "There are lots of young people in the square.",
+     "Il y a beaucoup de jeunes sur la place."
+    ]
+   ],
+   "trova": [
+    [
+     "Marco non trova le chiavi.",
+     "Marco can't find his keys.",
+     "Marco ne trouve pas ses clés."
+    ],
+    [
+     "Non trovo mai parcheggio in centro.",
+     "I never find parking in the centre.",
+     "Je ne trouve jamais de place en centre-ville."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in autobus.",
+     "I go to work by bus.",
+     "Je vais au travail en bus."
+    ],
+    [
+     "Mia sorella cerca un lavoro.",
+     "My sister is looking for a job.",
+     "Ma sœur cherche un travail."
+    ]
+   ],
+   "pagherà": [
+    [
+     "Stasera pagherà la cena Luca.",
+     "Tonight Luca will pay for dinner.",
+     "Ce soir, c'est Luca qui paiera le dîner."
+    ],
+    [
+     "Io pago sempre con la carta.",
+     "I always pay by card.",
+     "Je paie toujours par carte."
+    ]
+   ],
+   "tasse": [
+    [
+     "Quest'anno paghiamo meno tasse.",
+     "This year we pay less tax.",
+     "Cette année, nous payons moins d'impôts."
+    ],
+    [
+     "Le tasse sulla casa sono alte.",
+     "The taxes on the house are high.",
+     "Les impôts sur la maison sont élevés."
+    ]
+   ],
+   "stipendio": [
+    [
+     "Lo stipendio arriva il 27.",
+     "The salary comes on the 27th.",
+     "Le salaire arrive le 27."
+    ],
+    [
+     "Con questo stipendio non risparmio niente.",
+     "With this salary I can't save anything.",
+     "Avec ce salaire, je n'économise rien."
+    ]
+   ],
+   "avrà": [
+    [
+     "Domani Anna avrà più tempo.",
+     "Tomorrow Anna will have more time.",
+     "Demain, Anna aura plus de temps."
+    ],
+    [
+     "Oggi ho un appuntamento dal medico.",
+     "Today I have a doctor's appointment.",
+     "Aujourd'hui, j'ai rendez-vous chez le médecin."
+    ]
+   ],
+   "dentista": [
+    [
+     "Domani vado dal dentista.",
+     "Tomorrow I'm going to the dentist.",
+     "Demain, je vais chez le dentiste."
+    ],
+    [
+     "Il dentista apre alle nove.",
+     "The dentist opens at nine.",
+     "Le dentiste ouvre à neuf heures."
+    ]
+   ],
+   "denti": [
+    [
+     "Lavati i denti prima di dormire.",
+     "Brush your teeth before bed.",
+     "Brosse-toi les dents avant de dormir."
+    ],
+    [
+     "Il bambino ha due denti nuovi.",
+     "The baby has two new teeth.",
+     "Le bébé a deux nouvelles dents."
+    ]
+   ],
+   "ricche": [
+    [
+     "Le famiglie ricche vivono in collina.",
+     "Rich families live on the hill.",
+     "Les familles riches vivent sur la colline."
+    ],
+    [
+     "Quelle signore sono molto ricche.",
+     "Those ladies are very rich.",
+     "Ces dames sont très riches."
+    ]
+   ],
+   "Paese": [
+    [
+     "L'Italia è un Paese bellissimo.",
+     "Italy is a beautiful country.",
+     "L'Italie est un très beau pays."
+    ],
+    [
+     "In quale Paese vivi adesso?",
+     "Which country do you live in now?",
+     "Dans quel pays vis-tu maintenant ?"
+    ]
+   ],
+   "conti": [
+    [
+     "Facciamo i conti a fine mese.",
+     "We do the accounts at the end of the month.",
+     "On fait les comptes en fin de mois."
+    ],
+    [
+     "La banca chiude i conti vecchi.",
+     "The bank is closing old accounts.",
+     "La banque ferme les vieux comptes."
+    ]
+   ],
+   "sale": [
+    [
+     "Il prezzo del caffè sale ancora.",
+     "The price of coffee is going up again.",
+     "Le prix du café augmente encore."
+    ],
+    [
+     "D'estate salgo spesso in montagna.",
+     "In summer I often go up to the mountains.",
+     "L'été, je monte souvent à la montagne."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "trova",
+    "gr": "trovare",
+    "en": "to find",
+    "fr": "trouver"
+   },
+   {
+    "word": "pagherà",
+    "gr": "pagare",
+    "en": "to pay",
+    "fr": "payer"
+   },
+   {
+    "word": "sale",
+    "gr": "salire",
+    "en": "to go up",
+    "fr": "monter"
+   },
+   {
+    "word": "stipendio",
+    "gr": "stipendio",
+    "en": "salary",
+    "fr": "salaire"
+   },
+   {
+    "word": "regole",
+    "gr": "regole",
+    "en": "rules",
+    "fr": "règles"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanto costerà il bollo sui conti delle società dal 2027?",
+    "choices": [
+     "250 euro all'anno",
+     "Un caffè",
+     "Un milione al giorno"
+    ],
+    "quote": "Infine, dal 2027 il bollo sui conti delle società e dei condomini sale a 250 euro all'anno.",
+    "quote_en": "Finally, from 2027 the stamp duty on the bank accounts of companies and apartment buildings goes up to 250 euros a year."
+   },
+   {
+    "q": "Chi pagherà meno tasse sugli aumenti di stipendio?",
+    "choices": [
+     "Chi trova un lavoro fisso",
+     "Chi va in vacanza",
+     "Chi compra un gatto"
+    ],
+    "quote": "Chi trova un lavoro fisso in un'azienda privata nel 2026 o nel 2027 pagherà meno tasse sugli aumenti di stipendio.",
+    "quote_en": "Anyone who finds a permanent job in a private company in 2026 or 2027 will pay less tax on their pay rises."
+   },
+   {
+    "q": "Quanti anni su dieci in Italia servono per la exit tax?",
+    "choices": [
+     "Otto anni",
+     "Cento anni",
+     "Cinque minuti"
+    ],
+    "quote": "Vale per chi ha vissuto in Italia otto anni su dieci.",
+    "quote_en": "It applies to people who have lived in Italy eight years out of ten."
+   }
+  ],
+  "bonus": {
+   "q": "Le opposizioni protestano per il poco tempo?",
+   "q_en": "Are the opposition parties protesting about the lack of time?",
+   "answer": "yes",
+   "quote": "Le opposizioni protestano: dicono che c'è poco tempo per discutere.",
+   "quote_en": "The opposition parties are protesting: they say there is little time to discuss it."
+  }
  }
 ]

@@ -27211,5 +27211,1155 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Μετρητά και κονσέρβες στο σπίτι",
+  "title_fr": "Du liquide et des conserves à la maison",
+  "title_en": "Cash and canned food at home",
+  "source": {
+   "name": "Πρώτο Θέμα",
+   "url": "https://www.protothema.gr/world/article/1929886/apo-ta-200-euro-se-metrita-mehri-tis-konserves-gia-duo-evdomades-o-neos-odigos-epiviosis-an-aurio-den-leitourgoun/"
+  },
+  "paragraphs": [
+   "Τι **θα κάνουμε** (will we do) αν μια μέρα δεν **λειτουργούν** (work) οι **κάρτες** (cards) και τα **κινητά** (mobile phones); Πολλές **κυβερνήσεις** (governments) δίνουν **συμβουλές** (advice) στις **οικογένειες** (families). Η Νέα Ζηλανδία λέει: να είστε **έτοιμοι** (ready) για τρεις μέρες.",
+   "**Κρατήστε** (keep) λίγα **μετρητά** (cash) στο σπίτι. Η Ολλανδία λέει 70 ευρώ για κάθε **ενήλικα** (adult) και 30 ευρώ για κάθε παιδί. Τα μικρά **χαρτονομίσματα** (banknotes) και τα **κέρματα** (coins) είναι **καλύτερα** (better).",
+   "Μετά, **χρειάζεστε** (you need) **φαγητό** (food) για τρεις μέρες. Η Γερμανία λέει για δέκα μέρες! Το φαγητό δεν πρέπει να θέλει **ψυγείο** (fridge) ή **μαγείρεμα** (cooking). Για παράδειγμα, **κονσέρβες** (canned food) με ψάρι, **ξηροί καρποί** (nuts) και κράκερ. Κάθε **άνθρωπος** (person) θέλει και τρία με τέσσερα **λίτρα** (litres) **νερό** (water) τη μέρα.",
+   "Καλό είναι να έχετε και ένα **ραδιόφωνο** (radio) με **μπαταρίες** (batteries), **φακούς** (torches) και **φάρμακα** (medicines).",
+   "Στην Ελλάδα, ο Μιχάλης Μπλέτσας **μίλησε** (spoke) στην ΕΡΤ. Είναι ο **υπεύθυνος** (person in charge) για την **ασφάλεια** (security) στο ίντερνετ. Λέει ότι **αρκούν** (are enough) λίγα μετρητά για μία ή δύο μέρες. Ο **μεγαλύτερος** (biggest) **κίνδυνος** (danger) δεν είναι τα λεφτά στην τράπεζα. Χωρίς ίντερνετ, **χάνουμε** (we lose) τις ηλεκτρονικές **συνταγές** (prescriptions) για φάρμακα. Οι συμβουλές δεν είναι για να **φοβηθούμε** (get scared)."
+  ],
+  "paragraphs_en": [
+   "What will we do if one day cards and mobile phones don't work? Many governments are giving advice to families. New Zealand says: be ready for three days.",
+   "Keep a little cash at home. The Netherlands says 70 euros for each adult and 30 euros for each child. Small banknotes and coins are better.",
+   "Then you need food for three days. Germany says for ten days! The food shouldn't need a fridge or cooking. For example, canned fish, nuts and crackers. Each person also needs three to four litres of water a day.",
+   "It's good to also have a radio with batteries, torches and medicines.",
+   "In Greece, Michalis Bletsas spoke to ERT. He is in charge of internet security. He says a little cash for one or two days is enough. The biggest danger is not the money in the bank. Without the internet, we lose our electronic prescriptions for medicines. The advice is not meant to scare us."
+  ],
+  "fr": {
+   "θα κάνουμε": "nous ferons",
+   "λειτουργούν": "fonctionnent",
+   "κάρτες": "cartes",
+   "κινητά": "portables",
+   "κυβερνήσεις": "gouvernements",
+   "συμβουλές": "conseils",
+   "οικογένειες": "familles",
+   "έτοιμοι": "prêts",
+   "Κρατήστε": "gardez",
+   "μετρητά": "argent liquide",
+   "ενήλικα": "adulte",
+   "χαρτονομίσματα": "billets",
+   "κέρματα": "pièces de monnaie",
+   "καλύτερα": "meilleurs",
+   "χρειάζεστε": "vous avez besoin de",
+   "φαγητό": "nourriture",
+   "ψυγείο": "frigo",
+   "μαγείρεμα": "cuisson",
+   "κονσέρβες": "conserves",
+   "ξηροί καρποί": "fruits secs",
+   "άνθρωπος": "personne",
+   "λίτρα": "litres",
+   "νερό": "eau",
+   "ραδιόφωνο": "radio",
+   "μπαταρίες": "piles",
+   "φακούς": "lampes de poche",
+   "φάρμακα": "médicaments",
+   "μίλησε": "a parlé",
+   "υπεύθυνος": "responsable",
+   "ασφάλεια": "sécurité",
+   "αρκούν": "suffisent",
+   "μεγαλύτερος": "le plus grand",
+   "κίνδυνος": "danger",
+   "χάνουμε": "nous perdons",
+   "συνταγές": "ordonnances",
+   "φοβηθούμε": "avoir peur"
+  },
+  "lemma": {
+   "θα κάνουμε": "κάνω",
+   "λειτουργούν": "λειτουργώ",
+   "Κρατήστε": "κρατάω",
+   "χρειάζεστε": "χρειάζομαι",
+   "μίλησε": "μιλάω",
+   "χάνουμε": "χάνω"
+  },
+  "examples": {
+   "θα κάνουμε": [
+    [
+     "Τι θα κάνουμε το Σάββατο;",
+     "What will we do on Saturday?",
+     "Qu'est-ce qu'on fera samedi ?"
+    ],
+    [
+     "Κάθε βράδυ κάνω μια βόλτα.",
+     "Every evening I go for a walk.",
+     "Chaque soir, je fais une promenade."
+    ]
+   ],
+   "λειτουργούν": [
+    [
+     "Τα φανάρια δεν λειτουργούν σήμερα.",
+     "The traffic lights aren't working today.",
+     "Les feux ne marchent pas aujourd'hui."
+    ],
+    [
+     "Χωρίς καφέ δεν λειτουργώ το πρωί.",
+     "Without coffee I can't function in the morning.",
+     "Sans café, je ne fonctionne pas le matin."
+    ]
+   ],
+   "κάρτες": [
+    [
+     "Δέχεστε κάρτες ή μόνο μετρητά;",
+     "Do you take cards or only cash?",
+     "Vous prenez la carte ou seulement le liquide ?"
+    ],
+    [
+     "Έχω δύο κάρτες στο πορτοφόλι.",
+     "I have two cards in my wallet.",
+     "J'ai deux cartes dans mon portefeuille."
+    ]
+   ],
+   "κινητά": [
+    [
+     "Τα παιδιά κοιτάνε συνέχεια τα κινητά.",
+     "The kids keep looking at their phones.",
+     "Les enfants regardent sans arrêt leurs portables."
+    ],
+    [
+     "Κλείστε τα κινητά στο σινεμά.",
+     "Turn off your phones at the cinema.",
+     "Éteignez vos portables au cinéma."
+    ]
+   ],
+   "συμβουλές": [
+    [
+     "Η γιαγιά δίνει πάντα καλές συμβουλές.",
+     "Grandma always gives good advice.",
+     "Mamie donne toujours de bons conseils."
+    ],
+    [
+     "Χρειάζομαι μερικές συμβουλές για το ταξίδι.",
+     "I need some tips for the trip.",
+     "J'ai besoin de quelques conseils pour le voyage."
+    ]
+   ],
+   "οικογένειες": [
+    [
+     "Πολλές οικογένειες πάνε στο πάρκο.",
+     "Many families go to the park.",
+     "Beaucoup de familles vont au parc."
+    ],
+    [
+     "Στην πολυκατοικία μένουν δέκα οικογένειες.",
+     "Ten families live in the building.",
+     "Dix familles habitent dans l'immeuble."
+    ]
+   ],
+   "έτοιμοι": [
+    [
+     "Είστε έτοιμοι; Φεύγουμε σε λίγο!",
+     "Are you ready? We're leaving soon!",
+     "Vous êtes prêts ? On part bientôt !"
+    ],
+    [
+     "Οι φίλοι μου είναι έτοιμοι.",
+     "My friends are ready.",
+     "Mes amis sont prêts."
+    ]
+   ],
+   "Κρατήστε": [
+    [
+     "Κρατήστε τα ρέστα, ευχαριστώ.",
+     "Keep the change, thank you.",
+     "Gardez la monnaie, merci."
+    ],
+    [
+     "Πάντα κρατάω ομπρέλα στην τσάντα.",
+     "I always keep an umbrella in my bag.",
+     "Je garde toujours un parapluie dans mon sac."
+    ]
+   ],
+   "μετρητά": [
+    [
+     "Πληρώνω πάντα με μετρητά.",
+     "I always pay in cash.",
+     "Je paie toujours en liquide."
+    ],
+    [
+     "Το περίπτερο θέλει μόνο μετρητά.",
+     "The kiosk only takes cash.",
+     "Le kiosque ne prend que le liquide."
+    ]
+   ],
+   "κέρματα": [
+    [
+     "Έχεις κέρματα για το πάρκινγκ;",
+     "Do you have coins for the parking?",
+     "Tu as des pièces pour le parking ?"
+    ],
+    [
+     "Βάζω τα κέρματα σε ένα βάζο.",
+     "I put the coins in a jar.",
+     "Je mets les pièces dans un bocal."
+    ]
+   ],
+   "καλύτερα": [
+    [
+     "Αυτά τα παπούτσια είναι καλύτερα.",
+     "These shoes are better.",
+     "Ces chaussures sont meilleures."
+    ],
+    [
+     "Τα κουλούρια του φούρνου είναι καλύτερα.",
+     "The bakery's sesame rings are better.",
+     "Les koulouria de la boulangerie sont meilleurs."
+    ]
+   ],
+   "χρειάζεστε": [
+    [
+     "Μήπως χρειάζεστε βοήθεια με τις σακούλες;",
+     "Do you need help with the bags?",
+     "Vous avez besoin d'aide avec les sacs ?"
+    ],
+    [
+     "Το πρωί χρειάζομαι πρώτα έναν καφέ.",
+     "In the morning I need a coffee first.",
+     "Le matin, j'ai d'abord besoin d'un café."
+    ]
+   ],
+   "φαγητό": [
+    [
+     "Το φαγητό είναι έτοιμο!",
+     "The food is ready!",
+     "Le repas est prêt !"
+    ],
+    [
+     "Θα παραγγείλουμε φαγητό απόψε;",
+     "Shall we order food tonight?",
+     "On commande à manger ce soir ?"
+    ]
+   ],
+   "ψυγείο": [
+    [
+     "Το γάλα είναι στο ψυγείο.",
+     "The milk is in the fridge.",
+     "Le lait est dans le frigo."
+    ],
+    [
+     "Το ψυγείο μας είναι άδειο.",
+     "Our fridge is empty.",
+     "Notre frigo est vide."
+    ]
+   ],
+   "κονσέρβες": [
+    [
+     "Αγόρασα κονσέρβες με τόνο.",
+     "I bought cans of tuna.",
+     "J'ai acheté des boîtes de thon."
+    ],
+    [
+     "Οι κονσέρβες είναι στο ντουλάπι.",
+     "The cans are in the cupboard.",
+     "Les conserves sont dans le placard."
+    ]
+   ],
+   "νερό": [
+    [
+     "Μου φέρνετε ένα νερό, παρακαλώ;",
+     "Could you bring me a water, please?",
+     "Vous m'apportez une eau, s'il vous plaît ?"
+    ],
+    [
+     "Πίνω πολύ νερό το καλοκαίρι.",
+     "I drink a lot of water in summer.",
+     "Je bois beaucoup d'eau en été."
+    ]
+   ],
+   "φάρμακα": [
+    [
+     "Τα φάρμακα είναι στο μπάνιο.",
+     "The medicines are in the bathroom.",
+     "Les médicaments sont dans la salle de bain."
+    ],
+    [
+     "Πήρες τα φάρμακα από το φαρμακείο;",
+     "Did you get the medicine from the pharmacy?",
+     "Tu as pris les médicaments à la pharmacie ?"
+    ]
+   ],
+   "μίλησε": [
+    [
+     "Ο γιατρός μίλησε με τη μαμά.",
+     "The doctor spoke with Mum.",
+     "Le médecin a parlé avec maman."
+    ],
+    [
+     "Πάντα μιλάω ελληνικά με τους γείτονες.",
+     "I always speak Greek with the neighbours.",
+     "Je parle toujours grec avec les voisins."
+    ]
+   ],
+   "κίνδυνος": [
+    [
+     "Ο πάγος στον δρόμο είναι κίνδυνος.",
+     "Ice on the road is a danger.",
+     "Le verglas sur la route est un danger."
+    ],
+    [
+     "Δεν υπάρχει κανένας κίνδυνος.",
+     "There's no danger at all.",
+     "Il n'y a aucun danger."
+    ]
+   ],
+   "χάνουμε": [
+    [
+     "Χωρίς χάρτη, χάνουμε τον δρόμο.",
+     "Without a map, we lose our way.",
+     "Sans carte, on perd notre chemin."
+    ],
+    [
+     "Συχνά χάνω τα κλειδιά μου.",
+     "I often lose my keys.",
+     "Je perds souvent mes clés."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "χρειάζεστε",
+    "gr": "χρειάζομαι",
+    "en": "to need",
+    "fr": "avoir besoin de"
+   },
+   {
+    "word": "χάνουμε",
+    "gr": "χάνω",
+    "en": "to lose",
+    "fr": "perdre"
+   },
+   {
+    "word": "κέρματα",
+    "gr": "κέρματα",
+    "en": "coins",
+    "fr": "pièces de monnaie"
+   },
+   {
+    "word": "Κρατήστε",
+    "gr": "κρατάω",
+    "en": "to keep",
+    "fr": "garder"
+   },
+   {
+    "word": "κίνδυνος",
+    "gr": "κίνδυνος",
+    "en": "danger",
+    "fr": "danger"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα ευρώ για κάθε ενήλικα λέει η Ολλανδία;",
+    "choices": [
+     "70 ευρώ",
+     "7.000 ευρώ",
+     "Μισό ευρώ"
+    ],
+    "quote": "Η Ολλανδία λέει 70 ευρώ για κάθε ενήλικα και 30 ευρώ για κάθε παιδί.",
+    "quote_en": "The Netherlands says 70 euros for each adult and 30 euros for each child."
+   },
+   {
+    "q": "Πόσο νερό θέλει κάθε άνθρωπος τη μέρα;",
+    "choices": [
+     "Τρία με τέσσερα λίτρα",
+     "Μία σταγόνα",
+     "Μια ολόκληρη πισίνα"
+    ],
+    "quote": "Κάθε άνθρωπος θέλει και τρία με τέσσερα λίτρα νερό τη μέρα.",
+    "quote_en": "Each person also needs three to four litres of water a day."
+   },
+   {
+    "q": "Πού μίλησε ο Μιχάλης Μπλέτσας;",
+    "choices": [
+     "Στην ΕΡΤ",
+     "Σε ένα γήπεδο",
+     "Σε έναν γάμο"
+    ],
+    "quote": "Στην Ελλάδα, ο Μιχάλης Μπλέτσας μίλησε στην ΕΡΤ.",
+    "quote_en": "In Greece, Michalis Bletsas spoke to ERT."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Η Γερμανία λέει φαγητό για μία μέρα;",
+    "q_en": "Does Germany say food for one day?",
+    "answer": "no",
+    "quote": "Η Γερμανία λέει για δέκα μέρες!",
+    "quote_en": "Germany says for ten days!"
+   },
+   {
+    "q": "Είναι καλό να έχουμε ραδιόφωνο με μπαταρίες;",
+    "q_en": "Is it good to have a radio with batteries?",
+    "answer": "yes",
+    "quote": "Καλό είναι να έχετε και ένα ραδιόφωνο με μπαταρίες, φακούς και φάρμακα.",
+    "quote_en": "It's good to also have a radio with batteries, torches and medicines."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Τρεις μέρες χωρίς κάρτες",
+    "title_fr": "Trois jours sans cartes",
+    "title_en": "Three days without cards",
+    "paragraphs": [
+     "Μια μέρα, οι **κάρτες** (cards) και τα **κινητά** (phones) μπορεί να μη **δουλεύουν** (work). Τι **κάνουμε** (do we do) τότε; Πολλές **χώρες** (countries) δίνουν **συμβουλές** (advice).",
+     "**Κρατάμε** (we keep) λίγα **λεφτά** (money) στο **σπίτι** (house). Η Ολλανδία λέει 70 ευρώ για κάθε **ενήλικα** (adult). Λέει 30 ευρώ για κάθε **παιδί** (child). Τα **κέρματα** (coins) είναι **χρήσιμα** (useful).",
+     "**Αγοράζουμε** (we buy) **φαγητό** (food) για τρεις μέρες. Η Γερμανία λέει δέκα μέρες! Καλό φαγητό είναι οι **κονσέρβες** (cans), τα **κράκερ** (crackers) και οι **ξηροί καρποί** (nuts). Δεν θέλουν **ψυγείο** (fridge). Κάθε **άνθρωπος** (person) **θέλει** (needs) και **νερό** (water): τρία με τέσσερα **λίτρα** (litres) τη **μέρα** (day).",
+     "**Χρειαζόμαστε** (we need) και ένα **ραδιόφωνο** (radio), έναν **φακό** (torch) και **φάρμακα** (medicines).",
+     "Ο Μιχάλης Μπλέτσας είναι **αρχηγός** (head) για την **ασφάλεια** (security) στο ίντερνετ. **Μίλησε** (spoke) στην ΕΡΤ. **Είπε** (he said): λίγα λεφτά για μία ή δύο μέρες είναι **αρκετά** (enough). Το μεγάλο **πρόβλημα** (problem) είναι άλλο. Χωρίς ίντερνετ, δεν έχουμε τις **συνταγές** (prescriptions) για τα φάρμακα. Δεν χρειάζεται **πανικός** (panic)."
+    ],
+    "paragraphs_en": [
+     "One day, cards and phones may not work. What do we do then? Many countries are giving advice.",
+     "We keep a little money at home. The Netherlands says 70 euros for each adult. It says 30 euros for each child. Coins are useful.",
+     "We buy food for three days. Germany says ten days! Good food is cans, crackers and nuts. They don't need a fridge. Each person also needs water: three to four litres a day.",
+     "We also need a radio, a torch and medicines.",
+     "Michalis Bletsas is the head of internet security. He spoke to ERT. He said: a little money for one or two days is enough. The big problem is something else. Without the internet, we don't have our prescriptions for medicines. There is no need to panic."
+    ],
+    "fr": {
+     "κάρτες": "cartes",
+     "κινητά": "portables",
+     "δουλεύουν": "fonctionnent",
+     "κάνουμε": "faisons",
+     "χώρες": "pays",
+     "συμβουλές": "conseils",
+     "Κρατάμε": "nous gardons",
+     "λεφτά": "argent",
+     "σπίτι": "maison",
+     "ενήλικα": "adulte",
+     "παιδί": "enfant",
+     "κέρματα": "pièces de monnaie",
+     "χρήσιμα": "utiles",
+     "Αγοράζουμε": "nous achetons",
+     "φαγητό": "nourriture",
+     "κονσέρβες": "conserves",
+     "κράκερ": "crackers",
+     "ξηροί καρποί": "fruits secs",
+     "ψυγείο": "frigo",
+     "άνθρωπος": "personne",
+     "θέλει": "a besoin de",
+     "νερό": "eau",
+     "λίτρα": "litres",
+     "μέρα": "jour",
+     "Χρειαζόμαστε": "nous avons besoin de",
+     "ραδιόφωνο": "radio",
+     "φακό": "lampe de poche",
+     "φάρμακα": "médicaments",
+     "αρχηγός": "chef",
+     "ασφάλεια": "sécurité",
+     "Μίλησε": "il a parlé",
+     "Είπε": "il a dit",
+     "αρκετά": "assez",
+     "πρόβλημα": "problème",
+     "συνταγές": "ordonnances",
+     "πανικός": "panique"
+    },
+    "lemma": {
+     "δουλεύουν": "δουλεύω",
+     "κάνουμε": "κάνω",
+     "Κρατάμε": "κρατάω",
+     "Αγοράζουμε": "αγοράζω",
+     "Χρειαζόμαστε": "χρειάζομαι",
+     "Μίλησε": "μιλάω"
+    },
+    "examples": {
+     "κάρτες": [
+      [
+       "Δέχεστε κάρτες ή μόνο μετρητά;",
+       "Do you take cards or only cash?",
+       "Vous prenez la carte ou seulement le liquide ?"
+      ],
+      [
+       "Έχω δύο κάρτες στο πορτοφόλι.",
+       "I have two cards in my wallet.",
+       "J'ai deux cartes dans mon portefeuille."
+      ]
+     ],
+     "κινητά": [
+      [
+       "Τα παιδιά κοιτάνε συνέχεια τα κινητά.",
+       "The kids keep looking at their phones.",
+       "Les enfants regardent sans arrêt leurs portables."
+      ],
+      [
+       "Κλείστε τα κινητά στο σινεμά.",
+       "Turn off your phones at the cinema.",
+       "Éteignez vos portables au cinéma."
+      ]
+     ],
+     "δουλεύουν": [
+      [
+       "Τα φανάρια δεν δουλεύουν σήμερα.",
+       "The traffic lights aren't working today.",
+       "Les feux ne marchent pas aujourd'hui."
+      ],
+      [
+       "Εγώ δουλεύω σε ένα καφέ στο κέντρο.",
+       "I work in a café in the centre.",
+       "Je travaille dans un café du centre."
+      ]
+     ],
+     "κάνουμε": [
+      [
+       "Τι κάνουμε απόψε μετά τη δουλειά;",
+       "What are we doing tonight after work?",
+       "On fait quoi ce soir après le travail ?"
+      ],
+      [
+       "Κάθε πρωί κάνω γυμναστική.",
+       "Every morning I exercise.",
+       "Chaque matin, je fais du sport."
+      ]
+     ],
+     "χώρες": [
+      [
+       "Πόσες χώρες έχεις επισκεφτεί;",
+       "How many countries have you visited?",
+       "Combien de pays as-tu visités ?"
+      ],
+      [
+       "Η Ελλάδα και η Ιταλία είναι γειτονικές χώρες.",
+       "Greece and Italy are neighbouring countries.",
+       "La Grèce et l'Italie sont des pays voisins."
+      ]
+     ],
+     "συμβουλές": [
+      [
+       "Η γιαγιά δίνει πάντα καλές συμβουλές.",
+       "Grandma always gives good advice.",
+       "Mamie donne toujours de bons conseils."
+      ],
+      [
+       "Χρειάζομαι μερικές συμβουλές για το ταξίδι.",
+       "I need some tips for the trip.",
+       "J'ai besoin de quelques conseils pour le voyage."
+      ]
+     ],
+     "Κρατάμε": [
+      [
+       "Κρατάμε θέση για τον Νίκο;",
+       "Shall we save a seat for Nikos?",
+       "On garde une place pour Nikos ?"
+      ],
+      [
+       "Πάντα κρατάω ομπρέλα στην τσάντα.",
+       "I always keep an umbrella in my bag.",
+       "Je garde toujours un parapluie dans mon sac."
+      ]
+     ],
+     "λεφτά": [
+      [
+       "Δεν έχω λεφτά για ταξί.",
+       "I don't have money for a taxi.",
+       "Je n'ai pas d'argent pour un taxi."
+      ],
+      [
+       "Τα λεφτά είναι στο συρτάρι.",
+       "The money is in the drawer.",
+       "L'argent est dans le tiroir."
+      ]
+     ],
+     "κέρματα": [
+      [
+       "Έχεις κέρματα για το πάρκινγκ;",
+       "Do you have coins for the parking?",
+       "Tu as des pièces pour le parking ?"
+      ],
+      [
+       "Βάζω τα κέρματα σε ένα βάζο.",
+       "I put the coins in a jar.",
+       "Je mets les pièces dans un bocal."
+      ]
+     ],
+     "χρήσιμα": [
+      [
+       "Αυτά τα κουτιά είναι πολύ χρήσιμα.",
+       "These boxes are very useful.",
+       "Ces boîtes sont très utiles."
+      ],
+      [
+       "Τα ελληνικά είναι χρήσιμα στη δουλειά.",
+       "Greek is useful at work.",
+       "Le grec est utile au travail."
+      ]
+     ],
+     "Αγοράζουμε": [
+      [
+       "Αγοράζουμε ψωμί από τον φούρνο;",
+       "Shall we buy bread from the bakery?",
+       "On achète du pain à la boulangerie ?"
+      ],
+      [
+       "Κάθε Σάββατο αγοράζω φρούτα στη λαϊκή.",
+       "Every Saturday I buy fruit at the market.",
+       "Chaque samedi, j'achète des fruits au marché."
+      ]
+     ],
+     "φαγητό": [
+      [
+       "Το φαγητό είναι έτοιμο!",
+       "The food is ready!",
+       "Le repas est prêt !"
+      ],
+      [
+       "Θα παραγγείλουμε φαγητό απόψε;",
+       "Shall we order food tonight?",
+       "On commande à manger ce soir ?"
+      ]
+     ],
+     "κονσέρβες": [
+      [
+       "Αγόρασα κονσέρβες με τόνο.",
+       "I bought cans of tuna.",
+       "J'ai acheté des boîtes de thon."
+      ],
+      [
+       "Οι κονσέρβες είναι στο ντουλάπι.",
+       "The cans are in the cupboard.",
+       "Les conserves sont dans le placard."
+      ]
+     ],
+     "ψυγείο": [
+      [
+       "Το γάλα είναι στο ψυγείο.",
+       "The milk is in the fridge.",
+       "Le lait est dans le frigo."
+      ],
+      [
+       "Το ψυγείο μας είναι άδειο.",
+       "Our fridge is empty.",
+       "Notre frigo est vide."
+      ]
+     ],
+     "νερό": [
+      [
+       "Μου φέρνετε ένα νερό, παρακαλώ;",
+       "Could you bring me a water, please?",
+       "Vous m'apportez une eau, s'il vous plaît ?"
+      ],
+      [
+       "Πίνω πολύ νερό το καλοκαίρι.",
+       "I drink a lot of water in summer.",
+       "Je bois beaucoup d'eau en été."
+      ]
+     ],
+     "Χρειαζόμαστε": [
+      [
+       "Χρειαζόμαστε γάλα και αυγά.",
+       "We need milk and eggs.",
+       "Il nous faut du lait et des œufs."
+      ],
+      [
+       "Το πρωί χρειάζομαι πρώτα έναν καφέ.",
+       "In the morning I need a coffee first.",
+       "Le matin, j'ai d'abord besoin d'un café."
+      ]
+     ],
+     "φακό": [
+      [
+       "Έχεις έναν φακό; Κόπηκε το ρεύμα.",
+       "Do you have a torch? The power's gone.",
+       "Tu as une lampe de poche ? Il y a une coupure de courant."
+      ],
+      [
+       "Ψάχνω τον φακό στο συρτάρι.",
+       "I'm looking for the torch in the drawer.",
+       "Je cherche la lampe de poche dans le tiroir."
+      ]
+     ],
+     "φάρμακα": [
+      [
+       "Τα φάρμακα είναι στο μπάνιο.",
+       "The medicines are in the bathroom.",
+       "Les médicaments sont dans la salle de bain."
+      ],
+      [
+       "Πήρες τα φάρμακα από το φαρμακείο;",
+       "Did you get the medicine from the pharmacy?",
+       "Tu as pris les médicaments à la pharmacie ?"
+      ]
+     ],
+     "Μίλησε": [
+      [
+       "Μίλησε με τον γείτονα χθες;",
+       "Did he talk to the neighbour yesterday?",
+       "Il a parlé au voisin hier ?"
+      ],
+      [
+       "Πάντα μιλάω ελληνικά με τους γείτονες.",
+       "I always speak Greek with the neighbours.",
+       "Je parle toujours grec avec les voisins."
+      ]
+     ],
+     "πρόβλημα": [
+      [
+       "Δεν υπάρχει κανένα πρόβλημα.",
+       "There's no problem at all.",
+       "Il n'y a aucun problème."
+      ],
+      [
+       "Το αυτοκίνητο έχει ένα πρόβλημα.",
+       "The car has a problem.",
+       "La voiture a un problème."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "Αγοράζουμε",
+      "gr": "αγοράζω",
+      "en": "to buy",
+      "fr": "acheter"
+     },
+     {
+      "word": "Χρειαζόμαστε",
+      "gr": "χρειάζομαι",
+      "en": "to need",
+      "fr": "avoir besoin de"
+     },
+     {
+      "word": "Κρατάμε",
+      "gr": "κρατάω",
+      "en": "to keep",
+      "fr": "garder"
+     },
+     {
+      "word": "πρόβλημα",
+      "gr": "πρόβλημα",
+      "en": "problem",
+      "fr": "problème"
+     },
+     {
+      "word": "χρήσιμα",
+      "gr": "χρήσιμα",
+      "en": "useful",
+      "fr": "utiles"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πόσα ευρώ για κάθε παιδί λέει η Ολλανδία;",
+      "choices": [
+       "30 ευρώ",
+       "Ένα εκατομμύριο ευρώ",
+       "Μηδέν ευρώ"
+      ],
+      "quote": "Λέει 30 ευρώ για κάθε παιδί.",
+      "quote_en": "It says 30 euros for each child."
+     },
+     {
+      "q": "Πόσο νερό θέλει κάθε άνθρωπος τη μέρα;",
+      "choices": [
+       "Τρία με τέσσερα λίτρα",
+       "Ένα κουταλάκι",
+       "Μια πισίνα"
+      ],
+      "quote": "Κάθε άνθρωπος θέλει και νερό: τρία με τέσσερα λίτρα τη μέρα.",
+      "quote_en": "Each person also needs water: three to four litres a day."
+     },
+     {
+      "q": "Πού μίλησε ο Μιχάλης Μπλέτσας;",
+      "choices": [
+       "Στην ΕΡΤ",
+       "Στη θάλασσα",
+       "Σε ένα πάρτι"
+      ],
+      "quote": "Μίλησε στην ΕΡΤ.",
+      "quote_en": "He spoke to ERT."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η Γερμανία λέει πέντε μέρες;",
+      "q_en": "Does Germany say five days?",
+      "answer": "no",
+      "quote": "Η Γερμανία λέει δέκα μέρες!",
+      "quote_en": "Germany says ten days!"
+     }
+    ]
+   },
+   "3": {
+    "title": "Ο οδηγός για τρεις μέρες χωρίς κάρτες και κινητά",
+    "title_fr": "Le guide pour trois jours sans cartes ni portables",
+    "title_en": "The guide to three days without cards and phones",
+    "paragraphs": [
+     "Τι θα γινόταν αν αύριο δεν **λειτουργούσαν** (worked) οι κάρτες και τα κινητά; Μετά από μια **κυβερνοεπίθεση** (cyberattack), η Νέα Ζηλανδία **άλλαξε** (changed) τις **οδηγίες** (instructions) της. Τώρα λέει στους **πολίτες** (citizens) να είναι έτοιμοι για τρεις μέρες. Ο Guardian **σύγκρινε** (compared) τι **προτείνουν** (recommend) οι κυβερνήσεις.",
+     "Η Ολλανδία **συστήνει** (advises) 70 ευρώ για κάθε ενήλικα και 30 για κάθε παιδί. Στη Βρετανία, το **ποσό** (amount) είναι 50 λίρες για κάθε ενήλικα. Είναι καλύτερα να έχετε μικρά **χαρτονομίσματα** (banknotes) και **κέρματα** (coins).",
+     "Η Ευρωπαϊκή Ένωση ζητά **αποθέματα** (supplies) για 72 ώρες, αλλά η Γερμανία μιλά για δέκα μέρες. Το φαγητό δεν πρέπει να χρειάζεται ψυγείο ούτε **μαγείρεμα** (cooking), όπως τα ψάρια σε **κονσέρβα** (can) και οι **ξηροί καρποί** (nuts). Κάθε **άτομο** (person) χρειάζεται τρία με τέσσερα λίτρα νερό την ημέρα.",
+     "Η **λίστα** (list) έχει ραδιόφωνο με μπαταρίες ή **μανιβέλα** (crank), φακούς, **φορητούς φορτιστές** (power banks), φάρμακα και **αντίγραφα** (copies) των **εγγράφων** (documents) σε χαρτί.",
+     "Ο Μιχάλης Μπλέτσας, **επικεφαλής** (head) της Εθνικής Αρχής Κυβερνοασφάλειας, **δήλωσε** (stated) στην ΕΡΤ ότι **αρκούν** (are enough) λίγα μετρητά για μία ή δύο μέρες. Ο μεγαλύτερος **κίνδυνος** (risk) δεν είναι τα χρήματα στην τράπεζα, αλλά η **πρόσβαση** (access) στις ηλεκτρονικές υπηρεσίες, όπως οι **ηλεκτρονικές συνταγές** (e-prescriptions). Οι οδηγίες δεν έχουν σκοπό **να προκαλέσουν** (to cause) **πανικό** (panic)."
+    ],
+    "paragraphs_en": [
+     "What would happen if tomorrow cards and mobile phones stopped working? After a cyberattack, New Zealand changed its instructions. It now tells citizens to be ready for three days. The Guardian compared what governments recommend.",
+     "The Netherlands advises 70 euros for each adult and 30 for each child. In Britain, the amount is 50 pounds per adult. It's better to have small banknotes and coins.",
+     "The European Union asks for supplies for 72 hours, but Germany talks about ten days. The food shouldn't need a fridge or cooking, like canned fish and nuts. Each person needs three to four litres of water a day.",
+     "The list also includes a battery or hand-crank radio, torches, power banks, medicines and paper copies of documents.",
+     "Michalis Bletsas, head of the National Cybersecurity Authority, told ERT that a little cash for one or two days is enough. The biggest risk is not the money in the bank, but access to online services, such as e-prescriptions. The guidance is not meant to cause panic."
+    ],
+    "fr": {
+     "λειτουργούσαν": "fonctionnaient",
+     "κυβερνοεπίθεση": "cyberattaque",
+     "άλλαξε": "a changé",
+     "οδηγίες": "consignes",
+     "πολίτες": "citoyens",
+     "σύγκρινε": "a comparé",
+     "προτείνουν": "recommandent",
+     "συστήνει": "conseille",
+     "ποσό": "montant",
+     "χαρτονομίσματα": "billets",
+     "κέρματα": "pièces de monnaie",
+     "αποθέματα": "réserves",
+     "μαγείρεμα": "cuisson",
+     "κονσέρβα": "boîte de conserve",
+     "ξηροί καρποί": "fruits secs",
+     "άτομο": "personne",
+     "λίστα": "liste",
+     "μανιβέλα": "manivelle",
+     "φορητούς φορτιστές": "batteries externes",
+     "αντίγραφα": "copies",
+     "εγγράφων": "documents",
+     "επικεφαλής": "chef",
+     "δήλωσε": "a déclaré",
+     "αρκούν": "suffisent",
+     "κίνδυνος": "risque",
+     "πρόσβαση": "accès",
+     "ηλεκτρονικές συνταγές": "ordonnances électroniques",
+     "να προκαλέσουν": "provoquer",
+     "πανικό": "panique"
+    },
+    "lemma": {
+     "λειτουργούσαν": "λειτουργώ",
+     "άλλαξε": "αλλάζω",
+     "σύγκρινε": "συγκρίνω",
+     "προτείνουν": "προτείνω",
+     "συστήνει": "συστήνω",
+     "δήλωσε": "δηλώνω",
+     "να προκαλέσουν": "προκαλώ"
+    },
+    "examples": {
+     "λειτουργούσαν": [
+      [
+       "Χθες τα φανάρια δεν λειτουργούσαν.",
+       "Yesterday the traffic lights weren't working.",
+       "Hier, les feux ne marchaient pas."
+      ],
+      [
+       "Χωρίς καφέ δεν λειτουργώ το πρωί.",
+       "Without coffee I can't function in the morning.",
+       "Sans café, je ne fonctionne pas le matin."
+      ]
+     ],
+     "άλλαξε": [
+      [
+       "Ο καιρός άλλαξε ξαφνικά.",
+       "The weather changed suddenly.",
+       "Le temps a changé tout à coup."
+      ],
+      [
+       "Κάθε χρόνο αλλάζω κομμωτήριο.",
+       "Every year I change hairdresser.",
+       "Chaque année, je change de coiffeur."
+      ]
+     ],
+     "οδηγίες": [
+      [
+       "Διάβασε πρώτα τις οδηγίες.",
+       "Read the instructions first.",
+       "Lis d'abord les instructions."
+      ],
+      [
+       "Οι οδηγίες είναι στο κουτί.",
+       "The instructions are in the box.",
+       "Les instructions sont dans la boîte."
+      ]
+     ],
+     "πολίτες": [
+      [
+       "Οι πολίτες ψηφίζουν την Κυριακή.",
+       "Citizens vote on Sunday.",
+       "Les citoyens votent dimanche."
+      ],
+      [
+       "Ο δήμαρχος μιλά με τους πολίτες.",
+       "The mayor talks with the citizens.",
+       "Le maire parle avec les citoyens."
+      ]
+     ],
+     "σύγκρινε": [
+      [
+       "Η Μαρία σύγκρινε τις τιμές.",
+       "Maria compared the prices.",
+       "Maria a comparé les prix."
+      ],
+      [
+       "Πάντα συγκρίνω τις τιμές στο σούπερ μάρκετ.",
+       "I always compare prices at the supermarket.",
+       "Je compare toujours les prix au supermarché."
+      ]
+     ],
+     "προτείνουν": [
+      [
+       "Οι φίλοι μου προτείνουν μια ταβέρνα.",
+       "My friends suggest a tavern.",
+       "Mes amis proposent une taverne."
+      ],
+      [
+       "Σας προτείνω τον μουσακά.",
+       "I recommend the moussaka.",
+       "Je vous recommande la moussaka."
+      ]
+     ],
+     "συστήνει": [
+      [
+       "Ο γιατρός συστήνει πολύ νερό.",
+       "The doctor recommends lots of water.",
+       "Le médecin conseille de boire beaucoup d'eau."
+      ],
+      [
+       "Σου συστήνω αυτό το βιβλίο.",
+       "I recommend this book to you.",
+       "Je te recommande ce livre."
+      ]
+     ],
+     "ποσό": [
+      [
+       "Το ποσό είναι στον λογαριασμό.",
+       "The amount is on the bill.",
+       "Le montant est sur l'addition."
+      ],
+      [
+       "Πλήρωσα όλο το ποσό με κάρτα.",
+       "I paid the whole amount by card.",
+       "J'ai payé tout le montant par carte."
+      ]
+     ],
+     "χαρτονομίσματα": [
+      [
+       "Έχεις μικρά χαρτονομίσματα για τη λαϊκή;",
+       "Do you have small notes for the market?",
+       "Tu as des petits billets pour le marché ?"
+      ],
+      [
+       "Τα χαρτονομίσματα είναι στο πορτοφόλι.",
+       "The banknotes are in the wallet.",
+       "Les billets sont dans le portefeuille."
+      ]
+     ],
+     "κέρματα": [
+      [
+       "Έχεις κέρματα για το πάρκινγκ;",
+       "Do you have coins for the parking?",
+       "Tu as des pièces pour le parking ?"
+      ],
+      [
+       "Βάζω τα κέρματα σε ένα βάζο.",
+       "I put the coins in a jar.",
+       "Je mets les pièces dans un bocal."
+      ]
+     ],
+     "αποθέματα": [
+      [
+       "Έχουμε ακόμα αποθέματα σε ζάχαρη;",
+       "Do we still have a supply of sugar?",
+       "On a encore des réserves de sucre ?"
+      ],
+      [
+       "Τα αποθέματα στο ντουλάπι τελειώνουν.",
+       "The supplies in the cupboard are running out.",
+       "Les réserves du placard s'épuisent."
+      ]
+     ],
+     "μαγείρεμα": [
+      [
+       "Το μαγείρεμα θέλει μία ώρα.",
+       "The cooking takes one hour.",
+       "La cuisson prend une heure."
+      ],
+      [
+       "Μου αρέσει πολύ το μαγείρεμα.",
+       "I really like cooking.",
+       "J'aime beaucoup cuisiner."
+      ]
+     ],
+     "άτομο": [
+      [
+       "Τραπέζι για ένα άτομο, παρακαλώ.",
+       "A table for one, please.",
+       "Une table pour une personne, s'il vous plaît."
+      ],
+      [
+       "Το εισιτήριο κοστίζει δέκα ευρώ το άτομο.",
+       "The ticket costs ten euros per person.",
+       "Le billet coûte dix euros par personne."
+      ]
+     ],
+     "λίστα": [
+      [
+       "Έγραψα μια λίστα για το σούπερ μάρκετ.",
+       "I wrote a list for the supermarket.",
+       "J'ai écrit une liste pour le supermarché."
+      ],
+      [
+       "Η λίστα είναι στο ψυγείο.",
+       "The list is on the fridge.",
+       "La liste est sur le frigo."
+      ]
+     ],
+     "αντίγραφα": [
+      [
+       "Κράτα αντίγραφα του διαβατηρίου σου.",
+       "Keep copies of your passport.",
+       "Garde des copies de ton passeport."
+      ],
+      [
+       "Τα αντίγραφα είναι στον φάκελο.",
+       "The copies are in the folder.",
+       "Les copies sont dans la chemise."
+      ]
+     ],
+     "δήλωσε": [
+      [
+       "Ο δήμαρχος δήλωσε ότι θα φτιάξει πάρκο.",
+       "The mayor stated that he will build a park.",
+       "Le maire a déclaré qu'il fera un parc."
+      ],
+      [
+       "Κάθε χρόνο δηλώνω τα εισοδήματά μου.",
+       "Every year I declare my income.",
+       "Chaque année, je déclare mes revenus."
+      ]
+     ],
+     "πανικό": [
+      [
+       "Μην πιάνεις πανικό, όλα καλά!",
+       "Don't panic, everything's fine!",
+       "Pas de panique, tout va bien !"
+      ],
+      [
+       "Έπιασα πανικό πριν από τις εξετάσεις.",
+       "I panicked before the exams.",
+       "J'ai paniqué avant les examens."
+      ]
+     ],
+     "κίνδυνος": [
+      [
+       "Ο πάγος στον δρόμο είναι κίνδυνος.",
+       "Ice on the road is a danger.",
+       "Le verglas sur la route est un danger."
+      ],
+      [
+       "Δεν υπάρχει κανένας κίνδυνος.",
+       "There's no risk at all.",
+       "Il n'y a aucun risque."
+      ]
+     ],
+     "πρόσβαση": [
+      [
+       "Το ξενοδοχείο έχει πρόσβαση στη θάλασσα.",
+       "The hotel has access to the sea.",
+       "L'hôtel a un accès à la mer."
+      ],
+      [
+       "Δεν έχω πρόσβαση στο email μου.",
+       "I can't access my email.",
+       "Je n'ai pas accès à mes e-mails."
+      ]
+     ],
+     "να προκαλέσουν": [
+      [
+       "Δεν θέλουν να προκαλέσουν πρόβλημα.",
+       "They don't want to cause a problem.",
+       "Ils ne veulent pas causer de problème."
+      ],
+      [
+       "Δεν θέλω να προκαλώ προβλήματα.",
+       "I don't want to cause problems.",
+       "Je ne veux pas causer de problèmes."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "σύγκρινε",
+      "gr": "συγκρίνω",
+      "en": "to compare",
+      "fr": "comparer"
+     },
+     {
+      "word": "δήλωσε",
+      "gr": "δηλώνω",
+      "en": "to state",
+      "fr": "déclarer"
+     },
+     {
+      "word": "αποθέματα",
+      "gr": "αποθέματα",
+      "en": "supplies",
+      "fr": "réserves"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ποια χώρα άλλαξε τις οδηγίες της μετά από μια κυβερνοεπίθεση;",
+      "choices": [
+       "Η Νέα Ζηλανδία",
+       "Η Ολλανδία",
+       "Η Αυστρία"
+      ],
+      "quote": "Μετά από μια κυβερνοεπίθεση, η Νέα Ζηλανδία άλλαξε τις οδηγίες της.",
+      "quote_en": "After a cyberattack, New Zealand changed its instructions."
+     },
+     {
+      "q": "Πόσες λίρες είναι το ποσό για κάθε ενήλικα στη Βρετανία;",
+      "choices": [
+       "50 λίρες",
+       "70 λίρες",
+       "30 λίρες"
+      ],
+      "quote": "Στη Βρετανία, το ποσό είναι 50 λίρες για κάθε ενήλικα.",
+      "quote_en": "In Britain, the amount is 50 pounds per adult."
+     },
+     {
+      "q": "Ποιος είναι ο μεγαλύτερος κίνδυνος για τον Μπλέτσα;",
+      "choices": [
+       "Η πρόσβαση στις ηλεκτρονικές υπηρεσίες",
+       "Τα χρήματα στην τράπεζα",
+       "Το φαγητό στο ψυγείο"
+      ],
+      "quote": "Ο μεγαλύτερος κίνδυνος δεν είναι τα χρήματα στην τράπεζα, αλλά η πρόσβαση στις ηλεκτρονικές υπηρεσίες, όπως οι ηλεκτρονικές συνταγές.",
+      "quote_en": "The biggest risk is not the money in the bank, but access to online services, such as e-prescriptions."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η Γερμανία μιλά για τρεις μέρες;",
+      "q_en": "Does Germany talk about three days?",
+      "answer": "no",
+      "quote": "Η Ευρωπαϊκή Ένωση ζητά αποθέματα για 72 ώρες, αλλά η Γερμανία μιλά για δέκα μέρες.",
+      "quote_en": "The European Union asks for supplies for 72 hours, but Germany talks about ten days."
+     },
+     {
+      "q": "Η λίστα έχει φακούς και φάρμακα;",
+      "q_en": "Does the list include torches and medicines?",
+      "answer": "yes",
+      "quote": "Η λίστα έχει ραδιόφωνο με μπαταρίες ή μανιβέλα, φακούς, φορητούς φορτιστές, φάρμακα και αντίγραφα των εγγράφων σε χαρτί.",
+      "quote_en": "The list also includes a battery or hand-crank radio, torches, power banks, medicines and paper copies of documents."
+     },
+     {
+      "q": "Ο Μπλέτσας λέει ότι χρειάζονται πολλά μετρητά;",
+      "q_en": "Does Bletsas say that a lot of cash is needed?",
+      "answer": "no",
+      "quote": "Ο Μιχάλης Μπλέτσας, επικεφαλής της Εθνικής Αρχής Κυβερνοασφάλειας, δήλωσε στην ΕΡΤ ότι αρκούν λίγα μετρητά για μία ή δύο μέρες.",
+      "quote_en": "Michalis Bletsas, head of the National Cybersecurity Authority, told ERT that a little cash for one or two days is enough."
+     }
+    ]
+   }
+  }
  }
 ]
