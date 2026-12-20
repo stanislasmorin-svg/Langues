@@ -79,7 +79,7 @@ async def main():
         # 1 bis. texte des autres niveaux (grec) : cours/DATE-easy et -hard ; le niveau 1 un peu plus lent
         for s in lessons:
             for k, lv in sorted((s.get("levels") or {}).items()):
-                suf, rate = {"1": ("-easy", "-25%"), "3": ("-hard", "-10%")}.get(k, (None, None))
+                suf, rate = {"1": ("-easy", "-25%"), "3": ("-hard", "+0%")}.get(k, (None, None))
                 if not suf or not lv.get("paragraphs"):
                     continue
                 out = os.path.join(outdir, s["date"] + suf + ".mp3")

@@ -476,19 +476,18 @@ def lvl_selector(s):
     b = "".join(f'<a href="{s["date"]}{LVL[k][0]}.html" data-l="{k}" aria-current="{"true" if k == cur else "false"}">{LVL[k][1]}<small>{LVL[k][2]}</small></a>'
                 for k in ("1", "2", "3") if k in s["_levels"])
     files = json.dumps({k: s["date"] + LVL[k][0] + ".html" for k in s["_levels"]})
-    return (f'<div class="lvl"><span class="lab">Level</span><nav class="seg" aria-label="Level">{b}</nav></div>'
-            '<p class="lvlnote">Same story, three levels. We remember your choice.</p>'
+    return (f'<div class="lvl"><span class="lab">Level</span><nav class="seg" aria-label="Level">{b}</nav><span class="lvlnote">Same story, three levels.</span></div>'
             '<script>(function(){var K="masimera_level",F=' + files + ',C=' + json.dumps(cur) + ';'
             'document.querySelectorAll(".seg a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem(K,a.dataset.l)}catch(e){}})});'
             'if(C!=="2")return;var p=null;try{p=localStorage.getItem(K)}catch(e){}'
             'if(p&&p!=="2"&&F[p])location.replace(F[p]+location.search+location.hash);})();</script>')
 
 LVL_CSS = """
-.lvl{margin:14px 0 2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lvl .lab{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.lvl{margin:10px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.lvl .lab{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
 .seg{display:inline-flex;border:1.5px solid var(--accent,#1a56b4);border-radius:999px;overflow:hidden}
-.seg a{font-size:16px;color:var(--accent,#1a56b4);background:var(--surface,#fff);padding:7px 16px;line-height:1.15;text-decoration:none;text-align:center}
-.seg a small{display:block;font-size:11px;opacity:.75}.seg a+a{border-left:1.5px solid var(--accent,#1a56b4)}.seg a[aria-current=true]{background:var(--accent,#1a56b4);color:#fff}
-.lvlnote{font-size:13px;color:var(--muted);margin:2px 0 0}
+.seg a{font-size:15px;color:var(--accent,#1a56b4);background:var(--surface,#fff);padding:3px 12px;line-height:1.3;text-decoration:none;text-align:center;white-space:nowrap}
+.seg a small{font-size:11px;opacity:.75;margin-left:4px}.seg a+a{border-left:1.5px solid var(--accent,#1a56b4)}.seg a[aria-current=true]{background:var(--accent,#1a56b4);color:#fff}
+.lvlnote{font-size:13px;color:var(--muted);margin:0}@media (max-width:560px){.lvlnote{display:none}}
 .lvsug{background:var(--soft);border-radius:12px;padding:12px;margin:12px 0 0;font-size:17px;color:var(--fg)}.lvsug a{display:inline-block;margin-top:8px}
 """
 
