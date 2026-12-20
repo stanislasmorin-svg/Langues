@@ -18,7 +18,12 @@ jobs:
   audio:
     runs-on: ubuntu-latest
     steps:
+      # Toujours partir de la DERNIÈRE version de main (pas du commit qui a lancé le run) :
+      # les runs passent l'un après l'autre (concurrency), et un run en attente doit voir
+      # les pages déjà fabriquées par le run précédent, sinon conflit au moment d'enregistrer (incident du 20/12).
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
