@@ -43,8 +43,16 @@
   "base": "Pourquoi",
   "level": "A1"
  },
+ "Samedi": {
+  "base": "Samedi",
+  "level": "A1"
+ },
  "Selon": {
   "base": "Selon",
+  "level": "A1"
+ },
+ "a arrêté": {
+  "base": "arrêter",
   "level": "A1"
  },
  "a choisi": {
@@ -55,6 +63,10 @@
   "base": "comprendre",
   "level": "A1"
  },
+ "a compté": {
+  "base": "compter",
+  "level": "A1"
+ },
  "a condamné": {
   "base": "condamner",
   "level": "B1"
@@ -62,6 +74,10 @@
  "a critiqué": {
   "base": "critiquer",
   "level": "A2"
+ },
+ "a envoyé": {
+  "base": "envoyer",
+  "level": "A1"
  },
  "a fait appel": {
   "base": "faire appel",
@@ -117,6 +133,10 @@
  },
  "assez": {
   "base": "assez",
+  "level": "A1"
+ },
+ "aussi": {
+  "base": "aussi",
   "level": "A1"
  },
  "autoroutes": {
@@ -283,6 +303,10 @@
   "base": "fièr",
   "level": "B1"
  },
+ "foule": {
+  "base": "foule",
+  "level": "B1"
+ },
  "frère": {
   "base": "frère",
   "level": "A1"
@@ -341,6 +365,10 @@
  },
  "lance": {
   "base": "lancer",
+  "level": "A2"
+ },
+ "logement": {
+  "base": "logement",
   "level": "A2"
  },
  "lumière": {
@@ -415,6 +443,14 @@
   "base": "garder",
   "level": "A1"
  },
+ "ont manifesté": {
+  "base": "manifester",
+  "level": "B2"
+ },
+ "ont marché": {
+  "base": "marcher",
+  "level": "A1"
+ },
  "ont perdu": {
   "base": "perdre",
   "level": "A1"
@@ -439,6 +475,10 @@
   "base": "payer",
   "level": "A2"
  },
+ "parle": {
+  "base": "parler",
+  "level": "A1"
+ },
  "parler": {
   "base": "parler",
   "level": "A1"
@@ -449,6 +489,10 @@
  },
  "partent": {
   "base": "partir",
+  "level": "A1"
+ },
+ "partout": {
+  "base": "partout",
   "level": "A1"
  },
  "patine": {
@@ -491,6 +535,10 @@
   "base": "pouvoir",
   "level": "A1"
  },
+ "premier": {
+  "base": "premier",
+  "level": "A1"
+ },
  "preuves": {
   "base": "preuve",
   "level": "B1"
@@ -513,6 +561,10 @@
  },
  "quai": {
   "base": "quai",
+  "level": "A1"
+ },
+ "quelques": {
+  "base": "quelque",
   "level": "A1"
  },
  "ramasse": {
@@ -562,6 +614,14 @@
  "s'occupe": {
   "base": "s'occuper",
   "level": "C2+"
+ },
+ "salaires": {
+  "base": "salaire",
+  "level": "B1"
+ },
+ "santé": {
+  "base": "santé",
+  "level": "A1"
  },
  "se disputent": {
   "base": "se disputer",
@@ -647,6 +707,10 @@
   "base": "présenter",
   "level": "A1"
  },
+ "vacances": {
+  "base": "vacance",
+  "level": "A1"
+ },
  "venaient": {
   "base": "venir",
   "level": "A1"
@@ -678,6 +742,10 @@
  "vignes": {
   "base": "vigne",
   "level": "B1"
+ },
+ "villes": {
+  "base": "ville",
+  "level": "A1"
  },
  "vins": {
   "base": "vin",
