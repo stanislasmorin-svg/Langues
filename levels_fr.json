@@ -11,6 +11,10 @@
   "base": "Aujourd'hui",
   "level": "A1"
  },
+ "Avant": {
+  "base": "Avant",
+  "level": "A1"
+ },
  "D'abord": {
   "base": "D'abord",
   "level": "A1"
@@ -43,6 +47,10 @@
   "base": "Pourquoi",
   "level": "A1"
  },
+ "Presque": {
+  "base": "Presque",
+  "level": "A1"
+ },
  "Samedi": {
   "base": "Samedi",
   "level": "A1"
@@ -51,8 +59,16 @@
   "base": "Selon",
   "level": "A1"
  },
+ "a appris": {
+  "base": "apprendre",
+  "level": "A1"
+ },
  "a arrêté": {
   "base": "arrêter",
+  "level": "A1"
+ },
+ "a changé": {
+  "base": "changer",
   "level": "A1"
  },
  "a choisi": {
@@ -82,6 +98,10 @@
  "a fait appel": {
   "base": "faire appel",
   "level": "C2+"
+ },
+ "a ouvert": {
+  "base": "ouvrir",
+  "level": "A1"
  },
  "a parlé": {
   "base": "parler",
@@ -153,6 +173,10 @@
  },
  "billet": {
   "base": "billet",
+  "level": "A1"
+ },
+ "boutique": {
+  "base": "boutique",
   "level": "A1"
  },
  "bruit": {
@@ -233,6 +257,10 @@
  },
  "depuis": {
   "base": "depuis",
+  "level": "A1"
+ },
+ "dernier": {
+  "base": "dernier",
   "level": "A1"
  },
  "devra": {
@@ -327,8 +355,16 @@
   "base": "glace",
   "level": "A1"
  },
+ "goût": {
+  "base": "goût",
+  "level": "A1"
+ },
  "gratuites": {
   "base": "gratuit",
+  "level": "A1"
+ },
+ "habite": {
+  "base": "habiter",
   "level": "A1"
  },
  "histoire": {
@@ -399,6 +435,14 @@
   "base": "maladie",
   "level": "B1"
  },
+ "maman": {
+  "base": "maman",
+  "level": "A1"
+ },
+ "mari": {
+  "base": "mari",
+  "level": "A1"
+ },
  "matin": {
   "base": "matin",
   "level": "A1"
@@ -423,6 +467,10 @@
   "base": "méchant",
   "level": "B1"
  },
+ "métier": {
+  "base": "métier",
+  "level": "A1"
+ },
  "même": {
   "base": "même",
   "level": "A1"
@@ -435,12 +483,20 @@
   "base": "offrir",
   "level": "A1"
  },
+ "ont acheté": {
+  "base": "acheter",
+  "level": "A1"
+ },
  "ont aidée": {
   "base": "aider",
   "level": "A1"
  },
  "ont gardé": {
   "base": "garder",
+  "level": "A1"
+ },
+ "ont mangé": {
+  "base": "manger",
   "level": "A1"
  },
  "ont manifesté": {
@@ -603,6 +659,10 @@
   "base": "répondre",
   "level": "A1"
  },
+ "rêve": {
+  "base": "rêver",
+  "level": "A1"
+ },
  "s'appelle": {
   "base": "appel",
   "level": "B1"
@@ -683,6 +743,10 @@
   "base": "tout de suite",
   "level": "C2+"
  },
+ "travaillait": {
+  "base": "travailler",
+  "level": "A1"
+ },
  "traversait": {
   "base": "traverser",
   "level": "A1"
@@ -713,6 +777,10 @@
  },
  "venaient": {
   "base": "venir",
+  "level": "A1"
+ },
+ "vend": {
+  "base": "vendre",
   "level": "A1"
  },
  "vendredi": {
