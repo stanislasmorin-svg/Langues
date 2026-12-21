@@ -18857,5 +18857,389 @@
    "quote": "Le opposizioni protestano: dicono che c'è poco tempo per discutere.",
    "quote_en": "The opposition parties are protesting: they say there is little time to discuss it."
   }
+ },
+ {
+  "date": "2026-12-21",
+  "title": "La pizza è seconda al mondo",
+  "title_fr": "La pizza est deuxième au monde",
+  "title_en": "Pizza is second in the world",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/20/tasteatlas-classifica-26-27-miglior-cibo-pizza-seconda/"
+  },
+  "paragraphs": [
+   "Il **sito** (website) TasteAtlas **pubblica** (publishes) una nuova **classifica** (ranking) dei **cibi** (foods) più **buoni** (tasty) del mondo. La pizza napoletana **arriva** (comes) seconda. Al primo **posto** (place) c'è un **piatto** (dish) turco: il beyti kebab. È fatto con **carne** (meat) di **agnello** (lamb) alla **griglia** (grill).",
+   "L'Italia **però** (however) **vince** (wins) tra i **paesi** (countries). È prima, **davanti** (ahead) alla Grecia e al Portogallo. Nella **lista** (list) dei cento piatti **migliori** (best) ci sono diciannove piatti italiani. Sei sono nei primi dieci: per esempio i tajarin al **tartufo** (truffle) bianco, i bigoli all'**anatra** (duck) e la bistecca alla fiorentina. Tra le **città** (cities), Roma è **quarta** (fourth) e Napoli quinta.",
+   "Anche i **formaggi** (cheeses) **vanno** (go) bene. Il Parmigiano Reggiano è il primo formaggio del mondo. La mozzarella di bufala è **terza** (third).",
+   "Come **funziona** (works) la classifica? Non ci sono **giudici** (judges) **segreti** (secret). **Votano** (vote) le **persone** (people) su internet. Il sito **controlla** (checks) i **voti** (votes) e **toglie** (removes) quelli **falsi** (fake). Per questo la classifica dice **soprattutto** (above all) cosa **piace** (pleases) alla **gente** (people)."
+  ],
+  "paragraphs_en": [
+   "The website TasteAtlas is publishing a new ranking of the tastiest foods in the world. Neapolitan pizza comes second. In first place is a Turkish dish: beyti kebab. It is made with grilled lamb.",
+   "Italy, however, wins among the countries. It is first, ahead of Greece and Portugal. In the list of the hundred best dishes there are nineteen Italian dishes. Six are in the top ten: for example tajarin with white truffle, bigoli with duck and Florentine steak. Among the cities, Rome is fourth and Naples fifth.",
+   "Cheeses do well too. Parmigiano Reggiano is the best cheese in the world. Buffalo mozzarella is third.",
+   "How does the ranking work? There are no secret judges. People vote online. The website checks the votes and removes the fake ones. That's why the ranking mostly tells us what people like."
+  ],
+  "fr": {
+   "sito": "site",
+   "pubblica": "publie",
+   "classifica": "classement",
+   "cibi": "aliments",
+   "buoni": "bons",
+   "arriva": "arrive",
+   "posto": "place",
+   "piatto": "plat",
+   "carne": "viande",
+   "agnello": "agneau",
+   "griglia": "gril",
+   "però": "pourtant",
+   "vince": "gagne",
+   "paesi": "pays",
+   "davanti": "devant",
+   "lista": "liste",
+   "migliori": "meilleurs",
+   "tartufo": "truffe",
+   "anatra": "canard",
+   "città": "villes",
+   "quarta": "quatrième",
+   "formaggi": "fromages",
+   "vanno": "vont",
+   "terza": "troisième",
+   "funziona": "fonctionne",
+   "giudici": "juges",
+   "segreti": "secrets",
+   "Votano": "votent",
+   "persone": "personnes",
+   "controlla": "contrôle",
+   "voti": "votes",
+   "toglie": "enlève",
+   "falsi": "faux",
+   "soprattutto": "surtout",
+   "piace": "plaît",
+   "gente": "gens"
+  },
+  "lemma": {
+   "pubblica": "pubblicare",
+   "arriva": "arrivare",
+   "vince": "vincere",
+   "vanno": "andare",
+   "funziona": "funzionare",
+   "Votano": "votare",
+   "controlla": "controllare",
+   "toglie": "togliere",
+   "piace": "piacere"
+  },
+  "examples": {
+   "pubblica": [
+    [
+     "Il giornale pubblica la notizia domani.",
+     "The newspaper is publishing the story tomorrow.",
+     "Le journal publie la nouvelle demain."
+    ],
+    [
+     "Ogni settimana pubblico una foto online.",
+     "Every week I post a photo online.",
+     "Chaque semaine, je publie une photo en ligne."
+    ]
+   ],
+   "classifica": [
+    [
+     "Guardiamo la classifica del campionato.",
+     "Let's look at the league table.",
+     "Regardons le classement du championnat."
+    ],
+    [
+     "La classifica esce ogni anno.",
+     "The ranking comes out every year.",
+     "Le classement sort chaque année."
+    ]
+   ],
+   "cibi": [
+    [
+     "Questi cibi sono troppo salati.",
+     "These foods are too salty.",
+     "Ces aliments sont trop salés."
+    ],
+    [
+     "Ai bambini piacciono i cibi dolci.",
+     "Children like sweet foods.",
+     "Les enfants aiment les aliments sucrés."
+    ]
+   ],
+   "arriva": [
+    [
+     "Il treno arriva alle otto.",
+     "The train arrives at eight.",
+     "Le train arrive à huit heures."
+    ],
+    [
+     "Arrivo a casa verso le sette.",
+     "I get home around seven.",
+     "J'arrive à la maison vers sept heures."
+    ]
+   ],
+   "posto": [
+    [
+     "C'è un posto libero qui?",
+     "Is there a free seat here?",
+     "Il y a une place libre ici ?"
+    ],
+    [
+     "Questo posto è perfetto per cenare.",
+     "This place is perfect for dinner.",
+     "Cet endroit est parfait pour dîner."
+    ]
+   ],
+   "piatto": [
+    [
+     "Il mio piatto preferito è la lasagna.",
+     "My favourite dish is lasagne.",
+     "Mon plat préféré, c'est les lasagnes."
+    ],
+    [
+     "Questo piatto è troppo piccante.",
+     "This dish is too spicy.",
+     "Ce plat est trop épicé."
+    ]
+   ],
+   "carne": [
+    [
+     "Stasera mangiamo carne alla griglia.",
+     "Tonight we're having grilled meat.",
+     "Ce soir, on mange de la viande grillée."
+    ],
+    [
+     "Non mangio carne da due anni.",
+     "I haven't eaten meat for two years.",
+     "Je ne mange plus de viande depuis deux ans."
+    ]
+   ],
+   "griglia": [
+    [
+     "Cuociamo il pesce sulla griglia.",
+     "Let's cook the fish on the grill.",
+     "Faisons cuire le poisson sur le gril."
+    ],
+    [
+     "La griglia è ancora calda.",
+     "The grill is still hot.",
+     "Le gril est encore chaud."
+    ]
+   ],
+   "vince": [
+    [
+     "Chi vince paga il caffè.",
+     "Whoever wins pays for the coffee.",
+     "Celui qui gagne paie le café."
+    ],
+    [
+     "Vinciamo sempre a carte con loro.",
+     "We always win at cards with them.",
+     "On gagne toujours aux cartes avec eux."
+    ]
+   ],
+   "paesi": [
+    [
+     "Ho visitato molti paesi europei.",
+     "I've visited many European countries.",
+     "J'ai visité beaucoup de pays européens."
+    ],
+    [
+     "In questi paesi fa sempre caldo.",
+     "It's always hot in these countries.",
+     "Dans ces pays, il fait toujours chaud."
+    ]
+   ],
+   "davanti": [
+    [
+     "Ci vediamo davanti al cinema.",
+     "See you in front of the cinema.",
+     "On se retrouve devant le cinéma."
+    ],
+    [
+     "La macchina è davanti a casa.",
+     "The car is in front of the house.",
+     "La voiture est devant la maison."
+    ]
+   ],
+   "migliori": [
+    [
+     "Questi sono i migliori biscotti del mondo.",
+     "These are the best biscuits in the world.",
+     "Ce sont les meilleurs biscuits du monde."
+    ],
+    [
+     "Sono i migliori amici di Luca.",
+     "They are Luca's best friends.",
+     "Ce sont les meilleurs amis de Luca."
+    ]
+   ],
+   "formaggi": [
+    [
+     "Compriamo due formaggi al mercato.",
+     "Let's buy two cheeses at the market.",
+     "Achetons deux fromages au marché."
+    ],
+    [
+     "I formaggi sono in frigo.",
+     "The cheeses are in the fridge.",
+     "Les fromages sont au frigo."
+    ]
+   ],
+   "vanno": [
+    [
+     "I ragazzi vanno a scuola in bici.",
+     "The kids go to school by bike.",
+     "Les enfants vont à l'école à vélo."
+    ],
+    [
+     "Vado al bar con Marco.",
+     "I'm going to the café with Marco.",
+     "Je vais au café avec Marco."
+    ]
+   ],
+   "funziona": [
+    [
+     "Il mio telefono non funziona più.",
+     "My phone doesn't work any more.",
+     "Mon téléphone ne marche plus."
+    ],
+    [
+     "Il nuovo forno funziona molto bene.",
+     "The new oven works very well.",
+     "Le nouveau four marche très bien."
+    ]
+   ],
+   "segreti": [
+    [
+     "La nonna ha molti segreti in cucina.",
+     "Grandma has lots of secrets in the kitchen.",
+     "Mamie a beaucoup de secrets en cuisine."
+    ],
+    [
+     "Tra noi non ci sono segreti.",
+     "There are no secrets between us.",
+     "Entre nous, il n'y a pas de secrets."
+    ]
+   ],
+   "Votano": [
+    [
+     "Votano tutti per la pizza.",
+     "Everyone votes for pizza.",
+     "Tout le monde vote pour la pizza."
+    ],
+    [
+     "Domenica voto nella scuola qui vicino.",
+     "On Sunday I vote at the school nearby.",
+     "Dimanche, je vote à l'école d'à côté."
+    ]
+   ],
+   "controlla": [
+    [
+     "Il controllore controlla i biglietti sul treno.",
+     "The inspector checks tickets on the train.",
+     "Le contrôleur contrôle les billets dans le train."
+    ],
+    [
+     "Controllo sempre la posta la mattina.",
+     "I always check my mail in the morning.",
+     "Je vérifie toujours le courrier le matin."
+    ]
+   ],
+   "toglie": [
+    [
+     "Lui toglie le scarpe in casa.",
+     "He takes his shoes off indoors.",
+     "Il enlève ses chaussures à la maison."
+    ],
+    [
+     "Tolgo il cappotto, fa caldo.",
+     "I'm taking my coat off, it's warm.",
+     "J'enlève mon manteau, il fait chaud."
+    ]
+   ],
+   "piace": [
+    [
+     "Ti piace il caffè amaro?",
+     "Do you like your coffee without sugar?",
+     "Tu aimes le café sans sucre ?"
+    ],
+    [
+     "Mi piace camminare la sera.",
+     "I like walking in the evening.",
+     "J'aime marcher le soir."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "toglie",
+    "gr": "togliere",
+    "en": "to remove, to take off",
+    "fr": "enlever"
+   },
+   {
+    "word": "controlla",
+    "gr": "controllare",
+    "en": "to check",
+    "fr": "contrôler, vérifier"
+   },
+   {
+    "word": "vince",
+    "gr": "vincere",
+    "en": "to win",
+    "fr": "gagner"
+   },
+   {
+    "word": "griglia",
+    "gr": "griglia",
+    "en": "grill",
+    "fr": "gril"
+   },
+   {
+    "word": "davanti",
+    "gr": "davanti",
+    "en": "in front, ahead",
+    "fr": "devant"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In che posizione arriva la pizza napoletana?",
+    "choices": [
+     "Seconda",
+     "Millesima",
+     "Ultima"
+    ],
+    "quote": "La pizza napoletana arriva seconda.",
+    "quote_en": "Neapolitan pizza comes second."
+   },
+   {
+    "q": "Con quale carne è fatto il beyti kebab?",
+    "choices": [
+     "Agnello",
+     "Coccodrillo",
+     "Pinguino"
+    ],
+    "quote": "È fatto con carne di agnello alla griglia.",
+    "quote_en": "It is made with grilled lamb."
+   },
+   {
+    "q": "Quanti piatti italiani ci sono tra i cento migliori?",
+    "choices": [
+     "Diciannove",
+     "Duemila",
+     "Nessuno"
+    ],
+    "quote": "Nella lista dei cento piatti migliori ci sono diciannove piatti italiani.",
+    "quote_en": "In the list of the hundred best dishes there are nineteen Italian dishes."
+   }
+  ],
+  "bonus": {
+   "q": "La mozzarella di bufala è prima?",
+   "q_en": "Is buffalo mozzarella first?",
+   "answer": "no",
+   "quote": "La mozzarella di bufala è terza.",
+   "quote_en": "Buffalo mozzarella is third."
+  }
  }
 ]

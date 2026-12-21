@@ -28361,5 +28361,1158 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/tropos-zois/travel/sti-syro-kleino-magazi-kai-pao-gia-mpanio"
+  },
+  "title": "Από την Αθήνα στη Σύρο",
+  "title_fr": "D'Athènes à Syros",
+  "title_en": "From Athens to Syros",
+  "paragraphs": [
+   "Η Μυρσίνη Μανέτα είναι από την Πάτρα. **Έζησε** (she lived) 23 **χρόνια** (years) στην Αθήνα. Εκεί **σπούδασε** (she studied) αρχιτεκτονική. Το 2016 **άφησε** (she left) τη **δουλειά** (job) της σε ένα γραφείο. **Άνοιξε** (she opened) ένα **μικρό** (small) **εργαστήρι** (workshop) με **δώρα** (gifts) για το σπίτι. Όλα τα **σχεδιάζει** (she designs) και τα **φτιάχνει** (she makes) μόνη της.",
+   "Η Μυρσίνη **πήγαινε** (used to go) στη Σύρο από το 2013. Εκεί **γνώρισε** (she met) τον **σύντροφό** (partner) της. Στις αρχές του 2026 **μετακόμισε** (she moved) στο **νησί** (island) για πάντα. Τώρα το εργαστήρι της είναι εκεί.",
+   "Κάθε **πρωί** (morning) **περπατάει** (she walks) μέχρι το εργαστήρι. Το **καλοκαίρι** (summer), το Σάββατο το **μεσημέρι** (midday) **κλείνει** (she closes) το **μαγαζί** (shop). Σε μισή **ώρα** (hour) είναι στη **θάλασσα** (sea)! Από το νησί **βλέπει** (she sees) την Τήνο.",
+   "Υπάρχουν και **δύσκολα** (difficult) πράγματα. Τα **πλοία** (ferries) για την Αθήνα είναι **ακριβά** (expensive). Με κακό **καιρό** (weather) δεν **φεύγουν** (they leave). Και η Μυρσίνη **ζαλίζεται** (gets seasick) στο πλοίο! Της **λείπουν** (she misses) οι **φίλοι** (friends) της. Όμως η Ερμούπολη έχει θέατρο, σινεμά και **γιορτές** (festivals). Για τη Μυρσίνη, η Σύρος είναι ένα **όνειρο** (dream) που έγινε **πραγματικότητα** (reality)."
+  ],
+  "paragraphs_en": [
+   "Myrsini Maneta is from Patras. She lived in Athens for 23 years. She studied architecture there. In 2016 she left her job at an office. She opened a small workshop with gifts for the home. She designs and makes everything herself.",
+   "Myrsini had been going to Syros since 2013. There she met her partner. At the start of 2026 she moved to the island for good. Now her workshop is there.",
+   "Every morning she walks to the workshop. In summer, she closes the shop at midday on Saturday. In half an hour she is at the sea! From the island she can see Tinos.",
+   "There are difficult things too. The ferries to Athens are expensive. In bad weather they don't leave. And Myrsini gets seasick on the boat! She misses her friends. But Ermoupoli has a theatre, a cinema and festivals. For Myrsini, Syros is a dream that came true."
+  ],
+  "fr": {
+   "Έζησε": "elle a vécu",
+   "χρόνια": "ans",
+   "σπούδασε": "elle a étudié",
+   "άφησε": "elle a quitté",
+   "δουλειά": "travail",
+   "Άνοιξε": "elle a ouvert",
+   "μικρό": "petit",
+   "εργαστήρι": "atelier",
+   "δώρα": "cadeaux",
+   "σχεδιάζει": "elle dessine",
+   "φτιάχνει": "elle fabrique",
+   "πήγαινε": "elle allait",
+   "γνώρισε": "elle a rencontré",
+   "σύντροφό": "compagnon",
+   "μετακόμισε": "elle a déménagé",
+   "νησί": "île",
+   "πρωί": "matin",
+   "περπατάει": "elle marche",
+   "καλοκαίρι": "été",
+   "μεσημέρι": "midi",
+   "κλείνει": "elle ferme",
+   "μαγαζί": "boutique",
+   "ώρα": "heure",
+   "θάλασσα": "mer",
+   "βλέπει": "elle voit",
+   "δύσκολα": "difficiles",
+   "πλοία": "ferries",
+   "ακριβά": "chers",
+   "καιρό": "temps (météo)",
+   "φεύγουν": "ils partent",
+   "ζαλίζεται": "a le mal de mer",
+   "λείπουν": "lui manquent",
+   "φίλοι": "amis",
+   "γιορτές": "fêtes",
+   "όνειρο": "rêve",
+   "πραγματικότητα": "réalité"
+  },
+  "lemma": {
+   "σπούδασε": "σπουδάζω",
+   "άφησε": "αφήνω",
+   "Άνοιξε": "ανοίγω",
+   "σχεδιάζει": "σχεδιάζω",
+   "φτιάχνει": "φτιάχνω",
+   "γνώρισε": "γνωρίζω",
+   "μετακόμισε": "μετακομίζω",
+   "περπατάει": "περπατάω",
+   "κλείνει": "κλείνω",
+   "φεύγουν": "φεύγω"
+  },
+  "examples": {
+   "χρόνια": [
+    [
+     "Δουλεύω εδώ και δέκα χρόνια.",
+     "I've been working here for ten years.",
+     "Je travaille ici depuis dix ans."
+    ],
+    [
+     "Πόσα χρόνια μένεις στην Αθήνα;",
+     "How many years have you lived in Athens?",
+     "Depuis combien d'années vis-tu à Athènes ?"
+    ]
+   ],
+   "σπούδασε": [
+    [
+     "Η αδερφή μου σπούδασε στη Θεσσαλονίκη.",
+     "My sister studied in Thessaloniki.",
+     "Ma sœur a fait ses études à Thessalonique."
+    ],
+    [
+     "Φέτος σπουδάζω ιατρική στην Αθήνα.",
+     "This year I'm studying medicine in Athens.",
+     "Cette année, j'étudie la médecine à Athènes."
+    ]
+   ],
+   "άφησε": [
+    [
+     "Ο Νίκος άφησε τα κλειδιά στο τραπέζι.",
+     "Nikos left the keys on the table.",
+     "Nikos a laissé les clés sur la table."
+    ],
+    [
+     "Πάντα αφήνω το αυτοκίνητο στο πάρκινγκ.",
+     "I always leave the car in the car park.",
+     "Je laisse toujours la voiture au parking."
+    ]
+   ],
+   "δουλειά": [
+    [
+     "Έχω πολλή δουλειά σήμερα.",
+     "I have a lot of work today.",
+     "J'ai beaucoup de travail aujourd'hui."
+    ],
+    [
+     "Η νέα δουλειά του είναι κοντά.",
+     "His new job is nearby.",
+     "Son nouveau travail est tout près."
+    ]
+   ],
+   "Άνοιξε": [
+    [
+     "Άνοιξε ένα νέο καφέ στη γωνία.",
+     "A new café opened on the corner.",
+     "Un nouveau café a ouvert au coin de la rue."
+    ],
+    [
+     "Το πρωί ανοίγω το παράθυρο.",
+     "In the morning I open the window.",
+     "Le matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "εργαστήρι": [
+    [
+     "Το εργαστήρι του είναι στην Κυψέλη.",
+     "His workshop is in Kypseli.",
+     "Son atelier est à Kypseli."
+    ],
+    [
+     "Πάμε στο εργαστήρι του ξυλουργού.",
+     "Let's go to the carpenter's workshop.",
+     "Allons à l'atelier du menuisier."
+    ]
+   ],
+   "δώρα": [
+    [
+     "Αγοράζουμε δώρα για τα παιδιά.",
+     "We're buying presents for the children.",
+     "Nous achetons des cadeaux pour les enfants."
+    ],
+    [
+     "Τα δώρα είναι κάτω από το δέντρο.",
+     "The presents are under the tree.",
+     "Les cadeaux sont sous le sapin."
+    ]
+   ],
+   "σχεδιάζει": [
+    [
+     "Ο Πέτρος σχεδιάζει σπίτια για δουλειά.",
+     "Petros designs houses for a living.",
+     "Petros dessine des maisons, c'est son métier."
+    ],
+    [
+     "Τα βράδια σχεδιάζω με μολύβι.",
+     "In the evenings I draw with a pencil.",
+     "Le soir, je dessine au crayon."
+    ]
+   ],
+   "φτιάχνει": [
+    [
+     "Η γιαγιά φτιάχνει πίτα κάθε Κυριακή.",
+     "Grandma makes a pie every Sunday.",
+     "Mamie fait une tourte tous les dimanches."
+    ],
+    [
+     "Το πρωί φτιάχνω καφέ για όλους.",
+     "In the morning I make coffee for everyone.",
+     "Le matin, je fais du café pour tout le monde."
+    ]
+   ],
+   "γνώρισε": [
+    [
+     "Η Άννα γνώρισε τον άντρα της στο Παρίσι.",
+     "Anna met her husband in Paris.",
+     "Anna a rencontré son mari à Paris."
+    ],
+    [
+     "Σήμερα γνωρίζω τους γονείς της.",
+     "Today I'm meeting her parents.",
+     "Aujourd'hui, je rencontre ses parents."
+    ]
+   ],
+   "μετακόμισε": [
+    [
+     "Ο φίλος μου μετακόμισε στην Κρήτη.",
+     "My friend moved to Crete.",
+     "Mon ami a déménagé en Crète."
+    ],
+    [
+     "Τον Μάιο μετακομίζω σε νέο σπίτι.",
+     "In May I'm moving to a new house.",
+     "En mai, je déménage dans une nouvelle maison."
+    ]
+   ],
+   "νησί": [
+    [
+     "Το καλοκαίρι πάμε σε ένα νησί.",
+     "In summer we go to an island.",
+     "L'été, nous allons sur une île."
+    ],
+    [
+     "Αυτό το νησί έχει ωραίες παραλίες.",
+     "This island has lovely beaches.",
+     "Cette île a de belles plages."
+    ]
+   ],
+   "περπατάει": [
+    [
+     "Ο παππούς περπατάει κάθε πρωί στο πάρκο.",
+     "Grandpa walks in the park every morning.",
+     "Papi marche au parc tous les matins."
+    ],
+    [
+     "Κάθε μέρα περπατάω μέχρι τη δουλειά.",
+     "Every day I walk to work.",
+     "Tous les jours, je vais au travail à pied."
+    ]
+   ],
+   "καλοκαίρι": [
+    [
+     "Το καλοκαίρι τρώμε πολλά καρπούζια.",
+     "In summer we eat lots of watermelons.",
+     "L'été, nous mangeons beaucoup de pastèques."
+    ],
+    [
+     "Φέτος το καλοκαίρι ήταν πολύ ζεστό.",
+     "This summer was very hot.",
+     "Cet été a été très chaud."
+    ]
+   ],
+   "κλείνει": [
+    [
+     "Το φαρμακείο κλείνει στις εννιά.",
+     "The pharmacy closes at nine.",
+     "La pharmacie ferme à neuf heures."
+    ],
+    [
+     "Τώρα κλείνω την πόρτα, κάνει κρύο.",
+     "I'm closing the door now, it's cold.",
+     "Je ferme la porte, il fait froid."
+    ]
+   ],
+   "μαγαζί": [
+    [
+     "Το μαγαζί ανοίγει στις δέκα.",
+     "The shop opens at ten.",
+     "La boutique ouvre à dix heures."
+    ],
+    [
+     "Αυτό το μαγαζί έχει ωραία παπούτσια.",
+     "This shop has nice shoes.",
+     "Cette boutique a de jolies chaussures."
+    ]
+   ],
+   "πλοία": [
+    [
+     "Σήμερα τα πλοία δεν φεύγουν.",
+     "The ferries aren't leaving today.",
+     "Aujourd'hui, les ferries ne partent pas."
+    ],
+    [
+     "Τα πλοία για την Κρήτη είναι γεμάτα.",
+     "The ferries to Crete are full.",
+     "Les ferries pour la Crète sont pleins."
+    ]
+   ],
+   "ακριβά": [
+    [
+     "Τα φρούτα είναι ακριβά φέτος.",
+     "Fruit is expensive this year.",
+     "Les fruits sont chers cette année."
+    ],
+    [
+     "Τα εισιτήρια του θεάτρου είναι ακριβά.",
+     "The theatre tickets are expensive.",
+     "Les billets de théâtre sont chers."
+    ]
+   ],
+   "φεύγουν": [
+    [
+     "Τα λεωφορεία φεύγουν κάθε δέκα λεπτά.",
+     "The buses leave every ten minutes.",
+     "Les bus partent toutes les dix minutes."
+    ],
+    [
+     "Αύριο φεύγω νωρίς για τη δουλειά.",
+     "Tomorrow I leave early for work.",
+     "Demain, je pars tôt au travail."
+    ]
+   ],
+   "όνειρο": [
+    [
+     "Ένα σπίτι στη θάλασσα είναι όνειρο.",
+     "A house by the sea is a dream.",
+     "Une maison au bord de la mer, c'est un rêve."
+    ],
+    [
+     "Είδα ένα παράξενο όνειρο χθες.",
+     "I had a strange dream yesterday.",
+     "J'ai fait un rêve bizarre hier."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "μετακόμισε",
+    "gr": "μετακομίζω",
+    "en": "to move (house)",
+    "fr": "déménager"
+   },
+   {
+    "word": "πλοία",
+    "gr": "πλοία",
+    "en": "ferries, ships",
+    "fr": "ferries, bateaux"
+   },
+   {
+    "word": "άφησε",
+    "gr": "αφήνω",
+    "en": "to leave",
+    "fr": "laisser, quitter"
+   },
+   {
+    "word": "εργαστήρι",
+    "gr": "εργαστήρι",
+    "en": "workshop",
+    "fr": "atelier"
+   },
+   {
+    "word": "φεύγουν",
+    "gr": "φεύγω",
+    "en": "to leave, to depart",
+    "fr": "partir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα χρόνια έζησε η Μυρσίνη στην Αθήνα;",
+    "choices": [
+     "23 χρόνια",
+     "Δύο μέρες",
+     "500 χρόνια"
+    ],
+    "quote": "Έζησε 23 χρόνια στην Αθήνα.",
+    "quote_en": "She lived in Athens for 23 years."
+   },
+   {
+    "q": "Πότε κλείνει το μαγαζί το καλοκαίρι;",
+    "choices": [
+     "Το Σάββατο το μεσημέρι",
+     "Στις τρεις τα ξημερώματα",
+     "Μόνο τα Χριστούγεννα"
+    ],
+    "quote": "Το καλοκαίρι, το Σάββατο το μεσημέρι κλείνει το μαγαζί.",
+    "quote_en": "In summer, she closes the shop at midday on Saturday."
+   },
+   {
+    "q": "Ποιο νησί βλέπει από τη Σύρο;",
+    "choices": [
+     "Την Τήνο",
+     "Την Αυστραλία",
+     "Τη Γροιλανδία"
+    ],
+    "quote": "Από το νησί βλέπει την Τήνο.",
+    "quote_en": "From the island she can see Tinos."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Τα πλοία για την Αθήνα είναι φτηνά;",
+    "q_en": "Are the ferries to Athens cheap?",
+    "answer": "no",
+    "quote": "Τα πλοία για την Αθήνα είναι ακριβά.",
+    "quote_en": "The ferries to Athens are expensive."
+   },
+   {
+    "q": "Η Μυρσίνη περπατάει μέχρι το εργαστήρι;",
+    "q_en": "Does Myrsini walk to the workshop?",
+    "answer": "yes",
+    "quote": "Κάθε πρωί περπατάει μέχρι το εργαστήρι.",
+    "quote_en": "Every morning she walks to the workshop."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Ένα σπίτι στη Σύρο",
+    "title_fr": "Une maison à Syros",
+    "title_en": "A home on Syros",
+    "paragraphs": [
+     "Η Μυρσίνη είναι από την Πάτρα. **Έμεινε** (she lived) 23 **χρόνια** (years) στην Αθήνα. Εκεί **σπούδασε** (she studied) και **δούλεψε** (she worked). **Μετά** (then) **άνοιξε** (she opened) ένα **μικρό** (small) **εργαστήρι** (workshop). **Φτιάχνει** (she makes) **δώρα** (gifts) και ωραία **πράγματα** (things) για το **σπίτι** (home).",
+     "Πήγε **πρώτη** (first) **φορά** (time) στη Σύρο το 2013. Εκεί **γνώρισε** (she met) τον **φίλο** (boyfriend) της. Το 2026 πήγε **να μείνει** (to live) στο **νησί** (island).",
+     "Κάθε **πρωί** (morning) πηγαίνει με τα **πόδια** (feet) στο εργαστήρι. Το **καλοκαίρι** (summer), το **Σάββατο** (Saturday) **κλείνει** (she closes) **νωρίς** (early). Σε **μισή** (half) **ώρα** (hour) **κολυμπάει** (she swims) στη **θάλασσα** (sea)! Από το νησί βλέπει την Τήνο.",
+     "Τα **πλοία** (ferries) για την Αθήνα **κοστίζουν** (cost) πολλά **λεφτά** (money). Με δυνατό **αέρα** (wind), δεν **φεύγουν** (they leave). Και η Μυρσίνη ζαλίζεται στο πλοίο! Της **λείπουν** (she misses) οι φίλοι της. Αλλά η Μυρσίνη **αγαπάει** (loves) το νησί. Λέει: «Είναι ένα **όνειρο** (dream)!»"
+    ],
+    "paragraphs_en": [
+     "Myrsini is from Patras. She lived in Athens for 23 years. She studied and worked there. Then she opened a small workshop. She makes gifts and nice things for the home.",
+     "She went to Syros for the first time in 2013. There she met her boyfriend. In 2026 she went to live on the island.",
+     "Every morning she walks to the workshop. In summer, on Saturday she closes early. In half an hour she is swimming in the sea! From the island she can see Tinos.",
+     "The ferries to Athens cost a lot of money. In strong wind, they don't leave. And Myrsini gets seasick on the boat! She misses her friends. But Myrsini loves the island. She says: \"It's a dream!\""
+    ],
+    "fr": {
+     "Έμεινε": "elle a vécu",
+     "χρόνια": "ans",
+     "σπούδασε": "elle a étudié",
+     "δούλεψε": "elle a travaillé",
+     "Μετά": "ensuite",
+     "άνοιξε": "elle a ouvert",
+     "μικρό": "petit",
+     "εργαστήρι": "atelier",
+     "Φτιάχνει": "elle fabrique",
+     "δώρα": "cadeaux",
+     "πράγματα": "choses",
+     "σπίτι": "maison",
+     "πρώτη": "première",
+     "φορά": "fois",
+     "γνώρισε": "elle a rencontré",
+     "φίλο": "petit ami",
+     "να μείνει": "habiter",
+     "νησί": "île",
+     "πρωί": "matin",
+     "πόδια": "pieds",
+     "καλοκαίρι": "été",
+     "Σάββατο": "samedi",
+     "κλείνει": "elle ferme",
+     "νωρίς": "tôt",
+     "μισή": "demi",
+     "ώρα": "heure",
+     "κολυμπάει": "elle nage",
+     "θάλασσα": "mer",
+     "πλοία": "ferries",
+     "κοστίζουν": "coûtent",
+     "λεφτά": "argent",
+     "αέρα": "vent",
+     "φεύγουν": "ils partent",
+     "λείπουν": "lui manquent",
+     "αγαπάει": "elle aime",
+     "όνειρο": "rêve"
+    },
+    "lemma": {
+     "σπούδασε": "σπουδάζω",
+     "άνοιξε": "ανοίγω",
+     "Φτιάχνει": "φτιάχνω",
+     "γνώρισε": "γνωρίζω",
+     "κλείνει": "κλείνω",
+     "κολυμπάει": "κολυμπάω",
+     "φεύγουν": "φεύγω",
+     "αγαπάει": "αγαπάω"
+    },
+    "examples": {
+     "χρόνια": [
+      [
+       "Δουλεύω εδώ και δέκα χρόνια.",
+       "I've been working here for ten years.",
+       "Je travaille ici depuis dix ans."
+      ],
+      [
+       "Πόσα χρόνια μένεις στην Αθήνα;",
+       "How many years have you lived in Athens?",
+       "Depuis combien d'années vis-tu à Athènes ?"
+      ]
+     ],
+     "σπούδασε": [
+      [
+       "Η αδερφή μου σπούδασε στη Θεσσαλονίκη.",
+       "My sister studied in Thessaloniki.",
+       "Ma sœur a fait ses études à Thessalonique."
+      ],
+      [
+       "Φέτος σπουδάζω ιατρική στην Αθήνα.",
+       "This year I'm studying medicine in Athens.",
+       "Cette année, j'étudie la médecine à Athènes."
+      ]
+     ],
+     "άνοιξε": [
+      [
+       "Ο Γιώργος άνοιξε ένα μικρό καφέ.",
+       "Giorgos opened a small café.",
+       "Giorgos a ouvert un petit café."
+      ],
+      [
+       "Το πρωί ανοίγω το παράθυρο.",
+       "In the morning I open the window.",
+       "Le matin, j'ouvre la fenêtre."
+      ]
+     ],
+     "μικρό": [
+      [
+       "Έχουμε ένα μικρό μπαλκόνι.",
+       "We have a small balcony.",
+       "Nous avons un petit balcon."
+      ],
+      [
+       "Το μικρό παιδί κοιμάται.",
+       "The little child is sleeping.",
+       "Le petit enfant dort."
+      ]
+     ],
+     "εργαστήρι": [
+      [
+       "Το εργαστήρι του είναι στην Κυψέλη.",
+       "His workshop is in Kypseli.",
+       "Son atelier est à Kypseli."
+      ],
+      [
+       "Πάμε στο εργαστήρι του ξυλουργού.",
+       "Let's go to the carpenter's workshop.",
+       "Allons à l'atelier du menuisier."
+      ]
+     ],
+     "Φτιάχνει": [
+      [
+       "Φτιάχνει τον καλύτερο καφέ στη γειτονιά.",
+       "He makes the best coffee in the neighbourhood.",
+       "Il fait le meilleur café du quartier."
+      ],
+      [
+       "Το πρωί φτιάχνω καφέ για όλους.",
+       "In the morning I make coffee for everyone.",
+       "Le matin, je fais du café pour tout le monde."
+      ]
+     ],
+     "δώρα": [
+      [
+       "Αγοράζουμε δώρα για τα παιδιά.",
+       "We're buying presents for the children.",
+       "Nous achetons des cadeaux pour les enfants."
+      ],
+      [
+       "Τα δώρα είναι κάτω από το δέντρο.",
+       "The presents are under the tree.",
+       "Les cadeaux sont sous le sapin."
+      ]
+     ],
+     "γνώρισε": [
+      [
+       "Η Άννα γνώρισε τον άντρα της στο Παρίσι.",
+       "Anna met her husband in Paris.",
+       "Anna a rencontré son mari à Paris."
+      ],
+      [
+       "Σήμερα γνωρίζω τους γονείς της.",
+       "Today I'm meeting her parents.",
+       "Aujourd'hui, je rencontre ses parents."
+      ]
+     ],
+     "νησί": [
+      [
+       "Το καλοκαίρι πάμε σε ένα νησί.",
+       "In summer we go to an island.",
+       "L'été, nous allons sur une île."
+      ],
+      [
+       "Αυτό το νησί έχει ωραίες παραλίες.",
+       "This island has lovely beaches.",
+       "Cette île a de belles plages."
+      ]
+     ],
+     "πρωί": [
+      [
+       "Κάθε πρωί πίνω έναν καφέ.",
+       "Every morning I drink a coffee.",
+       "Chaque matin, je bois un café."
+      ],
+      [
+       "Το πρωί έχει πολλή κίνηση.",
+       "There's a lot of traffic in the morning.",
+       "Le matin, il y a beaucoup de circulation."
+      ]
+     ],
+     "καλοκαίρι": [
+      [
+       "Το καλοκαίρι τρώμε πολλά καρπούζια.",
+       "In summer we eat lots of watermelons.",
+       "L'été, nous mangeons beaucoup de pastèques."
+      ],
+      [
+       "Φέτος το καλοκαίρι ήταν πολύ ζεστό.",
+       "This summer was very hot.",
+       "Cet été a été très chaud."
+      ]
+     ],
+     "κλείνει": [
+      [
+       "Το φαρμακείο κλείνει στις εννιά.",
+       "The pharmacy closes at nine.",
+       "La pharmacie ferme à neuf heures."
+      ],
+      [
+       "Τώρα κλείνω την πόρτα, κάνει κρύο.",
+       "I'm closing the door now, it's cold.",
+       "Je ferme la porte, il fait froid."
+      ]
+     ],
+     "νωρίς": [
+      [
+       "Σήμερα ξύπνησα πολύ νωρίς.",
+       "Today I woke up very early.",
+       "Aujourd'hui, je me suis réveillé très tôt."
+      ],
+      [
+       "Το Σάββατο τρώμε νωρίς.",
+       "On Saturday we eat early.",
+       "Le samedi, nous mangeons tôt."
+      ]
+     ],
+     "ώρα": [
+      [
+       "Τι ώρα φεύγει το λεωφορείο;",
+       "What time does the bus leave?",
+       "À quelle heure part le bus ?"
+      ],
+      [
+       "Περιμένω μία ώρα στην ουρά.",
+       "I've been waiting in the queue for an hour.",
+       "J'attends depuis une heure dans la file."
+      ]
+     ],
+     "κολυμπάει": [
+      [
+       "Ο σκύλος κολυμπάει στη θάλασσα.",
+       "The dog is swimming in the sea.",
+       "Le chien nage dans la mer."
+      ],
+      [
+       "Κάθε καλοκαίρι κολυμπάω στη θάλασσα.",
+       "Every summer I swim in the sea.",
+       "Chaque été, je nage dans la mer."
+      ]
+     ],
+     "θάλασσα": [
+      [
+       "Η θάλασσα είναι ζεστή σήμερα.",
+       "The sea is warm today.",
+       "La mer est chaude aujourd'hui."
+      ],
+      [
+       "Το σπίτι μας βλέπει θάλασσα.",
+       "Our house has a sea view.",
+       "Notre maison a vue sur la mer."
+      ]
+     ],
+     "πλοία": [
+      [
+       "Σήμερα τα πλοία δεν φεύγουν.",
+       "The ferries aren't leaving today.",
+       "Aujourd'hui, les ferries ne partent pas."
+      ],
+      [
+       "Τα πλοία για την Κρήτη είναι γεμάτα.",
+       "The ferries to Crete are full.",
+       "Les ferries pour la Crète sont pleins."
+      ]
+     ],
+     "λεφτά": [
+      [
+       "Δεν έχω λεφτά για ταξί.",
+       "I don't have money for a taxi.",
+       "Je n'ai pas d'argent pour un taxi."
+      ],
+      [
+       "Τα λεφτά είναι στο πορτοφόλι.",
+       "The money is in the wallet.",
+       "L'argent est dans le portefeuille."
+      ]
+     ],
+     "φεύγουν": [
+      [
+       "Τα λεωφορεία φεύγουν κάθε δέκα λεπτά.",
+       "The buses leave every ten minutes.",
+       "Les bus partent toutes les dix minutes."
+      ],
+      [
+       "Αύριο φεύγω νωρίς για τη δουλειά.",
+       "Tomorrow I leave early for work.",
+       "Demain, je pars tôt au travail."
+      ]
+     ],
+     "αγαπάει": [
+      [
+       "Η Ελένη αγαπάει τα ζώα.",
+       "Eleni loves animals.",
+       "Eleni aime les animaux."
+      ],
+      [
+       "Εγώ αγαπάω πολύ το καλοκαίρι.",
+       "I really love summer.",
+       "Moi, j'adore l'été."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "φεύγουν",
+      "gr": "φεύγω",
+      "en": "to leave, to depart",
+      "fr": "partir"
+     },
+     {
+      "word": "κολυμπάει",
+      "gr": "κολυμπάω",
+      "en": "to swim",
+      "fr": "nager"
+     },
+     {
+      "word": "γνώρισε",
+      "gr": "γνωρίζω",
+      "en": "to meet, to know",
+      "fr": "rencontrer, connaître"
+     },
+     {
+      "word": "πλοία",
+      "gr": "πλοία",
+      "en": "ferries, ships",
+      "fr": "ferries, bateaux"
+     },
+     {
+      "word": "εργαστήρι",
+      "gr": "εργαστήρι",
+      "en": "workshop",
+      "fr": "atelier"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Από πού είναι η Μυρσίνη;",
+      "choices": [
+       "Από την Πάτρα",
+       "Από τη Σελήνη",
+       "Από τον Βόρειο Πόλο"
+      ],
+      "quote": "Η Μυρσίνη είναι από την Πάτρα.",
+      "quote_en": "Myrsini is from Patras."
+     },
+     {
+      "q": "Πότε πήγε πρώτη φορά στη Σύρο;",
+      "choices": [
+       "Το 2013",
+       "Το 1200",
+       "Το 3000"
+      ],
+      "quote": "Πήγε πρώτη φορά στη Σύρο το 2013.",
+      "quote_en": "She went to Syros for the first time in 2013."
+     },
+     {
+      "q": "Πού κολυμπάει σε μισή ώρα;",
+      "choices": [
+       "Στη θάλασσα",
+       "Στο ψυγείο",
+       "Στην έρημο"
+      ],
+      "quote": "Σε μισή ώρα κολυμπάει στη θάλασσα!",
+      "quote_en": "In half an hour she is swimming in the sea!"
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η Μυρσίνη αγαπάει το νησί;",
+      "q_en": "Does Myrsini love the island?",
+      "answer": "yes",
+      "quote": "Αλλά η Μυρσίνη αγαπάει το νησί.",
+      "quote_en": "But Myrsini loves the island."
+     }
+    ]
+   },
+   "3": {
+    "title": "«Στη Σύρο κλείνω το μαγαζί και πάω για μπάνιο»",
+    "title_fr": "« À Syros, je ferme la boutique et je vais me baigner »",
+    "title_en": "\"On Syros, I close the shop and go for a swim\"",
+    "paragraphs": [
+     "Η Μυρσίνη Μανέτα **γεννήθηκε** (was born) στην Πάτρα, αλλά έζησε 23 χρόνια στην Αθήνα, όπου **σπούδασε** (she studied) αρχιτεκτονική. Το 2016 **εγκατέλειψε** (she gave up) το αρχιτεκτονικό γραφείο και έκανε το χόμπι της **επάγγελμα** (profession). Έτσι γεννήθηκε το Birds & Lofts, ένα μικρό **εργαστήρι** (workshop) με δώρα, **διακοσμητικά** (decorations) και σουβενίρ που **σχεδιάζει** (designs) η ίδια. **Παράλληλα** (at the same time), **διδάσκει** (she teaches) γραμμικό σχέδιο σε **μαθητές** (pupils) λυκείου.",
+     "**Επισκεπτόταν** (she used to visit) τη Σύρο από το 2013, όταν μια φίλη της **εγκαταστάθηκε** (settled) εκεί. Σε ένα **ταξίδι** (trip) γνώρισε τον **σύντροφό** (partner) της. Τα lockdown τη **βοήθησαν** (helped) **να αποφασίσει** (to decide), και στις αρχές του 2026 **μετακόμισε** (she moved) **μόνιμα** (permanently) στο νησί.",
+     "Κάθε πρωί πηγαίνει με τα πόδια στο εργαστήρι. Το καλοκαίρι, όταν κλείνει το Σάββατο το μεσημέρι, σε μισή ώρα το πολύ **βρίσκεται** (she is) στη θάλασσα. Από το σπίτι της βλέπει την Τήνο.",
+     "Υπάρχουν όμως και **δυσκολίες** (difficulties). Τα **εισιτήρια** (tickets) του πλοίου είναι ακριβά και τα **δρομολόγια** (sailings) **ακυρώνονται** (are cancelled) **συχνά** (often) **λόγω** (because of) καιρού. Το **νοσοκομείο** (hospital) έχει **ελλείψεις** (shortages), ενώ ο τουρισμός **αλλάζει** (changes) σιγά σιγά τον χαρακτήρα του νησιού. Παρ' όλα αυτά, η Ερμούπολη έχει θέατρο, σινεμά, **ωδείο** (music school) και **αγορά** (market) όλο τον χρόνο. «Είναι ένα όνειρο που έγινε **πραγματικότητα** (reality)», λέει."
+    ],
+    "paragraphs_en": [
+     "Myrsini Maneta was born in Patras, but she lived for 23 years in Athens, where she studied architecture. In 2016 she gave up the architecture office and turned her hobby into her profession. That is how Birds & Lofts was born, a small workshop with gifts, decorations and souvenirs that she designs herself. At the same time, she teaches technical drawing to high-school pupils.",
+     "She had been visiting Syros since 2013, when a friend of hers settled there. On one trip she met her partner. The lockdowns helped her decide, and at the start of 2026 she moved to the island for good.",
+     "Every morning she walks to the workshop. In summer, when she closes at midday on Saturday, she is at the sea within half an hour at most. From her home she can see Tinos.",
+     "But there are difficulties too. Ferry tickets are expensive and sailings are often cancelled because of the weather. The hospital has shortages, while tourism is slowly changing the island's character. Even so, Ermoupoli has a theatre, a cinema, a music school and a market all year round. \"It's a dream that came true,\" she says."
+    ],
+    "fr": {
+     "γεννήθηκε": "est née",
+     "σπούδασε": "elle a étudié",
+     "εγκατέλειψε": "elle a quitté",
+     "επάγγελμα": "métier",
+     "εργαστήρι": "atelier",
+     "διακοσμητικά": "objets de décoration",
+     "σχεδιάζει": "dessine",
+     "Παράλληλα": "en parallèle",
+     "διδάσκει": "elle enseigne",
+     "μαθητές": "élèves",
+     "Επισκεπτόταν": "elle se rendait (régulièrement)",
+     "εγκαταστάθηκε": "s'est installée",
+     "ταξίδι": "voyage",
+     "σύντροφό": "compagnon",
+     "βοήθησαν": "ont aidé",
+     "να αποφασίσει": "à se décider",
+     "μετακόμισε": "elle a déménagé",
+     "μόνιμα": "définitivement",
+     "βρίσκεται": "elle est",
+     "δυσκολίες": "difficultés",
+     "εισιτήρια": "billets",
+     "δρομολόγια": "traversées",
+     "ακυρώνονται": "sont annulées",
+     "συχνά": "souvent",
+     "λόγω": "à cause de",
+     "νοσοκομείο": "hôpital",
+     "ελλείψεις": "manques",
+     "αλλάζει": "change",
+     "ωδείο": "conservatoire",
+     "αγορά": "marché",
+     "πραγματικότητα": "réalité"
+    },
+    "lemma": {
+     "σπούδασε": "σπουδάζω",
+     "εγκατέλειψε": "εγκαταλείπω",
+     "σχεδιάζει": "σχεδιάζω",
+     "διδάσκει": "διδάσκω",
+     "βοήθησαν": "βοηθάω",
+     "να αποφασίσει": "αποφασίζω",
+     "μετακόμισε": "μετακομίζω",
+     "αλλάζει": "αλλάζω"
+    },
+    "examples": {
+     "σπούδασε": [
+      [
+       "Η αδερφή μου σπούδασε στη Θεσσαλονίκη.",
+       "My sister studied in Thessaloniki.",
+       "Ma sœur a fait ses études à Thessalonique."
+      ],
+      [
+       "Φέτος σπουδάζω ιατρική στην Αθήνα.",
+       "This year I'm studying medicine in Athens.",
+       "Cette année, j'étudie la médecine à Athènes."
+      ]
+     ],
+     "εγκατέλειψε": [
+      [
+       "Ο Κώστας εγκατέλειψε το σχολείο νωρίς.",
+       "Kostas dropped out of school early.",
+       "Kostas a quitté l'école tôt."
+      ],
+      [
+       "Δεν εγκαταλείπω ποτέ τους φίλους μου.",
+       "I never abandon my friends.",
+       "Je n'abandonne jamais mes amis."
+      ]
+     ],
+     "επάγγελμα": [
+      [
+       "Τι επάγγελμα κάνει ο πατέρας σου;",
+       "What does your father do for a living?",
+       "Quel métier fait ton père ?"
+      ],
+      [
+       "Η μαγειρική είναι ωραίο επάγγελμα.",
+       "Cooking is a nice profession.",
+       "La cuisine est un beau métier."
+      ]
+     ],
+     "εργαστήρι": [
+      [
+       "Το εργαστήρι του είναι στην Κυψέλη.",
+       "His workshop is in Kypseli.",
+       "Son atelier est à Kypseli."
+      ],
+      [
+       "Πάμε στο εργαστήρι του ξυλουργού.",
+       "Let's go to the carpenter's workshop.",
+       "Allons à l'atelier du menuisier."
+      ]
+     ],
+     "σχεδιάζει": [
+      [
+       "Ο Πέτρος σχεδιάζει σπίτια για δουλειά.",
+       "Petros designs houses for a living.",
+       "Petros dessine des maisons, c'est son métier."
+      ],
+      [
+       "Τα βράδια σχεδιάζω με μολύβι.",
+       "In the evenings I draw with a pencil.",
+       "Le soir, je dessine au crayon."
+      ]
+     ],
+     "διδάσκει": [
+      [
+       "Η θεία μου διδάσκει αγγλικά.",
+       "My aunt teaches English.",
+       "Ma tante enseigne l'anglais."
+      ],
+      [
+       "Φέτος διδάσκω μουσική σε παιδιά.",
+       "This year I'm teaching music to children.",
+       "Cette année, j'enseigne la musique à des enfants."
+      ]
+     ],
+     "μαθητές": [
+      [
+       "Οι μαθητές έχουν διακοπές αύριο.",
+       "The pupils are on holiday tomorrow.",
+       "Les élèves sont en vacances demain."
+      ],
+      [
+       "Στην τάξη είναι είκοσι μαθητές.",
+       "There are twenty pupils in the class.",
+       "Il y a vingt élèves dans la classe."
+      ]
+     ],
+     "ταξίδι": [
+      [
+       "Καλό ταξίδι και καλή διασκέδαση!",
+       "Have a good trip and have fun!",
+       "Bon voyage et amusez-vous bien !"
+      ],
+      [
+       "Το ταξίδι με το πλοίο κράτησε πέντε ώρες.",
+       "The boat trip took five hours.",
+       "Le voyage en bateau a duré cinq heures."
+      ]
+     ],
+     "βοήθησαν": [
+      [
+       "Οι γείτονες μας βοήθησαν με τη μετακόμιση.",
+       "The neighbours helped us with the move.",
+       "Les voisins nous ont aidés pour le déménagement."
+      ],
+      [
+       "Συχνά βοηθάω τη μητέρα μου στην κουζίνα.",
+       "I often help my mother in the kitchen.",
+       "J'aide souvent ma mère à la cuisine."
+      ]
+     ],
+     "να αποφασίσει": [
+      [
+       "Δεν μπορεί να αποφασίσει τι να φάει.",
+       "He can't decide what to eat.",
+       "Il n'arrive pas à décider quoi manger."
+      ],
+      [
+       "Πάντα αποφασίζω την τελευταία στιγμή.",
+       "I always decide at the last minute.",
+       "Je décide toujours à la dernière minute."
+      ]
+     ],
+     "μετακόμισε": [
+      [
+       "Ο φίλος μου μετακόμισε στην Κρήτη.",
+       "My friend moved to Crete.",
+       "Mon ami a déménagé en Crète."
+      ],
+      [
+       "Τον Μάιο μετακομίζω σε νέο σπίτι.",
+       "In May I'm moving to a new house.",
+       "En mai, je déménage dans une nouvelle maison."
+      ]
+     ],
+     "μόνιμα": [
+      [
+       "Μένουν μόνιμα στο χωριό τώρα.",
+       "They live in the village permanently now.",
+       "Ils vivent au village à l'année maintenant."
+      ],
+      [
+       "Θέλω να ζήσω μόνιμα στην Κρήτη.",
+       "I want to live in Crete permanently.",
+       "Je veux vivre en Crète pour de bon."
+      ]
+     ],
+     "δυσκολίες": [
+      [
+       "Η νέα δουλειά έχει πολλές δυσκολίες.",
+       "The new job has lots of difficulties.",
+       "Le nouveau travail a beaucoup de difficultés."
+      ],
+      [
+       "Περάσαμε δυσκολίες, αλλά τα καταφέραμε.",
+       "We went through hard times, but we made it.",
+       "Nous avons traversé des difficultés, mais nous avons réussi."
+      ]
+     ],
+     "εισιτήρια": [
+      [
+       "Αγόρασα δύο εισιτήρια για τη συναυλία.",
+       "I bought two tickets for the concert.",
+       "J'ai acheté deux billets pour le concert."
+      ],
+      [
+       "Τα εισιτήρια κοστίζουν δέκα ευρώ.",
+       "The tickets cost ten euros.",
+       "Les billets coûtent dix euros."
+      ]
+     ],
+     "δρομολόγια": [
+      [
+       "Τα δρομολόγια του μετρό αλλάζουν αύριο.",
+       "Metro services change tomorrow.",
+       "Les horaires du métro changent demain."
+      ],
+      [
+       "Υπάρχουν λίγα δρομολόγια τον χειμώνα.",
+       "There are few sailings in winter.",
+       "Il y a peu de traversées en hiver."
+      ]
+     ],
+     "συχνά": [
+      [
+       "Πηγαίνω συχνά σε αυτό το καφέ.",
+       "I often go to this café.",
+       "Je vais souvent dans ce café."
+      ],
+      [
+       "Βρέχει συχνά τον Νοέμβριο.",
+       "It often rains in November.",
+       "Il pleut souvent en novembre."
+      ]
+     ],
+     "νοσοκομείο": [
+      [
+       "Το νοσοκομείο είναι κοντά στο σπίτι.",
+       "The hospital is close to home.",
+       "L'hôpital est près de la maison."
+      ],
+      [
+       "Η γιαγιά είναι στο νοσοκομείο.",
+       "Grandma is in hospital.",
+       "Mamie est à l'hôpital."
+      ]
+     ],
+     "αλλάζει": [
+      [
+       "Ο καιρός αλλάζει γρήγορα στο νησί.",
+       "The weather changes quickly on the island.",
+       "Le temps change vite sur l'île."
+      ],
+      [
+       "Κάθε χειμώνα αλλάζω τα λάστιχα.",
+       "Every winter I change the tyres.",
+       "Chaque hiver, je change les pneus."
+      ]
+     ],
+     "αγορά": [
+      [
+       "Η αγορά ανοίγει κάθε Σάββατο πρωί.",
+       "The market opens every Saturday morning.",
+       "Le marché ouvre tous les samedis matin."
+      ],
+      [
+       "Πάμε στην αγορά για φρούτα.",
+       "Let's go to the market for fruit.",
+       "Allons au marché acheter des fruits."
+      ]
+     ],
+     "πραγματικότητα": [
+      [
+       "Το όνειρό του έγινε πραγματικότητα.",
+       "His dream came true.",
+       "Son rêve est devenu réalité."
+      ],
+      [
+       "Η πραγματικότητα είναι λίγο διαφορετική.",
+       "Reality is a bit different.",
+       "La réalité est un peu différente."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "εγκατέλειψε",
+      "gr": "εγκαταλείπω",
+      "en": "to give up, to abandon",
+      "fr": "abandonner, quitter"
+     },
+     {
+      "word": "δρομολόγια",
+      "gr": "δρομολόγια",
+      "en": "sailings, scheduled trips",
+      "fr": "traversées, liaisons"
+     },
+     {
+      "word": "να αποφασίσει",
+      "gr": "αποφασίζω",
+      "en": "to decide",
+      "fr": "décider"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι διδάσκει η Μυρσίνη;",
+      "choices": [
+       "Γραμμικό σχέδιο",
+       "Αρχιτεκτονική",
+       "Ζωγραφική"
+      ],
+      "quote": "Παράλληλα, διδάσκει γραμμικό σχέδιο σε μαθητές λυκείου.",
+      "quote_en": "At the same time, she teaches technical drawing to high-school pupils."
+     },
+     {
+      "q": "Γιατί πήγαινε στη Σύρο από το 2013;",
+      "choices": [
+       "Μια φίλη της ζούσε εκεί",
+       "Δούλευε εκεί",
+       "Είχε συγγενείς εκεί"
+      ],
+      "quote": "Επισκεπτόταν τη Σύρο από το 2013, όταν μια φίλη της εγκαταστάθηκε εκεί.",
+      "quote_en": "She had been visiting Syros since 2013, when a friend of hers settled there."
+     },
+     {
+      "q": "Γιατί ακυρώνονται συχνά τα δρομολόγια;",
+      "choices": [
+       "Λόγω καιρού",
+       "Λόγω απεργίας",
+       "Λόγω τουρισμού"
+      ],
+      "quote": "Τα εισιτήρια του πλοίου είναι ακριβά και τα δρομολόγια ακυρώνονται συχνά λόγω καιρού.",
+      "quote_en": "Ferry tickets are expensive and sailings are often cancelled because of the weather."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η Μυρσίνη γεννήθηκε στην Αθήνα;",
+      "q_en": "Was Myrsini born in Athens?",
+      "answer": "no",
+      "quote": "Η Μυρσίνη Μανέτα γεννήθηκε στην Πάτρα, αλλά έζησε 23 χρόνια στην Αθήνα, όπου σπούδασε αρχιτεκτονική.",
+      "quote_en": "Myrsini Maneta was born in Patras, but she lived for 23 years in Athens, where she studied architecture."
+     },
+     {
+      "q": "Από το σπίτι της βλέπει την Τήνο;",
+      "q_en": "Can she see Tinos from her home?",
+      "answer": "yes",
+      "quote": "Από το σπίτι της βλέπει την Τήνο.",
+      "quote_en": "From her home she can see Tinos."
+     },
+     {
+      "q": "Το νοσοκομείο του νησιού έχει τα πάντα;",
+      "q_en": "Does the island's hospital have everything?",
+      "answer": "no",
+      "quote": "Το νοσοκομείο έχει ελλείψεις, ενώ ο τουρισμός αλλάζει σιγά σιγά τον χαρακτήρα του νησιού.",
+      "quote_en": "The hospital has shortages, while tourism is slowly changing the island's character."
+     }
+    ]
+   }
+  }
  }
 ]

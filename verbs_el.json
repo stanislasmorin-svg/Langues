@@ -191,6 +191,10 @@
   "fr": "ordonner",
   "en": "to order"
  },
+ "διδάσκω": {
+  "fr": "enseigner",
+  "en": "to teach"
+ },
  "δοκιμάζω": {
   "fr": "goûter, essayer",
   "en": "to taste, to try"
@@ -198,6 +202,10 @@
  "δουλεύω": {
   "fr": "travailler",
   "en": "to work"
+ },
+ "εγκαταλείπω": {
+  "fr": "abandonner, quitter",
+  "en": "to abandon, to give up"
  },
  "ελέγχω": {
   "fr": "contrôler, vérifier",
@@ -334,6 +342,10 @@
  "κολλάω": {
   "fr": "coller",
   "en": "to stick"
+ },
+ "κολυμπάω": {
+  "fr": "nager",
+  "en": "to swim"
  },
  "κοστίζω": {
   "fr": "coûter",
@@ -574,6 +586,10 @@
  "σκαρφαλώνω": {
   "fr": "grimper",
   "en": "to climb"
+ },
+ "σπουδάζω": {
+  "fr": "étudier",
+  "en": "to study"
  },
  "στέκομαι": {
   "fr": "se tenir debout",

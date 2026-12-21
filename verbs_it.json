@@ -387,6 +387,10 @@
   "fr": "essayer",
   "en": "to try"
  },
+ "pubblicare": {
+  "fr": "publier",
+  "en": "to publish"
+ },
  "raccogliere": {
   "fr": "ramasser, cueillir",
   "en": "to collect, to pick"
@@ -582,6 +586,10 @@
  "tirare": {
   "fr": "tirer",
   "en": "to shoot"
+ },
+ "togliere": {
+  "fr": "enlever",
+  "en": "to remove, to take off"
  },
  "tornare": {
   "fr": "revenir, rentrer",
