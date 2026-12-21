@@ -151,6 +151,10 @@
   "base": "volere",
   "level": "A1"
  },
+ "Votano": {
+  "base": "votare",
+  "level": "A2"
+ },
  "abbassano": {
   "base": "abbassare",
   "level": "B1"
@@ -559,6 +563,10 @@
   "base": "capire",
   "level": "A1"
  },
+ "carne": {
+  "base": "carne",
+  "level": "A2"
+ },
  "carta": {
   "base": "carta",
   "level": "A1"
@@ -627,6 +635,10 @@
   "base": "chiusura",
   "level": "A2"
  },
+ "cibi": {
+  "base": "cibo",
+  "level": "B1"
+ },
  "cibo": {
   "base": "cibo",
   "level": "B1"
@@ -650,6 +662,10 @@
  "città": {
   "base": "città",
   "level": "A1"
+ },
+ "classifica": {
+  "base": "classifica",
+  "level": "B1"
  },
  "cliente": {
   "base": "cliente",
@@ -1119,6 +1135,10 @@
   "base": "forma",
   "level": "A1"
  },
+ "formaggi": {
+  "base": "formaggio",
+  "level": "C1"
+ },
  "formaggio": {
   "base": "formaggio",
   "level": "C1"
@@ -1158,6 +1178,10 @@
  "funicolari": {
   "base": "funicolario",
   "level": "C2+"
+ },
+ "funziona": {
+  "base": "funzionare",
+  "level": "A2"
  },
  "funzionano": {
   "base": "funzionare",
@@ -1282,6 +1306,10 @@
  "grave": {
   "base": "grave",
   "level": "A1"
+ },
+ "griglia": {
+  "base": "griglia",
+  "level": "C2"
  },
  "gruppi": {
   "base": "gruppo",
@@ -1590,6 +1618,10 @@
  "mezzogiorno": {
   "base": "mezzogiorno",
   "level": "B2"
+ },
+ "migliori": {
+  "base": "migliore",
+  "level": "A1"
  },
  "milioni": {
   "base": "milione",
@@ -1967,6 +1999,10 @@
   "base": "piatto",
   "level": "B1"
  },
+ "piatto": {
+  "base": "piatto",
+  "level": "B1"
+ },
  "piazza": {
   "base": "piazza",
   "level": "A2"
@@ -2170,6 +2206,10 @@
  "psicologo": {
   "base": "psicologo",
   "level": "C2"
+ },
+ "pubblica": {
+  "base": "pubblicare",
+  "level": "A1"
  },
  "pubblicità": {
   "base": "pubblicità",
@@ -2833,6 +2873,10 @@
  },
  "tira": {
   "base": "tirare",
+  "level": "A2"
+ },
+ "toglie": {
+  "base": "togliere",
   "level": "A2"
  },
  "torna": {
