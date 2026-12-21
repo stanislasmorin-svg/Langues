@@ -2986,5 +2986,311 @@
    "quote": "Elle parle du logement, des salaires et de la santé.",
    "quote_en": "She talks about housing, wages and health."
   }
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Le roi du fromage à Marseille",
+  "title_en": "The cheese king of Marseille",
+  "source": {
+   "name": "Made in Marseille",
+   "url": "https://madeinmarseille.net/a-la-une-marseille/216556-driss-azzoug-meulerie-portrait-tout-un-fromage/"
+  },
+  "paragraphs": [
+   "Driss Azzoug **habite** (lives) à Marseille. **Avant** (before), il **travaillait** (worked) dans des bars. **Pendant** (during) le Covid, il **a changé** (changed) de **métier** (job). Il **a appris** (learned) ce métier à l'école. Sa **maman** (mum) aimait beaucoup le fromage. Elle lui a donné ce **goût** (taste).",
+   "Avec son **mari** (husband), Arthur, il **a ouvert** (opened) une **boutique** (shop) en 2021. C'est **près du** (near the) Vieux-Port. **Chacun** (each of them) **a mis** (put in) 6 000 euros. **Aujourd'hui** (today), il y a trois boutiques. Elles sont très **colorées** (colourful), en **jaune** (yellow) et **bleu** (blue). On **entend** (hears) la musique du rappeur JUL.",
+   "Dans les boutiques, on **vend** (sells) des sandwichs au fromage. L'an **dernier** (last), les **clients** (customers) **ont acheté** (bought) 100 000 sandwichs ! Ils **ont mangé** (ate) 8 tonnes de raclette. **Presque** (almost) tous les fromages viennent de **fermes** (farms) françaises.",
+   "Driss a 17 **employés** (employees). Il **va ouvrir** (is going to open) des boutiques **hors de** (outside) Marseille. Il **rêve** (dreams) **aussi** (also) d'une boutique à Londres. Et il **veut** (wants) faire une raclette **géante** (giant) pour **battre** (beat) un record du **monde** (world) !"
+  ],
+  "paragraphs_en": [
+   "Driss Azzoug lives in Marseille. He used to work in bars. During Covid, he changed jobs. He learned this new job at school. His mum loved cheese very much. She passed this taste on to him.",
+   "With his husband, Arthur, he opened a shop in 2021. It is near the Old Port. Each of them put in 6,000 euros. Today, there are three shops. They are very colourful, in yellow and blue. You can hear music by the rapper JUL.",
+   "In the shops, they sell cheese sandwiches. Last year, customers bought 100,000 sandwiches! They ate 8 tonnes of raclette. Almost all the cheeses come from French farms.",
+   "Driss has 17 employees. He is going to open shops outside Marseille. He also dreams of a shop in London. And he wants to make a giant raclette to beat a world record!"
+  ],
+  "lemma": {
+   "habite": "habiter",
+   "travaillait": "travailler",
+   "a changé": "changer",
+   "a appris": "apprendre",
+   "a ouvert": "ouvrir",
+   "vend": "vendre",
+   "ont acheté": "acheter",
+   "ont mangé": "manger",
+   "rêve": "rêver",
+   "veut": "vouloir"
+  },
+  "examples": {
+   "habite": [
+    [
+     "Ma sœur habite à Lyon.",
+     "My sister lives in Lyon."
+    ],
+    [
+     "Ma sœur habite près de la gare.",
+     "My sister lives near the station."
+    ]
+   ],
+   "Avant": [
+    [
+     "Avant, je prenais le bus.",
+     "I used to take the bus."
+    ],
+    [
+     "Avant, ce café était une banque.",
+     "This café used to be a bank."
+    ]
+   ],
+   "travaillait": [
+    [
+     "Mon père travaillait la nuit.",
+     "My father used to work nights."
+    ],
+    [
+     "Je travaille à la maison.",
+     "I work from home."
+    ]
+   ],
+   "Pendant": [
+    [
+     "Pendant le film, mon voisin dort.",
+     "During the film, my neighbour sleeps."
+    ],
+    [
+     "Pendant l'hiver, il fait froid.",
+     "In winter, it's cold."
+    ]
+   ],
+   "a changé": [
+    [
+     "Elle a changé de coiffure.",
+     "She changed her hairstyle."
+    ],
+    [
+     "Je change de train à Lyon.",
+     "I change trains in Lyon."
+    ]
+   ],
+   "métier": [
+    [
+     "Quel est ton métier ?",
+     "What's your job?"
+    ],
+    [
+     "Mon frère aime son métier.",
+     "My brother loves his job."
+    ]
+   ],
+   "a appris": [
+    [
+     "Il a appris à nager.",
+     "He learned to swim."
+    ],
+    [
+     "J'apprends l'anglais le soir.",
+     "I learn English in the evening."
+    ]
+   ],
+   "maman": [
+    [
+     "Ma maman fait des crêpes.",
+     "My mum makes crêpes."
+    ],
+    [
+     "Je téléphone à ma maman.",
+     "I'm calling my mum."
+    ]
+   ],
+   "goût": [
+    [
+     "Cette soupe a un bon goût.",
+     "This soup tastes good."
+    ],
+    [
+     "J'aime le goût du café.",
+     "I like the taste of coffee."
+    ]
+   ],
+   "mari": [
+    [
+     "Son mari cuisine très bien.",
+     "Her husband cooks very well."
+    ],
+    [
+     "Mon mari rentre à sept heures.",
+     "My husband gets home at seven."
+    ]
+   ],
+   "a ouvert": [
+    [
+     "Le boulanger a ouvert à six heures.",
+     "The baker opened at six."
+    ],
+    [
+     "J'ouvre la fenêtre le matin.",
+     "I open the window in the morning."
+    ]
+   ],
+   "boutique": [
+    [
+     "Cette boutique ferme à midi.",
+     "This shop closes at noon."
+    ],
+    [
+     "Il y a une boutique au coin.",
+     "There's a shop on the corner."
+    ]
+   ],
+   "Aujourd'hui": [
+    [
+     "Aujourd'hui, il pleut beaucoup.",
+     "Today, it's raining a lot."
+    ],
+    [
+     "Aujourd'hui, le musée est gratuit.",
+     "Today, the museum is free."
+    ]
+   ],
+   "vend": [
+    [
+     "Le marchand vend des fruits.",
+     "The stallholder sells fruit."
+    ],
+    [
+     "Ma voisine vend son vélo.",
+     "My neighbour is selling her bike."
+    ]
+   ],
+   "dernier": [
+    [
+     "C'est le dernier métro.",
+     "It's the last metro."
+    ],
+    [
+     "J'ai pris le dernier croissant.",
+     "I took the last croissant."
+    ]
+   ],
+   "ont acheté": [
+    [
+     "Ils ont acheté du pain.",
+     "They bought some bread."
+    ],
+    [
+     "J'achète le journal au café.",
+     "I buy the paper at the café."
+    ]
+   ],
+   "ont mangé": [
+    [
+     "Les enfants ont mangé des pâtes.",
+     "The children ate pasta."
+    ],
+    [
+     "Je mange à midi.",
+     "I eat at noon."
+    ]
+   ],
+   "rêve": [
+    [
+     "Mon fils rêve d'un chien.",
+     "My son dreams of having a dog."
+    ],
+    [
+     "Je rêve de vacances.",
+     "I dream of a holiday."
+    ]
+   ],
+   "veut": [
+    [
+     "Elle veut un café.",
+     "She wants a coffee."
+    ],
+    [
+     "Je veux un ticket de métro.",
+     "I want a metro ticket."
+    ]
+   ],
+   "Presque": [
+    [
+     "Presque tout le monde est là.",
+     "Almost everyone is here."
+    ],
+    [
+     "Presque tous les magasins ferment.",
+     "Almost all the shops are closing."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "métier",
+    "gr": "métier",
+    "en": "job",
+    "fr": ""
+   },
+   {
+    "word": "goût",
+    "gr": "goût",
+    "en": "taste",
+    "fr": ""
+   },
+   {
+    "word": "a appris",
+    "gr": "apprendre",
+    "en": "to learn",
+    "fr": ""
+   },
+   {
+    "word": "ont acheté",
+    "gr": "acheter",
+    "en": "to buy",
+    "fr": ""
+   },
+   {
+    "word": "rêve",
+    "gr": "rêver",
+    "en": "to dream",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Avec qui Driss a-t-il ouvert une boutique ?",
+    "choices": [
+     "Avec son mari",
+     "Avec un ours",
+     "Avec le Père Noël"
+    ],
+    "quote": "Avec son mari, Arthur, il a ouvert une boutique en 2021.",
+    "quote_en": "With his husband, Arthur, he opened a shop in 2021."
+   },
+   {
+    "q": "Combien de sandwichs les clients ont-ils achetés l'an dernier ?",
+    "choices": [
+     "100 000",
+     "Trois",
+     "Un milliard"
+    ],
+    "quote": "L'an dernier, les clients ont acheté 100 000 sandwichs !",
+    "quote_en": "Last year, customers bought 100,000 sandwiches!"
+   },
+   {
+    "q": "De quelles couleurs sont les boutiques ?",
+    "choices": [
+     "Jaune et bleu",
+     "Transparentes",
+     "Couleur chocolat"
+    ],
+    "quote": "Elles sont très colorées, en jaune et bleu.",
+    "quote_en": "They are very colourful, in yellow and blue."
+   }
+  ],
+  "bonus": {
+   "q": "Driss rêve-t-il d'une boutique à Rome ?",
+   "q_en": "Does Driss dream of a shop in Rome?",
+   "answer": "no",
+   "quote": "Il rêve aussi d'une boutique à Londres.",
+   "quote_en": "He also dreams of a shop in London."
+  }
  }
 ]

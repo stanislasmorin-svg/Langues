@@ -1,4 +1,8 @@
 {
+ "acheter": {
+  "fr": "acheter",
+  "en": "to buy"
+ },
  "aider": {
   "fr": "aider",
   "en": "to help"
@@ -22,6 +26,10 @@
  "augmenter": {
   "fr": "augmenter",
   "en": "to go up, to increase"
+ },
+ "changer": {
+  "fr": "changer",
+  "en": "to change"
  },
  "chanter": {
   "fr": "chanter",
@@ -95,6 +103,10 @@
   "fr": "garder",
   "en": "to keep"
  },
+ "habiter": {
+  "fr": "habiter",
+  "en": "to live"
+ },
  "jouer": {
   "fr": "jouer",
   "en": "to play"
@@ -102,6 +114,10 @@
  "lancer": {
   "fr": "lancer",
   "en": "to launch, to start"
+ },
+ "manger": {
+  "fr": "manger",
+  "en": "to eat"
  },
  "manifester": {
   "fr": "manifester",
@@ -211,6 +227,10 @@
   "fr": "répéter",
   "en": "to rehearse, to repeat"
  },
+ "rêver": {
+  "fr": "rêver",
+  "en": "to dream"
+ },
  "s'appeler": {
   "fr": "s'appeler",
   "en": "to be called"
@@ -243,6 +263,10 @@
   "fr": "tomber",
   "en": "to fall"
  },
+ "travailler": {
+  "fr": "travailler",
+  "en": "to work"
+ },
  "traverser": {
   "fr": "traverser",
   "en": "to cross"
@@ -250,6 +274,10 @@
  "trouver": {
   "fr": "trouver",
   "en": "to find"
+ },
+ "vendre": {
+  "fr": "vendre",
+  "en": "to sell"
  },
  "venir": {
   "fr": "venir",
