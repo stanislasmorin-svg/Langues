@@ -1203,5 +1203,309 @@
    "quote": "Un líquido peligroso llegó al río.",
    "quote_en": "A dangerous liquid reached the river."
   }
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Un Niño Jesús con mosquitero",
+  "title_en": "A Baby Jesus with a mosquito net",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/navidad-contra-el-dengue-venden-un-nino-jesus-con-mosquitero-y-otras-novedades-en-mesa-redonda/"
+  },
+  "paragraphs": [
+   "En Perú, la **Navidad** (Christmas) llegó a Mesa Redonda. Es una **zona** (area) de **tiendas** (shops) muy **famosa** (famous). Está en el **centro** (center) de Lima. Allí, muchos **puestos** (stalls) **venden** (sell) **nacimientos** (nativity scenes).",
+   "Este año, hay una **novedad** (novelty) muy **curiosa** (curious). Es un Niño Jesús con **mosquitero** (mosquito net). La **red** (net) **está** (is) en su **camita** (little bed). Así, los mosquitos no **pican** (bite) al Niño. Es una idea contra el dengue. El dengue es una **enfermedad** (illness) que **transmiten** (spread) los **mosquitos** (mosquitoes).",
+   "También hay un **toro** (bull) que es una **alcancía** (piggy bank). Antes **costaba** (cost) 50 o 60 soles. Ahora **cuesta** (costs) solo 20 soles. El sol es la **moneda** (currency) de Perú.",
+   "Los **precios** (prices) **cambian** (vary) mucho. Los nacimientos **pequeños** (small) cuestan de 15 a 20 soles. Los **grandes** (big) cuestan más de 200 soles. Un nacimiento con una **casita** (little house) cuesta 280 soles. **Tiene** (it has) ocho **figuras** (figures): los tres Reyes Magos, José, María, el Niño, una **vaca** (cow) y un **burro** (donkey).",
+   "Hay nacimientos de **cerámica** (ceramic) de muchas **regiones** (regions), como Cusco, Piura o la **selva** (jungle). Y tú, ¿**vas a poner** (are you going to put up) un nacimiento en tu casa?"
+  ],
+  "paragraphs_en": [
+   "In Peru, Christmas has arrived in Mesa Redonda. It is a very famous shopping area. It is in the center of Lima. There, lots of stalls sell nativity scenes.",
+   "This year, there is a very curious novelty. It is a Baby Jesus with a mosquito net. The net is on his little bed. That way, the mosquitoes don't bite the Baby. It is an idea against dengue. Dengue is an illness that mosquitoes spread.",
+   "There is also a bull that is a piggy bank. Before, it cost 50 or 60 soles. Now it costs only 20 soles. The sol is the currency of Peru.",
+   "Prices vary a lot. Small nativity scenes cost from 15 to 20 soles. Big ones cost more than 200 soles. A nativity scene with a little house costs 280 soles. It has eight figures: the three Wise Men, Joseph, Mary, the Baby, a cow and a donkey.",
+   "There are ceramic nativity scenes from many regions, like Cusco, Piura or the jungle. And you, are you going to put up a nativity scene in your home?"
+  ],
+  "lemma": {
+   "venden": "vender",
+   "pican": "picar",
+   "costaba": "costar",
+   "cuesta": "costar",
+   "Tiene": "tener",
+   "vas a poner": "poner"
+  },
+  "examples": {
+   "tiendas": [
+    [
+     "Las tiendas abren a las nueve.",
+     "The shops open at nine."
+    ],
+    [
+     "Hay muchas tiendas en mi calle.",
+     "There are lots of shops on my street."
+    ]
+   ],
+   "venden": [
+    [
+     "Ellos venden jugo en la playa.",
+     "They sell juice at the beach."
+    ],
+    [
+     "Mi abuela vende pan los domingos.",
+     "My grandma sells bread on Sundays."
+    ]
+   ],
+   "nacimientos": [
+    [
+     "Me gustan mucho los nacimientos.",
+     "I really like nativity scenes."
+    ],
+    [
+     "En diciembre vemos nacimientos en las iglesias.",
+     "In December we see nativity scenes in churches."
+    ]
+   ],
+   "novedad": [
+    [
+     "Este celular es una novedad.",
+     "This phone is something new."
+    ],
+    [
+     "¿Hay alguna novedad en la escuela?",
+     "Is there any news at school?"
+    ]
+   ],
+   "mosquitero": [
+    [
+     "Duermo con un mosquitero en verano.",
+     "I sleep with a mosquito net in summer."
+    ],
+    [
+     "El mosquitero de mi cama es azul.",
+     "The mosquito net on my bed is blue."
+    ]
+   ],
+   "pican": [
+    [
+     "Aquí los mosquitos pican mucho.",
+     "The mosquitoes here bite a lot."
+    ],
+    [
+     "Ese insecto pica muy fuerte.",
+     "That insect bites really hard."
+    ]
+   ],
+   "enfermedad": [
+    [
+     "Esa enfermedad no es grave.",
+     "That illness isn't serious."
+    ],
+    [
+     "El médico conoce bien esta enfermedad.",
+     "The doctor knows this illness well."
+    ]
+   ],
+   "mosquitos": [
+    [
+     "Hay muchos mosquitos en la selva.",
+     "There are lots of mosquitoes in the jungle."
+    ],
+    [
+     "Los mosquitos salen por la noche.",
+     "Mosquitoes come out at night."
+    ]
+   ],
+   "toro": [
+    [
+     "El toro come pasto en el campo.",
+     "The bull is eating grass in the field."
+    ],
+    [
+     "Ese toro es muy grande.",
+     "That bull is really big."
+    ]
+   ],
+   "alcancía": [
+    [
+     "Pongo monedas en mi alcancía.",
+     "I put coins in my piggy bank."
+    ],
+    [
+     "Mi alcancía ya está llena.",
+     "My piggy bank is already full."
+    ]
+   ],
+   "costaba": [
+    [
+     "Antes el pan costaba menos.",
+     "Bread used to cost less."
+    ],
+    [
+     "¿Cuánto cuesta este jugo?",
+     "How much is this juice?"
+    ]
+   ],
+   "cuesta": [
+    [
+     "El pasaje cuesta dos soles.",
+     "The fare costs two soles."
+    ],
+    [
+     "Esta camisa cuesta mucho.",
+     "This shirt costs a lot."
+    ]
+   ],
+   "moneda": [
+    [
+     "Encontré una moneda en la calle.",
+     "I found a coin in the street."
+    ],
+    [
+     "Cada país tiene su moneda.",
+     "Every country has its own currency."
+    ]
+   ],
+   "precios": [
+    [
+     "Los precios suben en diciembre.",
+     "Prices go up in December."
+    ],
+    [
+     "Me gustan los precios de esta tienda.",
+     "I like the prices at this shop."
+    ]
+   ],
+   "pequeños": [
+    [
+     "Mis hermanos son muy pequeños.",
+     "My brothers are very little."
+    ],
+    [
+     "Quiero dos platos pequeños, por favor.",
+     "I'd like two small plates, please."
+    ]
+   ],
+   "grandes": [
+    [
+     "Las papas grandes son más baratas.",
+     "The big potatoes are cheaper."
+    ],
+    [
+     "Tengo dos perros grandes.",
+     "I have two big dogs."
+    ]
+   ],
+   "Tiene": [
+    [
+     "Mi casa tiene tres cuartos.",
+     "My house has three bedrooms."
+    ],
+    [
+     "Mi hermana tiene un carro rojo.",
+     "My sister has a red car."
+    ]
+   ],
+   "vaca": [
+    [
+     "La vaca da leche todos los días.",
+     "The cow gives milk every day."
+    ],
+    [
+     "Hay una vaca en el camino.",
+     "There's a cow on the road."
+    ]
+   ],
+   "burro": [
+    [
+     "El burro lleva agua al pueblo.",
+     "The donkey carries water to the village."
+    ],
+    [
+     "Mi tío tiene un burro gris.",
+     "My uncle has a gray donkey."
+    ]
+   ],
+   "vas a poner": [
+    [
+     "¿Dónde vas a poner el árbol?",
+     "Where are you going to put the tree?"
+    ],
+    [
+     "Siempre pongo las llaves aquí.",
+     "I always put my keys here."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "mosquitero",
+    "gr": "mosquitero",
+    "en": "mosquito net",
+    "fr": ""
+   },
+   {
+    "word": "alcancía",
+    "gr": "alcancía",
+    "en": "piggy bank",
+    "fr": ""
+   },
+   {
+    "word": "venden",
+    "gr": "vender",
+    "en": "to sell",
+    "fr": ""
+   },
+   {
+    "word": "pican",
+    "gr": "picar",
+    "en": "to bite",
+    "fr": ""
+   },
+   {
+    "word": "Tiene",
+    "gr": "tener",
+    "en": "to have",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuál es la novedad de este año?",
+    "choices": [
+     "Un Niño Jesús con mosquitero",
+     "Un Niño Jesús con patines",
+     "Un burro con celular"
+    ],
+    "quote": "Es un Niño Jesús con mosquitero.",
+    "quote_en": "It is a Baby Jesus with a mosquito net."
+   },
+   {
+    "q": "¿Cuánto cuesta ahora el toro?",
+    "choices": [
+     "Solo 20 soles",
+     "Veinte millones de soles",
+     "Una papa y un pan"
+    ],
+    "quote": "Ahora cuesta solo 20 soles.",
+    "quote_en": "Now it costs only 20 soles."
+   },
+   {
+    "q": "¿Cuántas figuras tiene el nacimiento con casita?",
+    "choices": [
+     "Ocho figuras",
+     "Ochocientas figuras",
+     "Ninguna, solo un pato"
+    ],
+    "quote": "Tiene ocho figuras: los tres Reyes Magos, José, María, el Niño, una vaca y un burro.",
+    "quote_en": "It has eight figures: the three Wise Men, Joseph, Mary, the Baby, a cow and a donkey."
+   }
+  ],
+  "bonus": {
+   "q": "¿El sol es la moneda de Chile?",
+   "q_en": "Is the sol the currency of Chile?",
+   "answer": "no",
+   "quote": "El sol es la moneda de Perú.",
+   "quote_en": "The sol is the currency of Peru."
+  }
  }
 ]

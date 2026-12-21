@@ -75,9 +75,17 @@
   "fr": "pedir",
   "en": "to ask for, to order"
  },
+ "picar": {
+  "fr": "picar",
+  "en": "to bite"
+ },
  "poder": {
   "fr": "poder",
   "en": "to be able to, can"
+ },
+ "poner": {
+  "fr": "poner",
+  "en": "to put"
  },
  "querer": {
   "fr": "querer",
@@ -90,6 +98,10 @@
  "saber": {
   "fr": "saber",
   "en": "to know"
+ },
+ "tener": {
+  "fr": "tener",
+  "en": "to have"
  },
  "vender": {
   "fr": "vender",
