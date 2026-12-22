@@ -16,8 +16,8 @@
  },
  "έτοιμος": {
   "t": "a",
-  "def": "Που έχει κάνει όλες τις δουλειές και μπορεί να ξεκινήσει.",
-  "en": "That has done everything and can start."
+  "def": "Αυτός που μπορεί να ξεκινήσει αμέσως.",
+  "en": "Someone who can start right away."
  },
  "ήλιος": {
   "t": "n",
@@ -46,8 +46,8 @@
  },
  "ανοιχτός": {
   "t": "a",
-  "def": "Που δεν είναι κλειστός· μπορούμε να μπούμε.",
-  "en": "That is not closed; we can go in."
+  "def": "Κάτι που δεν είναι κλειστό· μπορούμε να μπούμε.",
+  "en": "Something that is not closed; we can go in."
  },
  "αρχίζω": {
   "t": "v",
@@ -111,8 +111,8 @@
  },
  "δύσκολος": {
   "t": "a",
-  "def": "Που δεν γίνεται εύκολα· θέλει πολλή δουλειά.",
-  "en": "That is not easy to do; it takes a lot of work."
+  "def": "Κάτι που δεν γίνεται εύκολα.",
+  "en": "Something that is not easy to do."
  },
  "είσοδος": {
   "t": "n",
@@ -241,8 +241,8 @@
  },
  "μαύρος": {
   "t": "a",
-  "def": "Το χρώμα της νύχτας χωρίς φως.",
-  "en": "The colour of the night with no light."
+  "def": "Έχει το χρώμα της νύχτας.",
+  "en": "It has the colour of the night."
  },
  "μητέρα": {
   "t": "n",
@@ -321,8 +321,8 @@
  },
  "παλιός": {
   "t": "a",
-  "def": "Που υπάρχει εδώ και πολλά χρόνια, όχι καινούργιος.",
-  "en": "That has existed for many years, not new."
+  "def": "Κάτι που υπάρχει πολλά χρόνια· δεν είναι καινούργιο.",
+  "en": "Something that has existed for many years; it is not new."
  },
  "πανεπιστήμιο": {
   "t": "n",
@@ -346,8 +346,8 @@
  },
  "πλούσιος": {
   "t": "a",
-  "def": "Που έχει πολλά χρήματα.",
-  "en": "That has a lot of money."
+  "def": "Αυτός που έχει πολλά χρήματα.",
+  "en": "Someone who has a lot of money."
  },
  "πρωί": {
   "t": "n",
