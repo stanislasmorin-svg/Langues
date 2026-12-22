@@ -483,6 +483,10 @@
   "base": "bloccare",
   "level": "A2"
  },
+ "bocca": {
+  "base": "bocca",
+  "level": "A2"
+ },
  "bollette": {
   "base": "bolletto",
   "level": "C2+"
@@ -556,6 +560,10 @@
   "level": "A2"
  },
  "capire": {
+  "base": "capire",
+  "level": "A1"
+ },
+ "capisce": {
   "base": "capire",
   "level": "A1"
  },
@@ -787,6 +795,10 @@
   "base": "coperta",
   "level": "B1"
  },
+ "coppia": {
+  "base": "coppia",
+  "level": "A2"
+ },
  "coraggiosa": {
   "base": "coraggioso",
   "level": "B2"
@@ -834,6 +846,10 @@
  "cresce": {
   "base": "crescere",
   "level": "A1"
+ },
+ "cura": {
+  "base": "curare",
+  "level": "A2"
  },
  "d'accordo": {
   "base": "d'accordo",
@@ -1307,6 +1323,10 @@
   "base": "grave",
   "level": "A1"
  },
+ "grida": {
+  "base": "gridare",
+  "level": "B1"
+ },
  "griglia": {
   "base": "griglia",
   "level": "C2"
@@ -1419,6 +1439,10 @@
   "base": "lago",
   "level": "B2"
  },
+ "lasciano": {
+  "base": "lasciare",
+  "level": "A1"
+ },
  "lasciare": {
   "base": "lasciare",
   "level": "A1"
@@ -1503,6 +1527,10 @@
   "base": "lezione",
   "level": "A2"
  },
+ "libero": {
+  "base": "libero",
+  "level": "A1"
+ },
  "libri": {
   "base": "libro",
   "level": "A1"
@@ -1560,6 +1588,10 @@
   "level": "A2"
  },
  "malati": {
+  "base": "malato",
+  "level": "B2"
+ },
+ "malato": {
   "base": "malato",
   "level": "B2"
  },
@@ -2263,6 +2295,10 @@
   "base": "ragazzo",
   "level": "A1"
  },
+ "ragazzo": {
+  "base": "ragazzo",
+  "level": "A1"
+ },
  "ragione": {
   "base": "ragione",
   "level": "A1"
@@ -2719,6 +2755,10 @@
   "base": "sportello",
   "level": "B1"
  },
+ "sposa": {
+  "base": "sposare",
+  "level": "B1"
+ },
  "spostarsi": {
   "base": "spostarsi",
   "level": "C2"
@@ -2750,6 +2790,10 @@
  "stanno": {
   "base": "stare",
   "level": "A1"
+ },
+ "stanza": {
+  "base": "stanza",
+  "level": "A2"
  },
  "statua": {
   "base": "statua",
@@ -2798,6 +2842,10 @@
  "studenti": {
   "base": "studente",
   "level": "A1"
+ },
+ "studia": {
+  "base": "studiare",
+  "level": "A2"
  },
  "studiano": {
   "base": "studiare",
@@ -2862,6 +2910,10 @@
  "tetto": {
   "base": "tetto",
   "level": "B2"
+ },
+ "tiene": {
+  "base": "tenere",
+  "level": "A1"
  },
  "tifosi": {
   "base": "tifoso",
@@ -3105,6 +3157,10 @@
  },
  "vivono": {
   "base": "vivere",
+  "level": "A1"
+ },
+ "voce": {
+  "base": "voce",
   "level": "A1"
  },
  "vogliono": {

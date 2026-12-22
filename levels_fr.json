@@ -27,6 +27,10 @@
   "base": "Ensuite",
   "level": "A1"
  },
+ "Envoyer": {
+  "base": "envoyer",
+  "level": "A1"
+ },
  "Grâce à": {
   "base": "Grâce à",
   "level": "C2+"
@@ -123,6 +127,10 @@
   "base": "trouver",
   "level": "A1"
  },
+ "aide": {
+  "base": "aider",
+  "level": "A1"
+ },
  "aider": {
   "base": "aider",
   "level": "A1"
@@ -154,6 +162,10 @@
  "assez": {
   "base": "assez",
   "level": "A1"
+ },
+ "augmente": {
+  "base": "augmenter",
+  "level": "B1"
  },
  "aussi": {
   "base": "aussi",
@@ -203,6 +215,10 @@
   "base": "chaîne",
   "level": "A2"
  },
+ "cher": {
+  "base": "cher",
+  "level": "A1"
+ },
  "chien": {
   "base": "chien",
   "level": "A1"
@@ -214,6 +230,10 @@
  "coin": {
   "base": "coin",
   "level": "A1"
+ },
+ "colis": {
+  "base": "colis",
+  "level": "B2"
  },
  "commence": {
   "base": "commencer",
@@ -303,6 +323,10 @@
   "base": "entreprise",
   "level": "A1"
  },
+ "environ": {
+  "base": "environ",
+  "level": "A1"
+ },
  "est mort": {
   "base": "mourir",
   "level": "A1"
@@ -319,8 +343,16 @@
   "base": "exister",
   "level": "A1"
  },
+ "facture": {
+  "base": "facture",
+  "level": "B1"
+ },
  "familles": {
   "base": "famille",
+  "level": "A1"
+ },
+ "faut": {
+  "base": "falloir",
   "level": "A1"
  },
  "fils": {
@@ -427,6 +459,10 @@
   "base": "maintenant",
   "level": "A1"
  },
+ "maisons": {
+  "base": "maison",
+  "level": "A1"
+ },
  "mal": {
   "base": "mal",
   "level": "A1"
@@ -455,6 +491,10 @@
   "base": "miroir",
   "level": "B1"
  },
+ "mois": {
+  "base": "moi",
+  "level": "A1"
+ },
  "monde": {
   "base": "monde",
   "level": "A1"
@@ -466,6 +506,10 @@
  "méchante": {
   "base": "méchant",
   "level": "B1"
+ },
+ "médecin": {
+  "base": "médecin",
+  "level": "A1"
  },
  "métier": {
   "base": "métier",
@@ -530,6 +574,10 @@
  "paient": {
   "base": "payer",
   "level": "A2"
+ },
+ "paquet": {
+  "base": "paquet",
+  "level": "A1"
  },
  "parle": {
   "base": "parler",
@@ -731,6 +779,10 @@
   "base": "terrain",
   "level": "A2"
  },
+ "timbre": {
+  "base": "timbre",
+  "level": "B2"
+ },
  "toit": {
   "base": "toit",
   "level": "A1"
@@ -761,6 +813,10 @@
  },
  "tête": {
   "base": "tête",
+  "level": "A1"
+ },
+ "va coûter": {
+  "base": "coûter",
   "level": "A1"
  },
  "va gagner": {
@@ -823,9 +879,21 @@
   "base": "vitesse",
   "level": "B1"
  },
+ "voiture": {
+  "base": "voiture",
+  "level": "A1"
+ },
  "vont augmenter": {
   "base": "augmenter",
   "level": "B1"
+ },
+ "vont monter": {
+  "base": "monter",
+  "level": "A1"
+ },
+ "vont payer": {
+  "base": "payer",
+  "level": "A2"
  },
  "écoles": {
   "base": "école",
