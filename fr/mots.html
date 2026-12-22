@@ -123,7 +123,7 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 <form class="bsub" action="https://33b37a50.sibforms.com/serve/MUIFAO2c8dv0jOnLkL3-on-MvbpextsCIbJxKcY7yEgOdEohVtWHrneQlkNn59KnOsyUvWNvNcuY_4sNz2nTneG4JnSZastrHhWI84RQfBJ3u5C8YkWEPlzSM0A34pX0ik2oPdRg93dYbSjlVcCLtfUT3CUBtDGQx_A_2ux6P39s7y6YMngTzu8SqIPAnjvGv01NnZdwKp6AumZG8Q==" method="POST">
 <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><input type="hidden" name="lists_28[]" value="8">
 <input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
-<fieldset class="lgs"><legend class="small">Language</legend><label><input type="checkbox" name="lg" value="Greek"> Greek</label><label><input type="checkbox" name="lg" value="Italian"> Italian</label><label><input type="checkbox" name="lg" value="French" checked> French</label><label><input type="checkbox" name="lg" value="Spanish"> Spanish</label></fieldset>
+<input type="checkbox" name="lg" value="French" checked hidden>
 <button class="play" type="submit">Sign up</button>
 </form></section><script>(function(){var L={"Greek": ["4"], "Italian": ["3"], "Greek and Italian": ["4", "3"], "French": ["8"], "Spanish": ["9"]};document.querySelectorAll('form.bsub').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button'),d=new URLSearchParams(),ids=[];f.querySelectorAll('input[name=lg]:checked').forEach(function(c){(L[c.value]||[]).forEach(function(x){if(ids.indexOf(x)<0)ids.push(x)})});if(!ids.length){var fs=f.querySelector('.lgs');if(fs){fs.classList.add('need');fs.querySelector('legend').textContent='Choose at least one language'}return}d.append('EMAIL',f.querySelector('input[name=EMAIL]').value.trim());ids.forEach(function(x){d.append('lists_28[]',x)});d.append('email_address_check','');d.append('locale','en');d.append('html_type','simple');b.disabled=true;b.textContent='Sending…';fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){try{gtag('event','sign_up',{method:'brevo'})}catch(_){}location.href='/confirm.html'}).catch(function(){b.disabled=false;b.textContent='Sign up';f.submit()})})})})();</script></div>
 </section>
@@ -133,7 +133,7 @@ h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 <footer class="sitefoot"><a href="/method.html">The Masimera method</a><span>·</span><a href="/">Home</a></footer>
 </div><script>(function(){var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();
 document.querySelectorAll('.vocab li[data-s]').forEach(function(r){r.hidden=v&&r.dataset.s.indexOf(v)<0;});
-document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;});});})();</script><script>var SPK="<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 5 6 9H3v6h3l5 4z\" fill=\"currentColor\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13\"/></svg>";
+document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;});});})();</script><script>var SPK="<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 5 6 9H3v6h3l5 4z\" fill=\"currentColor\"/><path d=\"M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13\"/></svg>",DEFS=[];
 (function(){
 var LANG=document.body.dataset.lang, PAGE=location.href.split('?')[0].split('#')[0];
 var $=function(x){return document.getElementById(x)};
@@ -143,26 +143,33 @@ var ALL=[].map.call(document.querySelectorAll('.vocab .card'),function(c){var ex
  return {fr:c.dataset.gr,en:c.dataset.fr,gr:c.dataset.tr.split(' · ')[0],v:c.dataset.v==='1',ex:e?e.slice(0,3):null,au:e&&e[3]?e[3]:''}});
 var ch=parseInt(new URLSearchParams(location.search).get('challenge'),10); if(!(ch>=0&&ch<=10))ch=null;
 if(ch!==null){$('wqTitle').textContent='A friend scored '+ch+'/10. Can you beat them?';$('wqStart').textContent='Accept the challenge →';}
-var D=[],i=0,score=0,miss=[],AU=new Audio();
-function pickSet(){var pool=sh(ALL.slice()),seen={},out=[];for(var k=0;k<pool.length&&out.length<10;k++){var w=pool[k];if(seen[w.gr])continue;seen[w.gr]=1;out.push(w)}return out}
+var D=[],i=0,score=0,miss=[],AU=new Audio(),TAG0=$('tag').textContent;
+var DF=(typeof DEFS!=='undefined'&&DEFS.length>=8)?DEFS:[],NODEF={'λέω':'μιλάω','μιλάω':'λέω'};
+function pickSet(){var nd=DF.length?3:0,dset=sh(DF.slice()).slice(0,nd).map(function(d){return {d:1,gr:d.w,def:d.def,den:d.en,t:d.t}}),used={};
+ dset.forEach(function(d){used[d.gr]=1});
+ var pool=sh(ALL.slice()),seen={},out=[];for(var k=0;k<pool.length&&out.length<10-nd;k++){var w=pool[k];if(seen[w.gr]||used[w.gr])continue;seen[w.gr]=1;out.push(w)}
+ var pos=sh([1,2,3,4,5,6,7,8,9]).slice(0,nd).sort(function(a,b){return a-b});pos.forEach(function(p,j){out.splice(p,0,dset[j])});return out}
 function start(){D=pickSet();i=0;score=0;miss=[];$('wqIntro').hidden=true;$('wqEnd').hidden=true;$('wqQ').hidden=false;$('wqPts').textContent='0 points';show();$('wq').scrollIntoView({block:'start'})}
 function show(){var it=D[i];$('wqN').textContent='Question '+(i+1)+' / 10';$('wqBar').style.width=(i*10)+'%';
- $('wqEn').textContent=it.fr;$('wqFr').textContent=it.en;$('wqFb').innerHTML='';$('wqNext').hidden=true;
- var others=sh(ALL.filter(function(o){return o.v===it.v&&o.gr!==it.gr&&o.fr!==it.fr})).map(function(o){return o.gr}).filter(function(g,k,a){return a.indexOf(g)===k}).slice(0,3);
+ $('wqFb').innerHTML='';$('wqNext').hidden=true;var others;
+ if(it.d){$('tag').textContent='Which word matches?';$('wqEn').textContent=it.def;$('wqEn').lang='el';$('wqFr').textContent='';
+  others=sh(DF.filter(function(o){return o.t===it.t&&o.w!==it.gr&&NODEF[it.gr]!==o.w})).map(function(o){return o.w}).slice(0,3);}
+ else{$('tag').textContent=TAG0;$('wqEn').textContent=it.fr;$('wqEn').removeAttribute('lang');$('wqFr').textContent=it.en;
+ others=sh(ALL.filter(function(o){return o.v===it.v&&o.gr!==it.gr&&o.fr!==it.fr})).map(function(o){return o.gr}).filter(function(g,k,a){return a.indexOf(g)===k}).slice(0,3);}
  var o=sh([it.gr].concat(others));$('wqOpts').innerHTML='';
  o.forEach(function(w){var b=document.createElement('button');b.className='opt';b.type='button';b.textContent=w;b.onclick=function(){pick(b,w)};$('wqOpts').appendChild(b)})}
 window.wqPlay=function(){var it=D[i];if(!it.au)return;AU.src=it.au;AU.currentTime=0;AU.play().catch(function(){})};
 function pick(btn,w){var it=D[i],ok=w===it.gr;[].forEach.call($('wqOpts').children,function(b){b.disabled=true;if(b.textContent===it.gr)b.classList.add('ok')});
  if(ok)score++;else{btn.classList.add('ko');miss.push(it)}
  $('wqPts').textContent=score+(score===1?' point':' points');
- $('wqFb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.ex?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="wqPlay()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
+ $('wqFb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.d?'<div class="exe">'+esc(it.den)+'</div>':'')+(it.ex?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="wqPlay()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
  $('wqNext').hidden=false;$('wqNext').textContent=i==9?'See my score':'Next →'}
 $('wqNext').onclick=function(){AU.pause();i++;if(i<10)show();else end()};
 function end(){$('wqQ').hidden=true;$('wqEnd').hidden=false;$('wqBar').style.width='100%';$('wqSc').textContent=score+' / 10';
  var m=score==10?'Perfect!':score>=7?'Very good!':score>=4?'Not bad!':'Keep going: a little every day goes a long way.';
  if(ch!==null)m=score>ch?'You beat your friend ('+ch+'/10)!':score==ch?'Tie with your friend ('+ch+'/10)!':'Your friend wins this time ('+ch+'/10). Try again!';
  $('wqMsg').textContent=m;$('wqShare').textContent='Challenge a friend';
- $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+esc(x.fr)+' · '+esc(x.en)+'</span></li>'}).join('')}
+ $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+(x.d?esc(x.def)+' · '+esc(x.den):esc(x.fr)+' · '+esc(x.en))+'</span></li>'}).join('')}
 $('wqStart').onclick=start;$('wqAgain').onclick=start;
 $('wqShare').onclick=function(){var u=PAGE+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=words_quiz#wq',t='I got '+score+'/10 on the Masimera '+LANG+' challenge. Can you beat me?';
  msShare($('wqShare'),t,u)};
