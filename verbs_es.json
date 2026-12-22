@@ -3,6 +3,10 @@
   "fr": "abrir",
   "en": "to open"
  },
+ "aprender": {
+  "fr": "aprender",
+  "en": "to learn"
+ },
  "ayudar": {
   "fr": "ayudar",
   "en": "to help"
@@ -43,6 +47,14 @@
   "fr": "escribir",
   "en": "to write"
  },
+ "firmar": {
+  "fr": "firmar",
+  "en": "to sign"
+ },
+ "hacer": {
+  "fr": "hacer",
+  "en": "to do"
+ },
  "incluir": {
   "fr": "incluir",
   "en": "to include"
@@ -70,6 +82,10 @@
  "parar": {
   "fr": "parar",
   "en": "to stop"
+ },
+ "pasar": {
+  "fr": "pasar",
+  "en": "to spend"
  },
  "pedir": {
   "fr": "pedir",
@@ -102,6 +118,10 @@
  "tener": {
   "fr": "tener",
   "en": "to have"
+ },
+ "usar": {
+  "fr": "usar",
+  "en": "to use"
  },
  "vender": {
   "fr": "vender",

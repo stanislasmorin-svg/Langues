@@ -1507,5 +1507,311 @@
    "quote": "El sol es la moneda de Perú.",
    "quote_en": "The sol is the currency of Peru."
   }
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Más horas en los colegios de Bogotá",
+  "title_en": "More hours in Bogotá's schools",
+  "source": {
+   "name": "RTVC Noticias",
+   "url": "https://www.rtvcnoticias.com/actualidad/educacion/bogota-establece-jornada-unica-escolar-de-ocho-horas-en-colegios-oficiales"
+  },
+  "paragraphs": [
+   "En Colombia, Bogotá **anuncia** (announces) un **plan** (plan) **nuevo** (new) para sus **colegios** (schools) públicos. Es la **jornada** (school day) **única** (single) de ocho **horas** (hours). Los **estudiantes** (students) **van a pasar** (are going to spend) más **tiempo** (time) en el colegio. La **ciudad** (city) **firmó** (signed) un **decreto** (decree) el 10 de diciembre.",
+   "Hoy, 271 colegios públicos **usan** (use) este **modelo** (model). En 2019, solo el 16,9 % de los **alumnos** (pupils) **estudiaba** (studied) así. Ahora es el 28,8 %. Para 2027, la ciudad **quiere** (wants) 30.000 **cupos** (places) nuevos.",
+   "¿Qué **hacen** (do) los **niños** (children) en las horas extra? **Pueden** (they can) **aprender** (learn) **arte** (art), **deporte** (sports), **tecnología** (technology) e **idiomas** (languages) **extranjeros** (foreign).",
+   "El **cambio** (change) no es **rápido** (fast). Los colegios con jornada única **tienen** (have) dos **años** (years) para el cambio. Los otros colegios tienen hasta diez años. El decreto no **cambia** (changes) las horas de los **profesores** (teachers). La ciudad **hizo** (made) el plan con directores y profesores.",
+   "Y tú, ¿**te gustaría** (would you like) pasar ocho horas en el colegio?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, Bogotá is announcing a new plan for its public schools. It is the single eight-hour school day. Students are going to spend more time at school. The city signed a decree on December 10.",
+   "Today, 271 public schools use this model. In 2019, only 16.9% of pupils studied this way. Now it is 28.8%. For 2027, the city wants 30,000 new places.",
+   "What do the children do in the extra hours? They can learn art, sports, technology and foreign languages.",
+   "The change is not fast. Schools with a single school day have two years for the change. The other schools have up to ten years. The decree does not change teachers' hours. The city made the plan with principals and teachers.",
+   "And you, would you like to spend eight hours at school?"
+  ],
+  "lemma": {
+   "van a pasar": "pasar",
+   "firmó": "firmar",
+   "usan": "usar",
+   "quiere": "querer",
+   "hacen": "hacer",
+   "Pueden": "poder",
+   "aprender": "aprender",
+   "tienen": "tener"
+  },
+  "examples": {
+   "colegios": [
+    [
+     "Los colegios abren en febrero.",
+     "Schools open in February."
+    ],
+    [
+     "En mi barrio hay dos colegios.",
+     "There are two schools in my neighborhood."
+    ]
+   ],
+   "jornada": [
+    [
+     "La jornada empieza a las siete.",
+     "The school day starts at seven."
+    ],
+    [
+     "Hoy la jornada es muy larga.",
+     "Today the day is very long."
+    ]
+   ],
+   "horas": [
+    [
+     "Duermo ocho horas cada noche.",
+     "I sleep eight hours every night."
+    ],
+    [
+     "El viaje dura tres horas.",
+     "The trip takes three hours."
+    ]
+   ],
+   "estudiantes": [
+    [
+     "Los estudiantes comen en el patio.",
+     "The students eat in the yard."
+    ],
+    [
+     "Hay treinta estudiantes en mi clase.",
+     "There are thirty students in my class."
+    ]
+   ],
+   "van a pasar": [
+    [
+     "Ellos van a pasar la Navidad aquí.",
+     "They're going to spend Christmas here."
+    ],
+    [
+     "Paso las tardes con mi abuela.",
+     "I spend the afternoons with my grandma."
+    ]
+   ],
+   "tiempo": [
+    [
+     "No tengo tiempo para leer.",
+     "I don't have time to read."
+    ],
+    [
+     "Necesito más tiempo, por favor.",
+     "I need more time, please."
+    ]
+   ],
+   "ciudad": [
+    [
+     "Mi ciudad tiene un río grande.",
+     "My city has a big river."
+    ],
+    [
+     "Esta ciudad es muy bonita.",
+     "This city is very pretty."
+    ]
+   ],
+   "firmó": [
+    [
+     "Mi papá firmó el papel.",
+     "My dad signed the paper."
+    ],
+    [
+     "La profesora firma mi cuaderno.",
+     "The teacher signs my notebook."
+    ]
+   ],
+   "usan": [
+    [
+     "Mis amigos usan mucho el celular.",
+     "My friends use their phones a lot."
+    ],
+    [
+     "Uso la computadora para trabajar.",
+     "I use the computer for work."
+    ]
+   ],
+   "quiere": [
+    [
+     "Mi hermana quiere un perro.",
+     "My sister wants a dog."
+    ],
+    [
+     "¿Quieres un jugo de mango?",
+     "Do you want a mango juice?"
+    ]
+   ],
+   "cupos": [
+    [
+     "Ya no hay cupos en ese colegio.",
+     "There are no places left at that school."
+    ],
+    [
+     "El curso tiene veinte cupos.",
+     "The course has twenty places."
+    ]
+   ],
+   "hacen": [
+    [
+     "¿Qué hacen tus hijos los sábados?",
+     "What do your kids do on Saturdays?"
+    ],
+    [
+     "Hago la tarea después de comer.",
+     "I do my homework after eating."
+    ]
+   ],
+   "Pueden": [
+    [
+     "Pueden entrar, la puerta está abierta.",
+     "You can come in, the door is open."
+    ],
+    [
+     "Puedo manejar el carro de mi mamá.",
+     "I can drive my mom's car."
+    ]
+   ],
+   "aprender": [
+    [
+     "Quiero aprender a nadar.",
+     "I want to learn to swim."
+    ],
+    [
+     "Aprendo inglés en la escuela.",
+     "I'm learning English at school."
+    ]
+   ],
+   "idiomas": [
+    [
+     "Mi primo habla tres idiomas.",
+     "My cousin speaks three languages."
+    ],
+    [
+     "Me gusta aprender idiomas.",
+     "I like learning languages."
+    ]
+   ],
+   "cambio": [
+    [
+     "Este cambio es muy bueno.",
+     "This change is really good."
+    ],
+    [
+     "Hay un cambio en el horario.",
+     "There's a change in the schedule."
+    ]
+   ],
+   "rápido": [
+    [
+     "Mi perro corre muy rápido.",
+     "My dog runs really fast."
+    ],
+    [
+     "El bus es más rápido.",
+     "The bus is faster."
+    ]
+   ],
+   "tienen": [
+    [
+     "Ellos tienen una casa grande.",
+     "They have a big house."
+    ],
+    [
+     "Tengo dos hermanos menores.",
+     "I have two younger brothers."
+    ]
+   ],
+   "profesores": [
+    [
+     "Los profesores llegan muy temprano.",
+     "The teachers arrive very early."
+    ],
+    [
+     "Mis profesores son muy amables.",
+     "My teachers are very kind."
+    ]
+   ],
+   "años": [
+    [
+     "Mi hija tiene ocho años.",
+     "My daughter is eight years old."
+    ],
+    [
+     "Vivo aquí desde hace cinco años.",
+     "I've lived here for five years."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "cupos",
+    "gr": "cupos",
+    "en": "places (at a school)",
+    "fr": ""
+   },
+   {
+    "word": "idiomas",
+    "gr": "idiomas",
+    "en": "languages",
+    "fr": ""
+   },
+   {
+    "word": "firmó",
+    "gr": "firmar",
+    "en": "to sign",
+    "fr": ""
+   },
+   {
+    "word": "quiere",
+    "gr": "querer",
+    "en": "to want",
+    "fr": ""
+   },
+   {
+    "word": "Pueden",
+    "gr": "poder",
+    "en": "to be able to",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuántas horas tiene la jornada única?",
+    "choices": [
+     "Ocho horas",
+     "Ochenta horas",
+     "Ocho minutos y un helado"
+    ],
+    "quote": "Es la jornada única de ocho horas.",
+    "quote_en": "It is the single eight-hour school day."
+   },
+   {
+    "q": "¿Cuántos cupos nuevos quiere la ciudad para 2027?",
+    "choices": [
+     "30.000 cupos",
+     "Tres cupos",
+     "Un cupo en la luna"
+    ],
+    "quote": "Para 2027, la ciudad quiere 30.000 cupos nuevos.",
+    "quote_en": "For 2027, the city wants 30,000 new places."
+   },
+   {
+    "q": "¿Qué pueden aprender los niños en las horas extra?",
+    "choices": [
+     "Arte, deporte, tecnología e idiomas",
+     "A volar como los pájaros",
+     "A cocinar papas en la luna"
+    ],
+    "quote": "Pueden aprender arte, deporte, tecnología e idiomas extranjeros.",
+    "quote_en": "They can learn art, sports, technology and foreign languages."
+   }
+  ],
+  "bonus": {
+   "q": "¿El plan es para los colegios públicos?",
+   "q_en": "Is the plan for public schools?",
+   "answer": "yes",
+   "quote": "En Colombia, Bogotá anuncia un plan nuevo para sus colegios públicos.",
+   "quote_en": "In Colombia, Bogotá is announcing a new plan for its public schools."
+  }
  }
 ]
