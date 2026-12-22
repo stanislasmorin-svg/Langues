@@ -19241,5 +19241,391 @@
    "quote": "La mozzarella di bufala è terza.",
    "quote_en": "Buffalo mozzarella is third."
   }
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Antonio Meucci e la voce nel filo (1/2)",
+  "title_fr": "Antonio Meucci et la voix dans le fil (1/2)",
+  "title_en": "Antonio Meucci and the voice in the wire (1/2)",
+  "source": {
+   "name": "Treccani – Dizionario Biografico degli Italiani",
+   "url": "https://www.treccani.it/enciclopedia/antonio-meucci_(Dizionario-Biografico)/"
+  },
+  "paragraphs": [
+   "Antonio Meucci **nasce** (is born) a Firenze nel 1808. Da **ragazzo** (boy) **studia** (studies) arte, ma **ama** (loves) anche la scienza. Poi **lavora** (works) al Teatro della Pergola. Lì **costruisce** (builds) un **tubo** (tube) per **parlare** (to talk) con gli **operai** (workers) in **alto** (up high), a 20 metri.",
+   "Nel 1834 **sposa** (marries) Ester. Anche lei lavora al teatro: **prepara** (prepares) i **vestiti** (costumes) per gli **attori** (actors). La polizia non lascia in **pace** (peace) Antonio. Così, nel 1835, la **coppia** (couple) **parte** (leaves) per Cuba, con una **compagnia** (company) d'opera.",
+   "All'Avana, Meucci lavora al grande Teatro Tacón. Nel tempo **libero** (free) studia l'elettricità. Nel 1849 **cura** (treats) un **uomo** (man) **malato** (sick). L'uomo **tiene** (holds) in **bocca** (mouth) un **pezzo** (piece) di **rame** (copper). Meucci è in un'altra **stanza** (room). Quando l'uomo **grida** (shouts), Meucci **sente** (hears) la sua **voce** (voice) nel **filo** (wire)!",
+   "È un piccolo risultato, ma Meucci **capisce** (understands) una cosa: la voce **può** (can) **viaggiare** (travel) con l'elettricità. Nel 1850 Antonio ed Ester **lasciano** (leave) Cuba e **vanno** (go) a New York."
+  ],
+  "paragraphs_en": [
+   "Antonio Meucci is born in Florence in 1808. As a boy he studies art, but he also loves science. Then he works at the Teatro della Pergola. There he builds a tube to talk with the workers up high, 20 metres up.",
+   "In 1834 he marries Ester. She works at the theatre too: she prepares the costumes for the actors. The police do not leave Antonio in peace. So, in 1835, the couple leaves for Cuba with an opera company.",
+   "In Havana, Meucci works at the big Teatro Tacón. In his free time he studies electricity. In 1849 he treats a sick man. The man holds a piece of copper in his mouth. Meucci is in another room. When the man shouts, Meucci hears his voice in the wire!",
+   "It is a small result, but Meucci understands one thing: the voice can travel with electricity. In 1850 Antonio and Ester leave Cuba and go to New York."
+  ],
+  "fr": {
+   "nasce": "naît",
+   "ragazzo": "garçon",
+   "studia": "étudie",
+   "ama": "aime",
+   "lavora": "travaille",
+   "costruisce": "construit",
+   "tubo": "tube",
+   "parlare": "parler",
+   "operai": "ouvriers",
+   "alto": "en haut",
+   "sposa": "épouse",
+   "prepara": "prépare",
+   "vestiti": "costumes, vêtements",
+   "attori": "acteurs",
+   "pace": "paix",
+   "coppia": "couple",
+   "parte": "part",
+   "compagnia": "troupe, compagnie",
+   "libero": "libre",
+   "cura": "soigne",
+   "uomo": "homme",
+   "malato": "malade",
+   "tiene": "tient",
+   "bocca": "bouche",
+   "pezzo": "morceau",
+   "rame": "cuivre",
+   "stanza": "pièce, chambre",
+   "grida": "crie",
+   "sente": "entend",
+   "voce": "voix",
+   "filo": "fil",
+   "capisce": "comprend",
+   "può": "peut",
+   "viaggiare": "voyager",
+   "lasciano": "quittent",
+   "vanno": "vont"
+  },
+  "lemma": {
+   "studia": "studiare",
+   "costruisce": "costruire",
+   "sposa": "sposare",
+   "prepara": "preparare",
+   "parte": "partire",
+   "cura": "curare",
+   "tiene": "tenere",
+   "grida": "gridare",
+   "sente": "sentire",
+   "capisce": "capire",
+   "lasciano": "lasciare"
+  },
+  "examples": {
+   "ragazzo": [
+    [
+     "Quel ragazzo lavora al bar.",
+     "That boy works at the café.",
+     "Ce garçon travaille au café."
+    ],
+    [
+     "Il ragazzo aspetta l'autobus.",
+     "The boy is waiting for the bus.",
+     "Le garçon attend le bus."
+    ]
+   ],
+   "studia": [
+    [
+     "Mia sorella studia a Bologna.",
+     "My sister studies in Bologna.",
+     "Ma sœur fait ses études à Bologne."
+    ],
+    [
+     "Io studio l'italiano ogni sera.",
+     "I study Italian every evening.",
+     "J'étudie l'italien tous les soirs."
+    ]
+   ],
+   "costruisce": [
+    [
+     "Mio nonno costruisce una casetta di legno.",
+     "My grandfather is building a little wooden house.",
+     "Mon grand-père construit une cabane en bois."
+    ],
+    [
+     "Io costruisco un mobile con mio figlio.",
+     "I'm building a piece of furniture with my son.",
+     "Je fabrique un meuble avec mon fils."
+    ]
+   ],
+   "operai": [
+    [
+     "Gli operai lavorano in strada.",
+     "The workers are working in the street.",
+     "Les ouvriers travaillent dans la rue."
+    ],
+    [
+     "Gli operai arrivano alle sette.",
+     "The workers arrive at seven.",
+     "Les ouvriers arrivent à sept heures."
+    ]
+   ],
+   "sposa": [
+    [
+     "Marco sposa Giulia a maggio.",
+     "Marco is marrying Giulia in May.",
+     "Marco épouse Giulia en mai."
+    ],
+    [
+     "Io sposo Anna l'anno prossimo.",
+     "I'm marrying Anna next year.",
+     "J'épouse Anna l'année prochaine."
+    ]
+   ],
+   "prepara": [
+    [
+     "La nonna prepara il caffè.",
+     "Grandma is making coffee.",
+     "Mamie prépare le café."
+    ],
+    [
+     "Stasera io preparo la cena.",
+     "Tonight I'm making dinner.",
+     "Ce soir, c'est moi qui prépare le dîner."
+    ]
+   ],
+   "vestiti": [
+    [
+     "I vestiti sono nell'armadio.",
+     "The clothes are in the wardrobe.",
+     "Les vêtements sont dans l'armoire."
+    ],
+    [
+     "Compro vestiti nuovi per Natale.",
+     "I'm buying new clothes for Christmas.",
+     "J'achète de nouveaux vêtements pour Noël."
+    ]
+   ],
+   "coppia": [
+    [
+     "Una coppia balla in piazza.",
+     "A couple is dancing in the square.",
+     "Un couple danse sur la place."
+    ],
+    [
+     "La coppia accanto a noi è simpatica.",
+     "The couple next to us is nice.",
+     "Le couple à côté de nous est sympathique."
+    ]
+   ],
+   "parte": [
+    [
+     "Il treno parte alle otto.",
+     "The train leaves at eight.",
+     "Le train part à huit heures."
+    ],
+    [
+     "Domani io parto per Roma.",
+     "Tomorrow I leave for Rome.",
+     "Demain, je pars pour Rome."
+    ]
+   ],
+   "libero": [
+    [
+     "Sei libero stasera per cena?",
+     "Are you free for dinner tonight?",
+     "Tu es libre ce soir pour dîner ?"
+    ],
+    [
+     "Il bagno è libero adesso.",
+     "The bathroom is free now.",
+     "La salle de bain est libre maintenant."
+    ]
+   ],
+   "cura": [
+    [
+     "Il medico cura i bambini.",
+     "The doctor treats children.",
+     "Le médecin soigne les enfants."
+    ],
+    [
+     "Io curo le piante sul balcone.",
+     "I look after the plants on the balcony.",
+     "Je m'occupe des plantes sur le balcon."
+    ]
+   ],
+   "malato": [
+    [
+     "Oggi mio figlio è malato.",
+     "My son is sick today.",
+     "Aujourd'hui, mon fils est malade."
+    ],
+    [
+     "Il gatto è malato, andiamo dal veterinario.",
+     "The cat is sick, let's go to the vet.",
+     "Le chat est malade, allons chez le vétérinaire."
+    ]
+   ],
+   "tiene": [
+    [
+     "Lei tiene la borsa in mano.",
+     "She holds her bag in her hand.",
+     "Elle tient son sac à la main."
+    ],
+    [
+     "Io tengo il bambino per mano.",
+     "I hold the child by the hand.",
+     "Je tiens l'enfant par la main."
+    ]
+   ],
+   "bocca": [
+    [
+     "Non parlare con la bocca piena!",
+     "Don't talk with your mouth full!",
+     "Ne parle pas la bouche pleine !"
+    ],
+    [
+     "Ho un sapore strano in bocca.",
+     "I have a strange taste in my mouth.",
+     "J'ai un goût bizarre dans la bouche."
+    ]
+   ],
+   "stanza": [
+    [
+     "La mia stanza è piccola.",
+     "My room is small.",
+     "Ma chambre est petite."
+    ],
+    [
+     "Questa stanza ha una bella finestra.",
+     "This room has a lovely window.",
+     "Cette pièce a une belle fenêtre."
+    ]
+   ],
+   "grida": [
+    [
+     "Il bambino grida nel parco.",
+     "The child is shouting in the park.",
+     "L'enfant crie dans le parc."
+    ],
+    [
+     "Io non grido mai con i miei figli.",
+     "I never shout at my children.",
+     "Je ne crie jamais sur mes enfants."
+    ]
+   ],
+   "sente": [
+    [
+     "Il nonno non sente bene il telefono.",
+     "Grandpa can't hear the phone well.",
+     "Papi n'entend pas bien le téléphone."
+    ],
+    [
+     "Io sento la musica dei vicini.",
+     "I can hear the neighbours' music.",
+     "J'entends la musique des voisins."
+    ]
+   ],
+   "voce": [
+    [
+     "Hai proprio una bella voce!",
+     "You have a really lovely voice!",
+     "Tu as vraiment une belle voix !"
+    ],
+    [
+     "Parla a voce bassa, per favore.",
+     "Speak quietly, please.",
+     "Parle à voix basse, s'il te plaît."
+    ]
+   ],
+   "capisce": [
+    [
+     "Lui capisce bene l'inglese.",
+     "He understands English well.",
+     "Il comprend bien l'anglais."
+    ],
+    [
+     "Scusa, non capisco la domanda.",
+     "Sorry, I don't understand the question.",
+     "Désolé, je ne comprends pas la question."
+    ]
+   ],
+   "lasciano": [
+    [
+     "I turisti lasciano le valigie in albergo.",
+     "The tourists leave their suitcases at the hotel.",
+     "Les touristes laissent leurs valises à l'hôtel."
+    ],
+    [
+     "Io lascio le chiavi sul tavolo.",
+     "I leave the keys on the table.",
+     "Je laisse les clés sur la table."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "tiene",
+    "gr": "tenere",
+    "en": "to hold",
+    "fr": "tenir"
+   },
+   {
+    "word": "grida",
+    "gr": "gridare",
+    "en": "to shout",
+    "fr": "crier"
+   },
+   {
+    "word": "sposa",
+    "gr": "sposare",
+    "en": "to marry",
+    "fr": "épouser"
+   },
+   {
+    "word": "stanza",
+    "gr": "stanza",
+    "en": "room",
+    "fr": "pièce, chambre"
+   },
+   {
+    "word": "malato",
+    "gr": "malato",
+    "en": "sick, ill",
+    "fr": "malade"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove lavora Meucci a Firenze?",
+    "choices": [
+     "Al Teatro della Pergola",
+     "In una pizzeria",
+     "Su una nave"
+    ],
+    "quote": "Poi lavora al Teatro della Pergola.",
+    "quote_en": "Then he works at the Teatro della Pergola."
+   },
+   {
+    "q": "In che anno la coppia parte per Cuba?",
+    "choices": [
+     "Nel 1835",
+     "Nel 2020",
+     "Nel 1500"
+    ],
+    "quote": "Così, nel 1835, la coppia parte per Cuba, con una compagnia d'opera.",
+    "quote_en": "So, in 1835, the couple leaves for Cuba with an opera company."
+   },
+   {
+    "q": "Che cosa tiene in bocca l'uomo malato?",
+    "choices": [
+     "Un pezzo di rame",
+     "Un gelato",
+     "Una matita"
+    ],
+    "quote": "L'uomo tiene in bocca un pezzo di rame.",
+    "quote_en": "The man holds a piece of copper in his mouth."
+   }
+  ],
+  "bonus": {
+   "q": "Nel 1850 Antonio ed Ester vanno a New York?",
+   "q_en": "In 1850, do Antonio and Ester go to New York?",
+   "answer": "yes",
+   "quote": "Nel 1850 Antonio ed Ester lasciano Cuba e vanno a New York.",
+   "quote_en": "In 1850 Antonio and Ester leave Cuba and go to New York."
+  }
  }
 ]

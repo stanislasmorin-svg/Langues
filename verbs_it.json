@@ -139,6 +139,10 @@
   "fr": "grandir",
   "en": "to grow up"
  },
+ "curare": {
+  "fr": "soigner",
+  "en": "to treat, to look after"
+ },
  "dare": {
   "fr": "donner",
   "en": "to give"
@@ -210,6 +214,10 @@
  "giudicare": {
   "fr": "juger",
   "en": "to judge"
+ },
+ "gridare": {
+  "fr": "crier",
+  "en": "to shout"
  },
  "guadagnare": {
   "fr": "gagner",
@@ -510,6 +518,10 @@
  "sembrare": {
   "fr": "sembler",
   "en": "to seem"
+ },
+ "sentire": {
+  "fr": "entendre, sentir",
+  "en": "to hear, to feel"
  },
  "sentirsi": {
   "fr": "se sentir",

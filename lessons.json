@@ -29514,5 +29514,1146 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/now/greece/reuters-i-akribeia-stin-energeia-htypa-ti-sibiria-tis-elladas"
+  },
+  "title": "Η «Σιβηρία της Ελλάδας» κρυώνει",
+  "title_fr": "La « Sibérie de la Grèce » a froid",
+  "title_en": "The “Siberia of Greece” is cold",
+  "paragraphs": [
+   "Το Κάτω Νευροκόπι είναι μια **μικρή** (small) **πόλη** (town) στα **βουνά** (mountains) της βόρειας Ελλάδας. Οι **άνθρωποι** (people) το λένε «Σιβηρία της Ελλάδας». Τον **χειμώνα** (winter) κάνει πολύ **κρύο** (cold). Το **βράδυ** (evening) η θερμοκρασία πέφτει κάτω από το μηδέν.",
+   "Η πόλη δεν έχει φυσικό αέριο. Γι' αυτό οι **οικογένειες** (families) **ζεσταίνονται** (keep warm) με **πετρέλαιο** (heating oil) ή με **ξύλα** (firewood). Αυτό **κοστίζει** (costs) πολλά **χρήματα** (money). Κάποια **σπίτια** (homes) **θα πληρώσουν** (will pay) **περίπου** (about) 6.000 ευρώ αυτόν τον χειμώνα. Είναι οι **μισθοί** (wages) τεσσάρων **μηνών** (months)! Στην Ευρώπη, ένα σπίτι πληρώνει **λιγότερο** (less) από 1.000 ευρώ.",
+   "Το **κράτος** (state) **δίνει** (gives) ένα **επίδομα** (allowance) για τη θέρμανση. Τα λεφτά **εξαρτώνται** (depend) από το κρύο σε κάθε **περιοχή** (area). Όμως για το Νευροκόπι **μετράνε** (they measure) τη θερμοκρασία σε ένα άλλο μέρος. Είναι 150 χιλιόμετρα μακριά, σε ένα πιο **ζεστό** (warm) μέρος. Ο **δήμαρχος** (mayor) λέει ότι έτσι το επίδομα μπορεί να γίνει μισό. Οι **κάτοικοι** (residents) είναι **θυμωμένοι** (angry).",
+   "Το **υπουργείο** (ministry) Ενέργειας **ξέρει** (knows) το πρόβλημα. Λέει ότι **μαζεύει** (is collecting) **στοιχεία** (data) για το κρύο στην περιοχή. Ο δήμος μπορεί **να κόψει** (to cut) στο μισό τη **βοήθεια** (help) σε **φαγητό** (food) για τις φτωχές οικογένειες."
+  ],
+  "paragraphs_en": [
+   "Kato Nevrokopi is a small town in the mountains of northern Greece. People call it the “Siberia of Greece”. In winter it is very cold. In the evening the temperature falls below zero.",
+   "The town has no natural gas. That is why families keep warm with heating oil or with firewood. This costs a lot of money. Some homes will pay about 6,000 euros this winter. That is four months of wages! In Europe, a home pays less than 1,000 euros.",
+   "The state gives an allowance for heating. The money depends on the cold in each area. But for Nevrokopi they measure the temperature in another place. It is 150 kilometres away, in a warmer place. The mayor says that this way the allowance could be cut in half. The residents are angry.",
+   "The Ministry of Energy knows about the problem. It says it is collecting data on the cold in the area. The town may cut food help for poor families in half."
+  ],
+  "fr": {
+   "μικρή": "petite",
+   "πόλη": "ville",
+   "βουνά": "montagnes",
+   "άνθρωποι": "gens",
+   "χειμώνα": "hiver",
+   "κρύο": "froid",
+   "βράδυ": "soir",
+   "οικογένειες": "familles",
+   "ζεσταίνονται": "se chauffent",
+   "πετρέλαιο": "fioul (de chauffage)",
+   "ξύλα": "bois (de chauffage)",
+   "κοστίζει": "coûte",
+   "χρήματα": "argent",
+   "σπίτια": "maisons, foyers",
+   "θα πληρώσουν": "ils paieront",
+   "περίπου": "environ",
+   "μισθοί": "salaires",
+   "μηνών": "mois",
+   "λιγότερο": "moins",
+   "κράτος": "État",
+   "δίνει": "donne",
+   "επίδομα": "allocation",
+   "εξαρτώνται": "dépendent",
+   "περιοχή": "région",
+   "μετράνε": "ils mesurent",
+   "ζεστό": "chaud",
+   "δήμαρχος": "maire",
+   "κάτοικοι": "habitants",
+   "θυμωμένοι": "en colère",
+   "υπουργείο": "ministère",
+   "ξέρει": "sait, connaît",
+   "μαζεύει": "rassemble, recueille",
+   "στοιχεία": "données",
+   "να κόψει": "couper",
+   "βοήθεια": "aide",
+   "φαγητό": "nourriture"
+  },
+  "lemma": {
+   "θα πληρώσουν": "πληρώνω",
+   "δίνει": "δίνω",
+   "ξέρει": "ξέρω",
+   "μαζεύει": "μαζεύω"
+  },
+  "examples": {
+   "μικρή": [
+    [
+     "Η κουζίνα μας είναι μικρή.",
+     "Our kitchen is small.",
+     "Notre cuisine est petite."
+    ],
+    [
+     "Έχω μια μικρή αδερφή.",
+     "I have a little sister.",
+     "J'ai une petite sœur."
+    ]
+   ],
+   "πόλη": [
+    [
+     "Η πόλη έχει πολλά καφέ.",
+     "The town has lots of cafés.",
+     "La ville a beaucoup de cafés."
+    ],
+    [
+     "Μένω σε μια μεγάλη πόλη.",
+     "I live in a big city.",
+     "J'habite dans une grande ville."
+    ]
+   ],
+   "βουνά": [
+    [
+     "Τα βουνά έχουν χιόνι.",
+     "The mountains have snow.",
+     "Il y a de la neige sur les montagnes."
+    ],
+    [
+     "Το Σάββατο πάμε στα βουνά.",
+     "On Saturday we're going to the mountains.",
+     "Samedi, on va à la montagne."
+    ]
+   ],
+   "χειμώνα": [
+    [
+     "Τον χειμώνα πίνω πολύ τσάι.",
+     "In winter I drink a lot of tea.",
+     "En hiver, je bois beaucoup de thé."
+    ],
+    [
+     "Τον χειμώνα φοράω κασκόλ.",
+     "In winter I wear a scarf.",
+     "En hiver, je porte une écharpe."
+    ]
+   ],
+   "κρύο": [
+    [
+     "Σήμερα κάνει πολύ κρύο.",
+     "It's very cold today.",
+     "Il fait très froid aujourd'hui."
+    ],
+    [
+     "Κλείσε το παράθυρο, έχει κρύο.",
+     "Close the window, it's cold.",
+     "Ferme la fenêtre, il fait froid."
+    ]
+   ],
+   "βράδυ": [
+    [
+     "Το βράδυ βλέπουμε ταινία.",
+     "In the evening we watch a film.",
+     "Le soir, on regarde un film."
+    ],
+    [
+     "Τι κάνεις αύριο το βράδυ;",
+     "What are you doing tomorrow evening?",
+     "Qu'est-ce que tu fais demain soir ?"
+    ]
+   ],
+   "οικογένειες": [
+    [
+     "Οι οικογένειες πάνε στο πάρκο.",
+     "Families go to the park.",
+     "Les familles vont au parc."
+    ],
+    [
+     "Πολλές οικογένειες μένουν εδώ.",
+     "Many families live here.",
+     "Beaucoup de familles habitent ici."
+    ]
+   ],
+   "χρήματα": [
+    [
+     "Δεν έχω χρήματα μαζί μου.",
+     "I don't have any money on me.",
+     "Je n'ai pas d'argent sur moi."
+    ],
+    [
+     "Τα χρήματα είναι στο πορτοφόλι.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "σπίτια": [
+    [
+     "Τα σπίτια εδώ είναι παλιά.",
+     "The houses here are old.",
+     "Les maisons ici sont anciennes."
+    ],
+    [
+     "Στο χωριό τα σπίτια είναι άσπρα.",
+     "In the village the houses are white.",
+     "Au village, les maisons sont blanches."
+    ]
+   ],
+   "θα πληρώσουν": [
+    [
+     "Οι φίλοι μου θα πληρώσουν τον καφέ.",
+     "My friends will pay for the coffee.",
+     "Mes amis paieront le café."
+    ],
+    [
+     "Πάντα πληρώνω με κάρτα.",
+     "I always pay by card.",
+     "Je paie toujours par carte."
+    ]
+   ],
+   "λιγότερο": [
+    [
+     "Τώρα δουλεύω λιγότερο από πριν.",
+     "Now I work less than before.",
+     "Maintenant, je travaille moins qu'avant."
+    ],
+    [
+     "Το λεωφορείο κοστίζει λιγότερο.",
+     "The bus costs less.",
+     "Le bus coûte moins cher."
+    ]
+   ],
+   "δίνει": [
+    [
+     "Ο σερβιτόρος μας δίνει το μενού.",
+     "The waiter gives us the menu.",
+     "Le serveur nous donne la carte."
+    ],
+    [
+     "Σου δίνω το κλειδί μου.",
+     "I'm giving you my key.",
+     "Je te donne ma clé."
+    ]
+   ],
+   "επίδομα": [
+    [
+     "Πήρα το επίδομα αυτόν τον μήνα.",
+     "I got the allowance this month.",
+     "J'ai reçu l'allocation ce mois-ci."
+    ],
+    [
+     "Το επίδομα έρχεται κάθε μήνα.",
+     "The allowance comes every month.",
+     "L'allocation arrive chaque mois."
+    ]
+   ],
+   "περιοχή": [
+    [
+     "Η περιοχή μας είναι ήσυχη.",
+     "Our area is quiet.",
+     "Notre quartier est calme."
+    ],
+    [
+     "Σε αυτή την περιοχή δεν έχει πάρκινγκ.",
+     "There's no parking in this area.",
+     "Dans ce quartier, il n'y a pas de parking."
+    ]
+   ],
+   "ζεστό": [
+    [
+     "Θέλω ένα ζεστό τσάι.",
+     "I want a hot tea.",
+     "Je voudrais un thé chaud."
+    ],
+    [
+     "Το σπίτι είναι ζεστό και ωραίο.",
+     "The house is warm and nice.",
+     "La maison est chaude et agréable."
+    ]
+   ],
+   "κάτοικοι": [
+    [
+     "Οι κάτοικοι θέλουν νέο πάρκο.",
+     "The residents want a new park.",
+     "Les habitants veulent un nouveau parc."
+    ],
+    [
+     "Οι κάτοικοι του χωριού είναι φιλικοί.",
+     "The village's residents are friendly.",
+     "Les habitants du village sont sympathiques."
+    ]
+   ],
+   "θυμωμένοι": [
+    [
+     "Οι οδηγοί είναι θυμωμένοι σήμερα.",
+     "The drivers are angry today.",
+     "Les conducteurs sont en colère aujourd'hui."
+    ],
+    [
+     "Γιατί είστε θυμωμένοι μαζί μου;",
+     "Why are you angry with me?",
+     "Pourquoi êtes-vous fâchés contre moi ?"
+    ]
+   ],
+   "ξέρει": [
+    [
+     "Ο Νίκος ξέρει ένα καλό εστιατόριο.",
+     "Nikos knows a good restaurant.",
+     "Nikos connaît un bon restaurant."
+    ],
+    [
+     "Δεν ξέρω πού είναι ο σταθμός.",
+     "I don't know where the station is.",
+     "Je ne sais pas où est la gare."
+    ]
+   ],
+   "μαζεύει": [
+    [
+     "Η μαμά μαζεύει τα πιάτα.",
+     "Mum clears away the plates.",
+     "Maman ramasse les assiettes."
+    ],
+    [
+     "Κάθε βράδυ μαζεύω τα παιχνίδια.",
+     "Every evening I pick up the toys.",
+     "Chaque soir, je range les jouets."
+    ]
+   ],
+   "βοήθεια": [
+    [
+     "Χρειάζομαι βοήθεια με τις βαλίτσες.",
+     "I need help with the suitcases.",
+     "J'ai besoin d'aide avec les valises."
+    ],
+    [
+     "Ευχαριστώ πολύ για τη βοήθεια.",
+     "Thanks a lot for the help.",
+     "Merci beaucoup pour l'aide."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "θα πληρώσουν",
+    "gr": "πληρώνω",
+    "en": "to pay",
+    "fr": "payer"
+   },
+   {
+    "word": "επίδομα",
+    "gr": "επίδομα",
+    "en": "allowance, benefit",
+    "fr": "allocation"
+   },
+   {
+    "word": "μαζεύει",
+    "gr": "μαζεύω",
+    "en": "to collect, to gather",
+    "fr": "rassembler, ramasser"
+   },
+   {
+    "word": "θυμωμένοι",
+    "gr": "θυμωμένοι",
+    "en": "angry",
+    "fr": "en colère"
+   },
+   {
+    "word": "δίνει",
+    "gr": "δίνω",
+    "en": "to give",
+    "fr": "donner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσα θα πληρώσουν κάποια σπίτια αυτόν τον χειμώνα;",
+    "choices": [
+     "Περίπου 6.000 ευρώ",
+     "Δύο ευρώ",
+     "Ένα εκατομμύριο ευρώ"
+    ],
+    "quote": "Κάποια σπίτια θα πληρώσουν περίπου 6.000 ευρώ αυτόν τον χειμώνα.",
+    "quote_en": "Some homes will pay about 6,000 euros this winter."
+   },
+   {
+    "q": "Πόσο μακριά είναι το άλλο μέρος;",
+    "choices": [
+     "150 χιλιόμετρα",
+     "Δύο μέτρα",
+     "50.000 χιλιόμετρα"
+    ],
+    "quote": "Είναι 150 χιλιόμετρα μακριά, σε ένα πιο ζεστό μέρος.",
+    "quote_en": "It is 150 kilometres away, in a warmer place."
+   },
+   {
+    "q": "Με τι ζεσταίνονται οι οικογένειες;",
+    "choices": [
+     "Με πετρέλαιο ή ξύλα",
+     "Με παγωτό",
+     "Με χιόνι"
+    ],
+    "quote": "Γι' αυτό οι οικογένειες ζεσταίνονται με πετρέλαιο ή με ξύλα.",
+    "quote_en": "That is why families keep warm with heating oil or with firewood."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Η πόλη έχει φυσικό αέριο;",
+    "q_en": "Does the town have natural gas?",
+    "answer": "no",
+    "quote": "Η πόλη δεν έχει φυσικό αέριο.",
+    "quote_en": "The town has no natural gas."
+   },
+   {
+    "q": "Τον χειμώνα κάνει πολύ κρύο εκεί;",
+    "q_en": "Is it very cold there in winter?",
+    "answer": "yes",
+    "quote": "Τον χειμώνα κάνει πολύ κρύο.",
+    "quote_en": "In winter it is very cold."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Πολύ κρύο στο Νευροκόπι",
+    "title_fr": "Très froid à Nevrokopi",
+    "title_en": "Very cold in Nevrokopi",
+    "paragraphs": [
+     "Το Κάτω Νευροκόπι είναι μια **μικρή** (small) **πόλη** (town). Είναι **ψηλά** (high up) στα **βουνά** (mountains). Τον **χειμώνα** (winter) έχει πολύ **κρύο** (cold) και **χιόνι** (snow). Το λένε «Σιβηρία της Ελλάδας».",
+     "Η πόλη δεν έχει **αέριο** (gas) για τα **σπίτια** (houses). Οι **άνθρωποι** (people) **καίνε** (burn) **ξύλα** (wood) ή **πετρέλαιο** (heating oil). Είναι πολύ **ακριβά** (expensive). Κάποιες **οικογένειες** (families) **θα πληρώσουν** (will pay) 6.000 ευρώ! Αυτά είναι τα **λεφτά** (money) από τέσσερις **μήνες** (months) **δουλειάς** (of work).",
+     "Το **κράτος** (state) **βοηθάει** (helps) με ένα **επίδομα** (allowance). Αλλά **μετράει** (it measures) το κρύο σε ένα άλλο **μέρος** (place). Αυτό το μέρος είναι πιο **ζεστό** (warm). Έτσι το Νευροκόπι ίσως **πάρει** (get) μόνο τα **μισά** (half). Ο **δήμαρχος** (mayor) είναι **θυμωμένος** (angry). Και ο **κόσμος** (people) είναι θυμωμένος.",
+     "Το **υπουργείο** (ministry) **λέει** (says): «**Ξέρουμε** (we know) το πρόβλημα». **Τώρα** (now) **ψάχνει** (it is looking for) **στοιχεία** (information) για το κρύο εκεί."
+    ],
+    "paragraphs_en": [
+     "Kato Nevrokopi is a small town. It is high up in the mountains. In winter there is a lot of cold and snow. People call it the “Siberia of Greece”.",
+     "The town has no gas for the houses. People burn wood or heating oil. They are very expensive. Some families will pay 6,000 euros! That is the money from four months of work.",
+     "The state helps with an allowance. But it measures the cold in another place. That place is warmer. So Nevrokopi may get only half. The mayor is angry. And people are angry too.",
+     "The ministry says: “We know about the problem.” Now it is looking for information about the cold there."
+    ],
+    "fr": {
+     "μικρή": "petite",
+     "πόλη": "ville",
+     "ψηλά": "en hauteur",
+     "βουνά": "montagnes",
+     "χειμώνα": "hiver",
+     "κρύο": "froid",
+     "χιόνι": "neige",
+     "αέριο": "gaz",
+     "σπίτια": "maisons",
+     "άνθρωποι": "gens",
+     "καίνε": "ils brûlent",
+     "ξύλα": "bois",
+     "πετρέλαιο": "fioul (de chauffage)",
+     "ακριβά": "chers",
+     "οικογένειες": "familles",
+     "θα πληρώσουν": "ils paieront",
+     "λεφτά": "argent",
+     "μήνες": "mois",
+     "δουλειάς": "de travail",
+     "κράτος": "État",
+     "βοηθάει": "aide",
+     "επίδομα": "allocation",
+     "μετράει": "il mesure",
+     "μέρος": "endroit",
+     "ζεστό": "chaud",
+     "πάρει": "reçoive",
+     "μισά": "moitié",
+     "δήμαρχος": "maire",
+     "θυμωμένος": "en colère",
+     "κόσμος": "gens, monde",
+     "υπουργείο": "ministère",
+     "λέει": "dit",
+     "Ξέρουμε": "nous savons",
+     "Τώρα": "maintenant",
+     "ψάχνει": "cherche",
+     "στοιχεία": "informations, données"
+    },
+    "lemma": {
+     "καίνε": "καίω",
+     "θα πληρώσουν": "πληρώνω",
+     "βοηθάει": "βοηθάω",
+     "Ξέρουμε": "ξέρω",
+     "ψάχνει": "ψάχνω"
+    },
+    "examples": {
+     "μικρή": [
+      [
+       "Θέλω μια μικρή σαλάτα.",
+       "I'd like a small salad.",
+       "Je voudrais une petite salade."
+      ],
+      [
+       "Η μικρή μου κόρη πάει σχολείο.",
+       "My little daughter goes to school.",
+       "Ma petite fille va à l'école."
+      ]
+     ],
+     "πόλη": [
+      [
+       "Η πόλη είναι γεμάτη κόσμο.",
+       "The town is full of people.",
+       "La ville est pleine de monde."
+      ],
+      [
+       "Ποια πόλη σου αρέσει πιο πολύ;",
+       "Which city do you like best?",
+       "Quelle ville préfères-tu ?"
+      ]
+     ],
+     "βουνά": [
+      [
+       "Μου αρέσουν πολύ τα βουνά.",
+       "I really like the mountains.",
+       "J'aime beaucoup la montagne."
+      ],
+      [
+       "Τα βουνά είναι πολύ ψηλά.",
+       "The mountains are very high.",
+       "Les montagnes sont très hautes."
+      ]
+     ],
+     "χειμώνα": [
+      [
+       "Τον χειμώνα βρέχει πολύ.",
+       "In winter it rains a lot.",
+       "En hiver, il pleut beaucoup."
+      ],
+      [
+       "Τον χειμώνα τρώμε σούπα.",
+       "In winter we eat soup.",
+       "En hiver, on mange de la soupe."
+      ]
+     ],
+     "κρύο": [
+      [
+       "Έχει κρύο έξω, πάρε ζακέτα.",
+       "It's cold outside, take a cardigan.",
+       "Il fait froid dehors, prends un gilet."
+      ],
+      [
+       "Κάνει κρύο στο γραφείο.",
+       "It's cold in the office.",
+       "Il fait froid au bureau."
+      ]
+     ],
+     "χιόνι": [
+      [
+       "Τα παιδιά παίζουν στο χιόνι.",
+       "The children are playing in the snow.",
+       "Les enfants jouent dans la neige."
+      ],
+      [
+       "Σήμερα έχει χιόνι στην Αθήνα!",
+       "There's snow in Athens today!",
+       "Aujourd'hui, il y a de la neige à Athènes !"
+      ]
+     ],
+     "σπίτια": [
+      [
+       "Τα σπίτια στο νησί είναι μικρά.",
+       "The houses on the island are small.",
+       "Les maisons sur l'île sont petites."
+      ],
+      [
+       "Τα σπίτια έχουν μεγάλα μπαλκόνια.",
+       "The houses have big balconies.",
+       "Les maisons ont de grands balcons."
+      ]
+     ],
+     "άνθρωποι": [
+      [
+       "Οι άνθρωποι εδώ είναι ευγενικοί.",
+       "People here are polite.",
+       "Les gens ici sont polis."
+      ],
+      [
+       "Πολλοί άνθρωποι περιμένουν το λεωφορείο.",
+       "Many people are waiting for the bus.",
+       "Beaucoup de gens attendent le bus."
+      ]
+     ],
+     "καίνε": [
+      [
+       "Το βράδυ καίνε ξύλα στο τζάκι.",
+       "In the evening they burn wood in the fireplace.",
+       "Le soir, ils brûlent du bois dans la cheminée."
+      ],
+      [
+       "Στο τζάκι καίω μόνο ξύλα.",
+       "I only burn wood in the fireplace.",
+       "Dans la cheminée, je ne brûle que du bois."
+      ]
+     ],
+     "ξύλα": [
+      [
+       "Φέρε ξύλα για το τζάκι.",
+       "Bring wood for the fireplace.",
+       "Apporte du bois pour la cheminée."
+      ],
+      [
+       "Τα ξύλα είναι στην αυλή.",
+       "The wood is in the yard.",
+       "Le bois est dans la cour."
+      ]
+     ],
+     "ακριβά": [
+      [
+       "Τα φρούτα είναι ακριβά φέτος.",
+       "Fruit is expensive this year.",
+       "Les fruits sont chers cette année."
+      ],
+      [
+       "Αυτά τα παπούτσια είναι ακριβά.",
+       "These shoes are expensive.",
+       "Ces chaussures sont chères."
+      ]
+     ],
+     "οικογένειες": [
+      [
+       "Οι οικογένειες τρώνε μαζί την Κυριακή.",
+       "Families eat together on Sunday.",
+       "Les familles mangent ensemble le dimanche."
+      ],
+      [
+       "Εδώ μένουν πολλές οικογένειες.",
+       "Many families live here.",
+       "Beaucoup de familles habitent ici."
+      ]
+     ],
+     "θα πληρώσουν": [
+      [
+       "Οι γονείς θα πληρώσουν το νοίκι.",
+       "The parents will pay the rent.",
+       "Les parents paieront le loyer."
+      ],
+      [
+       "Σήμερα πληρώνω εγώ τον λογαριασμό.",
+       "Today I'm paying the bill.",
+       "Aujourd'hui, c'est moi qui paie l'addition."
+      ]
+     ],
+     "λεφτά": [
+      [
+       "Δεν έχω λεφτά για ταξί.",
+       "I don't have money for a taxi.",
+       "Je n'ai pas d'argent pour un taxi."
+      ],
+      [
+       "Τα λεφτά δεν φτάνουν.",
+       "The money isn't enough.",
+       "L'argent ne suffit pas."
+      ]
+     ],
+     "βοηθάει": [
+      [
+       "Ο αδερφός μου με βοηθάει πάντα.",
+       "My brother always helps me.",
+       "Mon frère m'aide toujours."
+      ],
+      [
+       "Συχνά βοηθάω τη γιαγιά μου.",
+       "I often help my grandmother.",
+       "J'aide souvent ma grand-mère."
+      ]
+     ],
+     "ζεστό": [
+      [
+       "Το ψωμί είναι ακόμα ζεστό.",
+       "The bread is still warm.",
+       "Le pain est encore chaud."
+      ],
+      [
+       "Θέλω ένα ζεστό μπάνιο.",
+       "I want a hot bath.",
+       "Je veux un bain chaud."
+      ]
+     ],
+     "μέρος": [
+      [
+       "Αυτό το μέρος είναι πολύ ωραίο.",
+       "This place is very nice.",
+       "Cet endroit est très beau."
+      ],
+      [
+       "Ξέρεις ένα ήσυχο μέρος για καφέ;",
+       "Do you know a quiet place for coffee?",
+       "Tu connais un endroit calme pour un café ?"
+      ]
+     ],
+     "θυμωμένος": [
+      [
+       "Ο πατέρας μου είναι θυμωμένος.",
+       "My father is angry.",
+       "Mon père est en colère."
+      ],
+      [
+       "Γιατί είσαι θυμωμένος σήμερα;",
+       "Why are you angry today?",
+       "Pourquoi es-tu en colère aujourd'hui ?"
+      ]
+     ],
+     "Ξέρουμε": [
+      [
+       "Ξέρουμε ένα καλό ταβερνάκι.",
+       "We know a good little taverna.",
+       "On connaît une bonne petite taverne."
+      ],
+      [
+       "Δεν ξέρω την απάντηση.",
+       "I don't know the answer.",
+       "Je ne connais pas la réponse."
+      ]
+     ],
+     "ψάχνει": [
+      [
+       "Η Μαρία ψάχνει τα κλειδιά της.",
+       "Maria is looking for her keys.",
+       "Maria cherche ses clés."
+      ],
+      [
+       "Ακόμα ψάχνω το κινητό μου.",
+       "I'm still looking for my phone.",
+       "Je cherche encore mon portable."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "θα πληρώσουν",
+      "gr": "πληρώνω",
+      "en": "to pay",
+      "fr": "payer"
+     },
+     {
+      "word": "καίνε",
+      "gr": "καίω",
+      "en": "to burn",
+      "fr": "brûler"
+     },
+     {
+      "word": "ψάχνει",
+      "gr": "ψάχνω",
+      "en": "to look for",
+      "fr": "chercher"
+     },
+     {
+      "word": "ξύλα",
+      "gr": "ξύλα",
+      "en": "wood, firewood",
+      "fr": "bois (de chauffage)"
+     },
+     {
+      "word": "θυμωμένος",
+      "gr": "θυμωμένος",
+      "en": "angry",
+      "fr": "en colère"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι έχει το Νευροκόπι τον χειμώνα;",
+      "choices": [
+       "Κρύο και χιόνι",
+       "Πολλή ζέστη",
+       "Ήλιο και άμμο"
+      ],
+      "quote": "Τον χειμώνα έχει πολύ κρύο και χιόνι.",
+      "quote_en": "In winter there is a lot of cold and snow."
+     },
+     {
+      "q": "Πόσα θα πληρώσουν κάποιες οικογένειες;",
+      "choices": [
+       "6.000 ευρώ",
+       "10 ευρώ",
+       "Ένα ευρώ"
+      ],
+      "quote": "Κάποιες οικογένειες θα πληρώσουν 6.000 ευρώ!",
+      "quote_en": "Some families will pay 6,000 euros!"
+     },
+     {
+      "q": "Ποιος είναι θυμωμένος;",
+      "choices": [
+       "Ο δήμαρχος",
+       "Το χιόνι",
+       "Ένα ψάρι"
+      ],
+      "quote": "Ο δήμαρχος είναι θυμωμένος.",
+      "quote_en": "The mayor is angry."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Τα ξύλα και το πετρέλαιο είναι φτηνά;",
+      "q_en": "Are wood and heating oil cheap?",
+      "answer": "no",
+      "quote": "Είναι πολύ ακριβά.",
+      "quote_en": "They are very expensive."
+     }
+    ]
+   },
+   "3": {
+    "title": "Η ενεργειακή ακρίβεια στη «Σιβηρία της Ελλάδας»",
+    "title_fr": "La flambée des prix de l'énergie dans la « Sibérie de la Grèce »",
+    "title_en": "High energy prices in the “Siberia of Greece”",
+    "paragraphs": [
+     "Στο Κάτω Νευροκόπι, ένα **ορεινό** (mountain) **οροπέδιο** (plateau) της βόρειας Ελλάδας, η θερμοκρασία πέφτει κάτω από το μηδέν όταν **νυχτώνει** (it gets dark). Το Reuters το ονομάζει «Σιβηρία της Ελλάδας». Στην **πλατεία** (square) υπάρχει ένα χριστουγεννιάτικο δέντρο, και από τις **καμινάδες** (chimneys) βγαίνει **καπνός** (smoke).",
+     "Η περιοχή δεν είναι **συνδεδεμένη** (connected) με το **δίκτυο** (network) φυσικού αερίου. Έτσι οι κάτοικοι **χρησιμοποιούν** (use) **ακριβό** (expensive) πετρέλαιο ή **ξυλόσομπες** (wood stoves), που **ρυπαίνουν** (pollute) τον αέρα. Κάποια **νοικοκυριά** (households) **υπολογίζουν** (estimate) ότι θα πληρώσουν έως 6.000 ευρώ τον χειμώνα, δηλαδή τέσσερις **μέσους** (average) **μισθούς** (monthly wages). Είναι περίπου ένα τρίτο **περισσότερα** (more) από το 2025.",
+     "Η κυβέρνηση **υποσχέθηκε** (promised) μεγαλύτερες **επιδοτήσεις** (subsidies). Όμως το ποσό εξαρτάται από τη μέση θερμοκρασία κάθε περιοχής. Ο δήμαρχος λέει ότι για το Νευροκόπι τη μετράει ένας **σταθμός** (station) 150 χιλιόμετρα μακριά, σε πιο ζεστό μέρος. Έτσι το επίδομα μπορεί να **μειωθεί** (be reduced) στο μισό. «Δεν μπορούμε να ζήσουμε χωρίς θέρμανση», **τονίζει** (he stresses).",
+     "Ο δήμος ίσως **περικόψει** (cut) στο μισό τη βοήθεια σε **τρόφιμα** (food) για τις **φτωχές** (poor) οικογένειες. Το υπουργείο Ενέργειας **αναγνωρίζει** (acknowledges) το πρόβλημα και **συγκεντρώνει** (is collecting) στοιχεία για τις θερμοκρασίες. Σύμφωνα με τη Eurostat, πέρσι το 18% των Ελλήνων δεν μπορούσε να **ζεστάνει** (heat) αρκετά το σπίτι του, το **υψηλότερο** (highest) **ποσοστό** (percentage) στην ΕΕ."
+    ],
+    "paragraphs_en": [
+     "In Kato Nevrokopi, a mountain plateau in northern Greece, the temperature drops below zero when it gets dark. Reuters calls it the “Siberia of Greece”. In the square there is a Christmas tree, and smoke comes out of the chimneys.",
+     "The area is not connected to the natural gas network. So residents use expensive oil or wood stoves, which pollute the air. Some households estimate that they will pay up to 6,000 euros over the winter, that is, four average monthly wages. That is about a third more than in 2025.",
+     "The government promised bigger subsidies. But the amount depends on the average temperature of each area. The mayor says that for Nevrokopi it is measured by a station 150 kilometres away, in a warmer place. So the allowance could be cut in half. “We cannot live without heating,” he stresses.",
+     "The town may cut food aid for poor families in half. The Ministry of Energy acknowledges the problem and is collecting data on the temperatures. According to Eurostat, last year 18% of Greeks could not heat their home enough, the highest percentage in the EU."
+    ],
+    "fr": {
+     "ορεινό": "de montagne",
+     "οροπέδιο": "plateau",
+     "νυχτώνει": "la nuit tombe",
+     "πλατεία": "place",
+     "καμινάδες": "cheminées",
+     "καπνός": "fumée",
+     "συνδεδεμένη": "reliée, raccordée",
+     "δίκτυο": "réseau",
+     "χρησιμοποιούν": "ils utilisent",
+     "ακριβό": "cher",
+     "ξυλόσομπες": "poêles à bois",
+     "ρυπαίνουν": "polluent",
+     "νοικοκυριά": "foyers, ménages",
+     "υπολογίζουν": "ils estiment",
+     "μέσους": "moyens",
+     "μισθούς": "salaires (mensuels)",
+     "περισσότερα": "plus",
+     "υποσχέθηκε": "a promis",
+     "επιδοτήσεις": "subventions",
+     "σταθμός": "station",
+     "μειωθεί": "être réduit",
+     "τονίζει": "il souligne",
+     "περικόψει": "réduise, coupe",
+     "τρόφιμα": "denrées alimentaires",
+     "φτωχές": "pauvres",
+     "αναγνωρίζει": "reconnaît",
+     "συγκεντρώνει": "recueille, rassemble",
+     "ζεστάνει": "chauffer",
+     "υψηλότερο": "le plus élevé",
+     "ποσοστό": "pourcentage"
+    },
+    "lemma": {
+     "χρησιμοποιούν": "χρησιμοποιώ",
+     "υπολογίζουν": "υπολογίζω",
+     "υποσχέθηκε": "υπόσχομαι",
+     "αναγνωρίζει": "αναγνωρίζω",
+     "συγκεντρώνει": "συγκεντρώνω",
+     "ζεστάνει": "ζεσταίνω"
+    },
+    "examples": {
+     "ορεινό": [
+      [
+       "Μένουμε σε ένα ορεινό χωριό.",
+       "We live in a mountain village.",
+       "Nous habitons dans un village de montagne."
+      ],
+      [
+       "Το ορεινό χωριό έχει καθαρό αέρα.",
+       "The mountain village has clean air.",
+       "Le village de montagne a un air pur."
+      ]
+     ],
+     "πλατεία": [
+      [
+       "Τα παιδιά παίζουν στην πλατεία.",
+       "The children play in the square.",
+       "Les enfants jouent sur la place."
+      ],
+      [
+       "Ραντεβού στην πλατεία στις οκτώ.",
+       "Let's meet in the square at eight.",
+       "Rendez-vous sur la place à huit heures."
+      ]
+     ],
+     "καπνός": [
+      [
+       "Από την κουζίνα βγαίνει καπνός!",
+       "Smoke is coming out of the kitchen!",
+       "De la fumée sort de la cuisine !"
+      ],
+      [
+       "Ο καπνός με ενοχλεί πολύ.",
+       "The smoke really bothers me.",
+       "La fumée me gêne beaucoup."
+      ]
+     ],
+     "συνδεδεμένη": [
+      [
+       "Η τηλεόραση δεν είναι συνδεδεμένη.",
+       "The TV isn't plugged in.",
+       "La télé n'est pas branchée."
+      ],
+      [
+       "Είσαι συνδεδεμένη στο Wi-Fi;",
+       "Are you connected to the Wi-Fi?",
+       "Tu es connectée au wifi ?"
+      ]
+     ],
+     "δίκτυο": [
+      [
+       "Το δίκτυο εδώ είναι αργό.",
+       "The network here is slow.",
+       "Le réseau est lent ici."
+      ],
+      [
+       "Δεν έχω δίκτυο στο μετρό.",
+       "I have no signal in the metro.",
+       "Je n'ai pas de réseau dans le métro."
+      ]
+     ],
+     "χρησιμοποιούν": [
+      [
+       "Πολλοί χρησιμοποιούν το μετρό κάθε μέρα.",
+       "Many people use the metro every day.",
+       "Beaucoup de gens prennent le métro tous les jours."
+      ],
+      [
+       "Συχνά χρησιμοποιώ το ποδήλατο.",
+       "I often use my bike.",
+       "J'utilise souvent le vélo."
+      ]
+     ],
+     "ακριβό": [
+      [
+       "Το εστιατόριο είναι πολύ ακριβό.",
+       "The restaurant is very expensive.",
+       "Le restaurant est très cher."
+      ],
+      [
+       "Το ταξί είναι ακριβό το βράδυ.",
+       "Taxis are expensive at night.",
+       "Le taxi est cher le soir."
+      ]
+     ],
+     "νοικοκυριά": [
+      [
+       "Τα νοικοκυριά πληρώνουν πολλά για ρεύμα.",
+       "Households pay a lot for electricity.",
+       "Les ménages paient cher l'électricité."
+      ],
+      [
+       "Πολλά νοικοκυριά έχουν δύο αυτοκίνητα.",
+       "Many households have two cars.",
+       "Beaucoup de foyers ont deux voitures."
+      ]
+     ],
+     "υπολογίζουν": [
+      [
+       "Οι φίλοι υπολογίζουν τον λογαριασμό.",
+       "The friends work out the bill.",
+       "Les amis calculent l'addition."
+      ],
+      [
+       "Πάντα υπολογίζω τα έξοδα του μήνα.",
+       "I always work out the month's expenses.",
+       "Je calcule toujours les dépenses du mois."
+      ]
+     ],
+     "μισθούς": [
+      [
+       "Οι εταιρείες ανεβάζουν τους μισθούς.",
+       "Companies are raising wages.",
+       "Les entreprises augmentent les salaires."
+      ],
+      [
+       "Περιμένουμε καλύτερους μισθούς φέτος.",
+       "We're expecting better wages this year.",
+       "Nous attendons de meilleurs salaires cette année."
+      ]
+     ],
+     "περισσότερα": [
+      [
+       "Θέλω περισσότερα λαχανικά στο πιάτο.",
+       "I want more vegetables on the plate.",
+       "Je veux plus de légumes dans l'assiette."
+      ],
+      [
+       "Φέτος διαβάζω περισσότερα βιβλία.",
+       "This year I'm reading more books.",
+       "Cette année, je lis plus de livres."
+      ]
+     ],
+     "υποσχέθηκε": [
+      [
+       "Ο φίλος μου υποσχέθηκε να έρθει.",
+       "My friend promised to come.",
+       "Mon ami a promis de venir."
+      ],
+      [
+       "Σου υπόσχομαι να τηλεφωνήσω αύριο.",
+       "I promise you I'll call tomorrow.",
+       "Je te promets d'appeler demain."
+      ]
+     ],
+     "επιδοτήσεις": [
+      [
+       "Οι αγρότες περιμένουν τις επιδοτήσεις.",
+       "The farmers are waiting for the subsidies.",
+       "Les agriculteurs attendent les subventions."
+      ],
+      [
+       "Υπάρχουν επιδοτήσεις για ηλιακούς θερμοσίφωνες.",
+       "There are subsidies for solar water heaters.",
+       "Il existe des subventions pour les chauffe-eau solaires."
+      ]
+     ],
+     "σταθμός": [
+      [
+       "Ο σταθμός του μετρό είναι κοντά.",
+       "The metro station is close by.",
+       "La station de métro est tout près."
+      ],
+      [
+       "Πού είναι ο σταθμός των λεωφορείων;",
+       "Where is the bus station?",
+       "Où est la gare routière ?"
+      ]
+     ],
+     "τρόφιμα": [
+      [
+       "Αγοράζω τρόφιμα στη λαϊκή.",
+       "I buy food at the street market.",
+       "J'achète à manger au marché."
+      ],
+      [
+       "Τα τρόφιμα είναι στο ψυγείο.",
+       "The food is in the fridge.",
+       "Les provisions sont dans le frigo."
+      ]
+     ],
+     "φτωχές": [
+      [
+       "Η εκκλησία βοηθάει φτωχές οικογένειες.",
+       "The church helps poor families.",
+       "L'église aide des familles pauvres."
+      ],
+      [
+       "Οι φτωχές γειτονιές χρειάζονται πάρκα.",
+       "Poor neighbourhoods need parks.",
+       "Les quartiers pauvres ont besoin de parcs."
+      ]
+     ],
+     "αναγνωρίζει": [
+      [
+       "Ο σκύλος αναγνωρίζει τη φωνή μου.",
+       "The dog recognises my voice.",
+       "Le chien reconnaît ma voix."
+      ],
+      [
+       "Δεν σε αναγνωρίζω με γυαλιά!",
+       "I don't recognise you with glasses!",
+       "Je ne te reconnais pas avec des lunettes !"
+      ]
+     ],
+     "συγκεντρώνει": [
+      [
+       "Η Άννα συγκεντρώνει λεφτά για δώρο.",
+       "Anna is collecting money for a present.",
+       "Anna récolte de l'argent pour un cadeau."
+      ],
+      [
+       "Τώρα συγκεντρώνω τα χαρτιά μου.",
+       "Now I'm gathering my papers.",
+       "Maintenant, je rassemble mes papiers."
+      ]
+     ],
+     "ζεστάνει": [
+      [
+       "Η μαμά θα ζεστάνει το φαγητό.",
+       "Mum will heat up the food.",
+       "Maman va réchauffer le repas."
+      ],
+      [
+       "Κάθε πρωί ζεσταίνω λίγο γάλα.",
+       "Every morning I heat a little milk.",
+       "Chaque matin, je fais chauffer un peu de lait."
+      ]
+     ],
+     "ποσοστό": [
+      [
+       "Το ποσοστό ανεργίας έπεσε φέτος.",
+       "The unemployment rate fell this year.",
+       "Le taux de chômage a baissé cette année."
+      ],
+      [
+       "Ένα μικρό ποσοστό πληρώνει με μετρητά.",
+       "A small percentage pays in cash.",
+       "Un petit pourcentage paie en espèces."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "υπολογίζουν",
+      "gr": "υπολογίζω",
+      "en": "to estimate, to calculate",
+      "fr": "estimer, calculer"
+     },
+     {
+      "word": "νοικοκυριά",
+      "gr": "νοικοκυριά",
+      "en": "households",
+      "fr": "ménages, foyers"
+     },
+     {
+      "word": "αναγνωρίζει",
+      "gr": "αναγνωρίζω",
+      "en": "to acknowledge, to recognise",
+      "fr": "reconnaître"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πόσα υπολογίζουν ότι θα πληρώσουν κάποια νοικοκυριά;",
+      "choices": [
+       "Έως 6.000 ευρώ",
+       "Έως 600 ευρώ",
+       "Έως 1.000 ευρώ"
+      ],
+      "quote": "Κάποια νοικοκυριά υπολογίζουν ότι θα πληρώσουν έως 6.000 ευρώ τον χειμώνα, δηλαδή τέσσερις μέσους μισθούς.",
+      "quote_en": "Some households estimate that they will pay up to 6,000 euros over the winter, that is, four average monthly wages."
+     },
+     {
+      "q": "Πού είναι ο σταθμός που μετράει τη θερμοκρασία για το Νευροκόπι;",
+      "choices": [
+       "150 χιλιόμετρα μακριά",
+       "Στην πλατεία της πόλης",
+       "Στο δημαρχείο"
+      ],
+      "quote": "Ο δήμαρχος λέει ότι για το Νευροκόπι τη μετράει ένας σταθμός 150 χιλιόμετρα μακριά, σε πιο ζεστό μέρος.",
+      "quote_en": "The mayor says that for Nevrokopi it is measured by a station 150 kilometres away, in a warmer place."
+     },
+     {
+      "q": "Τι ποσοστό των Ελλήνων δεν μπορούσε να ζεστάνει αρκετά το σπίτι του πέρσι;",
+      "choices": [
+       "18%",
+       "8%",
+       "50%"
+      ],
+      "quote": "Σύμφωνα με τη Eurostat, πέρσι το 18% των Ελλήνων δεν μπορούσε να ζεστάνει αρκετά το σπίτι του, το υψηλότερο ποσοστό στην ΕΕ.",
+      "quote_en": "According to Eurostat, last year 18% of Greeks could not heat their home enough, the highest percentage in the EU."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Από τις καμινάδες βγαίνει καπνός;",
+      "q_en": "Is smoke coming out of the chimneys?",
+      "answer": "yes",
+      "quote": "Στην πλατεία υπάρχει ένα χριστουγεννιάτικο δέντρο, και από τις καμινάδες βγαίνει καπνός.",
+      "quote_en": "In the square there is a Christmas tree, and smoke comes out of the chimneys."
+     },
+     {
+      "q": "Οι ξυλόσομπες κάνουν καλό στον αέρα;",
+      "q_en": "Are wood stoves good for the air?",
+      "answer": "no",
+      "quote": "Έτσι οι κάτοικοι χρησιμοποιούν ακριβό πετρέλαιο ή ξυλόσομπες, που ρυπαίνουν τον αέρα.",
+      "quote_en": "So residents use expensive oil or wood stoves, which pollute the air."
+     },
+     {
+      "q": "Το υπουργείο αναγνωρίζει το πρόβλημα;",
+      "q_en": "Does the ministry acknowledge the problem?",
+      "answer": "yes",
+      "quote": "Το υπουργείο Ενέργειας αναγνωρίζει το πρόβλημα και συγκεντρώνει στοιχεία για τις θερμοκρασίες.",
+      "quote_en": "The Ministry of Energy acknowledges the problem and is collecting data on the temperatures."
+     }
+    ]
+   }
+  }
  }
 ]
