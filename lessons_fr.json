@@ -3292,5 +3292,311 @@
    "quote": "Il rêve aussi d'une boutique à Londres.",
    "quote_en": "He also dreams of a shop in London."
   }
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Tout va coûter plus cher en janvier",
+  "title_en": "Everything will cost more in January",
+  "source": {
+   "name": "Europe 1",
+   "url": "https://www.europe1.fr/societe/gaz-timbres-mutuelles-transports-ce-qui-va-augmenter-au-1er-janvier-2027-1258574"
+  },
+  "paragraphs": [
+   "Le 1er janvier 2027, beaucoup de **prix** (prices) **vont monter** (will go up) en France. Les familles **vont payer** (will pay) un peu plus **chaque** (every) **mois** (month). Voici les **principaux** (main) **changements** (changes).",
+   "**D'abord** (first), le gaz. Pour beaucoup de **maisons** (homes), le prix du gaz **monte** (goes up) de 3,9 %. Sur la **facture** (bill) de janvier, cela fait **environ** (about) 12 euros **de plus** (more). Mais les gens avec un prix **fixe** (fixed) ne **paient** (pay) pas plus.",
+   "**Ensuite** (then), La Poste. Le **timbre** (stamp) pour une **lettre** (letter) normale **va coûter** (will cost) 1,67 euro. **Avant** (before), il **coûtait** (cost) 1,52 euro. **Envoyer** (to send) un **colis** (parcel) va aussi coûter plus **cher** (expensive).",
+   "À Paris et **autour** (around), le ticket de métro **augmente** (goes up) aussi. Il va coûter 2,60 euros. Pour un an de transport, il **faut** (you have to) payer plus de 1 000 euros. C'est la **première fois** (first time) !",
+   "La **mutuelle** (health insurance), qui **aide** (helps) à payer le **médecin** (doctor), va aussi coûter plus cher. L'**assurance** (insurance) de la **voiture** (car) et de la maison va monter aussi. **Enfin** (finally), un **paquet** (pack) de cigarettes **coûtera** (will cost) environ 50 centimes de plus."
+  ],
+  "paragraphs_en": [
+   "On 1 January 2027, many prices will go up in France. Families will pay a little more every month. Here are the main changes.",
+   "First, gas. For many homes, the price of gas goes up by 3.9%. On the January bill, that makes about 12 euros more. But people with a fixed price don't pay more.",
+   "Then, La Poste. The stamp for a normal letter will cost 1.67 euros. Before, it cost 1.52 euros. Sending a parcel will also cost more.",
+   "In and around Paris, the metro ticket goes up too. It will cost 2.60 euros. For a year of travel, you have to pay more than 1,000 euros. It's the first time!",
+   "Health insurance, which helps pay for the doctor, will also cost more. Car and home insurance will go up too. Finally, a pack of cigarettes will cost about 50 cents more."
+  ],
+  "lemma": {
+   "vont monter": "monter",
+   "vont payer": "payer",
+   "paient": "payer",
+   "va coûter": "coûter",
+   "Envoyer": "envoyer",
+   "augmente": "augmenter",
+   "faut": "falloir",
+   "aide": "aider"
+  },
+  "examples": {
+   "vont monter": [
+    [
+     "Les loyers vont monter cette année.",
+     "Rents will go up this year."
+    ],
+    [
+     "Le prix du café monte encore.",
+     "The price of coffee is going up again."
+    ]
+   ],
+   "vont payer": [
+    [
+     "Mes parents vont payer le restaurant.",
+     "My parents will pay for the restaurant."
+    ],
+    [
+     "Je paie avec ma carte.",
+     "I pay with my card."
+    ]
+   ],
+   "chaque": [
+    [
+     "Je prends le bus chaque matin.",
+     "I take the bus every morning."
+    ],
+    [
+     "Il appelle sa mère chaque dimanche.",
+     "He calls his mother every Sunday."
+    ]
+   ],
+   "mois": [
+    [
+     "Je reçois mon salaire à la fin du mois.",
+     "I get my salary at the end of the month."
+    ],
+    [
+     "Elle part en vacances le mois prochain.",
+     "She goes on holiday next month."
+    ]
+   ],
+   "maisons": [
+    [
+     "Les maisons sont jolies ici.",
+     "The houses are pretty here."
+    ],
+    [
+     "Il y a trois maisons dans la rue.",
+     "There are three houses on the street."
+    ]
+   ],
+   "facture": [
+    [
+     "La facture d'électricité est arrivée.",
+     "The electricity bill has arrived."
+    ],
+    [
+     "Tu peux payer la facture ?",
+     "Can you pay the bill?"
+    ]
+   ],
+   "environ": [
+    [
+     "Le trajet dure environ vingt minutes.",
+     "The journey takes about twenty minutes."
+    ],
+    [
+     "J'ai environ dix euros sur moi.",
+     "I have about ten euros on me."
+    ]
+   ],
+   "paient": [
+    [
+     "Ils paient le pain en liquide.",
+     "They pay for the bread in cash."
+    ],
+    [
+     "Nous payons le café au comptoir.",
+     "We pay for the coffee at the counter."
+    ]
+   ],
+   "timbre": [
+    [
+     "J'achète un timbre à la poste.",
+     "I buy a stamp at the post office."
+    ],
+    [
+     "Il manque un timbre sur l'enveloppe.",
+     "There's a stamp missing on the envelope."
+    ]
+   ],
+   "va coûter": [
+    [
+     "Ce billet va coûter cher.",
+     "This ticket is going to cost a lot."
+    ],
+    [
+     "Le menu coûte quinze euros.",
+     "The set menu costs fifteen euros."
+    ]
+   ],
+   "Avant": [
+    [
+     "Avant, j'habitais à Lyon.",
+     "Before, I lived in Lyon."
+    ],
+    [
+     "Lave-toi les mains avant le dîner.",
+     "Wash your hands before dinner."
+    ]
+   ],
+   "Envoyer": [
+    [
+     "Envoyer une lettre prend deux jours.",
+     "Sending a letter takes two days."
+    ],
+    [
+     "J'envoie un message à ma sœur.",
+     "I'm sending a message to my sister."
+    ]
+   ],
+   "colis": [
+    [
+     "Le facteur apporte un colis.",
+     "The postman brings a parcel."
+    ],
+    [
+     "Mon colis est arrivé ce matin.",
+     "My parcel arrived this morning."
+    ]
+   ],
+   "cher": [
+    [
+     "Ce restaurant est trop cher.",
+     "This restaurant is too expensive."
+    ],
+    [
+     "Le taxi coûte cher la nuit.",
+     "Taxis are expensive at night."
+    ]
+   ],
+   "augmente": [
+    [
+     "Le prix du pain augmente.",
+     "The price of bread is going up."
+    ],
+    [
+     "Le loyer augmente en janvier.",
+     "The rent goes up in January."
+    ]
+   ],
+   "faut": [
+    [
+     "Il faut acheter du lait.",
+     "We need to buy milk."
+    ],
+    [
+     "Il faut une heure pour venir.",
+     "It takes an hour to get here."
+    ]
+   ],
+   "aide": [
+    [
+     "Mon voisin aide ma grand-mère.",
+     "My neighbour helps my grandmother."
+    ],
+    [
+     "J'aide mon fils à faire ses devoirs.",
+     "I help my son with his homework."
+    ]
+   ],
+   "médecin": [
+    [
+     "Je vais chez le médecin demain.",
+     "I'm going to the doctor tomorrow."
+    ],
+    [
+     "Le médecin arrive à dix heures.",
+     "The doctor arrives at ten."
+    ]
+   ],
+   "voiture": [
+    [
+     "Ma voiture est dans le garage.",
+     "My car is in the garage."
+    ],
+    [
+     "On prend la voiture ou le train ?",
+     "Shall we take the car or the train?"
+    ]
+   ],
+   "paquet": [
+    [
+     "Je prends un paquet de pâtes.",
+     "I'll take a packet of pasta."
+    ],
+    [
+     "Il y a un paquet devant la porte.",
+     "There's a package in front of the door."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "facture",
+    "gr": "facture",
+    "en": "bill",
+    "fr": ""
+   },
+   {
+    "word": "colis",
+    "gr": "colis",
+    "en": "parcel",
+    "fr": ""
+   },
+   {
+    "word": "vont monter",
+    "gr": "monter",
+    "en": "to go up",
+    "fr": ""
+   },
+   {
+    "word": "Envoyer",
+    "gr": "envoyer",
+    "en": "to send",
+    "fr": ""
+   },
+   {
+    "word": "faut",
+    "gr": "falloir",
+    "en": "to have to, to need",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien va coûter le timbre pour une lettre normale ?",
+    "choices": [
+     "1,67 euro",
+     "167 euros",
+     "Un croissant"
+    ],
+    "quote": "Le timbre pour une lettre normale va coûter 1,67 euro.",
+    "quote_en": "The stamp for a normal letter will cost 1.67 euros."
+   },
+   {
+    "q": "Qui ne paie pas plus pour le gaz ?",
+    "choices": [
+     "Les gens avec un prix fixe",
+     "Les pingouins du pôle Nord",
+     "Les habitants de la Lune"
+    ],
+    "quote": "Mais les gens avec un prix fixe ne paient pas plus.",
+    "quote_en": "But people with a fixed price don't pay more."
+   },
+   {
+    "q": "Combien coûte un an de transport à Paris ?",
+    "choices": [
+     "Plus de 1 000 euros",
+     "Trois euros",
+     "Un million d'euros"
+    ],
+    "quote": "Pour un an de transport, il faut payer plus de 1 000 euros.",
+    "quote_en": "For a year of travel, you have to pay more than 1,000 euros."
+   }
+  ],
+  "bonus": {
+   "q": "Les cigarettes vont coûter plus cher ?",
+   "q_en": "Will cigarettes cost more?",
+   "answer": "yes",
+   "quote": "Enfin, un paquet de cigarettes coûtera environ 50 centimes de plus.",
+   "quote_en": "Finally, a pack of cigarettes will cost about 50 cents more."
+  }
  }
 ]
