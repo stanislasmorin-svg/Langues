@@ -660,7 +660,7 @@ def signup_box(L):
 <form class="bsub" action="{FORM_ACTION}" method="POST">
 {form_hidden(L["name"])}
 <input type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email" aria-label="Your email">
-{lang_boxes(L["name"])}
+{lang_boxes(L["name"], only=True)}
 <button class="play" type="submit">Sign up</button>
 </form></section>{SIGNUP_JS}"""
 
@@ -842,7 +842,7 @@ def index_page(lessons, lang, L):
 {form_hidden(L["name"])}
 <label class="small" for="em">Your email</label>
 <input id="em" type="email" name="EMAIL" required placeholder="you@example.com" autocomplete="email">
-{lang_boxes(L["name"])}
+{lang_boxes(L["name"], only=True)}
 <button class="play" type="submit">Sign up</button>
 <p class="small">Free. One email a day. Unsubscribe in one click from any email.</p>
 </form></section>{SIGNUP_JS}
@@ -881,26 +881,33 @@ var ALL=[].map.call(document.querySelectorAll('.vocab .card'),function(c){var ex
  return {fr:c.dataset.gr,en:c.dataset.fr,gr:c.dataset.tr.split(' · ')[0],v:c.dataset.v==='1',ex:e?e.slice(0,3):null,au:e&&e[3]?e[3]:''}});
 var ch=parseInt(new URLSearchParams(location.search).get('challenge'),10); if(!(ch>=0&&ch<=10))ch=null;
 if(ch!==null){$('wqTitle').textContent='A friend scored '+ch+'/10. Can you beat them?';$('wqStart').textContent='Accept the challenge →';}
-var D=[],i=0,score=0,miss=[],AU=new Audio();
-function pickSet(){var pool=sh(ALL.slice()),seen={},out=[];for(var k=0;k<pool.length&&out.length<10;k++){var w=pool[k];if(seen[w.gr])continue;seen[w.gr]=1;out.push(w)}return out}
+var D=[],i=0,score=0,miss=[],AU=new Audio(),TAG0=$('tag').textContent;
+var DF=(typeof DEFS!=='undefined'&&DEFS.length>=8)?DEFS:[],NODEF={'λέω':'μιλάω','μιλάω':'λέω'};
+function pickSet(){var nd=DF.length?3:0,dset=sh(DF.slice()).slice(0,nd).map(function(d){return {d:1,gr:d.w,def:d.def,den:d.en,t:d.t}}),used={};
+ dset.forEach(function(d){used[d.gr]=1});
+ var pool=sh(ALL.slice()),seen={},out=[];for(var k=0;k<pool.length&&out.length<10-nd;k++){var w=pool[k];if(seen[w.gr]||used[w.gr])continue;seen[w.gr]=1;out.push(w)}
+ var pos=sh([1,2,3,4,5,6,7,8,9]).slice(0,nd).sort(function(a,b){return a-b});pos.forEach(function(p,j){out.splice(p,0,dset[j])});return out}
 function start(){D=pickSet();i=0;score=0;miss=[];$('wqIntro').hidden=true;$('wqEnd').hidden=true;$('wqQ').hidden=false;$('wqPts').textContent='0 points';show();$('wq').scrollIntoView({block:'start'})}
 function show(){var it=D[i];$('wqN').textContent='Question '+(i+1)+' / 10';$('wqBar').style.width=(i*10)+'%';
- $('wqEn').textContent=it.fr;$('wqFr').textContent=it.en;$('wqFb').innerHTML='';$('wqNext').hidden=true;
- var others=sh(ALL.filter(function(o){return o.v===it.v&&o.gr!==it.gr&&o.fr!==it.fr})).map(function(o){return o.gr}).filter(function(g,k,a){return a.indexOf(g)===k}).slice(0,3);
+ $('wqFb').innerHTML='';$('wqNext').hidden=true;var others;
+ if(it.d){$('tag').textContent='Which word matches?';$('wqEn').textContent=it.def;$('wqEn').lang='el';$('wqFr').textContent='';
+  others=sh(DF.filter(function(o){return o.t===it.t&&o.w!==it.gr&&NODEF[it.gr]!==o.w})).map(function(o){return o.w}).slice(0,3);}
+ else{$('tag').textContent=TAG0;$('wqEn').textContent=it.fr;$('wqEn').removeAttribute('lang');$('wqFr').textContent=it.en;
+ others=sh(ALL.filter(function(o){return o.v===it.v&&o.gr!==it.gr&&o.fr!==it.fr})).map(function(o){return o.gr}).filter(function(g,k,a){return a.indexOf(g)===k}).slice(0,3);}
  var o=sh([it.gr].concat(others));$('wqOpts').innerHTML='';
  o.forEach(function(w){var b=document.createElement('button');b.className='opt';b.type='button';b.textContent=w;b.onclick=function(){pick(b,w)};$('wqOpts').appendChild(b)})}
 window.wqPlay=function(){var it=D[i];if(!it.au)return;AU.src=it.au;AU.currentTime=0;AU.play().catch(function(){})};
 function pick(btn,w){var it=D[i],ok=w===it.gr;[].forEach.call($('wqOpts').children,function(b){b.disabled=true;if(b.textContent===it.gr)b.classList.add('ok')});
  if(ok)score++;else{btn.classList.add('ko');miss.push(it)}
  $('wqPts').textContent=score+(score===1?' point':' points');
- $('wqFb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.ex?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="wqPlay()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
+ $('wqFb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.d?'<div class="exe">'+esc(it.den)+'</div>':'')+(it.ex?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="wqPlay()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
  $('wqNext').hidden=false;$('wqNext').textContent=i==9?'See my score':'Next →'}
 $('wqNext').onclick=function(){AU.pause();i++;if(i<10)show();else end()};
 function end(){$('wqQ').hidden=true;$('wqEnd').hidden=false;$('wqBar').style.width='100%';$('wqSc').textContent=score+' / 10';
  var m=score==10?'Perfect!':score>=7?'Very good!':score>=4?'Not bad!':'Keep going: a little every day goes a long way.';
  if(ch!==null)m=score>ch?'You beat your friend ('+ch+'/10)!':score==ch?'Tie with your friend ('+ch+'/10)!':'Your friend wins this time ('+ch+'/10). Try again!';
  $('wqMsg').textContent=m;$('wqShare').textContent='Challenge a friend';
- $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+esc(x.fr)+' · '+esc(x.en)+'</span></li>'}).join('')}
+ $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+(x.d?esc(x.def)+' · '+esc(x.den):esc(x.fr)+' · '+esc(x.en))+'</span></li>'}).join('')}
 $('wqStart').onclick=start;$('wqAgain').onclick=start;
 $('wqShare').onclick=function(){var u=PAGE+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=words_quiz#wq',t='I got '+score+'/10 on the Masimera '+LANG+' challenge. Can you beat me?';
  msShare($('wqShare'),t,u)};
@@ -970,6 +977,21 @@ def gloss_page(lessons, lang, L):
                             e.append("audio/ex/" + n + "?v=" + hashlib.md5(open(fp, "rb").read()).hexdigest()[:8])
                         g["ex"].append(e)
     rows = sorted(groups.items(), key=lambda kv: kv[0])
+    defs_json = "[]"
+    dp = os.path.join(ROOT, "defs_" + lang + ".json")
+    if lang == "el" and os.path.exists(dp):
+        # Définitions grecques (quiz « All words ») : seulement les mots présents dans All words.
+        lv = json.load(open(os.path.join(ROOT, "levels_el.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "levels_el.json")) else {}
+        have = set()
+        for s in lessons:
+            ex = s.get("examples", {}); lem = s.get("lemma", {})
+            for p in s["paragraphs"]:
+                for m in RX.finditer(p):
+                    w = m.group(1)
+                    if ex and not ex.get(w): continue
+                    have.add(w); have.add(lem.get(w, "")); have.add((lv.get(w) or {}).get("base", ""))
+        dd = json.load(open(dp, encoding="utf-8"))
+        defs_json = json.dumps([dict(w=k, **v) for k, v in dd.items() if k in have], ensure_ascii=False).replace("</", "<\\/")
     out, cur = [], None
     for key, g in rows:
         ch = (key[0][:1] or "#").upper()
@@ -1002,7 +1024,7 @@ document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;}
 <ul class="vocab lexc">{"".join(out)}</ul>
 <nav class="row"><a href="index.html">All lessons</a>{seo_links} · <a href="../index.html">Home</a></nav>
 {footer(lang)}
-</div><script>{js}</script><script>var SPK={json.dumps(SPEAKER)};{WORDS_QUIZ_JS}</script><script>{JS}</script></body></html>"""
+</div><script>{js}</script><script>var SPK={json.dumps(SPEAKER)},DEFS={defs_json};{WORDS_QUIZ_JS}</script><script>{JS}</script></body></html>"""
 
 SEO_CSS = """
 .wl{list-style:none;margin:0;padding:0}
@@ -1260,8 +1282,11 @@ ES_LIST = "9"
 if ES_LIST:
     BREVO_LISTS["Spanish"] = [ES_LIST]
 
-def lang_boxes(checked):
-    """Cases à cocher des langues du formulaire (une ou plusieurs), la langue de la page cochée."""
+def lang_boxes(checked, only=False):
+    """Cases à cocher des langues du formulaire (une ou plusieurs), la langue de la page cochée.
+    only=True (pages d'une langue) : seulement la langue de la page, cochée et invisible."""
+    if only:
+        return f'<input type="checkbox" name="lg" value="{checked}" checked hidden>'
     return ('<fieldset class="lgs"><legend class="small">Language</legend>' + "".join(
         f'<label><input type="checkbox" name="lg" value="{n}"{" checked" if n == checked else ""}> {n}</label>'
         for n in LANG_NAMES if n in BREVO_LISTS) + '</fieldset>')

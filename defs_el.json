@@ -1,0 +1,502 @@
+{
+ "Χριστούγεννα": {
+  "t": "n",
+  "def": "Η γιορτή της 25ης Δεκεμβρίου, με δέντρο και δώρα.",
+  "en": "The holiday of 25 December, with a tree and presents."
+ },
+ "έκθεση": {
+  "t": "n",
+  "def": "Μέρος όπου βλέπουμε έργα τέχνης ή αντικείμενα για λίγο καιρό.",
+  "en": "A place where we see artworks or objects for a short time."
+ },
+ "έρχομαι": {
+  "t": "v",
+  "def": "Πηγαίνω προς το μέρος όπου είναι αυτός που μιλάει.",
+  "en": "I go towards the place where the speaker is."
+ },
+ "έτοιμος": {
+  "t": "a",
+  "def": "Που έχει κάνει όλες τις δουλειές και μπορεί να ξεκινήσει.",
+  "en": "That has done everything and can start."
+ },
+ "ήλιος": {
+  "t": "n",
+  "def": "Μας δίνει φως και ζέστη τη μέρα.",
+  "en": "It gives us light and warmth during the day."
+ },
+ "αγορά": {
+  "t": "n",
+  "def": "Μέρος με πάγκους όπου πουλάνε φρούτα, ψάρια και άλλα.",
+  "en": "A place with stalls selling fruit, fish and other things."
+ },
+ "αγοράζω": {
+  "t": "v",
+  "def": "Δίνω χρήματα σε ένα μαγαζί για να έχω κάτι.",
+  "en": "I give money in a shop to have something."
+ },
+ "ακούω": {
+  "t": "v",
+  "def": "Καταλαβαίνω τους ήχους με τα αυτιά μου.",
+  "en": "I notice sounds with my ears."
+ },
+ "ανοίγω": {
+  "t": "v",
+  "def": "Κάνω μια πόρτα ή ένα παράθυρο να μην είναι κλειστό.",
+  "en": "To make a door or a window not closed."
+ },
+ "ανοιχτός": {
+  "t": "a",
+  "def": "Που δεν είναι κλειστός· μπορούμε να μπούμε.",
+  "en": "That is not closed; we can go in."
+ },
+ "αρχίζω": {
+  "t": "v",
+  "def": "Κάνω το πρώτο βήμα από κάτι καινούργιο.",
+  "en": "I take the first step of something new."
+ },
+ "βιβλίο": {
+  "t": "n",
+  "def": "Πολλές σελίδες με μια ιστορία, για διάβασμα.",
+  "en": "Many pages with a story, for reading."
+ },
+ "βλέπω": {
+  "t": "v",
+  "def": "Καταλαβαίνω κάτι με τα μάτια μου.",
+  "en": "I notice something with my eyes."
+ },
+ "βράδυ": {
+  "t": "n",
+  "def": "Το τέλος της μέρας, όταν πέφτει ο ήλιος.",
+  "en": "The end of the day, when the sun goes down."
+ },
+ "βρίσκω": {
+  "t": "v",
+  "def": "Ανακαλύπτω κάτι που έψαχνα.",
+  "en": "I discover something I was looking for."
+ },
+ "γιατρός": {
+  "t": "n",
+  "def": "Αυτός που μας βοηθάει όταν είμαστε άρρωστοι.",
+  "en": "The person who helps us when we are ill."
+ },
+ "γράφω": {
+  "t": "v",
+  "def": "Βάζω λέξεις στο χαρτί με ένα στυλό.",
+  "en": "I put words on paper with a pen."
+ },
+ "γραφείο": {
+  "t": "n",
+  "def": "Χώρος με τραπέζι και υπολογιστή, όπου δουλεύουμε.",
+  "en": "A room with a desk and a computer, where we work."
+ },
+ "δίνω": {
+  "t": "v",
+  "def": "Βάζω κάτι στα χέρια ενός άλλου ανθρώπου.",
+  "en": "I put something into another person's hands."
+ },
+ "δοκιμάζω": {
+  "t": "v",
+  "def": "Τρώω λίγο από ένα φαγητό για να δω αν μου αρέσει.",
+  "en": "I eat a little of a dish to see if I like it."
+ },
+ "δουλειά": {
+  "t": "n",
+  "def": "Αυτό που κάνει κάποιος κάθε μέρα για να βγάζει χρήματα.",
+  "en": "What someone does every day to earn money."
+ },
+ "δωμάτιο": {
+  "t": "n",
+  "def": "Ένα μέρος του σπιτιού, με τοίχους και πόρτα.",
+  "en": "One part of the house, with walls and a door."
+ },
+ "δύσκολος": {
+  "t": "a",
+  "def": "Που δεν γίνεται εύκολα· θέλει πολλή δουλειά.",
+  "en": "That is not easy to do; it takes a lot of work."
+ },
+ "είσοδος": {
+  "t": "n",
+  "def": "Το μέρος από όπου μπαίνουμε σε ένα κτίριο.",
+  "en": "The place where we go into a building."
+ },
+ "εβδομάδα": {
+  "t": "n",
+  "def": "Επτά μέρες, από τη Δευτέρα ως την Κυριακή.",
+  "en": "Seven days, from Monday to Sunday."
+ },
+ "εκκλησία": {
+  "t": "n",
+  "def": "Κτίριο όπου πηγαίνουν οι χριστιανοί για να προσευχηθούν.",
+  "en": "A building where Christians go to pray."
+ },
+ "επιστρέφω": {
+  "t": "v",
+  "def": "Πηγαίνω πάλι εκεί από όπου ήρθα.",
+  "en": "I go again to where I came from."
+ },
+ "εργαστήριο": {
+  "t": "n",
+  "def": "Χώρος όπου φτιάχνουμε πράγματα με τα χέρια.",
+  "en": "A room where we make things with our hands."
+ },
+ "εταιρεία": {
+  "t": "n",
+  "def": "Επιχείρηση όπου δουλεύουν άνθρωποι για να βγάλει χρήματα.",
+  "en": "A business where people work to make money."
+ },
+ "εφημερίδα": {
+  "t": "n",
+  "def": "Φύλλα χαρτιού με τα νέα της μέρας.",
+  "en": "Sheets of paper with the day's news."
+ },
+ "ζωή": {
+  "t": "n",
+  "def": "Ο χρόνος από τη γέννηση μέχρι τον θάνατο.",
+  "en": "The time from birth until death."
+ },
+ "θάλασσα": {
+  "t": "n",
+  "def": "Πολύ αλμυρό νερό, όπου κολυμπάμε το καλοκαίρι.",
+  "en": "A lot of salty water, where we swim in summer."
+ },
+ "θέλω": {
+  "t": "v",
+  "def": "Έχω την επιθυμία να κάνω ή να έχω κάτι.",
+  "en": "I have the wish to do or have something."
+ },
+ "κάτοικος": {
+  "t": "n",
+  "def": "Άνθρωπος που μένει σε μια πόλη ή ένα χωριό.",
+  "en": "A person who lives in a town or a village."
+ },
+ "καθηγητής": {
+  "t": "n",
+  "def": "Αυτός που διδάσκει στο σχολείο ή στο πανεπιστήμιο.",
+  "en": "The person who teaches at school or university."
+ },
+ "καιρός": {
+  "t": "n",
+  "def": "Αν έχει ήλιο, βροχή, κρύο ή ζέστη.",
+  "en": "Whether it is sunny, rainy, cold or hot."
+ },
+ "καλοκαίρι": {
+  "t": "n",
+  "def": "Η πιο ζεστή εποχή, με διακοπές και θάλασσα.",
+  "en": "The hottest season, with holidays and the sea."
+ },
+ "καρδιά": {
+  "t": "n",
+  "def": "Χτυπάει μέσα στο στήθος μας όλη μέρα.",
+  "en": "It beats inside our chest all day."
+ },
+ "κερδίζω": {
+  "t": "v",
+  "def": "Είμαι ο πρώτος σε έναν αγώνα ή σε ένα παιχνίδι.",
+  "en": "I am first in a race or a game."
+ },
+ "κεφάλι": {
+  "t": "n",
+  "def": "Το πάνω μέρος του σώματος, με τα μάτια και το στόμα.",
+  "en": "The top part of the body, with the eyes and the mouth."
+ },
+ "κλείνω": {
+  "t": "v",
+  "def": "Κάνω μια πόρτα να μην είναι πια ανοιχτή.",
+  "en": "I make a door no longer open."
+ },
+ "κυβέρνηση": {
+  "t": "n",
+  "def": "Ο πρωθυπουργός και οι υπουργοί που διοικούν τη χώρα.",
+  "en": "The prime minister and the ministers who run the country."
+ },
+ "λέω": {
+  "t": "v",
+  "def": "Βγάζω λέξεις από το στόμα μου για να μιλήσω.",
+  "en": "I say words out of my mouth to speak."
+ },
+ "μένω": {
+  "t": "v",
+  "def": "Έχω το σπίτι μου σε ένα μέρος.",
+  "en": "I have my home in a place."
+ },
+ "μέρα": {
+  "t": "n",
+  "def": "Ο χρόνος από το πρωί ως το βράδυ.",
+  "en": "The time from morning to evening."
+ },
+ "μήνας": {
+  "t": "n",
+  "def": "Περίπου τριάντα μέρες· ο χρόνος έχει δώδεκα.",
+  "en": "About thirty days; a year has twelve."
+ },
+ "μαθαίνω": {
+  "t": "v",
+  "def": "Αποκτώ καινούργιες γνώσεις, για παράδειγμα στο σχολείο.",
+  "en": "I gain new knowledge, for example at school."
+ },
+ "μαθητής": {
+  "t": "n",
+  "def": "Παιδί που πηγαίνει στο σχολείο.",
+  "en": "A child who goes to school."
+ },
+ "μαύρος": {
+  "t": "a",
+  "def": "Το χρώμα της νύχτας χωρίς φως.",
+  "en": "The colour of the night with no light."
+ },
+ "μητέρα": {
+  "t": "n",
+  "def": "Η γυναίκα που μας γέννησε.",
+  "en": "The woman who gave birth to us."
+ },
+ "μιλάω": {
+  "t": "v",
+  "def": "Λέω λέξεις σε κάποιον, για να τα πούμε.",
+  "en": "I say words to someone, to have a chat."
+ },
+ "μουσική": {
+  "t": "n",
+  "def": "Ήχοι από φωνές και όργανα, που ακούμε με χαρά.",
+  "en": "Sounds from voices and instruments that we enjoy listening to."
+ },
+ "μπαίνω": {
+  "t": "v",
+  "def": "Πηγαίνω από έξω προς τα μέσα, σε ένα σπίτι ή ένα δωμάτιο.",
+  "en": "I go from outside to inside, into a house or a room."
+ },
+ "νερό": {
+  "t": "n",
+  "def": "Το πίνουμε όταν διψάμε· είναι και στη θάλασσα.",
+  "en": "We drink it when we are thirsty; it's also in the sea."
+ },
+ "νησί": {
+  "t": "n",
+  "def": "Κομμάτι γης με θάλασσα γύρω γύρω.",
+  "en": "A piece of land with sea all around."
+ },
+ "νύχτα": {
+  "t": "n",
+  "def": "Η ώρα που είναι σκοτάδι και κοιμόμαστε.",
+  "en": "The time when it is dark and we sleep."
+ },
+ "ξέρω": {
+  "t": "v",
+  "def": "Έχω μια γνώση στο μυαλό μου.",
+  "en": "I have a piece of knowledge in my head."
+ },
+ "ξεχνάω": {
+  "t": "v",
+  "def": "Δεν θυμάμαι κάτι που ήξερα.",
+  "en": "I don't remember something I knew."
+ },
+ "οικογένεια": {
+  "t": "n",
+  "def": "Η μητέρα, ο πατέρας και τα παιδιά τους.",
+  "en": "The mother, the father and their children."
+ },
+ "ομάδα": {
+  "t": "n",
+  "def": "Λίγοι άνθρωποι που παίζουν ή δουλεύουν μαζί.",
+  "en": "A few people who play or work together."
+ },
+ "ουρανός": {
+  "t": "n",
+  "def": "Είναι πάνω από τα κεφάλια μας, μπλε ή γκρι.",
+  "en": "It is above our heads, blue or grey."
+ },
+ "παίρνω": {
+  "t": "v",
+  "def": "Πιάνω κάτι με το χέρι και το κρατάω για μένα.",
+  "en": "I take something in my hand and keep it for me."
+ },
+ "παιδί": {
+  "t": "n",
+  "def": "Μικρός άνθρωπος, πριν γίνει μεγάλος.",
+  "en": "A young person, before becoming an adult."
+ },
+ "παιχνίδι": {
+  "t": "n",
+  "def": "Κάτι που κάνουν τα παιδιά για να περάσουν ωραία.",
+  "en": "Something children do to have fun."
+ },
+ "παλιός": {
+  "t": "a",
+  "def": "Που υπάρχει εδώ και πολλά χρόνια, όχι καινούργιος.",
+  "en": "That has existed for many years, not new."
+ },
+ "πανεπιστήμιο": {
+  "t": "n",
+  "def": "Εκεί σπουδάζουν οι νέοι μετά το σχολείο.",
+  "en": "Where young people study after school."
+ },
+ "περιμένω": {
+  "t": "v",
+  "def": "Μένω σε ένα μέρος μέχρι να έρθει κάποιος ή κάτι.",
+  "en": "I stay in a place until someone or something comes."
+ },
+ "πληρώνω": {
+  "t": "v",
+  "def": "Δίνω τα χρήματα που χρωστάω, για παράδειγμα στο ταμείο.",
+  "en": "I give the money I owe, for example at the till."
+ },
+ "πλοίο": {
+  "t": "n",
+  "def": "Μεγάλο μέσο που ταξιδεύει στη θάλασσα.",
+  "en": "A big vehicle that travels on the sea."
+ },
+ "πλούσιος": {
+  "t": "a",
+  "def": "Που έχει πολλά χρήματα.",
+  "en": "That has a lot of money."
+ },
+ "πρωί": {
+  "t": "n",
+  "def": "Το πρώτο μέρος της μέρας, μετά τη νύχτα.",
+  "en": "The first part of the day, after the night."
+ },
+ "πόλη": {
+  "t": "n",
+  "def": "Μεγάλο μέρος με πολλά σπίτια, δρόμους και ανθρώπους.",
+  "en": "A big place with many houses, streets and people."
+ },
+ "πόρτα": {
+  "t": "n",
+  "def": "Από εδώ μπαίνουμε και βγαίνουμε από ένα δωμάτιο.",
+  "en": "Through this we go in and out of a room."
+ },
+ "σπίτι": {
+  "t": "n",
+  "def": "Το κτίριο όπου μένει μια οικογένεια.",
+  "en": "The building where a family lives."
+ },
+ "στέλνω": {
+  "t": "v",
+  "def": "Κάνω ένα γράμμα ή ένα μήνυμα να πάει σε κάποιον.",
+  "en": "I make a letter or a message go to someone."
+ },
+ "σταθμός": {
+  "t": "n",
+  "def": "Εδώ σταματάνε τα τρένα ή το μετρό.",
+  "en": "Trains or the metro stop here."
+ },
+ "συγγραφέας": {
+  "t": "n",
+  "def": "Αυτός που φτιάχνει ιστορίες για βιβλία.",
+  "en": "The person who creates stories for books."
+ },
+ "σχολείο": {
+  "t": "n",
+  "def": "Εκεί πηγαίνουν τα παιδιά για να μάθουν.",
+  "en": "Where children go to learn."
+ },
+ "ταινία": {
+  "t": "n",
+  "def": "Μια ιστορία που βλέπουμε στο σινεμά ή στην τηλεόραση.",
+  "en": "A story we watch at the cinema or on TV."
+ },
+ "ταξίδι": {
+  "t": "n",
+  "def": "Όταν πηγαίνουμε σε άλλη πόλη ή χώρα για λίγες μέρες.",
+  "en": "When we go to another town or country for a few days."
+ },
+ "τελειώνω": {
+  "t": "v",
+  "def": "Φτάνω στο τέλος από κάτι που έκανα.",
+  "en": "I reach the end of something I was doing."
+ },
+ "τηλέφωνο": {
+  "t": "n",
+  "def": "Με αυτό μιλάμε με κάποιον που είναι μακριά.",
+  "en": "With it we talk to someone who is far away."
+ },
+ "τιμή": {
+  "t": "n",
+  "def": "Πόσα χρήματα κοστίζει κάτι.",
+  "en": "How much money something costs."
+ },
+ "τρέχω": {
+  "t": "v",
+  "def": "Πηγαίνω με τα πόδια πολύ γρήγορα.",
+  "en": "I go on foot very fast."
+ },
+ "τραγούδι": {
+  "t": "n",
+  "def": "Μουσική με λόγια, που λέμε με τη φωνή.",
+  "en": "Music with words that we sing."
+ },
+ "τρώω": {
+  "t": "v",
+  "def": "Βάζω φαγητό στο στόμα μου.",
+  "en": "I put food in my mouth."
+ },
+ "υγεία": {
+  "t": "n",
+  "def": "Όταν το σώμα μας είναι καλά και δεν είμαστε άρρωστοι.",
+  "en": "When our body is well and we are not ill."
+ },
+ "υπολογιστής": {
+  "t": "n",
+  "def": "Μηχάνημα με οθόνη και πληκτρολόγιο, για δουλειά ή ίντερνετ.",
+  "en": "A machine with a screen and a keyboard, for work or the internet."
+ },
+ "φίλος": {
+  "t": "n",
+  "def": "Άνθρωπος που αγαπάμε και περνάμε καλά μαζί του.",
+  "en": "A person we love and have a good time with."
+ },
+ "φεύγω": {
+  "t": "v",
+  "def": "Πηγαίνω μακριά από ένα μέρος.",
+  "en": "I go away from a place."
+ },
+ "φοβάμαι": {
+  "t": "v",
+  "def": "Νιώθω ότι κάτι κακό μπορεί να γίνει.",
+  "en": "I feel that something bad may happen."
+ },
+ "φοιτητής": {
+  "t": "n",
+  "def": "Νέος που σπουδάζει στο πανεπιστήμιο.",
+  "en": "A young person who studies at university."
+ },
+ "φωνή": {
+  "t": "n",
+  "def": "Ο ήχος που βγαίνει από το στόμα όταν μιλάμε ή τραγουδάμε.",
+  "en": "The sound that comes out of the mouth when we speak or sing."
+ },
+ "φως": {
+  "t": "n",
+  "def": "Χάρη σε αυτό βλέπουμε· έρχεται από τον ήλιο ή τη λάμπα.",
+  "en": "Thanks to it we can see; it comes from the sun or a lamp."
+ },
+ "φωτιά": {
+  "t": "n",
+  "def": "Καίει, κάνει φως και ζέστη.",
+  "en": "It burns, and makes light and heat."
+ },
+ "χρονιά": {
+  "t": "n",
+  "def": "Δώδεκα μήνες, από τον Ιανουάριο ως τον Δεκέμβριο.",
+  "en": "Twelve months, from January to December."
+ },
+ "χρώμα": {
+  "t": "n",
+  "def": "Το κόκκινο, το μπλε και το πράσινο είναι τέτοια.",
+  "en": "Red, blue and green are examples of it."
+ },
+ "ψυγείο": {
+  "t": "n",
+  "def": "Ηλεκτρική συσκευή της κουζίνας που κρατάει το φαγητό κρύο.",
+  "en": "A kitchen appliance that keeps food cold."
+ },
+ "όνειρο": {
+  "t": "n",
+  "def": "Εικόνες που βλέπουμε όταν κοιμόμαστε.",
+  "en": "Pictures we see when we are asleep."
+ },
+ "όνομα": {
+  "t": "n",
+  "def": "Η λέξη με την οποία φωνάζουμε έναν άνθρωπο.",
+  "en": "The word we call a person by."
+ }
+}
