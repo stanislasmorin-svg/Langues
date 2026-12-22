@@ -120,6 +120,15 @@ def fr_date(iso):
     return f"{DAYS[d.weekday()]}, {d.day} {MONTHS[d.month-1]} {d.year}"
 
 CSS = """
+.sitehead{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:-6px}
+.sitehead .logo{display:inline-flex;align-items:center;gap:8px;font-family:var(--text);font-weight:700;font-size:20px;color:var(--fg);text-decoration:none;white-space:nowrap}
+.sitehead .logo img{width:30px;height:30px;border-radius:7px;flex:none}
+.hlangs{display:flex;gap:2px;margin-left:auto}
+.hlangs a{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-decoration:none;padding:5px 7px;border-radius:8px}
+.hlangs a:hover{color:var(--accent)}.hlangs a[aria-current]{color:var(--accent);background:var(--soft)}
+.hsign{font-size:14px;font-weight:700;background:#d48806;color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;white-space:nowrap}.hsign:hover{background:#b87404}
+@media (max-width:400px){.sitehead{gap:6px}.sitehead .logo{font-size:18px;gap:6px}.sitehead .logo img{width:26px;height:26px}.hlangs a{padding:5px 4px;font-size:12px}.hsign{padding:6px 11px;font-size:13px}}
+.legal h2{font-size:18px;letter-spacing:0;text-transform:none;color:var(--fg);margin:8px 0 6px}.legal p,.legal li{line-height:1.6}.legal ul{padding-left:20px;margin:0}
 .sitefoot{border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px}
 .insta{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.insta svg{flex:none}
 .follow{background:var(--soft);border-radius:12px;padding:14px 16px;margin:0}.follow b{display:block;margin-bottom:8px}.follow span{display:flex;flex-wrap:wrap;gap:8px 22px}.follow a{font-weight:600}
@@ -186,9 +195,9 @@ FONTS += '<meta name="google" content="notranslate">'
 FONTS += '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
 
 GA_ID = "G-GPPTJ2QQFS"
-GA = ("<style>#ckb{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:0 auto;background:var(--surface,#fff);color:var(--fg,#1c1f24);"
-      "border:1px solid var(--line,#dde1e8);border-radius:14px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.15);display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px}"
-      "#ckb p{margin:0;flex:1 1 220px}#ckb button{font:inherit;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer;border:1px solid var(--accent,#1a56b4)}"
+GA = ("<style>#ckb{position:fixed;left:8px;right:8px;bottom:8px;z-index:50;max-width:520px;margin:0 auto;background:var(--surface,#fff);color:var(--fg,#1c1f24);"
+      "border:1px solid var(--line,#dde1e8);border-radius:12px;padding:7px 8px 7px 12px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:flex;flex-wrap:nowrap;gap:6px;align-items:center;font-size:13px;line-height:1.3}"
+      "#ckb p{margin:0;flex:1 1 auto}#ckb p a{color:inherit}#ckb button{font:inherit;font-weight:600;padding:5px 12px;border-radius:999px;cursor:pointer;border:1px solid var(--accent,#1a56b4);white-space:nowrap}"
       "#ckb .y{background:var(--accent,#1a56b4);color:var(--bg,#fff)}#ckb .n{background:transparent;color:var(--accent,#1a56b4)}</style>"
       "<script>(function(){var K='masimera-consent',ID='" + GA_ID + "';"
       "function get(){try{return localStorage.getItem(K)}catch(e){return null}}function set(v){try{localStorage.setItem(K,v)}catch(e){}}"
@@ -196,7 +205,7 @@ GA = ("<style>#ckb{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;ma
       "gtag('js',new Date());gtag('config',ID,{send_page_view:false});gtag('event','page_view',{content_group:(function(p){return /^\\/(gr|grec)\\//.test(p)?'Greek':/^\\/it\\//.test(p)?'Italian':/^\\/fr\\//.test(p)?'French':/^\\/es\\//.test(p)?'Spanish':'Site'})(location.pathname)});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s)}"
       "var c=get();if(c==='yes'){load();return}if(c==='no')return;"
       "document.addEventListener('DOMContentLoaded',function(){var b=document.createElement('div');b.id='ckb';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookies');"
-      "b.innerHTML='<p>This site uses Google Analytics cookies.</p><button class=\"n\" type=\"button\">Decline</button><button class=\"y\" type=\"button\">Accept</button>';"
+      "b.innerHTML='<p>Analytics cookies, only if you agree. <a href=\"/privacy.html\">Privacy</a></p><button class=\"n\" type=\"button\">Decline</button><button class=\"y\" type=\"button\">Accept</button>';"
       "b.querySelector('.y').onclick=function(){set('yes');b.remove();load()};b.querySelector('.n').onclick=function(){set('no');b.remove()};document.body.appendChild(b)})})();</script>")
 FONTS += GA
 
@@ -640,11 +649,24 @@ def insta_link(lang, text):
         return ""
     return f'<a class="insta" href="{INSTAGRAM[lang][1]}" target="_blank" rel="noopener">{INSTA_ICON}{text}</a>'
 
+HEAD_LANGS = {"el": "GR", "it": "IT", "fr": "FR", "es": "ES"}
+CONTACT = "dailylesson@masimera.com"
+
+def header(lang=None, signup=True):
+    """En-tête commun : logo, langues, bouton d'inscription (vers le formulaire de la langue, ou de l'accueil)."""
+    cur = ' aria-current="page"'
+    links = "".join(f'<a href="/{L["out"]}" title="{L["name"]}"{cur if k == lang else ""}>{HEAD_LANGS[k]}</a>'
+                    for k, L in LANGS.items())
+    target = f'/{LANGS[lang]["out"]}#join' if lang in LANGS else "/#join"
+    return (f'<nav class="sitehead" aria-label="Masimera"><a class="logo" href="/"><img src="/icon-192.png" alt="" width="30" height="30">'
+            f'<span>Masimera</span></a><span class="hlangs">{links}</span>' + (f'<a class="hsign" href="{target}">Sign up</a>' if signup else "") + '</nav>')
+
 def footer(lang=None):
     """Pied de page : le compte Instagram de la langue, ou les deux sur les pages communes."""
     links = ([insta_link(lang, "Instagram")] if lang in INSTAGRAM else []) if lang else [insta_link(k, f"Instagram · {v[0]}") for k, v in INSTAGRAM.items()]
     sep = "<span>·</span>"
-    return ('<footer class="sitefoot"><a href="/method.html">The Masimera method</a>' + sep + '<a href="/">Home</a>'
+    return ('<footer class="sitefoot"><a href="/method.html">The Masimera method</a>' + sep + '<a href="/about.html">About</a>'
+            + sep + '<a href="/privacy.html">Privacy</a>' + sep + f'<a href="mailto:{CONTACT}">Contact</a>' + sep + '<a href="/">Home</a>'
             + "".join(sep + x for x in links) + "</footer>")
 
 def brand_mini():
@@ -678,7 +700,8 @@ def quiz_page(s, items, lang, L):
     t = html.escape(s["title"])
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{L["name"]} quiz · {t} · Masimera</title><meta name="robots" content="noindex">{seo(L["out"] + "quiz/" + fname(s) + ".html", "Can you beat my score? " + L["name"] + " quiz · Masimera", (f"A 2-minute {L['name']} quiz: {s['title']}. 7 words and 3 questions about today's story." if s.get("questions") else f"A 2-minute {L['name']} quiz on today's news: {s['title']}. 10 words, 4 choices each."), image=L["out"] + "og/" + s["date"] + ".png")}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}{LVL_CSS}</style></head><body><div class="wrap">
-<header>{brand_mini()}<br><span class="eyebrow">{L["name"]} quiz · {fr_date(s["date"])}</span><h1>Quiz of the day</h1>
+{header(lang)}
+<header><span class="eyebrow">{L["name"]} quiz · {fr_date(s["date"])}</span><h1>Quiz of the day</h1>
 <p class="sub">{nq_txt(items)}{" + 1 audio bonus" if s.get("_bonus") else ""} from the lesson: <a href="../cours/{fname(s)}.html">{t}</a>{(" · level: " + LVL[s["_lv"]][1]) if s.get("_lv") else ""}</p>{pitch(L)}
 <p class="chal" id="chal" hidden></p></header>
 <div id="q">
@@ -782,6 +805,7 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     "isAccessibleForFree": True, "image": BASE + L["out"] + "og/" + s["date"] + ".png",
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
     **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}{LVL_CSS}</style></head><body><div class="wrap">
+{header(lang)}
 <header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p>{lvl_selector(s)}<p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, {news_or_history(L, " or from " + ("Greek history" if lang == "el" else L["place"] + "'s history"))}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
 <section class="player">
   {player}
@@ -827,6 +851,7 @@ def index_page(lessons, lang, L):
     "publisher": ORG, "mainEntity": {"@type": "ItemList", "numberOfItems": len(lessons), "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": BASE + L["out"] + "cours/" + s["date"] + ".html", "name": s["title"]}
         for i, s in enumerate(lessons[:30])]}})}{FONTS}<style>{CSS}{HOME_CSS}</style></head><body><div class="wrap">
+{header(lang)}
 <header><a class="toplink" href="/method.html">The Masimera method</a><span class="eyebrow" lang="{lang}">{L["eyebrow"]}</span><h1>{L["title"]}</h1><p class="sub">{L["tagline"]}</p></header>
 {today}
 {previous}
@@ -1018,7 +1043,8 @@ document.querySelectorAll('.vocab li.letter').forEach(function(r){r.hidden=!!v;}
     "@type": "DefinedTermSet", "name": L["name"] + " vocabulary from the Masimera lessons",
     "description": "All the " + L["name"] + " words from the Masimera daily lessons, translated into " + tr_langs(L) + ", with example sentences and audio.",
     "url": BASE + L["out"] + "mots.html", "inLanguage": [lang, "en", "fr"], "isAccessibleForFree": True, "publisher": ORG})}{FONTS}<style>{CSS}{GLOSS_CSS}{QUIZ_CSS}{SHARE_CSS}{extra}</style></head><body data-lang="{L["name"]}"><div class="wrap">
-<header>{brand_mini()}<br><span class="eyebrow">{L["col"]}</span><h1>All words</h1><p class="sub">All the words from the lessons. Tap a word to see and hear example sentences.</p>{pitch(L)}</header>
+{header(lang)}
+<header><span class="eyebrow">{L["col"]}</span><h1>All words</h1><p class="sub">All the words from the lessons. Tap a word to see and hear example sentences.</p>{pitch(L)}</header>
 {words_quiz_html(L)}
 <input class="search" id="q" type="search" placeholder="Search ({"French, English" if L["fr_tr"] else "English"} or {L["name"]})…" autocomplete="off">
 <ul class="vocab lexc">{"".join(out)}</ul>
@@ -1085,7 +1111,8 @@ def seo_page(L, lang, path, title, h1, sub, desc, intro, toc, body, faq, terms, 
     "isAccessibleForFree": True, "publisher": ORG,
     "hasDefinedTerm": [{"@type": "DefinedTerm", "name": n, "description": dsc} for n, dsc in terms[:150]]})}{ld({
     "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})}{FONTS}<style>{CSS}{QUIZ_CSS}{SHARE_CSS}{SEO_CSS}</style></head><body><div class="wrap">
-<header>{brand_mini()}<br><span class="eyebrow" lang="{lang}">{L["col"]}</span><h1>{html.escape(h1)}</h1><p class="sub">{sub}</p>
+{header(lang)}
+<header><span class="eyebrow" lang="{lang}">{L["col"]}</span><h1>{html.escape(h1)}</h1><p class="sub">{sub}</p>
 <div class="dailylink"><b>✉ Learn them in a story, every morning</b><span>A short story in simple {L["name"]} from today's news, with audio. Free.</span><br><a href="#signup">Sign up — it's free</a></div></header>
 <section class="intro">{intro}</section>
 {toc}
@@ -1398,6 +1425,7 @@ def home_page():
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1D"}}},
     faq_ld(HOME_FAQ)]})}
 {FONTS}<style>{CSS}{HOME_CSS}{SEO_CSS}</style></head><body><div class="wrap">
+{header()}
 <header><a class="toplink" href="/method.html">The Masimera method</a><span class="eyebrow">15 minutes a day</span><h1 class="brand">Masimera</h1>
 <p class="meaning">μάθημα (lesson) + σήμερα (today): the lesson of the day</p></header>
 <p class="lead">Every morning, a short story from today's news or from history, rewritten in simple sentences, with audio and the hard words translated. Slow and steady: a little every day, and you progress.</p>
@@ -1456,7 +1484,8 @@ def vs_page():
 <title>{title}: which one, and how to use both · Masimera</title>{seo(path, title + " · Masimera", desc, "article", image="og/gr.png")}{ld({
     "@type": "Article", "headline": title, "description": desc, "url": BASE + path, "inLanguage": "en", "dateModified": "2026-12-14",
     "about": "Learning Greek", "author": {"@id": BASE + "#org"}, "publisher": ORG})}{ld(faq_ld(VS_FAQ))}{FONTS}<style>{CSS}{SHARE_CSS}{SEO_CSS}{css}</style></head><body><div class="wrap">
-<header>{brand_mini()}<br><span class="eyebrow" lang="el">{L["col"]}</span><h1>{title}</h1><p class="sub">What each one does, and how to use both. Checked in December 2026.</p></header>
+{header("el")}
+<header><span class="eyebrow" lang="el">{L["col"]}</span><h1>{title}</h1><p class="sub">What each one does, and how to use both. Checked in December 2026.</p></header>
 <section class="answer"><p><b>Short answer:</b> they do different jobs. <b>Duolingo</b> is a game-like app that teaches the basics of Greek step by step, up to about early A2.
 <b>Masimera</b> gives you one short real story a day, from today's news in Greece or from Greek history, in simple Greek with audio, to practise reading and listening.
 Many learners use Duolingo for the basics and Masimera to read real Greek every morning.</p></section>
@@ -1596,7 +1625,8 @@ def method_page():
     "url": BASE + "method.html", "inLanguage": "en", "author": {"@id": BASE + "#org"}, "publisher": ORG,
     "about": ["Vocabulary size", "Language learning", "Listening comprehension"],
     "citation": [{"@type": "CreativeWork", "name": t, "url": u} for t, u in srcs]})}{faq_ld}{FONTS}<style>{CSS}{SHARE_CSS}{METHOD_CSS}{CHART_CSS}</style></head><body><div class="wrap">
-<header>{brand_mini()}<br><span class="eyebrow">The Masimera method</span><h1>How you really learn to understand a language</h1>
+{header()}
+<header><span class="eyebrow">The Masimera method</span><h1>How you really learn to understand a language</h1>
 <p class="big">Understanding a language rests on three things: knowing the words, seeing how sentences are built, and working out what you don't know yet. Masimera trains all three, every day, in 15 minutes.</p></header>
 
 <section class="keys">
@@ -1649,9 +1679,55 @@ def method_page():
 {footer()}
 </div></body></html>"""
 
+def simple_page(path, title, desc, eyebrow, h1, sub, body):
+    return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>{seo(path, title, desc)}{FONTS}<style>{CSS}</style></head><body><div class="wrap">
+{header()}
+<header><span class="eyebrow">{eyebrow}</span><h1>{h1}</h1><p class="sub">{sub}</p></header>
+<div class="legal">{body}</div>
+{footer()}
+</div></body></html>"""
+
+def about_page():
+    body = f"""<h2>What Masimera is</h2>
+<p>Every morning, Masimera publishes a short story in simple Greek, Italian, French and Spanish, from the day's news or from history. Each lesson comes with audio, the harder words translated, example sentences and a short quiz. It takes about 15 minutes a day.</p>
+<p>Masimera is free. There is no account to create and no ads. You can read the lessons on the site or get one by email every morning.</p>
+<h2>Who makes it</h2>
+<p>Masimera is a small independent project, made in Athens by Stanislas Morin, a Frenchman living in Greece.</p>
+<h2>The name</h2>
+<p><i lang="el">Μάθημα</i> (lesson) + <i lang="el">σήμερα</i> (today): the lesson of the day.</p>
+<h2>Where the stories come from</h2>
+<p>From news sites in each country and from the history of each country. Each story is rewritten in simple language, and the original article is linked under the lesson. Masimera is not affiliated with these news sites. To learn more about how the lessons are made, read <a href="/method.html">the Masimera method</a>.</p>
+<h2>Contact</h2>
+<p>A question, an idea, a mistake in a lesson? Write to <a href="mailto:{CONTACT}">{CONTACT}</a>. You can also follow us on Instagram: {insta_link("el", "Greek")} · {insta_link("it", "Italian")}.</p>"""
+    return simple_page("about.html", "About Masimera · Free daily language lessons made in Athens",
+                       "Masimera is a free, independent project made in Athens: a short daily story in simple Greek, Italian, French or Spanish, with audio.",
+                       "About", "About Masimera", "Free daily lessons in Greek, Italian, French and Spanish, made in Athens.", body)
+
+def privacy_page():
+    body = f"""<p>Last updated: 22 December 2026.</p>
+<h2>Who is responsible</h2>
+<p>Masimera (masimera.com) is run by Stanislas Morin, Athens, Greece. Contact: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<h2>If you sign up for the daily email</h2>
+<p>We keep your email address and the languages you chose, only to send you the daily lesson. The list is managed by Brevo, a French email service, which also tells us whether an email was opened or a link clicked. Every email has a one-click unsubscribe link. When you unsubscribe, we no longer send you anything. You can also ask us to delete your address completely.</p>
+<h2>Statistics (Google Analytics)</h2>
+<p>Google Analytics is loaded only if you click “Accept” on the cookie banner. It tells us which pages are read, from which country and on which type of device, so that we can improve the site. If you decline, nothing is loaded. Google may process this data outside the EU, under the EU-US Data Privacy Framework.</p>
+<p><button class="chip" type="button" onclick="try{{localStorage.removeItem('masimera-consent')}}catch(e){{}}location.reload()">Change my cookie choice</button></p>
+<h2>What stays on your device</h2>
+<p>Your browser remembers your cookie choice and the lesson level you picked (easier, normal or harder). Nothing else.</p>
+<h2>Hosting</h2>
+<p>The site is hosted by GitHub Pages (GitHub, Inc.), which may record technical data such as IP addresses for security.</p>
+<h2>What we never do</h2>
+<p>We do not sell or share your email address, and we do not use it for anything other than the daily lesson.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your data at any time: write to <a href="mailto:{CONTACT}">{CONTACT}</a>. You can also complain to the Greek data protection authority (<a href="https://www.dpa.gr/" target="_blank" rel="noopener">dpa.gr</a>).</p>"""
+    return simple_page("privacy.html", "Privacy · Masimera", "How Masimera handles your email address and statistics.",
+                       "Masimera", "Privacy", "What we collect, why, and how to change your mind.", body)
+
 def thanks_page():
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thank you · Masimera</title><meta name="robots" content="noindex">{FONTS}<style>{CSS}</style></head><body><div class="wrap">
+{header(signup=False)}
 <header><span class="eyebrow">Masimera</span><h1>You're in!</h1>
 <p class="sub">Your subscription is confirmed. Your first lesson arrives tomorrow morning, around 6:30 am (Paris time). If you don't see it, check your spam folder.</p></header>
 <p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
@@ -1662,6 +1738,7 @@ def thanks_page():
 def confirm_page():
     return f"""<!doctype html><html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Check your inbox · Masimera</title><meta name="robots" content="noindex">{FONTS}<style>{CSS}</style></head><body><div class="wrap">
+{header(signup=False)}
 <header><span class="eyebrow">Masimera</span><h1>Almost done!</h1>
 <p class="sub">We've sent you an email. Click the link inside to confirm your subscription. If you don't see it within a few minutes, check your spam folder.</p></header>
 <p class="row"><a class="play" href="index.html">Back to today's lessons</a></p>
@@ -1679,6 +1756,8 @@ def main():
     open(os.path.join(ROOT, "thanks.html"), "w", encoding="utf-8").write(thanks_page())
     open(os.path.join(ROOT, "confirm.html"), "w", encoding="utf-8").write(confirm_page())
     open(os.path.join(ROOT, "method.html"), "w", encoding="utf-8").write(method_page())
+    open(os.path.join(ROOT, "about.html"), "w", encoding="utf-8").write(about_page())
+    open(os.path.join(ROOT, "privacy.html"), "w", encoding="utf-8").write(privacy_page())
     open(os.path.join(ROOT, LANGS["el"]["out"], "masimera-vs-duolingo.html"), "w", encoding="utf-8").write(vs_page())
     # anciennes adresses du grec (avant le dossier grec/) → redirection
     for lang, L in LANGS.items():
@@ -1707,7 +1786,7 @@ def main():
             target = "/" + L["out"] + ("" if rel == "index.html" else rel.replace(os.sep, "/"))
             open(dst, "w", encoding="utf-8").write(moved(BASE.rstrip("/") + target))
     open(os.path.join(ROOT, ".nojekyll"), "w").close()
-    urls = [(BASE, None), (BASE + "method.html", None), (BASE + LANGS["el"]["out"] + "masimera-vs-duolingo.html", None)]
+    urls = [(BASE, None), (BASE + "method.html", None), (BASE + "about.html", None), (BASE + LANGS["el"]["out"] + "masimera-vs-duolingo.html", None)]
     for lang, L in LANGS.items():
         ls = sorted(json.load(open(os.path.join(ROOT, L["file"]), encoding="utf-8")), key=lambda s: s["date"], reverse=True)
         last = ls[0]["date"] if ls else None
