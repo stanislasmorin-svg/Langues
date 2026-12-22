@@ -43,6 +43,10 @@
   "fr": "appartenir",
   "en": "to belong"
  },
+ "αναγνωρίζω": {
+  "fr": "reconnaître",
+  "en": "to recognise, to acknowledge"
+ },
  "ανακυκλώνω": {
   "fr": "recycler",
   "en": "to recycle"
@@ -238,6 +242,10 @@
  "ζεσταίνομαι": {
   "fr": "se réchauffer",
   "en": "to warm up"
+ },
+ "ζεσταίνω": {
+  "fr": "chauffer, réchauffer",
+  "en": "to heat, to warm"
  },
  "ζητάω": {
   "fr": "demander",
@@ -611,6 +619,10 @@
   "fr": "décorer",
   "en": "to decorate"
  },
+ "συγκεντρώνω": {
+  "fr": "rassembler, recueillir",
+  "en": "to gather, to collect"
+ },
  "συγκρίνω": {
   "fr": "comparer",
   "en": "to compare"
@@ -674,6 +686,10 @@
  "τυπώνομαι": {
   "fr": "être imprimé",
   "en": "to be printed"
+ },
+ "υπολογίζω": {
+  "fr": "calculer, estimer",
+  "en": "to calculate, to estimate"
  },
  "υπόσχομαι": {
   "fr": "promettre",
