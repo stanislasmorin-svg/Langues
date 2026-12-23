@@ -36,13 +36,13 @@
  },
  "ακούω": {
   "t": "v",
-  "def": "Καταλαβαίνω τους ήχους με τα αυτιά μου.",
-  "en": "I notice sounds with my ears."
+  "def": "Το κάνω με τα αυτιά μου.",
+  "en": "I do it with my ears."
  },
  "ανοίγω": {
   "t": "v",
-  "def": "Κάνω μια πόρτα ή ένα παράθυρο να μην είναι κλειστό.",
-  "en": "To make a door or a window not closed."
+  "def": "Το αντίθετο του «κλείνω».",
+  "en": "The opposite of 'to close'."
  },
  "ανοιχτός": {
   "t": "a",
@@ -51,8 +51,8 @@
  },
  "αρχίζω": {
   "t": "v",
-  "def": "Κάνω το πρώτο βήμα από κάτι καινούργιο.",
-  "en": "I take the first step of something new."
+  "def": "Κάνω το πρώτο βήμα σε κάτι καινούργιο.",
+  "en": "I take the first step in something new."
  },
  "βιβλίο": {
   "t": "n",
@@ -61,13 +61,13 @@
  },
  "βλέπω": {
   "t": "v",
-  "def": "Καταλαβαίνω κάτι με τα μάτια μου.",
-  "en": "I notice something with my eyes."
+  "def": "Το κάνω με τα μάτια μου.",
+  "en": "I do it with my eyes."
  },
  "βράδυ": {
   "t": "n",
-  "def": "Το τέλος της μέρας, όταν πέφτει ο ήλιος.",
-  "en": "The end of the day, when the sun goes down."
+  "def": "Το τέλος της μέρας, όταν δύει ο ήλιος.",
+  "en": "The end of the day, when the sun sets."
  },
  "βρίσκω": {
   "t": "v",
@@ -156,8 +156,8 @@
  },
  "εταιρεία": {
   "t": "n",
-  "def": "Επιχείρηση όπου δουλεύουν άνθρωποι για να βγάλει χρήματα.",
-  "en": "A business where people work to make money."
+  "def": "Επιχείρηση με υπαλλήλους, που θέλει να βγάλει χρήματα.",
+  "en": "A business with employees that wants to make money."
  },
  "εφημερίδα": {
   "t": "n",
@@ -196,8 +196,8 @@
  },
  "καιρός": {
   "t": "n",
-  "def": "Αν έχει ήλιο, βροχή, κρύο ή ζέστη.",
-  "en": "Whether it is sunny, rainy, cold or hot."
+  "def": "Ο ήλιος, η βροχή, το κρύο ή η ζέστη μιας μέρας.",
+  "en": "The sun, rain, cold or heat of a day."
  },
  "καλοκαίρι": {
   "t": "n",
@@ -221,8 +221,8 @@
  },
  "κλείνω": {
   "t": "v",
-  "def": "Κάνω μια πόρτα να μην είναι πια ανοιχτή.",
-  "en": "I make a door no longer open."
+  "def": "Το αντίθετο του «ανοίγω».",
+  "en": "The opposite of 'to open'."
  },
  "κυβέρνηση": {
   "t": "n",
@@ -231,8 +231,8 @@
  },
  "λέω": {
   "t": "v",
-  "def": "Βγάζω λέξεις από το στόμα μου για να μιλήσω.",
-  "en": "I say words out of my mouth to speak."
+  "def": "Εκφράζω κάτι με λόγια.",
+  "en": "I express something in words."
  },
  "μένω": {
   "t": "v",
@@ -281,8 +281,8 @@
  },
  "μιλάω": {
   "t": "v",
-  "def": "Λέω λέξεις σε κάποιον, για να τα πούμε.",
-  "en": "I say words to someone, to have a chat."
+  "def": "Κάνω κουβέντα με κάποιον.",
+  "en": "I have a chat with someone."
  },
  "μουσική": {
   "t": "n",
@@ -316,8 +316,8 @@
  },
  "ξέρω": {
   "t": "v",
-  "def": "Έχω μια γνώση στο μυαλό μου.",
-  "en": "I have a piece of knowledge in my head."
+  "def": "Έχω μάθει κάτι και το θυμάμαι.",
+  "en": "I have learnt something and I remember it."
  },
  "ξεχνάω": {
   "t": "v",
@@ -381,8 +381,8 @@
  },
  "πλοίο": {
   "t": "n",
-  "def": "Μεγάλο μέσο που ταξιδεύει στη θάλασσα.",
-  "en": "A big vehicle that travels on the sea."
+  "def": "Μεγάλο μέσο μεταφοράς που ταξιδεύει στη θάλασσα.",
+  "en": "A large means of transport that travels on the sea."
  },
  "πλούσιος": {
   "t": "a",
@@ -401,8 +401,8 @@
  },
  "πόρτα": {
   "t": "n",
-  "def": "Από εδώ μπαίνουμε και βγαίνουμε από ένα δωμάτιο.",
-  "en": "Through this we go in and out of a room."
+  "def": "Από εκεί μπαίνουμε και βγαίνουμε σε ένα δωμάτιο.",
+  "en": "That's where we go in and out of a room."
  },
  "σπίτι": {
   "t": "n",
@@ -451,8 +451,8 @@
  },
  "τελειώνω": {
   "t": "v",
-  "def": "Φτάνω στο τέλος από κάτι που έκανα.",
-  "en": "I reach the end of something I was doing."
+  "def": "Φτάνω στο τέλος μιας δουλειάς.",
+  "en": "I reach the end of a task."
  },
  "τηλέφωνο": {
   "t": "n",
