@@ -19,9 +19,21 @@
   "fr": "cerrar",
   "en": "to close"
  },
+ "cocinarse": {
+  "fr": "cocinarse",
+  "en": "to cook"
+ },
+ "comer": {
+  "fr": "comer",
+  "en": "to eat"
+ },
  "compartir": {
   "fr": "compartir",
   "en": "to share"
+ },
+ "cortar": {
+  "fr": "cortar",
+  "en": "to cut"
  },
  "costar": {
   "fr": "costar",
@@ -34,6 +46,10 @@
  "derretirse": {
   "fr": "derretirse",
   "en": "to melt"
+ },
+ "descansar": {
+  "fr": "descansar",
+  "en": "to rest"
  },
  "durar": {
   "fr": "durar",
@@ -75,6 +91,10 @@
   "fr": "llegar",
   "en": "to arrive"
  },
+ "necesitar": {
+  "fr": "necesitar",
+  "en": "to need"
+ },
  "pagar": {
   "fr": "pagar",
   "en": "to pay"
@@ -102,6 +122,10 @@
  "poner": {
   "fr": "poner",
   "en": "to put"
+ },
+ "preparar": {
+  "fr": "preparar",
+  "en": "to prepare"
  },
  "querer": {
   "fr": "querer",

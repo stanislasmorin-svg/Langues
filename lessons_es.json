@@ -1813,5 +1813,310 @@
    "quote": "En Colombia, Bogotá anuncia un plan nuevo para sus colegios públicos.",
    "quote_en": "In Colombia, Bogotá is announcing a new plan for its public schools."
   }
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Un plato frío para la Navidad",
+  "title_en": "A cold dish for Christmas",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/tendencias/2026/12/22/receta-de-navidad-como-hacer-el-clasico-vitel-tone-rapido-y-facil/"
+  },
+  "paragraphs": [
+   "En Argentina, muchas **familias** (families) **preparan** (prepare) vitel toné para Navidad. Es un **plato** (dish) **frío** (cold) de **carne** (meat). Tiene **origen** (origin) italiano, pero es muy argentino. La gente lo **come** (eats) como **entrada** (starter) el 24 y el 31 de diciembre.",
+   "La **receta** (recipe) **necesita** (needs) un kilo de peceto. El peceto es un **corte** (cut) de carne de res. La carne **se cocina** (cooks) **despacio** (slowly) una **hora** (hour) con **cebolla** (onion), **zanahoria** (carrot) y **ajo** (garlic). Después **se enfría** (cools down) en el **caldo** (broth) y luego en el refrigerador.",
+   "Ahora **haces** (you make) la **salsa** (sauce). **Lleva** (it has) **atún** (tuna), **mayonesa** (mayonnaise), crema, anchoas y limón. Todo se mezcla en la **licuadora** (blender). Luego **cortas** (you cut) la carne en **rodajas** (slices) muy **finas** (thin). **Cubres** (you cover) las rodajas con la salsa.",
+   "El plato **va a descansar** (is going to rest) dos horas en el refrigerador. Al final, **pones** (you put) alcaparras y perejil encima. Se sirve frío, con **pan** (bread) **fresco** (fresh). **Puedes** (you can) guardarlo hasta tres **días** (days) en el refrigerador.",
+   "Y tú, ¿qué **comes** (do you eat) en Navidad?"
+  ],
+  "paragraphs_en": [
+   "In Argentina, many families make vitel toné for Christmas. It is a cold meat dish. Its origin is Italian, but it is very Argentine. People eat it as a starter on December 24 and 31.",
+   "The recipe needs a kilo of peceto. Peceto is a cut of beef. The meat cooks slowly for an hour with onion, carrot and garlic. Then it cools down in the broth and later in the fridge.",
+   "Now you make the sauce. It has tuna, mayonnaise, cream, anchovies and lemon. Everything is mixed in the blender. Then you cut the meat into very thin slices. You cover the slices with the sauce.",
+   "The dish is going to rest for two hours in the fridge. At the end, you put capers and parsley on top. It is served cold, with fresh bread. You can keep it for up to three days in the fridge.",
+   "And you, what do you eat at Christmas?"
+  ],
+  "lemma": {
+   "preparan": "preparar",
+   "come": "comer",
+   "necesita": "necesitar",
+   "se cocina": "cocinarse",
+   "cortas": "cortar",
+   "va a descansar": "descansar",
+   "Puedes": "poder"
+  },
+  "examples": {
+   "familias": [
+    [
+     "Las familias cenan juntas hoy.",
+     "Families have dinner together today."
+    ],
+    [
+     "Muchas familias viajan en enero.",
+     "Many families travel in January."
+    ]
+   ],
+   "preparan": [
+    [
+     "Mis tíos preparan el almuerzo.",
+     "My aunt and uncle make lunch."
+    ],
+    [
+     "Ellos preparan café cada mañana.",
+     "They make coffee every morning."
+    ]
+   ],
+   "plato": [
+    [
+     "Este plato es muy rico.",
+     "This dish is very tasty."
+    ],
+    [
+     "Mi plato favorito es la sopa.",
+     "My favorite dish is soup."
+    ]
+   ],
+   "frío": [
+    [
+     "El jugo está muy frío.",
+     "The juice is very cold."
+    ],
+    [
+     "Hoy hace frío en la ciudad.",
+     "It's cold in the city today."
+    ]
+   ],
+   "carne": [
+    [
+     "No como carne los viernes.",
+     "I don't eat meat on Fridays."
+    ],
+    [
+     "La carne está en el refrigerador.",
+     "The meat is in the fridge."
+    ]
+   ],
+   "come": [
+    [
+     "Mi hermano come mucho pan.",
+     "My brother eats a lot of bread."
+    ],
+    [
+     "El perro come dos veces al día.",
+     "The dog eats twice a day."
+    ]
+   ],
+   "entrada": [
+    [
+     "De entrada, quiero una ensalada.",
+     "As a starter, I want a salad."
+    ],
+    [
+     "La entrada llega antes del plato.",
+     "The starter comes before the main dish."
+    ]
+   ],
+   "necesita": [
+    [
+     "Mi carro necesita gasolina.",
+     "My car needs gas."
+    ],
+    [
+     "Ana necesita un celular nuevo.",
+     "Ana needs a new phone."
+    ]
+   ],
+   "corte": [
+    [
+     "Me gusta este corte de pelo.",
+     "I like this haircut."
+    ],
+    [
+     "¿Qué corte de carne quieres?",
+     "What cut of meat do you want?"
+    ]
+   ],
+   "se cocina": [
+    [
+     "El arroz se cocina en veinte minutos.",
+     "Rice cooks in twenty minutes."
+    ],
+    [
+     "La papa se cocina con sal.",
+     "The potato is cooked with salt."
+    ]
+   ],
+   "hora": [
+    [
+     "La clase dura una hora.",
+     "The class lasts one hour."
+    ],
+    [
+     "¿A qué hora empieza la película?",
+     "What time does the movie start?"
+    ]
+   ],
+   "cebolla": [
+    [
+     "La cebolla me hace llorar.",
+     "Onion makes me cry."
+    ],
+    [
+     "Pon una cebolla en la sopa.",
+     "Put an onion in the soup."
+    ]
+   ],
+   "ajo": [
+    [
+     "Me gusta el pan con ajo.",
+     "I like garlic bread."
+    ],
+    [
+     "El ajo tiene un olor fuerte.",
+     "Garlic has a strong smell."
+    ]
+   ],
+   "salsa": [
+    [
+     "Esta salsa es un poco picante.",
+     "This sauce is a bit spicy."
+    ],
+    [
+     "Quiero más salsa, por favor.",
+     "I want more sauce, please."
+    ]
+   ],
+   "cortas": [
+    [
+     "¿Tú cortas el pastel hoy?",
+     "Are you cutting the cake today?"
+    ],
+    [
+     "Cortas el pan con cuidado.",
+     "You cut the bread carefully."
+    ]
+   ],
+   "va a descansar": [
+    [
+     "Mi papá va a descansar mañana.",
+     "My dad is going to rest tomorrow."
+    ],
+    [
+     "Ella descansa después del trabajo.",
+     "She rests after work."
+    ]
+   ],
+   "pan": [
+    [
+     "Compro pan en la esquina.",
+     "I buy bread on the corner."
+    ],
+    [
+     "El pan está caliente todavía.",
+     "The bread is still warm."
+    ]
+   ],
+   "fresco": [
+    [
+     "El pescado está muy fresco.",
+     "The fish is very fresh."
+    ],
+    [
+     "Este queso es muy fresco.",
+     "This cheese is very fresh."
+    ]
+   ],
+   "Puedes": [
+    [
+     "¿Puedes abrir la ventana?",
+     "Can you open the window?"
+    ],
+    [
+     "Tú puedes llamar más tarde.",
+     "You can call later."
+    ]
+   ],
+   "días": [
+    [
+     "La semana tiene siete días.",
+     "The week has seven days."
+    ],
+    [
+     "Voy a la playa dos días.",
+     "I'm going to the beach for two days."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "entrada",
+    "gr": "entrada",
+    "en": "starter (first course)",
+    "fr": ""
+   },
+   {
+    "word": "cebolla",
+    "gr": "cebolla",
+    "en": "onion",
+    "fr": ""
+   },
+   {
+    "word": "necesita",
+    "gr": "necesitar",
+    "en": "to need",
+    "fr": ""
+   },
+   {
+    "word": "cortas",
+    "gr": "cortar",
+    "en": "to cut",
+    "fr": ""
+   },
+   {
+    "word": "va a descansar",
+    "gr": "descansar",
+    "en": "to rest",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuándo come la gente vitel toné?",
+    "choices": [
+     "El 24 y el 31 de diciembre",
+     "El 31 de febrero",
+     "Todos los días en la luna"
+    ],
+    "quote": "La gente lo come como entrada el 24 y el 31 de diciembre.",
+    "quote_en": "People eat it as a starter on December 24 and 31."
+   },
+   {
+    "q": "¿Qué es el peceto?",
+    "choices": [
+     "Un corte de carne de res",
+     "Un tipo de helado azul",
+     "Un sombrero para perros"
+    ],
+    "quote": "El peceto es un corte de carne de res.",
+    "quote_en": "Peceto is a cut of beef."
+   },
+   {
+    "q": "¿Cuántas horas descansa el plato en el refrigerador?",
+    "choices": [
+     "Dos horas",
+     "Dos años",
+     "Dos segundos y un baile"
+    ],
+    "quote": "El plato va a descansar dos horas en el refrigerador.",
+    "quote_en": "The dish is going to rest for two hours in the fridge."
+   }
+  ],
+  "bonus": {
+   "q": "¿El vitel toné es un plato caliente?",
+   "q_en": "Is vitel toné a hot dish?",
+   "answer": "no",
+   "quote": "Es un plato frío de carne.",
+   "quote_en": "It is a cold meat dish."
+  }
  }
 ]
