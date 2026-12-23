@@ -91,6 +91,10 @@
   "fr": "exister",
   "en": "to exist"
  },
+ "faire": {
+  "fr": "faire",
+  "en": "to do, to make"
+ },
  "faire appel": {
   "fr": "faire appel",
   "en": "to appeal"
@@ -171,6 +175,10 @@
   "fr": "perdre",
   "en": "to lose"
  },
+ "peser": {
+  "fr": "peser",
+  "en": "to weigh"
+ },
  "pleuvoir": {
   "fr": "pleuvoir",
   "en": "to rain"
@@ -206,6 +214,10 @@
  "regarder": {
   "fr": "regarder",
   "en": "to watch, to look at"
+ },
+ "ressembler": {
+  "fr": "ressembler",
+  "en": "to look like, to resemble"
  },
  "rester": {
   "fr": "rester",
