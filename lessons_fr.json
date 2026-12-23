@@ -3598,5 +3598,311 @@
    "quote": "Enfin, un paquet de cigarettes coûtera environ 50 centimes de plus.",
    "quote_en": "Finally, a pack of cigarettes will cost about 50 cents more."
   }
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Des bûches de Noël extraordinaires",
+  "title_en": "Extraordinary yule logs",
+  "source": {
+   "name": "Konbini",
+   "url": "https://www.konbini.com/lifestyle/nos-recos-de-buches-de-noel-et-de-galettes-pour-finir-2026-et-commencer-2027-en-beaute/"
+  },
+  "paragraphs": [
+   "À Noël, les Français **mangent** (eat) **souvent** (often) une **bûche** (yule log cake). C'est un **gâteau** (cake) **roulé** (rolled), comme un **morceau de bois** (piece of wood). Cette **année** (year), les **pâtissiers** (pastry chefs) de Paris **ont fait** (made) des bûches très **spéciales** (special).",
+   "Chez Lenôtre, la bûche **ressemble à** (looks like) un village sous la **neige** (snow). Il y a plus de cent **petites** (little) **maisons** (houses) en chocolat. Elle **pèse** (weighs) deux kilos. Son **prix** (price) ? 190 euros !",
+   "À la Grande Épicerie de Paris, la bûche est une **malle** (trunk) en chocolat **noir** (dark). On l'**ouvre** (open) et on **trouve** (find) une copie d'un **tableau** (painting) de Van Gogh. Il y a **seulement** (only) 400 malles.",
+   "Une **autre** (other) bûche a la **forme** (shape) d'une burrata. C'est un **fromage** (cheese) italien tout **blanc** (white). Mais **attention** (careful) : il n'y a pas de fromage **dedans** (inside) ! Il y a de la **noix de coco** (coconut), de la vanille et de la **mangue** (mango). Une **part** (slice) **coûte** (costs) 7 euros.",
+   "Ces bûches sont **chères** (expensive), mais elles sont très **belles** (beautiful). Et en janvier, les pâtissiers **vont préparer** (will prepare) les **galettes des rois** (kings' cakes) !"
+  ],
+  "paragraphs_en": [
+   "At Christmas, French people often eat a yule log. It is a rolled cake, like a piece of wood. This year, the pastry chefs of Paris made very special yule logs.",
+   "At Lenôtre, the yule log looks like a village under the snow. There are more than a hundred little chocolate houses. It weighs two kilos. Its price? 190 euros!",
+   "At La Grande Épicerie de Paris, the yule log is a dark chocolate trunk. You open it and you find a copy of a painting by Van Gogh. There are only 400 trunks.",
+   "Another yule log has the shape of a burrata. It is an all-white Italian cheese. But careful: there is no cheese inside! There is coconut, vanilla and mango. A slice costs 7 euros.",
+   "These yule logs are expensive, but they are very beautiful. And in January, the pastry chefs will prepare the kings' cakes!"
+  ],
+  "lemma": {
+   "mangent": "manger",
+   "ont fait": "faire",
+   "ressemble à": "ressembler",
+   "pèse": "peser",
+   "ouvre": "ouvrir",
+   "trouve": "trouver",
+   "coûte": "coûter",
+   "vont préparer": "préparer"
+  },
+  "examples": {
+   "mangent": [
+    [
+     "Les enfants mangent à midi.",
+     "The children eat at noon."
+    ],
+    [
+     "Nous mangeons au café ce soir.",
+     "We're eating at the café tonight."
+    ]
+   ],
+   "bûche": [
+    [
+     "On achète une bûche pour Noël.",
+     "We're buying a yule log for Christmas."
+    ],
+    [
+     "Cette bûche est au chocolat.",
+     "This yule log is chocolate."
+    ]
+   ],
+   "gâteau": [
+    [
+     "Mon gâteau est dans le four.",
+     "My cake is in the oven."
+    ],
+    [
+     "Tu veux un morceau de gâteau ?",
+     "Do you want a piece of cake?"
+    ]
+   ],
+   "ont fait": [
+    [
+     "Ils ont fait les courses hier.",
+     "They did the shopping yesterday."
+    ],
+    [
+     "Je fais un café.",
+     "I'm making a coffee."
+    ]
+   ],
+   "ressemble à": [
+    [
+     "Ton fils ressemble à ton père.",
+     "Your son looks like your father."
+    ],
+    [
+     "Tu ressembles à ta sœur.",
+     "You look like your sister."
+    ]
+   ],
+   "neige": [
+    [
+     "La neige tombe sur la ville.",
+     "Snow is falling on the town."
+    ],
+    [
+     "Les enfants jouent dans la neige.",
+     "The children are playing in the snow."
+    ]
+   ],
+   "maisons": [
+    [
+     "Les maisons sont jolies ici.",
+     "The houses are pretty here."
+    ],
+    [
+     "Ces maisons ont un grand jardin.",
+     "These houses have a big garden."
+    ]
+   ],
+   "pèse": [
+    [
+     "Ce sac pèse trois kilos.",
+     "This bag weighs three kilos."
+    ],
+    [
+     "Je pèse les pommes au marché.",
+     "I weigh the apples at the market."
+    ]
+   ],
+   "prix": [
+    [
+     "Le prix du pain augmente.",
+     "The price of bread is going up."
+    ],
+    [
+     "Quel est le prix du ticket ?",
+     "What is the price of the ticket?"
+    ]
+   ],
+   "ouvre": [
+    [
+     "Il ouvre la porte du café.",
+     "He opens the café door."
+    ],
+    [
+     "J'ouvre la fenêtre.",
+     "I open the window."
+    ]
+   ],
+   "trouve": [
+    [
+     "Elle trouve ses clés sous le lit.",
+     "She finds her keys under the bed."
+    ],
+    [
+     "Je trouve une place dans le bus.",
+     "I find a seat on the bus."
+    ]
+   ],
+   "tableau": [
+    [
+     "Ce tableau est très beau.",
+     "This painting is very beautiful."
+    ],
+    [
+     "Il y a un tableau dans le salon.",
+     "There's a painting in the living room."
+    ]
+   ],
+   "seulement": [
+    [
+     "Il reste seulement deux croissants.",
+     "There are only two croissants left."
+    ],
+    [
+     "J'ai seulement cinq euros.",
+     "I only have five euros."
+    ]
+   ],
+   "fromage": [
+    [
+     "Je voudrais du fromage, s'il vous plaît.",
+     "I'd like some cheese, please."
+    ],
+    [
+     "Ce fromage sent très fort.",
+     "This cheese smells very strong."
+    ]
+   ],
+   "dedans": [
+    [
+     "Ouvre le sac, ton téléphone est dedans.",
+     "Open the bag, your phone is inside."
+    ],
+    [
+     "Il y a du lait dedans ?",
+     "Is there milk in it?"
+    ]
+   ],
+   "part": [
+    [
+     "Je prends une part de tarte.",
+     "I'll have a slice of tart."
+    ],
+    [
+     "Cette part est trop grande.",
+     "This slice is too big."
+    ]
+   ],
+   "coûte": [
+    [
+     "Le café coûte deux euros.",
+     "The coffee costs two euros."
+    ],
+    [
+     "Ce ticket coûte combien ?",
+     "How much does this ticket cost?"
+    ]
+   ],
+   "chères": [
+    [
+     "Les tomates sont chères en hiver.",
+     "Tomatoes are expensive in winter."
+    ],
+    [
+     "Ces chaussures sont trop chères.",
+     "These shoes are too expensive."
+    ]
+   ],
+   "belles": [
+    [
+     "Les fleurs sont belles au printemps.",
+     "The flowers are beautiful in spring."
+    ],
+    [
+     "Tes photos sont très belles.",
+     "Your photos are very beautiful."
+    ]
+   ],
+   "vont préparer": [
+    [
+     "Ils vont préparer le dîner.",
+     "They're going to make dinner."
+    ],
+    [
+     "Je prépare le petit-déjeuner.",
+     "I'm making breakfast."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "tableau",
+    "gr": "tableau",
+    "en": "painting",
+    "fr": ""
+   },
+   {
+    "word": "neige",
+    "gr": "neige",
+    "en": "snow",
+    "fr": ""
+   },
+   {
+    "word": "pèse",
+    "gr": "peser",
+    "en": "to weigh",
+    "fr": ""
+   },
+   {
+    "word": "trouve",
+    "gr": "trouver",
+    "en": "to find",
+    "fr": ""
+   },
+   {
+    "word": "ressemble à",
+    "gr": "ressembler",
+    "en": "to look like, to resemble",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien coûte la bûche de Lenôtre ?",
+    "choices": [
+     "190 euros",
+     "3 euros",
+     "Un million d'euros"
+    ],
+    "quote": "Son prix ? 190 euros !",
+    "quote_en": "Its price? 190 euros!"
+   },
+   {
+    "q": "Qu'est-ce qu'on trouve dans la malle ?",
+    "choices": [
+     "Un tableau de Van Gogh",
+     "Un chat qui dort",
+     "Une petite voiture"
+    ],
+    "quote": "On l'ouvre et on trouve une copie d'un tableau de Van Gogh.",
+    "quote_en": "You open it and you find a copy of a painting by Van Gogh."
+   },
+   {
+    "q": "Qu'est-ce qu'il y a dans la bûche burrata ?",
+    "choices": [
+     "De la mangue",
+     "Des frites",
+     "Du poisson"
+    ],
+    "quote": "Il y a de la noix de coco, de la vanille et de la mangue.",
+    "quote_en": "There is coconut, vanilla and mango."
+   }
+  ],
+  "bonus": {
+   "q": "La bûche de Lenôtre pèse dix kilos ?",
+   "q_en": "Does the Lenôtre yule log weigh ten kilos?",
+   "answer": "no",
+   "quote": "Elle pèse deux kilos.",
+   "quote_en": "It weighs two kilos."
+  }
  }
 ]
