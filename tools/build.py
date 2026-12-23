@@ -485,13 +485,21 @@ def lvl_selector(s):
     b = "".join(f'<a href="{s["date"]}{LVL[k][0]}.html" data-l="{k}" aria-current="{"true" if k == cur else "false"}">{LVL[k][1]}<small>{LVL[k][2]}</small></a>'
                 for k in ("1", "2", "3") if k in s["_levels"])
     files = json.dumps({k: s["date"] + LVL[k][0] + ".html" for k in s["_levels"]})
-    return (f'<div class="lvl"><span class="lab">Level</span><nav class="seg" aria-label="Level">{b}</nav><span class="lvlnote">Same story, three levels.</span></div>'
+    return (f'<div class="lvl"><span class="lab">Level</span><nav class="seg" aria-label="Level">{b}</nav></div>'
             '<script>(function(){var K="masimera_level",F=' + files + ',C=' + json.dumps(cur) + ';'
             'document.querySelectorAll(".seg a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem(K,a.dataset.l)}catch(e){}})});'
             'if(C!=="2")return;var p=null;try{p=localStorage.getItem(K)}catch(e){}'
             'if(p&&p!=="2"&&F[p])location.replace(F[p]+location.search+location.hash);})();</script>')
 
 LVL_CSS = """
+.lnav{display:flex;gap:4px;background:var(--soft);border-radius:12px;padding:4px}
+.lnav a{flex:1;text-align:center;font-size:15px;font-weight:600;color:var(--accent);text-decoration:none;padding:8px 6px;border-radius:9px;white-space:nowrap}
+.lnav a:hover,.lnav a:focus-visible{background:var(--surface)}
+.lhead{text-align:center}.lhead .lvl{margin:0 0 14px;justify-content:center}.lhead .eyebrow{display:block}.lhead h1{margin:4px 0}.lplayer{margin-top:-8px}
+.dailylink,.friend,#chalTop{margin-top:0!important}
+.sharebox{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px}
+.sharebox b,.sharebox span{display:block}.sharebox span{font-size:14px;color:var(--muted)}.sharebox .sharetop{margin-left:0}
+@media (max-width:430px){.lnav a{font-size:13.5px;padding:8px 2px}}
 .lvl{margin:10px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.lvl .lab{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
 .seg{display:inline-flex;border:1.5px solid var(--accent,#1a56b4);border-radius:999px;overflow:hidden}
 .seg a{font-size:15px;color:var(--accent,#1a56b4);background:var(--surface,#fff);padding:3px 12px;line-height:1.3;text-decoration:none;text-align:center;white-space:nowrap}
@@ -782,11 +790,11 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     vocab += "".join(card(r["word"], r["en"], r["fr"], pairs=r["pairs"], lm=r["lem"], rev=True) for r in review)
     cards = cards + review
     nav = []
-    if prev: nav.append(f'<a href="{prev["date"]}.html">← Previous lesson</a>')
+    if prev: nav.append(f'<a href="{prev["date"]}.html">← Previous</a>')
     nav.append('<a href="../index.html">All lessons</a>')
     nav.append('<a href="../mots.html">All words</a>')
     en_html = "".join(f"<p>{html.escape(p)}</p>" for p in s.get("paragraphs_en", []))
-    if nxt: nav.append(f'<a href="{nxt["date"]}.html">Next lesson →</a>')
+    if nxt: nav.append(f'<a href="{nxt["date"]}.html">Next →</a>')
     src = s.get("source")
     quiz_card = (f'<section class="qcard"><span class="k">Quiz of the day</span><span class="t">Ready to test yourself?</span>'
                  f'<span class="sub">{s["_qtxt"] if s.get("_qtxt") else "7 words and 3 questions about the text" if s.get("questions") else "10 words from this lesson"} · about 2 minutes</span><div class="row"><a class="play" id="quizLink" href="../quiz/{fname(s)}.html">Start the quiz →</a></div></section>\n'
@@ -806,17 +814,21 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     "author": {"@id": BASE + "#org"}, "publisher": ORG,
     **({"isBasedOn": {"@type": "NewsArticle", "url": src["url"], "publisher": {"@type": "Organization", "name": src["name"]}}} if src else {})})}{FONTS}<style>{CSS}{SHARE_CSS}{QUIZ_CSS if has_quiz else ""}{LVL_CSS}</style></head><body><div class="wrap">
 {header(lang)}
-<header><div class="topbar"><span class="eyebrow">{fr_date(s["date"])}</span><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson with a friend</button></div><nav class="row topnav">{" · ".join(nav)}</nav><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p>{lvl_selector(s)}<p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, {news_or_history(L, " or from " + ("Greek history" if lang == "el" else L["place"] + "'s history"))}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p></header>
-<section class="player">
+<nav class="lnav" aria-label="Lessons">{"".join(nav)}</nav>
+{'<p id="chalTop" hidden style="background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0">' + '</p>' if has_quiz else ""}<p class="friend" id="friendTop" hidden><b>A friend shared this lesson with you.</b>Every morning, Masimera sends a short story in simple {L["name"]}, {news_or_history(L, " or from " + ("Greek history" if lang == "el" else L["place"] + "'s history"))}, with audio and the hard words translated. Free. <a href="#friendSignup">Get it every morning by email ↓</a></p>
+<header class="lhead">{lvl_selector(s)}<span class="eyebrow">{fr_date(s["date"])}</span><h1>{html.escape(s["title"])}</h1><p class="sub">{html.escape(s.get("title_en") or s.get("title_fr",""))}</p></header>
+<section class="player lplayer">
   {player}
 </section>
+<p class="dailylink" id="dailyLink" hidden><b>✉ I want to receive the daily {L["name"]} lesson</b><span>A short story in simple {L["name"]} every morning, with audio. Free.</span><br><a href="#friendSignup">Sign up — it's free</a></p>
 <section><h2>The {len(cards)} words</h2>{'<p class="note" style="margin:-4px 0 10px">Tap a word to see example sentences in ' + L["name"] + ', with ' + tr_langs(L) + ' translations.</p>' if ex else ""}<ul class="vocab">{vocab}</ul></section>
 <section><h2>The text</h2><div class="text hide" id="text" lang="{lang}">{"".join(paras_html)}</div></section>
 <div class="row"><button class="chip" id="glossBtn" aria-pressed="false">Translations hidden</button></div>
 {src_html}
 {quiz_card if has_quiz else ""}
+<section class="sharebox"><div><b>Know someone learning {L["name"]}?</b><span>Send them this lesson. It's free.</span></div><button class="sharetop" id="shareBtn" type="button" data-text="A short {L["name"]} lesson, with audio. Free, 15 minutes a day.">Share this lesson</button></section>
 <div id="friendSignup" hidden>{signup_box(L)}</div>
-<nav class="row">{" · ".join(nav)}</nav>
+<nav class="lnav" aria-label="Lessons">{"".join(nav)}</nav>
 {footer(lang)}
 </div><script>{JS}</script></body></html>"""
 
