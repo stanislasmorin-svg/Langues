@@ -3,6 +3,10 @@
   "base": "arrivare",
   "level": "A1"
  },
+ "Comprano": {
+  "base": "comprare",
+  "level": "A2"
+ },
  "Comune": {
   "base": "Comune",
   "level": "A1"
@@ -181,6 +185,10 @@
  },
  "acquisti": {
   "base": "acquisto",
+  "level": "A2"
+ },
+ "affari": {
+  "base": "affare",
   "level": "A2"
  },
  "aggiunge": {
@@ -499,6 +507,10 @@
   "base": "bosco",
   "level": "B1"
  },
+ "brevetto": {
+  "base": "brevetto",
+  "level": "C2"
+ },
  "brutta": {
   "base": "brutto",
   "level": "A2"
@@ -547,6 +559,10 @@
   "base": "cambiare",
   "level": "A1"
  },
+ "camera": {
+  "base": "camera",
+  "level": "A1"
+ },
  "cammina": {
   "base": "camminare",
   "level": "B1"
@@ -554,6 +570,10 @@
  "cantante": {
   "base": "cantante",
   "level": "B2"
+ },
+ "cantina": {
+  "base": "cantina",
+  "level": "C2"
  },
  "canzoni": {
   "base": "canzone",
@@ -678,6 +698,10 @@
  "cliente": {
   "base": "cliente",
   "level": "A2"
+ },
+ "collega": {
+  "base": "collegare",
+  "level": "A1"
  },
  "collezioni": {
   "base": "collezione",
@@ -1111,6 +1135,10 @@
   "base": "fila",
   "level": "A2"
  },
+ "filo": {
+  "base": "filo",
+  "level": "A2"
+ },
  "fine": {
   "base": "fine",
   "level": "A1"
@@ -1426,6 +1454,10 @@
  "insieme": {
   "base": "insieme",
   "level": "A1"
+ },
+ "invenzione": {
+  "base": "invenzione",
+  "level": "B2"
  },
  "isola": {
   "base": "isola",
@@ -1843,6 +1875,10 @@
   "base": "organizzare",
   "level": "A1"
  },
+ "ospitano": {
+  "base": "ospitare",
+  "level": "A2"
+ },
  "ospiterà": {
   "base": "ospitare",
   "level": "A2"
@@ -1850,6 +1886,10 @@
  "ossigeno": {
   "base": "ossigeno",
   "level": "B2"
+ },
+ "ottiene": {
+  "base": "ottenere",
+  "level": "A1"
  },
  "paese": {
   "base": "paese",
@@ -2383,6 +2423,10 @@
   "base": "richiedere",
   "level": "A1"
  },
+ "riconosce": {
+  "base": "riconoscere",
+  "level": "A1"
+ },
  "ricorda": {
   "base": "ricordare",
   "level": "A1"
@@ -2626,6 +2670,10 @@
  "sfida": {
   "base": "sfidare",
   "level": "C1"
+ },
+ "si ammala": {
+  "base": "ammalarsi",
+  "level": "C2"
  },
  "si chiama": {
   "base": "chiamarsi",
@@ -2950,6 +2998,10 @@
  "tradizionali": {
   "base": "tradizionale",
   "level": "A2"
+ },
+ "traghetto": {
+  "base": "traghetto",
+  "level": "C2"
  },
  "tragitti": {
   "base": "tragittio",
