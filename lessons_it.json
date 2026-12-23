@@ -19627,5 +19627,392 @@
    "quote": "Nel 1850 Antonio ed Ester lasciano Cuba e vanno a New York.",
    "quote_en": "In 1850 Antonio and Ester leave Cuba and go to New York."
   }
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Antonio Meucci e il telefono perduto (2/2)",
+  "title_fr": "Antonio Meucci et le téléphone perdu (2/2)",
+  "title_en": "Antonio Meucci and the lost telephone (2/2)",
+  "source": {
+   "name": "Treccani – Dizionario Biografico degli Italiani",
+   "url": "https://www.treccani.it/enciclopedia/antonio-meucci_(Dizionario-Biografico)/"
+  },
+  "paragraphs": [
+   "Nel 1850 Antonio ed Ester **arrivano** (arrive) a New York. **Comprano** (they buy) una piccola **casa** (house) a Staten Island. Per un anno **ospitano** (they host) anche Giuseppe Garibaldi. Antonio **apre** (opens) una **fabbrica** (factory) di **candele** (candles), ma gli **affari** (business) vanno male.",
+   "Nel 1854 Ester **si ammala** (falls ill) gravemente. Allora Antonio **collega** (connects) la sua **camera** (bedroom) al **laboratorio** (workshop) in **cantina** (cellar) con un **filo** (wire). Così **possono** (they can) **parlare** (talk) da lontano. Nel 1864 Antonio **costruisce** (builds) un telefono quasi perfetto.",
+   "Nel 1871 Antonio ha un **incidente** (accident) su un **traghetto** (ferry) e sta molto male. Ester **vende** (sells) i suoi telefoni per **pagare** (to pay for) le **cure** (medical care). A dicembre Antonio fa una **domanda** (application) per **proteggere** (to protect) la sua **invenzione** (invention). Ogni anno deve pagare 10 **dollari** (dollars). Nel 1874 non ha più **soldi** (money) e non paga.",
+   "Nel 1876 Alexander Graham Bell **ottiene** (obtains) il **brevetto** (patent) del telefono. Comincia una lunga **causa** (lawsuit) in **tribunale** (court). Nel 1887 un **giudice** (judge) dice che i telefoni di Meucci non sono elettrici. Antonio **muore** (dies) nel 1889 a Staten Island.",
+   "Solo nel 2002 il **Congresso** (Congress) americano **riconosce** (recognises) il suo **lavoro** (work)."
+  ],
+  "paragraphs_en": [
+   "In 1850 Antonio and Ester arrive in New York. They buy a small house on Staten Island. For a year they also host Giuseppe Garibaldi. Antonio opens a candle factory, but business goes badly.",
+   "In 1854 Ester falls seriously ill. So Antonio connects her bedroom to the workshop in the cellar with a wire. This way they can talk from far away. In 1864 Antonio builds an almost perfect telephone.",
+   "In 1871 Antonio has an accident on a ferry and is very ill. Ester sells his telephones to pay for his medical care. In December Antonio makes an application to protect his invention. Every year he has to pay 10 dollars. In 1874 he has no more money and does not pay.",
+   "In 1876 Alexander Graham Bell obtains the patent for the telephone. A long lawsuit begins in court. In 1887 a judge says that Meucci's telephones are not electric. Antonio dies in 1889 on Staten Island.",
+   "Only in 2002 does the American Congress recognise his work."
+  ],
+  "fr": {
+   "arrivano": "arrivent",
+   "Comprano": "ils achètent",
+   "casa": "maison",
+   "ospitano": "ils hébergent",
+   "apre": "ouvre",
+   "fabbrica": "usine",
+   "candele": "bougies",
+   "affari": "affaires",
+   "si ammala": "tombe malade",
+   "collega": "relie",
+   "camera": "chambre",
+   "laboratorio": "atelier",
+   "cantina": "cave",
+   "filo": "fil",
+   "possono": "ils peuvent",
+   "parlare": "parler",
+   "costruisce": "construit",
+   "incidente": "accident",
+   "traghetto": "ferry",
+   "vende": "vend",
+   "pagare": "payer",
+   "cure": "soins",
+   "domanda": "demande",
+   "proteggere": "protéger",
+   "invenzione": "invention",
+   "dollari": "dollars",
+   "soldi": "argent",
+   "ottiene": "obtient",
+   "brevetto": "brevet",
+   "causa": "procès",
+   "tribunale": "tribunal",
+   "giudice": "juge",
+   "muore": "meurt",
+   "Congresso": "Congrès",
+   "riconosce": "reconnaît",
+   "lavoro": "travail"
+  },
+  "lemma": {
+   "Comprano": "comprare",
+   "ospitano": "ospitare",
+   "si ammala": "ammalarsi",
+   "collega": "collegare",
+   "costruisce": "costruire",
+   "vende": "vendere",
+   "pagare": "pagare",
+   "proteggere": "proteggere",
+   "ottiene": "ottenere",
+   "riconosce": "riconoscere"
+  },
+  "examples": {
+   "Comprano": [
+    [
+     "Comprano sempre il pane qui.",
+     "They always buy bread here.",
+     "Ils achètent toujours le pain ici."
+    ],
+    [
+     "Oggi compro la frutta al mercato.",
+     "Today I'm buying fruit at the market.",
+     "Aujourd'hui, j'achète des fruits au marché."
+    ]
+   ],
+   "ospitano": [
+    [
+     "I nonni ospitano i nipoti d'estate.",
+     "The grandparents have the grandchildren to stay in summer.",
+     "Les grands-parents accueillent leurs petits-enfants l'été."
+    ],
+    [
+     "Questo weekend ospito due amici.",
+     "This weekend I'm putting up two friends.",
+     "Ce week-end, j'héberge deux amis."
+    ]
+   ],
+   "fabbrica": [
+    [
+     "La fabbrica chiude alle sei.",
+     "The factory closes at six.",
+     "L'usine ferme à six heures."
+    ],
+    [
+     "Mio zio lavora in una fabbrica.",
+     "My uncle works in a factory.",
+     "Mon oncle travaille dans une usine."
+    ]
+   ],
+   "affari": [
+    [
+     "Gli affari vanno bene quest'anno.",
+     "Business is going well this year.",
+     "Les affaires marchent bien cette année."
+    ],
+    [
+     "Il bar fa buoni affari d'estate.",
+     "The bar does good business in summer.",
+     "Le bar fait de bonnes affaires l'été."
+    ]
+   ],
+   "si ammala": [
+    [
+     "Mia figlia si ammala spesso d'inverno.",
+     "My daughter often gets ill in winter.",
+     "Ma fille tombe souvent malade en hiver."
+    ],
+    [
+     "Io mi ammalo sempre a novembre.",
+     "I always get sick in November.",
+     "Je tombe toujours malade en novembre."
+    ]
+   ],
+   "collega": [
+    [
+     "Il ponte collega le due città.",
+     "The bridge connects the two towns.",
+     "Le pont relie les deux villes."
+    ],
+    [
+     "Collego il telefono alla radio.",
+     "I connect my phone to the radio.",
+     "Je connecte mon téléphone à la radio."
+    ]
+   ],
+   "camera": [
+    [
+     "La mia camera è piccola ma luminosa.",
+     "My bedroom is small but bright.",
+     "Ma chambre est petite mais lumineuse."
+    ],
+    [
+     "Prenoto una camera per due notti.",
+     "I'm booking a room for two nights.",
+     "Je réserve une chambre pour deux nuits."
+    ]
+   ],
+   "cantina": [
+    [
+     "Le biciclette sono in cantina.",
+     "The bikes are in the cellar.",
+     "Les vélos sont à la cave."
+    ],
+    [
+     "La cantina è fredda e buia.",
+     "The cellar is cold and dark.",
+     "La cave est froide et sombre."
+    ]
+   ],
+   "filo": [
+    [
+     "Mi serve un filo più lungo.",
+     "I need a longer wire.",
+     "J'ai besoin d'un fil plus long."
+    ],
+    [
+     "Il filo del caricatore è rotto.",
+     "The charger cable is broken.",
+     "Le fil du chargeur est cassé."
+    ]
+   ],
+   "costruisce": [
+    [
+     "Mio padre costruisce una casetta di legno.",
+     "My father is building a little wooden house.",
+     "Mon père construit une petite maison en bois."
+    ],
+    [
+     "Con i Lego costruisco una torre.",
+     "I build a tower with Lego.",
+     "Je construis une tour en Lego."
+    ]
+   ],
+   "traghetto": [
+    [
+     "Il traghetto parte alle otto.",
+     "The ferry leaves at eight.",
+     "Le ferry part à huit heures."
+    ],
+    [
+     "Prendiamo il traghetto per la Sardegna.",
+     "We're taking the ferry to Sardinia.",
+     "Nous prenons le ferry pour la Sardaigne."
+    ]
+   ],
+   "vende": [
+    [
+     "Il mio vicino vende la sua macchina.",
+     "My neighbour is selling his car.",
+     "Mon voisin vend sa voiture."
+    ],
+    [
+     "Vendo la mia vecchia bici.",
+     "I'm selling my old bike.",
+     "Je vends mon vieux vélo."
+    ]
+   ],
+   "pagare": [
+    [
+     "Posso pagare con la carta?",
+     "Can I pay by card?",
+     "Je peux payer par carte ?"
+    ],
+    [
+     "Oggi pago io il caffè.",
+     "Today the coffee is on me.",
+     "Aujourd'hui, c'est moi qui paie le café."
+    ]
+   ],
+   "soldi": [
+    [
+     "Non ho soldi per il taxi.",
+     "I don't have money for the taxi.",
+     "Je n'ai pas d'argent pour le taxi."
+    ],
+    [
+     "Metto i soldi nel portafoglio.",
+     "I put the money in my wallet.",
+     "Je mets l'argent dans mon portefeuille."
+    ]
+   ],
+   "proteggere": [
+    [
+     "La crema serve a proteggere la pelle.",
+     "The cream is for protecting your skin.",
+     "La crème sert à protéger la peau."
+    ],
+    [
+     "Proteggo il telefono con una cover.",
+     "I protect my phone with a case.",
+     "Je protège mon téléphone avec une coque."
+    ]
+   ],
+   "ottiene": [
+    [
+     "Marco ottiene il visto domani.",
+     "Marco gets his visa tomorrow.",
+     "Marco obtient son visa demain."
+    ],
+    [
+     "Al cinema ottengo sempre un buon posto.",
+     "At the cinema I always get a good seat.",
+     "Au cinéma, j'obtiens toujours une bonne place."
+    ]
+   ],
+   "brevetto": [
+    [
+     "Il brevetto protegge la nuova idea.",
+     "The patent protects the new idea.",
+     "Le brevet protège la nouvelle idée."
+    ],
+    [
+     "L'azienda ha un brevetto importante.",
+     "The company has an important patent.",
+     "L'entreprise a un brevet important."
+    ]
+   ],
+   "giudice": [
+    [
+     "Il giudice ascolta i testimoni.",
+     "The judge listens to the witnesses.",
+     "Le juge écoute les témoins."
+    ],
+    [
+     "Mio cugino fa il giudice a Roma.",
+     "My cousin is a judge in Rome.",
+     "Mon cousin est juge à Rome."
+    ]
+   ],
+   "riconosce": [
+    [
+     "Il cane riconosce la mia voce.",
+     "The dog recognises my voice.",
+     "Le chien reconnaît ma voix."
+    ],
+    [
+     "Non ti riconosco con gli occhiali!",
+     "I don't recognise you with glasses!",
+     "Je ne te reconnais pas avec des lunettes !"
+    ]
+   ],
+   "invenzione": [
+    [
+     "Il telefono è una grande invenzione.",
+     "The telephone is a great invention.",
+     "Le téléphone est une grande invention."
+    ],
+    [
+     "Questa invenzione cambia la vita.",
+     "This invention changes lives.",
+     "Cette invention change la vie."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ospitano",
+    "gr": "ospitare",
+    "en": "to host",
+    "fr": "héberger, accueillir"
+   },
+   {
+    "word": "cantina",
+    "gr": "cantina",
+    "en": "cellar",
+    "fr": "cave"
+   },
+   {
+    "word": "collega",
+    "gr": "collegare",
+    "en": "to connect",
+    "fr": "relier, connecter"
+   },
+   {
+    "word": "brevetto",
+    "gr": "brevetto",
+    "en": "patent",
+    "fr": "brevet"
+   },
+   {
+    "word": "ottiene",
+    "gr": "ottenere",
+    "en": "to obtain, to get",
+    "fr": "obtenir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Chi ospitano Antonio ed Ester per un anno?",
+    "choices": [
+     "Giuseppe Garibaldi",
+     "Babbo Natale",
+     "Cappuccetto Rosso"
+    ],
+    "quote": "Per un anno ospitano anche Giuseppe Garibaldi.",
+    "quote_en": "For a year they also host Giuseppe Garibaldi."
+   },
+   {
+    "q": "Quanto deve pagare Antonio ogni anno?",
+    "choices": [
+     "10 dollari",
+     "Un milione di dollari",
+     "Tre caramelle"
+    ],
+    "quote": "Ogni anno deve pagare 10 dollari.",
+    "quote_en": "Every year he has to pay 10 dollars."
+   },
+   {
+    "q": "In che anno muore Antonio?",
+    "choices": [
+     "Nel 1889",
+     "Nel 2025",
+     "Nel 1500"
+    ],
+    "quote": "Antonio muore nel 1889 a Staten Island.",
+    "quote_en": "Antonio dies in 1889 on Staten Island."
+   }
+  ],
+  "bonus": {
+   "q": "Antonio apre una fabbrica di biscotti?",
+   "q_en": "Does Antonio open a biscuit factory?",
+   "answer": "no",
+   "quote": "Antonio apre una fabbrica di candele, ma gli affari vanno male.",
+   "quote_en": "Antonio opens a candle factory, but business goes badly."
+  }
  }
 ]

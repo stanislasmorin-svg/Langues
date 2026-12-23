@@ -27,6 +27,10 @@
   "fr": "aimer",
   "en": "to love"
  },
+ "ammalarsi": {
+  "fr": "tomber malade",
+  "en": "to fall ill"
+ },
  "andare": {
   "fr": "aller",
   "en": "to go"
@@ -90,6 +94,10 @@
  "chiudere": {
   "fr": "fermer",
   "en": "to close"
+ },
+ "collegare": {
+  "fr": "relier, connecter",
+  "en": "to connect"
  },
  "colpire": {
   "fr": "frapper, toucher",
@@ -311,6 +319,10 @@
   "fr": "accueillir, héberger",
   "en": "to host"
  },
+ "ottenere": {
+  "fr": "obtenir",
+  "en": "to obtain, to get"
+ },
  "pagare": {
   "fr": "payer",
   "en": "to pay"
@@ -426,6 +438,10 @@
  "richiedere": {
   "fr": "demander, nécessiter",
   "en": "to require, to take"
+ },
+ "riconoscere": {
+  "fr": "reconnaître",
+  "en": "to recognise"
  },
  "ricordare": {
   "fr": "se souvenir de, rappeler",

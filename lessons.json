@@ -30655,5 +30655,1152 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Το «Άριστον» κλείνει 120 χρόνια",
+  "title_fr": "L'« Ariston » fête ses 120 ans",
+  "title_en": "“Ariston” turns 120",
+  "source": {
+   "name": "News247",
+   "url": "https://www.news247.gr/magazine/urban/ariston-120-xronia-meta-i-mirodia-tis-kourou-stamata-akomi-tous-perastikous/"
+  },
+  "paragraphs": [
+   "Στο κέντρο της Αθήνας, στην οδό Βουλής 10, υπάρχει ένα παλιό **μαγαζί** (shop). Λέγεται «Άριστον» και **φτιάχνει** (makes) **τυρόπιτες** (cheese pies) εδώ και 120 **χρόνια** (years). Η πιο **γνωστή** (well-known) πίτα του είναι η **κουρού** (kourou pastry).",
+   "Το μαγαζί **άνοιξε** (opened) το 1906. Ο Αναστάσιος έμαθε τη **συνταγή** (recipe) στην Κωνσταντινούπολη. Στην αρχή **έψηνε** (baked) **ψωμί** (bread). **Έστελνε** (he sent) **κουλούρια** (bread rings) στο **παλάτι** (palace), που σήμερα είναι η **Βουλή** (Parliament). Η **ταμπέλα** (sign) γράφει «Από το 1910». Γιατί; Για να κάνει **ρίμα** (rhyme) με το «Βουλής 10»!",
+   "Σήμερα το μαγαζί το έχει η **τέταρτη** (fourth) **γενιά** (generation) της οικογένειας. Εδώ **έτρωγαν** (used to eat) και μεγάλοι **ποιητές** (poets), όπως ο Σεφέρης και ο Ελύτης. Το «Άριστον» έχει πάνω από 120 **γλυκές** (sweet) και **αλμυρές** (savoury) πίτες. Έχει και έναν παλιό **φούρνο** (oven) από **πέτρα** (stone).",
+   "Κάθε **πρωί** (morning) οι πίτες γίνονται **φρέσκιες** (fresh). Το μαγαζί δεν πουλάει ποτέ **κατεψυγμένες** (frozen) πίτες. Δεν **δουλεύει** (works) με **εφαρμογές** (apps) για **παράδοση** (delivery). Θέλει οι **πελάτες** (customers) να βλέπουν και να **μυρίζουν** (smell) το φαγητό. Η κουρού είναι **τραγανή** (crispy) απέξω και **μαλακή** (soft) μέσα. Είναι πιο **νόστιμη** (tasty) **ζεστή** (warm), στο χέρι."
+  ],
+  "paragraphs_en": [
+   "In the centre of Athens, at 10 Voulis Street, there is an old shop. It is called “Ariston” and it has been making cheese pies for 120 years. Its best-known pie is the kourou.",
+   "The shop opened in 1906. Anastasios learned the recipe in Constantinople. At first he baked bread. He sent bread rings to the palace, which is the Parliament today. The sign says “Since 1910”. Why? So that it rhymes with “Voulis 10”!",
+   "Today the fourth generation of the family runs the shop. Great poets, like Seferis and Elytis, also used to eat here. Ariston has more than 120 sweet and savoury pies. It also has an old stone oven.",
+   "Every morning the pies are made fresh. The shop never sells frozen pies. It does not work with delivery apps. It wants customers to see and smell the food. The kourou is crispy outside and soft inside. It is tastiest warm, in your hand."
+  ],
+  "fr": {
+   "μαγαζί": "magasin, boutique",
+   "φτιάχνει": "fait, fabrique",
+   "τυρόπιτες": "feuilletés au fromage",
+   "χρόνια": "ans, années",
+   "γνωστή": "connue",
+   "κουρού": "kourou (pâte sèche)",
+   "άνοιξε": "a ouvert",
+   "συνταγή": "recette",
+   "έψηνε": "cuisait",
+   "ψωμί": "pain",
+   "Έστελνε": "il envoyait",
+   "κουλούρια": "couronnes de pain (koulouria)",
+   "παλάτι": "palais",
+   "Βουλή": "Parlement",
+   "ταμπέλα": "enseigne",
+   "ρίμα": "rime",
+   "τέταρτη": "quatrième",
+   "γενιά": "génération",
+   "έτρωγαν": "mangeaient",
+   "ποιητές": "poètes",
+   "γλυκές": "sucrées",
+   "αλμυρές": "salées",
+   "φούρνο": "four",
+   "πέτρα": "pierre",
+   "πρωί": "matin",
+   "φρέσκιες": "fraîches",
+   "κατεψυγμένες": "surgelées",
+   "δουλεύει": "travaille",
+   "εφαρμογές": "applications",
+   "παράδοση": "livraison",
+   "πελάτες": "clients",
+   "μυρίζουν": "sentent",
+   "τραγανή": "croustillante",
+   "μαλακή": "moelleuse",
+   "νόστιμη": "bonne, savoureuse",
+   "ζεστή": "chaude"
+  },
+  "lemma": {
+   "φτιάχνει": "φτιάχνω",
+   "άνοιξε": "ανοίγω",
+   "έψηνε": "ψήνω",
+   "Έστελνε": "στέλνω",
+   "έτρωγαν": "τρώω",
+   "δουλεύει": "δουλεύω",
+   "μυρίζουν": "μυρίζω"
+  },
+  "examples": {
+   "μαγαζί": [
+    [
+     "Το μαγαζί ανοίγει στις εννιά.",
+     "The shop opens at nine.",
+     "Le magasin ouvre à neuf heures."
+    ],
+    [
+     "Το μαγαζί της γωνίας κλείνει νωρίς.",
+     "The shop on the corner closes early.",
+     "Le magasin du coin ferme tôt."
+    ]
+   ],
+   "φτιάχνει": [
+    [
+     "Η γιαγιά φτιάχνει πίτα κάθε Κυριακή.",
+     "Grandma makes a pie every Sunday.",
+     "Mamie fait une tourte chaque dimanche."
+    ],
+    [
+     "Το πρωί φτιάχνω καφέ.",
+     "In the morning I make coffee.",
+     "Le matin, je fais du café."
+    ]
+   ],
+   "χρόνια": [
+    [
+     "Μένω στην Αθήνα δέκα χρόνια.",
+     "I have lived in Athens for ten years.",
+     "J'habite à Athènes depuis dix ans."
+    ],
+    [
+     "Τα χρόνια περνούν πολύ γρήγορα.",
+     "The years go by very fast.",
+     "Les années passent très vite."
+    ]
+   ],
+   "γνωστή": [
+    [
+     "Η ταβέρνα είναι γνωστή για τα ψάρια.",
+     "The taverna is known for its fish.",
+     "La taverne est connue pour son poisson."
+    ],
+    [
+     "Είναι μια γνωστή ηθοποιός.",
+     "She is a well-known actress.",
+     "C'est une actrice connue."
+    ]
+   ],
+   "άνοιξε": [
+    [
+     "Ο φούρνος άνοιξε στις έξι.",
+     "The bakery opened at six.",
+     "La boulangerie a ouvert à six heures."
+    ],
+    [
+     "Το πρωί ανοίγω το παράθυρο.",
+     "In the morning I open the window.",
+     "Le matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "συνταγή": [
+    [
+     "Η συνταγή είναι της μαμάς μου.",
+     "The recipe is my mum's.",
+     "C'est la recette de ma mère."
+    ],
+    [
+     "Θέλω τη συνταγή για αυτό το γλυκό.",
+     "I want the recipe for this dessert.",
+     "Je veux la recette de ce dessert."
+    ]
+   ],
+   "έψηνε": [
+    [
+     "Η μαμά έψηνε ψωμί κάθε μέρα.",
+     "Mum baked bread every day.",
+     "Maman faisait du pain tous les jours."
+    ],
+    [
+     "Κάθε Κυριακή ψήνω ένα κέικ.",
+     "Every Sunday I bake a cake.",
+     "Chaque dimanche, je fais un gâteau."
+    ]
+   ],
+   "ψωμί": [
+    [
+     "Θέλω ένα ψωμί, παρακαλώ.",
+     "I'd like a loaf of bread, please.",
+     "Je voudrais un pain, s'il vous plaît."
+    ],
+    [
+     "Το ψωμί είναι ακόμα ζεστό.",
+     "The bread is still warm.",
+     "Le pain est encore chaud."
+    ]
+   ],
+   "Έστελνε": [
+    [
+     "Έστελνε κάρτες σε όλους τους φίλους.",
+     "He sent cards to all his friends.",
+     "Il envoyait des cartes à tous ses amis."
+    ],
+    [
+     "Σου στέλνω τη διεύθυνση τώρα.",
+     "I'm sending you the address now.",
+     "Je t'envoie l'adresse maintenant."
+    ]
+   ],
+   "ταμπέλα": [
+    [
+     "Η ταμπέλα λέει «Κλειστό».",
+     "The sign says “Closed”.",
+     "Le panneau dit « Fermé »."
+    ],
+    [
+     "Δεν βλέπω την ταμπέλα του δρόμου.",
+     "I can't see the street sign.",
+     "Je ne vois pas le panneau de la rue."
+    ]
+   ],
+   "γενιά": [
+    [
+     "Η νέα γενιά μιλάει καλά αγγλικά.",
+     "The new generation speaks good English.",
+     "La nouvelle génération parle bien anglais."
+    ],
+    [
+     "Η γενιά μου μεγάλωσε χωρίς κινητά.",
+     "My generation grew up without mobile phones.",
+     "Ma génération a grandi sans téléphone portable."
+    ]
+   ],
+   "έτρωγαν": [
+    [
+     "Τα παιδιά έτρωγαν παγωτό στην πλατεία.",
+     "The children were eating ice cream in the square.",
+     "Les enfants mangeaient une glace sur la place."
+    ],
+    [
+     "Το μεσημέρι τρώω σαλάτα.",
+     "At lunchtime I eat salad.",
+     "À midi, je mange une salade."
+    ]
+   ],
+   "φούρνο": [
+    [
+     "Βάλε το φαγητό στον φούρνο.",
+     "Put the food in the oven.",
+     "Mets le plat au four."
+    ],
+    [
+     "Ανάβω τον φούρνο για το κοτόπουλο.",
+     "I'm turning on the oven for the chicken.",
+     "J'allume le four pour le poulet."
+    ]
+   ],
+   "πρωί": [
+    [
+     "Κάθε πρωί πίνω έναν καφέ.",
+     "Every morning I drink a coffee.",
+     "Chaque matin, je bois un café."
+    ],
+    [
+     "Το πρωί έχει πολλή κίνηση.",
+     "In the morning there is a lot of traffic.",
+     "Le matin, il y a beaucoup de circulation."
+    ]
+   ],
+   "φρέσκιες": [
+    [
+     "Οι ντομάτες είναι φρέσκιες σήμερα.",
+     "The tomatoes are fresh today.",
+     "Les tomates sont fraîches aujourd'hui."
+    ],
+    [
+     "Θέλω φρέσκιες φράουλες από τη λαϊκή.",
+     "I want fresh strawberries from the street market.",
+     "Je veux des fraises fraîches du marché."
+    ]
+   ],
+   "δουλεύει": [
+    [
+     "Η Μαρία δουλεύει σε μια τράπεζα.",
+     "Maria works in a bank.",
+     "Maria travaille dans une banque."
+    ],
+    [
+     "Σήμερα δουλεύω από το σπίτι.",
+     "Today I'm working from home.",
+     "Aujourd'hui, je travaille de chez moi."
+    ]
+   ],
+   "πελάτες": [
+    [
+     "Οι πελάτες περιμένουν στην ουρά.",
+     "The customers are waiting in line.",
+     "Les clients font la queue."
+    ],
+    [
+     "Σήμερα ήρθαν πολλοί πελάτες.",
+     "Many customers came today.",
+     "Beaucoup de clients sont venus aujourd'hui."
+    ]
+   ],
+   "μυρίζουν": [
+    [
+     "Τα λουλούδια μυρίζουν πολύ ωραία.",
+     "The flowers smell very nice.",
+     "Les fleurs sentent très bon."
+    ],
+    [
+     "Δεν μυρίζω τίποτα, είμαι κρυωμένος.",
+     "I can't smell anything, I have a cold.",
+     "Je ne sens rien, je suis enrhumé."
+    ]
+   ],
+   "μαλακή": [
+    [
+     "Η πολυθρόνα είναι πολύ μαλακή.",
+     "The armchair is very soft.",
+     "Le fauteuil est très moelleux."
+    ],
+    [
+     "Αγόρασα μια μαλακή κουβέρτα.",
+     "I bought a soft blanket.",
+     "J'ai acheté une couverture douce."
+    ]
+   ],
+   "ζεστή": [
+    [
+     "Η σούπα είναι ακόμα ζεστή.",
+     "The soup is still hot.",
+     "La soupe est encore chaude."
+    ],
+    [
+     "Θέλω μια ζεστή σοκολάτα, παρακαλώ.",
+     "I'd like a hot chocolate, please.",
+     "Je voudrais un chocolat chaud, s'il vous plaît."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "έψηνε",
+    "gr": "ψήνω",
+    "en": "to bake",
+    "fr": "cuire (au four)"
+   },
+   {
+    "word": "ταμπέλα",
+    "gr": "ταμπέλα",
+    "en": "sign",
+    "fr": "enseigne, panneau"
+   },
+   {
+    "word": "μυρίζουν",
+    "gr": "μυρίζω",
+    "en": "to smell",
+    "fr": "sentir"
+   },
+   {
+    "word": "γενιά",
+    "gr": "γενιά",
+    "en": "generation",
+    "fr": "génération"
+   },
+   {
+    "word": "Έστελνε",
+    "gr": "στέλνω",
+    "en": "to send",
+    "fr": "envoyer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Σε ποιον δρόμο είναι το «Άριστον»;",
+    "choices": [
+     "Στην οδό Βουλής",
+     "Στο φεγγάρι",
+     "Στη μέση της θάλασσας"
+    ],
+    "quote": "Στο κέντρο της Αθήνας, στην οδό Βουλής 10, υπάρχει ένα παλιό μαγαζί.",
+    "quote_en": "In the centre of Athens, at 10 Voulis Street, there is an old shop."
+   },
+   {
+    "q": "Πότε άνοιξε το μαγαζί;",
+    "choices": [
+     "Το 1906",
+     "Πέρσι",
+     "Το 3000"
+    ],
+    "quote": "Το μαγαζί άνοιξε το 1906.",
+    "quote_en": "The shop opened in 1906."
+   },
+   {
+    "q": "Ποιοι έτρωγαν εδώ;",
+    "choices": [
+     "Μεγάλοι ποιητές",
+     "Πιγκουίνοι",
+     "Αστροναύτες από τον Άρη"
+    ],
+    "quote": "Εδώ έτρωγαν και μεγάλοι ποιητές, όπως ο Σεφέρης και ο Ελύτης.",
+    "quote_en": "Great poets, like Seferis and Elytis, also used to eat here."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Έχει το μαγαζί φούρνο από πέτρα;",
+    "q_en": "Does the shop have a stone oven?",
+    "answer": "yes",
+    "quote": "Έχει και έναν παλιό φούρνο από πέτρα.",
+    "quote_en": "It also has an old stone oven."
+   },
+   {
+    "q": "Πουλάει το μαγαζί κατεψυγμένες πίτες;",
+    "q_en": "Does the shop sell frozen pies?",
+    "answer": "no",
+    "quote": "Το μαγαζί δεν πουλάει ποτέ κατεψυγμένες πίτες.",
+    "quote_en": "The shop never sells frozen pies."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Μια παλιά τυρόπιτα στην Αθήνα",
+    "title_fr": "Un vieux feuilleté au fromage à Athènes",
+    "title_en": "An old cheese pie in Athens",
+    "paragraphs": [
+     "Στην Αθήνα υπάρχει ένα πολύ **παλιό** (old) **μαγαζί** (shop). Το **όνομά** (name) του είναι «Άριστον». Είναι στην **οδό** (street) Βουλής. Εκεί **φτιάχνουν** (they make) **πίτες** (pies) με **τυρί** (cheese). Η πιο γνωστή πίτα λέγεται κουρού.",
+     "Το μαγαζί **άνοιξε** (opened) το 1906. Είναι **ανοιχτό** (open) 120 χρόνια! Ο Αναστάσιος **έμαθε** (learned) τη **συνταγή** (recipe) στην Κωνσταντινούπολη. Στην αρχή **έφτιαχνε** (he made) **ψωμί** (bread). **Έστελνε** (he sent) **κουλούρια** (bread rings) στο **παλάτι** (palace).",
+     "Σήμερα **δουλεύει** (works) εκεί η ίδια **οικογένεια** (family). Παλιά έρχονταν εδώ και γνωστοί **ποιητές** (poets). Το μαγαζί έχει πάνω από 120 **είδη** (kinds) πίτας. Υπάρχουν **γλυκές** (sweet) και **αλμυρές** (savoury) πίτες. Έχει και έναν παλιό **φούρνο** (oven) από **πέτρα** (stone).",
+     "Οι πίτες **γίνονται** (are made) κάθε **πρωί** (morning). Είναι πάντα **φρέσκιες** (fresh). Το μαγαζί δεν κάνει **ντελίβερι** (delivery). Οι **πελάτες** (customers) **έρχονται** (come) και **τρώνε** (eat) την πίτα **ζεστή** (warm), στο **χέρι** (hand). Η κουρού είναι **τραγανή** (crispy) απέξω και **μαλακή** (soft) μέσα. Είναι πολύ **νόστιμη** (tasty)!"
+    ],
+    "paragraphs_en": [
+     "In Athens there is a very old shop. Its name is “Ariston”. It is on Voulis Street. There they make pies with cheese. The best-known pie is called kourou.",
+     "The shop opened in 1906. It has been open for 120 years! Anastasios learned the recipe in Constantinople. At first he made bread. He sent bread rings to the palace.",
+     "Today the same family works there. In the past, famous poets also came here. The shop has more than 120 kinds of pie. There are sweet and savoury pies. It also has an old stone oven.",
+     "The pies are made every morning. They are always fresh. The shop does not do delivery. Customers come and eat the pie warm, in their hand. The kourou is crispy outside and soft inside. It is very tasty!"
+    ],
+    "fr": {
+     "παλιό": "vieux",
+     "μαγαζί": "magasin, boutique",
+     "όνομά": "nom",
+     "οδό": "rue",
+     "φτιάχνουν": "ils font",
+     "πίτες": "tourtes, feuilletés",
+     "τυρί": "fromage",
+     "άνοιξε": "a ouvert",
+     "ανοιχτό": "ouvert",
+     "έμαθε": "a appris",
+     "συνταγή": "recette",
+     "έφτιαχνε": "il faisait",
+     "ψωμί": "pain",
+     "Έστελνε": "il envoyait",
+     "κουλούρια": "couronnes de pain (koulouria)",
+     "παλάτι": "palais",
+     "δουλεύει": "travaille",
+     "οικογένεια": "famille",
+     "ποιητές": "poètes",
+     "είδη": "sortes",
+     "γλυκές": "sucrées",
+     "αλμυρές": "salées",
+     "φούρνο": "four",
+     "πέτρα": "pierre",
+     "γίνονται": "sont faites",
+     "πρωί": "matin",
+     "φρέσκιες": "fraîches",
+     "ντελίβερι": "livraison",
+     "πελάτες": "clients",
+     "έρχονται": "viennent",
+     "τρώνε": "mangent",
+     "ζεστή": "chaude",
+     "χέρι": "main",
+     "τραγανή": "croustillante",
+     "μαλακή": "moelleuse",
+     "νόστιμη": "bonne, savoureuse"
+    },
+    "lemma": {
+     "φτιάχνουν": "φτιάχνω",
+     "άνοιξε": "ανοίγω",
+     "έμαθε": "μαθαίνω",
+     "Έστελνε": "στέλνω",
+     "έρχονται": "έρχομαι",
+     "τρώνε": "τρώω"
+    },
+    "examples": {
+     "παλιό": [
+      [
+       "Μένω σε ένα παλιό σπίτι.",
+       "I live in an old house.",
+       "J'habite dans une vieille maison."
+      ],
+      [
+       "Το παλιό μου κινητό δεν δουλεύει.",
+       "My old phone doesn't work.",
+       "Mon vieux téléphone ne marche pas."
+      ]
+     ],
+     "μαγαζί": [
+      [
+       "Το μαγαζί ανοίγει στις εννιά.",
+       "The shop opens at nine.",
+       "Le magasin ouvre à neuf heures."
+      ],
+      [
+       "Το μαγαζί της γωνίας κλείνει νωρίς.",
+       "The shop on the corner closes early.",
+       "Le magasin du coin ferme tôt."
+      ]
+     ],
+     "φτιάχνουν": [
+      [
+       "Εδώ φτιάχνουν τον καλύτερο καφέ.",
+       "They make the best coffee here.",
+       "Ici, ils font le meilleur café."
+      ],
+      [
+       "Το βράδυ φτιάχνω μια σαλάτα.",
+       "In the evening I make a salad.",
+       "Le soir, je fais une salade."
+      ]
+     ],
+     "πίτες": [
+      [
+       "Οι πίτες της γιαγιάς είναι υπέροχες.",
+       "Grandma's pies are wonderful.",
+       "Les tourtes de mamie sont délicieuses."
+      ],
+      [
+       "Ο φούρνος πουλάει πίτες και ψωμί.",
+       "The bakery sells pies and bread.",
+       "La boulangerie vend des tourtes et du pain."
+      ]
+     ],
+     "τυρί": [
+      [
+       "Θέλεις τυρί στη σαλάτα;",
+       "Do you want cheese in the salad?",
+       "Tu veux du fromage dans la salade ?"
+      ],
+      [
+       "Αγόρασα τυρί από τη λαϊκή.",
+       "I bought cheese at the street market.",
+       "J'ai acheté du fromage au marché."
+      ]
+     ],
+     "άνοιξε": [
+      [
+       "Ο φούρνος άνοιξε στις έξι.",
+       "The bakery opened at six.",
+       "La boulangerie a ouvert à six heures."
+      ],
+      [
+       "Το πρωί ανοίγω το παράθυρο.",
+       "In the morning I open the window.",
+       "Le matin, j'ouvre la fenêtre."
+      ]
+     ],
+     "έμαθε": [
+      [
+       "Η Ελένη έμαθε να οδηγεί φέτος.",
+       "Eleni learned to drive this year.",
+       "Eleni a appris à conduire cette année."
+      ],
+      [
+       "Κάθε μέρα μαθαίνω μια νέα λέξη.",
+       "Every day I learn a new word.",
+       "Chaque jour, j'apprends un nouveau mot."
+      ]
+     ],
+     "συνταγή": [
+      [
+       "Η συνταγή είναι της μαμάς μου.",
+       "The recipe is my mum's.",
+       "C'est la recette de ma mère."
+      ],
+      [
+       "Θέλω τη συνταγή για αυτό το γλυκό.",
+       "I want the recipe for this dessert.",
+       "Je veux la recette de ce dessert."
+      ]
+     ],
+     "ψωμί": [
+      [
+       "Θέλω ένα ψωμί, παρακαλώ.",
+       "I'd like a loaf of bread, please.",
+       "Je voudrais un pain, s'il vous plaît."
+      ],
+      [
+       "Το ψωμί είναι ακόμα ζεστό.",
+       "The bread is still warm.",
+       "Le pain est encore chaud."
+      ]
+     ],
+     "Έστελνε": [
+      [
+       "Έστελνε κάρτες σε όλους τους φίλους.",
+       "He sent cards to all his friends.",
+       "Il envoyait des cartes à tous ses amis."
+      ],
+      [
+       "Σου στέλνω τη διεύθυνση τώρα.",
+       "I'm sending you the address now.",
+       "Je t'envoie l'adresse maintenant."
+      ]
+     ],
+     "οικογένεια": [
+      [
+       "Η οικογένεια τρώει μαζί την Κυριακή.",
+       "The family eats together on Sundays.",
+       "La famille mange ensemble le dimanche."
+      ],
+      [
+       "Έχω μια μεγάλη οικογένεια.",
+       "I have a big family.",
+       "J'ai une grande famille."
+      ]
+     ],
+     "φούρνο": [
+      [
+       "Βάλε το φαγητό στον φούρνο.",
+       "Put the food in the oven.",
+       "Mets le plat au four."
+      ],
+      [
+       "Ανάβω τον φούρνο για το κοτόπουλο.",
+       "I'm turning on the oven for the chicken.",
+       "J'allume le four pour le poulet."
+      ]
+     ],
+     "πρωί": [
+      [
+       "Κάθε πρωί πίνω έναν καφέ.",
+       "Every morning I drink a coffee.",
+       "Chaque matin, je bois un café."
+      ],
+      [
+       "Το πρωί έχει πολλή κίνηση.",
+       "In the morning there is a lot of traffic.",
+       "Le matin, il y a beaucoup de circulation."
+      ]
+     ],
+     "φρέσκιες": [
+      [
+       "Οι ντομάτες είναι φρέσκιες σήμερα.",
+       "The tomatoes are fresh today.",
+       "Les tomates sont fraîches aujourd'hui."
+      ],
+      [
+       "Θέλω φρέσκιες φράουλες από τη λαϊκή.",
+       "I want fresh strawberries from the street market.",
+       "Je veux des fraises fraîches du marché."
+      ]
+     ],
+     "πελάτες": [
+      [
+       "Οι πελάτες περιμένουν στην ουρά.",
+       "The customers are waiting in line.",
+       "Les clients font la queue."
+      ],
+      [
+       "Σήμερα ήρθαν πολλοί πελάτες.",
+       "Many customers came today.",
+       "Beaucoup de clients sont venus aujourd'hui."
+      ]
+     ],
+     "έρχονται": [
+      [
+       "Οι φίλοι μου έρχονται απόψε.",
+       "My friends are coming tonight.",
+       "Mes amis viennent ce soir."
+      ],
+      [
+       "Κάθε μέρα έρχομαι με το μετρό.",
+       "Every day I come by metro.",
+       "Chaque jour, je viens en métro."
+      ]
+     ],
+     "τρώνε": [
+      [
+       "Τα παιδιά τρώνε στην κουζίνα.",
+       "The children are eating in the kitchen.",
+       "Les enfants mangent dans la cuisine."
+      ],
+      [
+       "Το βράδυ τρώω στις εννιά.",
+       "In the evening I eat at nine.",
+       "Le soir, je mange à neuf heures."
+      ]
+     ],
+     "ζεστή": [
+      [
+       "Η σούπα είναι ακόμα ζεστή.",
+       "The soup is still hot.",
+       "La soupe est encore chaude."
+      ],
+      [
+       "Θέλω μια ζεστή σοκολάτα, παρακαλώ.",
+       "I'd like a hot chocolate, please.",
+       "Je voudrais un chocolat chaud, s'il vous plaît."
+      ]
+     ],
+     "χέρι": [
+      [
+       "Δώσε μου το χέρι σου.",
+       "Give me your hand.",
+       "Donne-moi la main."
+      ],
+      [
+       "Το χέρι μου πονάει λίγο.",
+       "My hand hurts a little.",
+       "J'ai un peu mal à la main."
+      ]
+     ],
+     "νόστιμη": [
+      [
+       "Η σούπα είναι πολύ νόστιμη.",
+       "The soup is very tasty.",
+       "La soupe est très bonne."
+      ],
+      [
+       "Φάγαμε μια νόστιμη μουσακά.",
+       "We ate a tasty moussaka.",
+       "Nous avons mangé une délicieuse moussaka."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "φτιάχνουν",
+      "gr": "φτιάχνω",
+      "en": "to make",
+      "fr": "faire, fabriquer"
+     },
+     {
+      "word": "συνταγή",
+      "gr": "συνταγή",
+      "en": "recipe",
+      "fr": "recette"
+     },
+     {
+      "word": "έμαθε",
+      "gr": "μαθαίνω",
+      "en": "to learn",
+      "fr": "apprendre"
+     },
+     {
+      "word": "φούρνο",
+      "gr": "φούρνο",
+      "en": "oven",
+      "fr": "four"
+     },
+     {
+      "word": "έρχονται",
+      "gr": "έρχομαι",
+      "en": "to come",
+      "fr": "venir"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πότε άνοιξε το μαγαζί;",
+      "choices": [
+       "Το 1906",
+       "Χθες",
+       "Το 2050"
+      ],
+      "quote": "Το μαγαζί άνοιξε το 1906.",
+      "quote_en": "The shop opened in 1906."
+     },
+     {
+      "q": "Πού έμαθε ο Αναστάσιος τη συνταγή;",
+      "choices": [
+       "Στην Κωνσταντινούπολη",
+       "Στο φεγγάρι",
+       "Στον Βόρειο Πόλο"
+      ],
+      "quote": "Ο Αναστάσιος έμαθε τη συνταγή στην Κωνσταντινούπολη.",
+      "quote_en": "Anastasios learned the recipe in Constantinople."
+     },
+     {
+      "q": "Πόσα είδη πίτας έχει το μαγαζί;",
+      "choices": [
+       "Πάνω από 120",
+       "Δύο",
+       "Ένα εκατομμύριο"
+      ],
+      "quote": "Το μαγαζί έχει πάνω από 120 είδη πίτας.",
+      "quote_en": "The shop has more than 120 kinds of pie."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Είναι οι πίτες πάντα φρέσκιες;",
+      "q_en": "Are the pies always fresh?",
+      "answer": "yes",
+      "quote": "Είναι πάντα φρέσκιες.",
+      "quote_en": "They are always fresh."
+     }
+    ]
+   },
+   "3": {
+    "title": "«Άριστον»: η μυρωδιά της κουρού μετά από 120 χρόνια",
+    "title_fr": "« Ariston » : l'odeur du kourou après 120 ans",
+    "title_en": "“Ariston”: the smell of kourou after 120 years",
+    "paragraphs": [
+     "Στην οδό Βουλής 10, στο κέντρο της Αθήνας, η **μυρωδιά** (smell) της κουρού **σταματά** (stops) ακόμη τους **περαστικούς** (passers-by). Εκεί βρίσκεται το «Άριστον», ένα **ιστορικό** (historic) **τυροπιτάδικο** (cheese-pie shop) που **μετρά** (counts) 120 χρόνια ζωής.",
+     "Ο Αναστάσιος **δούλευε** (worked) σε ένα τυροπιτάδικο της Κωνσταντινούπολης, όπου έμαθε τη συνταγή της κουρού. Το 1906 άνοιξε το μαγαζί στην Αθήνα. Στην αρχή έψηνε ψωμί για **πλούσιες** (wealthy) οικογένειες και **μοίραζε** (delivered) κουλούρια και **παξιμάδια** (rusks) στο **Παλάτι** (Palace), τη σημερινή Βουλή. Η **ταμπέλα** (sign) όμως γράφει «Από το 1910», επειδή ήθελε η χρονιά να **ταιριάζει** (to match) με το «Βουλής 10». Η λέξη «κουρού» **προέρχεται** (comes) από το τουρκικό kuru, που σημαίνει «**ξερός** (dry)».",
+     "Σήμερα το μαγαζί το **διευθύνει** (runs) η τέταρτη γενιά της οικογένειας. Παλιοί **θαμώνες** (regulars) ήταν ο Παλαμάς, ο Σεφέρης και ο Ελύτης. Οι **συνταγές** (recipes) **ξεπέρασαν** (have passed) τις 120, με **γεύσεις** (flavours) από τη Φλώρινα, την Ήπειρο και την Πελοπόννησο. Ο **πετρόχτιστος** (stone-built) φούρνος **λειτουργεί** (works) ακόμη.",
+     "Το «Άριστον» δεν πούλησε ποτέ κατεψυγμένες πίτες και **μένει** (stays) μακριά από τις **πλατφόρμες** (platforms) παράδοσης, γιατί θέλει την προσωπική **επαφή** (contact) με τους πελάτες. Η Νάντια, η **υπεύθυνη** (manager) του μαγαζιού, λέει ότι η **περιοχή** (area) γύρω δεν είναι **καθαρή** (clean). Τα **διπλανά** (neighbouring) μαγαζιά είναι κλειστά και η **στοά** (arcade) είναι **σκοτεινή** (dark)."
+    ],
+    "paragraphs_en": [
+     "At 10 Voulis Street, in the centre of Athens, the smell of kourou still stops passers-by. That is where you find “Ariston”, a historic cheese-pie shop that is 120 years old.",
+     "Anastasios worked in a cheese-pie shop in Constantinople, where he learned the kourou recipe. In 1906 he opened the shop in Athens. At first he baked bread for wealthy families and delivered bread rings and rusks to the Palace, today's Parliament. But the sign says “Since 1910”, because he wanted the year to match “Voulis 10”. The word “kourou” comes from the Turkish kuru, which means “dry”.",
+     "Today the fourth generation of the family runs the shop. Palamas, Seferis and Elytis were old regulars. The recipes have passed 120, with flavours from Florina, Epirus and the Peloponnese. The stone-built oven still works.",
+     "Ariston has never sold frozen pies and stays away from delivery platforms, because it wants personal contact with its customers. Nadia, the shop's manager, says the area around it is not clean. The neighbouring shops are closed and the arcade is dark."
+    ],
+    "fr": {
+     "μυρωδιά": "odeur",
+     "σταματά": "arrête",
+     "περαστικούς": "passants",
+     "ιστορικό": "historique",
+     "τυροπιτάδικο": "boutique de feuilletés au fromage",
+     "μετρά": "compte",
+     "δούλευε": "travaillait",
+     "πλούσιες": "riches",
+     "μοίραζε": "livrait, distribuait",
+     "παξιμάδια": "biscottes (paximadia)",
+     "Παλάτι": "Palais",
+     "ταμπέλα": "enseigne",
+     "ταιριάζει": "correspondre",
+     "προέρχεται": "vient",
+     "ξερός": "sec",
+     "διευθύνει": "dirige",
+     "θαμώνες": "habitués",
+     "συνταγές": "recettes",
+     "ξεπέρασαν": "ont dépassé",
+     "γεύσεις": "saveurs",
+     "πετρόχτιστος": "en pierre",
+     "λειτουργεί": "fonctionne",
+     "μένει": "reste",
+     "πλατφόρμες": "plateformes",
+     "επαφή": "contact",
+     "υπεύθυνη": "responsable",
+     "περιοχή": "quartier",
+     "καθαρή": "propre",
+     "διπλανά": "voisins",
+     "στοά": "passage couvert",
+     "σκοτεινή": "sombre"
+    },
+    "lemma": {
+     "σταματά": "σταματάω",
+     "δούλευε": "δουλεύω",
+     "μοίραζε": "μοιράζω",
+     "ταιριάζει": "ταιριάζω",
+     "διευθύνει": "διευθύνω",
+     "λειτουργεί": "λειτουργώ",
+     "μένει": "μένω"
+    },
+    "examples": {
+     "μυρωδιά": [
+      [
+       "Η μυρωδιά του ψωμιού με ξυπνάει.",
+       "The smell of bread wakes me up.",
+       "L'odeur du pain me réveille."
+      ],
+      [
+       "Τι ωραία μυρωδιά έχει ο καφές!",
+       "The coffee smells so good!",
+       "Le café sent tellement bon !"
+      ]
+     ],
+     "σταματά": [
+      [
+       "Το λεωφορείο σταματά εδώ.",
+       "The bus stops here.",
+       "Le bus s'arrête ici."
+      ],
+      [
+       "Πάντα σταματάω για καφέ εδώ.",
+       "I always stop here for coffee.",
+       "Je m'arrête toujours ici pour un café."
+      ]
+     ],
+     "περαστικούς": [
+      [
+       "Ο μουσικός παίζει για τους περαστικούς.",
+       "The musician plays for the passers-by.",
+       "Le musicien joue pour les passants."
+      ],
+      [
+       "Ρώτησα δύο περαστικούς για τον δρόμο.",
+       "I asked two passers-by for directions.",
+       "J'ai demandé mon chemin à deux passants."
+      ]
+     ],
+     "ιστορικό": [
+      [
+       "Μένουμε στο ιστορικό κέντρο.",
+       "We live in the historic centre.",
+       "Nous habitons dans le centre historique."
+      ],
+      [
+       "Είναι ένα ιστορικό καφενείο του Πειραιά.",
+       "It's a historic café in Piraeus.",
+       "C'est un café historique du Pirée."
+      ]
+     ],
+     "δούλευε": [
+      [
+       "Ο πατέρας μου δούλευε σε ένα πλοίο.",
+       "My father worked on a ship.",
+       "Mon père travaillait sur un bateau."
+      ],
+      [
+       "Σήμερα δουλεύω από το σπίτι.",
+       "Today I'm working from home.",
+       "Aujourd'hui, je travaille de chez moi."
+      ]
+     ],
+     "πλούσιες": [
+      [
+       "Εδώ μένουν πλούσιες οικογένειες.",
+       "Wealthy families live here.",
+       "Des familles riches habitent ici."
+      ],
+      [
+       "Οι πλούσιες γειτονιές είναι στα βόρεια.",
+       "The wealthy neighbourhoods are in the north.",
+       "Les quartiers riches sont au nord."
+      ]
+     ],
+     "μοίραζε": [
+      [
+       "Ο ταχυδρόμος μοίραζε γράμματα με ποδήλατο.",
+       "The postman delivered letters by bike.",
+       "Le facteur distribuait les lettres à vélo."
+      ],
+      [
+       "Κάθε πρωί μοιράζω εφημερίδες.",
+       "Every morning I deliver newspapers.",
+       "Chaque matin, je distribue des journaux."
+      ]
+     ],
+     "ταμπέλα": [
+      [
+       "Η ταμπέλα λέει «Κλειστό».",
+       "The sign says “Closed”.",
+       "Le panneau dit « Fermé »."
+      ],
+      [
+       "Δεν βλέπω την ταμπέλα του δρόμου.",
+       "I can't see the street sign.",
+       "Je ne vois pas le panneau de la rue."
+      ]
+     ],
+     "ταιριάζει": [
+      [
+       "Το χρώμα ταιριάζει με τα μάτια σου.",
+       "The colour goes with your eyes.",
+       "La couleur va bien avec tes yeux."
+      ],
+      [
+       "Νομίζω ότι ταιριάζω σε αυτή τη δουλειά.",
+       "I think I'm a good fit for this job.",
+       "Je pense que je suis fait pour ce travail."
+      ]
+     ],
+     "ξερός": [
+      [
+       "Ο αέρας είναι πολύ ξερός σήμερα.",
+       "The air is very dry today.",
+       "L'air est très sec aujourd'hui."
+      ],
+      [
+       "Ο κήπος είναι ξερός το καλοκαίρι.",
+       "The garden is dry in summer.",
+       "Le jardin est sec en été."
+      ]
+     ],
+     "διευθύνει": [
+      [
+       "Η Άννα διευθύνει ένα μικρό ξενοδοχείο.",
+       "Anna runs a small hotel.",
+       "Anna dirige un petit hôtel."
+      ],
+      [
+       "Από φέτος διευθύνω το σχολείο.",
+       "Since this year I've been running the school.",
+       "Depuis cette année, je dirige l'école."
+      ]
+     ],
+     "συνταγές": [
+      [
+       "Η μαμά μου έχει πολλές συνταγές.",
+       "My mum has lots of recipes.",
+       "Ma mère a beaucoup de recettes."
+      ],
+      [
+       "Βρίσκω συνταγές στο ίντερνετ.",
+       "I find recipes on the internet.",
+       "Je trouve des recettes sur Internet."
+      ]
+     ],
+     "γεύσεις": [
+      [
+       "Το παγωτό έχει δέκα γεύσεις.",
+       "The ice cream comes in ten flavours.",
+       "La glace existe en dix parfums."
+      ],
+      [
+       "Μου αρέσουν οι γεύσεις της Κρήτης.",
+       "I like the flavours of Crete.",
+       "J'aime les saveurs de la Crète."
+      ]
+     ],
+     "λειτουργεί": [
+      [
+       "Το ασανσέρ δεν λειτουργεί σήμερα.",
+       "The lift isn't working today.",
+       "L'ascenseur ne marche pas aujourd'hui."
+      ],
+      [
+       "Το πρωί λειτουργώ μόνο με καφέ.",
+       "In the morning I only function on coffee.",
+       "Le matin, je ne fonctionne qu'au café."
+      ]
+     ],
+     "μένει": [
+      [
+       "Η Ελένη μένει μακριά από τα γλυκά.",
+       "Eleni stays away from sweets.",
+       "Eleni évite les sucreries."
+      ],
+      [
+       "Απόψε μένω στο σπίτι.",
+       "Tonight I'm staying home.",
+       "Ce soir, je reste à la maison."
+      ]
+     ],
+     "επαφή": [
+      [
+       "Κρατάμε επαφή με τους παλιούς φίλους.",
+       "We keep in touch with old friends.",
+       "Nous gardons le contact avec nos vieux amis."
+      ],
+      [
+       "Δεν έχω επαφή με τον ξάδερφό μου.",
+       "I'm not in touch with my cousin.",
+       "Je n'ai plus de contact avec mon cousin."
+      ]
+     ],
+     "υπεύθυνη": [
+      [
+       "Η υπεύθυνη του καταστήματος είναι η Ελένη.",
+       "The shop manager is Eleni.",
+       "La responsable du magasin, c'est Eleni."
+      ],
+      [
+       "Ρώτα την υπεύθυνη για τις τιμές.",
+       "Ask the manager about the prices.",
+       "Demande les prix à la responsable."
+      ]
+     ],
+     "περιοχή": [
+      [
+       "Η περιοχή έχει πολλά πάρκα.",
+       "The area has many parks.",
+       "Le quartier a beaucoup de parcs."
+      ],
+      [
+       "Ψάχνω σπίτι σε ήσυχη περιοχή.",
+       "I'm looking for a house in a quiet area.",
+       "Je cherche une maison dans un quartier calme."
+      ]
+     ],
+     "καθαρή": [
+      [
+       "Η θάλασσα είναι πολύ καθαρή εδώ.",
+       "The sea is very clean here.",
+       "La mer est très propre ici."
+      ],
+      [
+       "Θέλω μια καθαρή πετσέτα, παρακαλώ.",
+       "I'd like a clean towel, please.",
+       "Je voudrais une serviette propre, s'il vous plaît."
+      ]
+     ],
+     "σκοτεινή": [
+      [
+       "Η σκάλα είναι σκοτεινή το βράδυ.",
+       "The staircase is dark at night.",
+       "L'escalier est sombre le soir."
+      ],
+      [
+       "Δεν μου αρέσει η σκοτεινή κουζίνα.",
+       "I don't like the dark kitchen.",
+       "Je n'aime pas la cuisine sombre."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "μοίραζε",
+      "gr": "μοιράζω",
+      "en": "to deliver, to hand out",
+      "fr": "distribuer"
+     },
+     {
+      "word": "περαστικούς",
+      "gr": "περαστικούς",
+      "en": "passers-by",
+      "fr": "passants"
+     },
+     {
+      "word": "διευθύνει",
+      "gr": "διευθύνω",
+      "en": "to run, to manage",
+      "fr": "diriger"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πού έμαθε ο Αναστάσιος τη συνταγή της κουρού;",
+      "choices": [
+       "Σε τυροπιτάδικο της Κωνσταντινούπολης",
+       "Σε φούρνο της Φλώρινας",
+       "Σε ταβέρνα της Σμύρνης"
+      ],
+      "quote": "Ο Αναστάσιος δούλευε σε ένα τυροπιτάδικο της Κωνσταντινούπολης, όπου έμαθε τη συνταγή της κουρού.",
+      "quote_en": "Anastasios worked in a cheese-pie shop in Constantinople, where he learned the kourou recipe."
+     },
+     {
+      "q": "Γιατί η ταμπέλα γράφει «Από το 1910»;",
+      "choices": [
+       "Για να ταιριάζει με το «Βουλής 10»",
+       "Γιατί τότε άλλαξε ιδιοκτήτη",
+       "Γιατί τότε έφτιαξε την πρώτη κουρού"
+      ],
+      "quote": "Η ταμπέλα όμως γράφει «Από το 1910», επειδή ήθελε η χρονιά να ταιριάζει με το «Βουλής 10».",
+      "quote_en": "But the sign says “Since 1910”, because he wanted the year to match “Voulis 10”."
+     },
+     {
+      "q": "Τι σημαίνει η τουρκική λέξη kuru;",
+      "choices": [
+       "Ξερός",
+       "Ζεστός",
+       "Τραγανός"
+      ],
+      "quote": "Η λέξη «κουρού» προέρχεται από το τουρκικό kuru, που σημαίνει «ξερός».",
+      "quote_en": "The word “kourou” comes from the Turkish kuru, which means “dry”."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Είναι το «Άριστον» στις πλατφόρμες παράδοσης;",
+      "q_en": "Is Ariston on the delivery platforms?",
+      "answer": "no",
+      "quote": "Το «Άριστον» δεν πούλησε ποτέ κατεψυγμένες πίτες και μένει μακριά από τις πλατφόρμες παράδοσης, γιατί θέλει την προσωπική επαφή με τους πελάτες.",
+      "quote_en": "Ariston has never sold frozen pies and stays away from delivery platforms, because it wants personal contact with its customers."
+     },
+     {
+      "q": "Λειτουργεί ακόμη ο παλιός φούρνος;",
+      "q_en": "Does the old oven still work?",
+      "answer": "yes",
+      "quote": "Ο πετρόχτιστος φούρνος λειτουργεί ακόμη.",
+      "quote_en": "The stone-built oven still works."
+     },
+     {
+      "q": "Είναι ανοιχτά τα διπλανά μαγαζιά;",
+      "q_en": "Are the neighbouring shops open?",
+      "answer": "no",
+      "quote": "Τα διπλανά μαγαζιά είναι κλειστά και η στοά είναι σκοτεινή.",
+      "quote_en": "The neighbouring shops are closed and the arcade is dark."
+     }
+    ]
+   }
+  }
  }
 ]

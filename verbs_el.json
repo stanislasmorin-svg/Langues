@@ -199,6 +199,10 @@
   "fr": "enseigner",
   "en": "to teach"
  },
+ "διευθύνω": {
+  "fr": "diriger",
+  "en": "to run, to manage"
+ },
  "δοκιμάζω": {
   "fr": "goûter, essayer",
   "en": "to taste, to try"
@@ -426,6 +430,10 @@
  "μοιάζω": {
   "fr": "ressembler",
   "en": "to look like"
+ },
+ "μοιράζω": {
+  "fr": "distribuer, partager",
+  "en": "to hand out, to share"
  },
  "μπαίνω": {
   "fr": "entrer",
@@ -655,6 +663,10 @@
   "fr": "sauver",
   "en": "to save"
  },
+ "ταιριάζω": {
+  "fr": "aller bien avec, correspondre",
+  "en": "to match, to suit"
+ },
  "ταξιδεύω": {
   "fr": "voyager",
   "en": "to travel"
@@ -774,6 +786,10 @@
  "ψάχνω": {
   "fr": "chercher",
   "en": "to look for"
+ },
+ "ψήνω": {
+  "fr": "cuire, faire griller",
+  "en": "to bake, to roast"
  },
  "ψηφίζω": {
   "fr": "voter",

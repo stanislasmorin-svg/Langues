@@ -74,10 +74,20 @@
   "def": "Ανακαλύπτω κάτι που έψαχνα.",
   "en": "I discover something I was looking for."
  },
+ "γενιά": {
+  "t": "n",
+  "def": "Οι άνθρωποι που έχουν περίπου την ίδια ηλικία.",
+  "en": "People who are about the same age."
+ },
  "γιατρός": {
   "t": "n",
   "def": "Αυτός που μας βοηθάει όταν είμαστε άρρωστοι.",
   "en": "The person who helps us when we are ill."
+ },
+ "γνωστός": {
+  "t": "a",
+  "def": "Αυτός που τον ξέρουν πολλοί άνθρωποι.",
+  "en": "Someone whom many people know."
  },
  "γράφω": {
   "t": "v",
@@ -103,6 +113,11 @@
   "t": "n",
   "def": "Αυτό που κάνει κάποιος κάθε μέρα για να βγάζει χρήματα.",
   "en": "What someone does every day to earn money."
+ },
+ "δουλεύω": {
+  "t": "v",
+  "def": "Κάνω μια εργασία για να βγάζω χρήματα.",
+  "en": "I do a job to earn money."
  },
  "δωμάτιο": {
   "t": "n",
@@ -148,6 +163,11 @@
   "t": "n",
   "def": "Φύλλα χαρτιού με τα νέα της μέρας.",
   "en": "Sheets of paper with the day's news."
+ },
+ "ζεστός": {
+  "t": "a",
+  "def": "Κάτι που έχει υψηλή θερμοκρασία, όχι κρύο.",
+  "en": "Something that has a high temperature, not cold."
  },
  "ζωή": {
   "t": "n",
@@ -229,6 +249,11 @@
   "def": "Περίπου τριάντα μέρες· ο χρόνος έχει δώδεκα.",
   "en": "About thirty days; a year has twelve."
  },
+ "μαγαζί": {
+  "t": "n",
+  "def": "Χώρος όπου πουλάνε πράγματα στους ανθρώπους.",
+  "en": "A place where they sell things to people."
+ },
  "μαθαίνω": {
   "t": "v",
   "def": "Αποκτώ καινούργιες γνώσεις, για παράδειγμα στο σχολείο.",
@@ -238,6 +263,11 @@
   "t": "n",
   "def": "Παιδί που πηγαίνει στο σχολείο.",
   "en": "A child who goes to school."
+ },
+ "μαλακός": {
+  "t": "a",
+  "def": "Κάτι που δεν είναι σκληρό, όπως ένα μαξιλάρι.",
+  "en": "Something that is not hard, like a pillow."
  },
  "μαύρος": {
   "t": "a",
@@ -263,6 +293,11 @@
   "t": "v",
   "def": "Πηγαίνω από έξω προς τα μέσα, σε ένα σπίτι ή ένα δωμάτιο.",
   "en": "I go from outside to inside, into a house or a room."
+ },
+ "μυρίζω": {
+  "t": "v",
+  "def": "Καταλαβαίνω κάτι με τη μύτη μου.",
+  "en": "I notice something with my nose."
  },
  "νερό": {
   "t": "n",
@@ -329,6 +364,11 @@
   "def": "Εκεί σπουδάζουν οι νέοι μετά το σχολείο.",
   "en": "Where young people study after school."
  },
+ "πελάτης": {
+  "t": "n",
+  "def": "Αυτός που αγοράζει κάτι από ένα μαγαζί.",
+  "en": "Someone who buys something from a shop."
+ },
  "περιμένω": {
   "t": "v",
   "def": "Μένω σε ένα μέρος μέχρι να έρθει κάποιος ή κάτι.",
@@ -384,6 +424,11 @@
   "def": "Αυτός που φτιάχνει ιστορίες για βιβλία.",
   "en": "The person who creates stories for books."
  },
+ "συνταγή": {
+  "t": "n",
+  "def": "Οδηγίες που λένε πώς μαγειρεύουμε ένα φαγητό.",
+  "en": "Instructions that say how to cook a dish."
+ },
  "σχολείο": {
   "t": "n",
   "def": "Εκεί πηγαίνουν τα παιδιά για να μάθουν.",
@@ -393,6 +438,11 @@
   "t": "n",
   "def": "Μια ιστορία που βλέπουμε στο σινεμά ή στην τηλεόραση.",
   "en": "A story we watch at the cinema or on TV."
+ },
+ "ταμπέλα": {
+  "t": "n",
+  "def": "Πινακίδα με γράμματα έξω από ένα μαγαζί.",
+  "en": "A board with letters outside a shop."
  },
  "ταξίδι": {
   "t": "n",
@@ -459,6 +509,21 @@
   "def": "Νέος που σπουδάζει στο πανεπιστήμιο.",
   "en": "A young person who studies at university."
  },
+ "φούρνος": {
+  "t": "n",
+  "def": "Ζεστό κουτί στην κουζίνα για να ψήνουμε φαγητό.",
+  "en": "A hot box in the kitchen for baking food."
+ },
+ "φρέσκος": {
+  "t": "a",
+  "def": "Κάτι που φτιάχτηκε ή μαζεύτηκε πριν από λίγο.",
+  "en": "Something that was made or picked a short time ago."
+ },
+ "φτιάχνω": {
+  "t": "v",
+  "def": "Κάνω κάτι καινούργιο με τα χέρια μου.",
+  "en": "I create something new with my hands."
+ },
  "φωνή": {
   "t": "n",
   "def": "Ο ήχος που βγαίνει από το στόμα όταν μιλάμε ή τραγουδάμε.",
@@ -479,15 +544,30 @@
   "def": "Δώδεκα μήνες, από τον Ιανουάριο ως τον Δεκέμβριο.",
   "en": "Twelve months, from January to December."
  },
+ "χρόνος": {
+  "t": "n",
+  "def": "Δώδεκα μήνες, από τον Ιανουάριο ως τον Δεκέμβριο.",
+  "en": "Twelve months, from January to December."
+ },
  "χρώμα": {
   "t": "n",
   "def": "Το κόκκινο, το μπλε και το πράσινο είναι τέτοια.",
   "en": "Red, blue and green are examples of it."
  },
+ "ψήνω": {
+  "t": "v",
+  "def": "Μαγειρεύω φαγητό στον φούρνο ή στη φωτιά.",
+  "en": "I cook food in the oven or over the fire."
+ },
  "ψυγείο": {
   "t": "n",
   "def": "Ηλεκτρική συσκευή της κουζίνας που κρατάει το φαγητό κρύο.",
   "en": "A kitchen appliance that keeps food cold."
+ },
+ "ψωμί": {
+  "t": "n",
+  "def": "Βασικό φαγητό από αλεύρι, νερό και μαγιά.",
+  "en": "A basic food made of flour, water and yeast."
  },
  "όνειρο": {
   "t": "n",
