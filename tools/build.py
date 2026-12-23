@@ -339,6 +339,7 @@ JS = r"""
 })();
 // Partage : menu natif sur téléphone ; sur ordinateur, le message et le lien sont copiés (« Link copied ✓ »).
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
+ try{window.gtag&&gtag('event','share',{content_type:b.id==='shareBtn'?'lesson':b.id==='share'?'quiz_score':b.id==='wqShare'?'words_quiz':'other',method:navigator.share&&mob?'native':'copy',item_id:location.pathname})}catch(_){}
  if(navigator.share&&mob){navigator.share({text:t,url:u}).catch(function(){});return}
  var msg=t+' '+u,lab=b.dataset.lab||b.textContent;b.dataset.lab=lab;
  var ok=function(){b.textContent='Link copied ✓';setTimeout(function(){b.textContent=lab},2500)};
@@ -612,7 +613,7 @@ function pickB(btn,v){BD=true;BOK=v===B.answer;[].forEach.call($('opts').childre
  +'<div class="exg">'+esc(B.q)+(B.au?'<button class="say" type="button" aria-label="Listen" onclick="playB()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(B.q_en)+'</div>'
  +(B.quote?'<div class="exe" style="margin-top:8px">In the story: <i>'+esc(B.quote)+'</i>'+(B.quote_en?' · '+esc(B.quote_en):'')+'</div>':'');
  $('next').hidden=false;$('next').textContent='See my score';$('next').focus()}
-function end(){$('q').hidden=true;$('end').hidden=false;$('sc').textContent=score+' / '+N;$('bon').hidden=!(B&&BD);$('bon').textContent=BOK?'🎧 Bonus: correct ✓':'🎧 Bonus: missed ✗';
+function end(){try{window.gtag&&gtag('event','quiz_complete',{quiz_type:'lesson',score:score,level:(typeof LVQ!=='undefined'&&LVQ)?LVQ.lv:''})}catch(_){}$('q').hidden=true;$('end').hidden=false;$('sc').textContent=score+' / '+N;$('bon').hidden=!(B&&BD);$('bon').textContent=BOK?'🎧 Bonus: correct ✓':'🎧 Bonus: missed ✗';
  $('msg').textContent=score==N?'Perfect! '+BRAVO:score>=N*0.7?'Very good! See you tomorrow.':score>=N*0.4?'Not bad. Read the lesson again and retry.':'Keep going: a little every day goes a long way.';
  if(typeof LVQ!=='undefined'&&LVQ){var nx=null;if(score==N&&LVQ.lv<'3')nx=[String(+LVQ.lv+1),'Perfect score! Too easy?','Try '+(LVQ.lv==='1'?'Normal':'Harder')+' →'];
   else if(score<N/2&&LVQ.lv>'1')nx=[String(+LVQ.lv-1),'A bit hard today?','Try '+(LVQ.lv==='3'?'Normal':'Easier')+' →'];
@@ -624,6 +625,7 @@ $('again').onclick=function(){i=0;score=0;miss=[];BD=false;BOK=null;var W=sh(D.f
 $('share').onclick=function(){var t='I got '+score+'/'+N+' on today\'s '+LANG+' lesson on Masimera. Read it and try to beat me!',u=location.href.split('?')[0].split('#')[0].replace('/quiz/','/defi/')+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=quiz';
  msShare($('share'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
+ try{window.gtag&&gtag('event','share',{content_type:b.id==='shareBtn'?'lesson':b.id==='share'?'quiz_score':b.id==='wqShare'?'words_quiz':'other',method:navigator.share&&mob?'native':'copy',item_id:location.pathname})}catch(_){}
  if(navigator.share&&mob){navigator.share({text:t,url:u}).catch(function(){});return}
  var msg=t+' '+u,lab=b.dataset.lab||b.textContent;b.dataset.lab=lab;
  var ok=function(){b.textContent='Link copied ✓';setTimeout(function(){b.textContent=lab},2500)};
@@ -797,7 +799,7 @@ def lesson_page(s, prev, nxt, lang, L, outdir, has_quiz=False):
     if nxt: nav.append(f'<a href="{nxt["date"]}.html">Next →</a>')
     src = s.get("source")
     quiz_card = (f'<section class="qcard"><span class="k">Quiz of the day</span><span class="t">Ready to test yourself?</span>'
-                 f'<span class="sub">{s["_qtxt"] if s.get("_qtxt") else "7 words and 3 questions about the text" if s.get("questions") else "10 words from this lesson"} · about 2 minutes</span><div class="row"><a class="play" id="quizLink" href="../quiz/{fname(s)}.html">Start the quiz →</a></div></section>\n'
+                 f'<span class="sub">{s["_qtxt"] if s.get("_qtxt") else "7 words and 3 questions about the text" if s.get("questions") else "10 words from this lesson"} · about 2 minutes</span><div class="row"><a class="play" id="quizLink" href="../quiz/{fname(s)}.html" onclick="try{{window.gtag&&gtag(&#39;event&#39;,&#39;quiz_start&#39;,{{quiz_type:&#39;lesson&#39;,transport_type:&#39;beacon&#39;}})}}catch(e){{}}">Start the quiz →</a></div></section>\n'
                  '<script>(function(){var c=parseInt(new URLSearchParams(location.search).get("challenge"),10);if(!(c>=0&&c<=10))return;'
                  'var a=document.getElementById("quizLink"),b=document.getElementById("chalTop");if(a)a.href+="?challenge="+c;'
                  'if(b){b.hidden=false;b.textContent="A friend scored "+c+"/10 on today\'s quiz. Read the lesson, then try to beat them!";}})();</script>\n')
@@ -940,15 +942,16 @@ function pick(btn,w){var it=D[i],ok=w===it.gr;[].forEach.call($('wqOpts').childr
  $('wqFb').innerHTML=(ok?'<strong>Correct!</strong>':'<strong>The answer: '+esc(it.gr)+'</strong>')+(it.d?'<div class="exe">'+esc(it.den)+'</div>':'')+(it.ex?'<div class="exg">'+esc(it.ex[0])+(it.au?'<button class="say" type="button" aria-label="Listen" onclick="wqPlay()">'+SPK+'</button>':'')+'</div><div class="exe">'+esc(it.ex[1])+(it.ex[2]?' · '+esc(it.ex[2]):'')+'</div>':'');
  $('wqNext').hidden=false;$('wqNext').textContent=i==9?'See my score':'Next →'}
 $('wqNext').onclick=function(){AU.pause();i++;if(i<10)show();else end()};
-function end(){$('wqQ').hidden=true;$('wqEnd').hidden=false;$('wqBar').style.width='100%';$('wqSc').textContent=score+' / 10';
+function end(){try{window.gtag&&gtag('event','quiz_complete',{quiz_type:'words',score:score})}catch(_){}$('wqQ').hidden=true;$('wqEnd').hidden=false;$('wqBar').style.width='100%';$('wqSc').textContent=score+' / 10';
  var m=score==10?'Perfect!':score>=7?'Very good!':score>=4?'Not bad!':'Keep going: a little every day goes a long way.';
  if(ch!==null)m=score>ch?'You beat your friend ('+ch+'/10)!':score==ch?'Tie with your friend ('+ch+'/10)!':'Your friend wins this time ('+ch+'/10). Try again!';
  $('wqMsg').textContent=m;$('wqShare').textContent='Challenge a friend';
  $('wqRev').hidden=!miss.length;$('wqMiss').innerHTML=miss.map(function(x){return '<li><b>'+esc(x.gr)+'</b><span>'+(x.d?esc(x.def)+' · '+esc(x.den):esc(x.fr)+' · '+esc(x.en))+'</span></li>'}).join('')}
-$('wqStart').onclick=start;$('wqAgain').onclick=start;
+$('wqStart').onclick=function(){try{window.gtag&&gtag('event','quiz_start',{quiz_type:'words'})}catch(_){}start()};$('wqAgain').onclick=start;
 $('wqShare').onclick=function(){var u=PAGE+'?challenge='+score+'&utm_source=friend&utm_medium=challenge&utm_campaign=words_quiz#wq',t='I got '+score+'/10 on the Masimera '+LANG+' challenge. Can you beat me?';
  msShare($('wqShare'),t,u)};
 function msShare(b,t,u){var mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
+ try{window.gtag&&gtag('event','share',{content_type:b.id==='shareBtn'?'lesson':b.id==='share'?'quiz_score':b.id==='wqShare'?'words_quiz':'other',method:navigator.share&&mob?'native':'copy',item_id:location.pathname})}catch(_){}
  if(navigator.share&&mob){navigator.share({text:t,url:u}).catch(function(){});return}
  var msg=t+' '+u,lab=b.dataset.lab||b.textContent;b.dataset.lab=lab;
  var ok=function(){b.textContent='Link copied ✓';setTimeout(function(){b.textContent=lab},2500)};
@@ -1347,7 +1350,7 @@ SIGNUP_JS = ("<script>(function(){var L=" + json.dumps(BREVO_LISTS) + ";"
   "d.append('email_address_check','');d.append('locale','en');d.append('html_type','simple');"
   "b.disabled=true;b.textContent='Sending…';"
   "fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){"
-  "try{gtag('event','sign_up',{method:'brevo'})}catch(_){}location.href='/confirm.html'})"
+  "try{gtag('event','sign_up',{method:'brevo',transport_type:'beacon'})}catch(_){}setTimeout(function(){location.href='/confirm.html'},150)})"
   ".catch(function(){b.disabled=false;b.textContent='Sign up';f.submit()})})})})();</script>")
 
 HOME_CSS = """
