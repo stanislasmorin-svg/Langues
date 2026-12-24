@@ -4,6 +4,11 @@
   "def": "Η γιορτή της 25ης Δεκεμβρίου, με δέντρο και δώρα.",
   "en": "The holiday of 25 December, with a tree and presents."
  },
+ "άνθρωπος": {
+  "t": "n",
+  "def": "Κάθε άντρας, κάθε γυναίκα ή κάθε παιδί.",
+  "en": "Every man, every woman or every child."
+ },
  "έκθεση": {
   "t": "n",
   "def": "Μέρος όπου βλέπουμε έργα τέχνης ή αντικείμενα για λίγο καιρό.",
@@ -23,6 +28,11 @@
   "t": "n",
   "def": "Μας δίνει φως και ζέστη τη μέρα.",
   "en": "It gives us light and warmth during the day."
+ },
+ "αίτηση": {
+  "t": "n",
+  "def": "Χαρτί ή φόρμα όπου ζητάμε κάτι επίσημα.",
+  "en": "A paper or form where we officially ask for something."
  },
  "αγορά": {
   "t": "n",
@@ -104,6 +114,16 @@
   "def": "Βάζω κάτι στα χέρια ενός άλλου ανθρώπου.",
   "en": "I put something into another person's hands."
  },
+ "διακοπές": {
+  "t": "n",
+  "def": "Μέρες χωρίς δουλειά ή σχολείο, συχνά σε άλλο μέρος.",
+  "en": "Days without work or school, often in another place."
+ },
+ "διαλέγω": {
+  "t": "v",
+  "def": "Από πολλά πράγματα, παίρνω αυτό που θέλω.",
+  "en": "From many things, I take the one I want."
+ },
  "δοκιμάζω": {
   "t": "v",
   "def": "Τρώω λίγο από ένα φαγητό για να δω αν μου αρέσει.",
@@ -183,6 +203,11 @@
   "t": "v",
   "def": "Έχω την επιθυμία να κάνω ή να έχω κάτι.",
   "en": "I have the wish to do or have something."
+ },
+ "κάρτα": {
+  "t": "n",
+  "def": "Μικρό κομμάτι πλαστικό που χρησιμοποιούμε για να πληρώνουμε.",
+  "en": "A small piece of plastic that we use to pay."
  },
  "κάτοικος": {
   "t": "n",
@@ -374,6 +399,11 @@
   "def": "Μένω σε ένα μέρος μέχρι να έρθει κάποιος ή κάτι.",
   "en": "I stay in a place until someone or something comes."
  },
+ "πηγαίνω": {
+  "t": "v",
+  "def": "Κινούμαι από εδώ προς ένα άλλο μέρος.",
+  "en": "I move from here to another place."
+ },
  "πληρώνω": {
   "t": "v",
   "def": "Δίνω τα χρήματα που χρωστάω, για παράδειγμα στο ταμείο.",
@@ -393,6 +423,11 @@
   "t": "n",
   "def": "Το πρώτο μέρος της μέρας, μετά τη νύχτα.",
   "en": "The first part of the day, after the night."
+ },
+ "πρόγραμμα": {
+  "t": "n",
+  "def": "Ένα σχέδιο με όσα θα κάνουμε και πότε.",
+  "en": "A plan of what we will do and when."
  },
  "πόλη": {
   "t": "n",
@@ -448,6 +483,11 @@
   "t": "n",
   "def": "Όταν πηγαίνουμε σε άλλη πόλη ή χώρα για λίγες μέρες.",
   "en": "When we go to another town or country for a few days."
+ },
+ "ταξιδεύω": {
+  "t": "v",
+  "def": "Πηγαίνω σε άλλη πόλη ή σε άλλη χώρα.",
+  "en": "I go to another town or another country."
  },
  "τελειώνω": {
   "t": "v",
@@ -538,6 +578,11 @@
   "t": "n",
   "def": "Καίει, κάνει φως και ζέστη.",
   "en": "It burns, and makes light and heat."
+ },
+ "χρήμα": {
+  "t": "n",
+  "def": "Τα κέρματα και τα χαρτονομίσματα που έχουμε για να αγοράζουμε.",
+  "en": "The coins and notes we have for buying things."
  },
  "χρονιά": {
   "t": "n",

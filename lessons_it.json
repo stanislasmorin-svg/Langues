@@ -20014,5 +20014,388 @@
    "quote": "Antonio apre una fabbrica di candele, ma gli affari vanno male.",
    "quote_en": "Antonio opens a candle factory, but business goes badly."
   }
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Lo stipendio sul conto di coppia",
+  "title_fr": "Le salaire sur le compte du couple",
+  "title_en": "Salaries and couples' joint accounts",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/22/stipendio-conti-cointestati-proposta-bonetti-reazioni/"
+  },
+  "paragraphs": [
+   "In Italia molte **coppie** (couples) hanno un **conto** (account) in **banca** (bank) **insieme** (together). Si chiama conto cointestato. **Spesso** (often) lo **stipendio** (salary) **arriva** (arrives) proprio lì.",
+   "Elena Bonetti è una **deputata** (MP) di Azione. Lei **ha messo** (has put) una nuova **regola** (rule) nella **legge** (law) di **bilancio** (budget). Da luglio 2027 lo stipendio **dovrà** (will have to) arrivare su un conto con il solo **nome** (name) del **lavoratore** (worker).",
+   "Bonetti **vuole** (wants) **aiutare** (to help) le **donne** (women). In Italia il 16% delle donne non ha un conto in banca. Molte altre non **decidono** (decide) da sole sui loro **soldi** (money).",
+   "Ma tanti **politici** (politicians) sono **contrari** (against). Carlo Calenda dice che è «un **errore** (mistake)». Antonio Tajani non è **d'accordo** (in agreement). Anche i gruppi dei **consumatori** (consumers) **protestano** (protest). Un conto **costa** (costs) circa 101 euro all'**anno** (year). Per loro, la regola è «un **regalo** (gift) alle **banche** (banks)».",
+   "Adesso il **governo** (government) vuole **cambiare** (to change) la regola. Le coppie **potranno** (will be able) **tenere** (to keep) il conto insieme. Martina Semenzato, **invece** (on the other hand), dice che l'idea di base è **giusta** (right)."
+  ],
+  "paragraphs_en": [
+   "In Italy many couples have a bank account together. It is called a joint account. Often the salary goes right there.",
+   "Elena Bonetti is an MP for Azione. She has put a new rule into the budget law. From July 2027, salaries will have to go into an account in the worker's name only.",
+   "Bonetti wants to help women. In Italy, 16% of women do not have a bank account. Many others do not decide on their own money by themselves.",
+   "But many politicians are against it. Carlo Calenda says it is “a mistake”. Antonio Tajani does not agree. Consumer groups are protesting too. An account costs about 101 euros a year. For them, the rule is “a gift to the banks”.",
+   "Now the government wants to change the rule. Couples will be able to keep their joint account. Martina Semenzato, on the other hand, says the basic idea is right."
+  ],
+  "fr": {
+   "coppie": "couples",
+   "conto": "compte",
+   "banca": "banque",
+   "insieme": "ensemble",
+   "Spesso": "souvent",
+   "stipendio": "salaire",
+   "arriva": "arrive",
+   "deputata": "députée",
+   "ha messo": "a mis",
+   "regola": "règle",
+   "legge": "loi",
+   "bilancio": "budget",
+   "dovrà": "devra",
+   "nome": "nom",
+   "lavoratore": "travailleur",
+   "vuole": "veut",
+   "aiutare": "aider",
+   "donne": "femmes",
+   "decidono": "décident",
+   "soldi": "argent",
+   "politici": "politiciens",
+   "contrari": "contre",
+   "errore": "erreur",
+   "d'accordo": "d'accord",
+   "consumatori": "consommateurs",
+   "protestano": "protestent",
+   "costa": "coûte",
+   "anno": "an",
+   "regalo": "cadeau",
+   "banche": "banques",
+   "governo": "gouvernement",
+   "cambiare": "changer",
+   "potranno": "pourront",
+   "tenere": "garder",
+   "invece": "en revanche",
+   "giusta": "juste"
+  },
+  "lemma": {
+   "arriva": "arrivare",
+   "aiutare": "aiutare",
+   "decidono": "decidere",
+   "costa": "costare",
+   "cambiare": "cambiare",
+   "tenere": "tenere"
+  },
+  "examples": {
+   "coppie": [
+    [
+     "Molte coppie cenano qui il sabato.",
+     "Many couples have dinner here on Saturdays.",
+     "Beaucoup de couples dînent ici le samedi."
+    ],
+    [
+     "Le coppie giovani cercano casa in città.",
+     "Young couples are looking for a home in the city.",
+     "Les jeunes couples cherchent un logement en ville."
+    ]
+   ],
+   "conto": [
+    [
+     "Ho un conto in questa banca.",
+     "I have an account at this bank.",
+     "J'ai un compte dans cette banque."
+    ],
+    [
+     "Apro un conto per mio figlio.",
+     "I'm opening an account for my son.",
+     "J'ouvre un compte pour mon fils."
+    ]
+   ],
+   "banca": [
+    [
+     "La banca chiude alle quattro.",
+     "The bank closes at four.",
+     "La banque ferme à seize heures."
+    ],
+    [
+     "Vado in banca dopo pranzo.",
+     "I'm going to the bank after lunch.",
+     "Je vais à la banque après le déjeuner."
+    ]
+   ],
+   "insieme": [
+    [
+     "Andiamo insieme al mercato?",
+     "Shall we go to the market together?",
+     "On va au marché ensemble ?"
+    ],
+    [
+     "La domenica mangiamo sempre insieme.",
+     "On Sundays we always eat together.",
+     "Le dimanche, on mange toujours ensemble."
+    ]
+   ],
+   "Spesso": [
+    [
+     "Spesso prendo il tram per andare al lavoro.",
+     "I often take the tram to work.",
+     "Je prends souvent le tram pour aller au travail."
+    ],
+    [
+     "Spesso piove a novembre.",
+     "It often rains in November.",
+     "Il pleut souvent en novembre."
+    ]
+   ],
+   "stipendio": [
+    [
+     "Lo stipendio arriva il 27 del mese.",
+     "The salary comes in on the 27th.",
+     "Le salaire tombe le 27 du mois."
+    ],
+    [
+     "Con questo stipendio non si vive.",
+     "You can't live on this salary.",
+     "On ne peut pas vivre avec ce salaire."
+    ]
+   ],
+   "arriva": [
+    [
+     "Il treno arriva in ritardo.",
+     "The train is arriving late.",
+     "Le train arrive en retard."
+    ],
+    [
+     "Io arrivo a casa alle sette.",
+     "I get home at seven.",
+     "J'arrive à la maison à sept heures."
+    ]
+   ],
+   "regola": [
+    [
+     "Questa è la regola del condominio.",
+     "This is the building's rule.",
+     "C'est la règle de l'immeuble."
+    ],
+    [
+     "La regola vale per tutti.",
+     "The rule applies to everyone.",
+     "La règle vaut pour tout le monde."
+    ]
+   ],
+   "nome": [
+    [
+     "Scrivi il tuo nome qui, per favore.",
+     "Write your name here, please.",
+     "Écris ton nom ici, s'il te plaît."
+    ],
+    [
+     "Il nome del bar è sulla porta.",
+     "The bar's name is on the door.",
+     "Le nom du bar est sur la porte."
+    ]
+   ],
+   "lavoratore": [
+    [
+     "Ogni lavoratore ha diritto alle ferie.",
+     "Every worker is entitled to holidays.",
+     "Chaque travailleur a droit à des congés."
+    ],
+    [
+     "Marco è un lavoratore molto serio.",
+     "Marco is a very reliable worker.",
+     "Marco est un travailleur très sérieux."
+    ]
+   ],
+   "aiutare": [
+    [
+     "Mi puoi aiutare con la valigia?",
+     "Can you help me with the suitcase?",
+     "Tu peux m'aider avec la valise ?"
+    ],
+    [
+     "Io aiuto mia nonna a fare la spesa.",
+     "I help my grandma with the shopping.",
+     "J'aide ma grand-mère à faire les courses."
+    ]
+   ],
+   "donne": [
+    [
+     "Le donne del quartiere organizzano una festa.",
+     "The women of the neighbourhood are organising a party.",
+     "Les femmes du quartier organisent une fête."
+    ],
+    [
+     "Molte donne lavorano in questo ufficio.",
+     "Many women work in this office.",
+     "Beaucoup de femmes travaillent dans ce bureau."
+    ]
+   ],
+   "decidono": [
+    [
+     "Stasera i bambini decidono il film.",
+     "Tonight the kids decide on the film.",
+     "Ce soir, ce sont les enfants qui décident du film."
+    ],
+    [
+     "Io decido dove andiamo a cena.",
+     "I decide where we go for dinner.",
+     "C'est moi qui décide où on va dîner."
+    ]
+   ],
+   "soldi": [
+    [
+     "Non ho soldi per il taxi.",
+     "I don't have money for the taxi.",
+     "Je n'ai pas d'argent pour le taxi."
+    ],
+    [
+     "I soldi sono nel cassetto.",
+     "The money is in the drawer.",
+     "L'argent est dans le tiroir."
+    ]
+   ],
+   "contrari": [
+    [
+     "I vicini sono contrari al nuovo parcheggio.",
+     "The neighbours are against the new car park.",
+     "Les voisins sont contre le nouveau parking."
+    ],
+    [
+     "Siamo contrari a questa idea.",
+     "We are against this idea.",
+     "Nous sommes contre cette idée."
+    ]
+   ],
+   "costa": [
+    [
+     "Quanto costa un caffè qui?",
+     "How much is a coffee here?",
+     "Combien coûte un café ici ?"
+    ],
+    [
+     "Il biglietto del bus costa due euro.",
+     "The bus ticket costs two euros.",
+     "Le ticket de bus coûte deux euros."
+    ]
+   ],
+   "regalo": [
+    [
+     "Questo regalo è per te.",
+     "This present is for you.",
+     "Ce cadeau est pour toi."
+    ],
+    [
+     "Ho comprato un regalo per Natale.",
+     "I bought a present for Christmas.",
+     "J'ai acheté un cadeau pour Noël."
+    ]
+   ],
+   "cambiare": [
+    [
+     "Devo cambiare la batteria del telefono.",
+     "I need to change the phone battery.",
+     "Je dois changer la batterie du téléphone."
+    ],
+    [
+     "Oggi cambio la password del computer.",
+     "Today I'm changing the computer password.",
+     "Aujourd'hui, je change le mot de passe de l'ordinateur."
+    ]
+   ],
+   "tenere": [
+    [
+     "Posso tenere questa penna?",
+     "Can I keep this pen?",
+     "Je peux garder ce stylo ?"
+    ],
+    [
+     "Io tengo le chiavi in tasca.",
+     "I keep the keys in my pocket.",
+     "Je garde les clés dans ma poche."
+    ]
+   ],
+   "giusta": [
+    [
+     "Questa è la strada giusta?",
+     "Is this the right road?",
+     "C'est la bonne route ?"
+    ],
+    [
+     "La risposta giusta è la terza.",
+     "The right answer is the third one.",
+     "La bonne réponse est la troisième."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "stipendio",
+    "gr": "stipendio",
+    "en": "salary",
+    "fr": "salaire"
+   },
+   {
+    "word": "regalo",
+    "gr": "regalo",
+    "en": "gift",
+    "fr": "cadeau"
+   },
+   {
+    "word": "tenere",
+    "gr": "tenere",
+    "en": "to keep",
+    "fr": "garder"
+   },
+   {
+    "word": "decidono",
+    "gr": "decidere",
+    "en": "to decide",
+    "fr": "décider"
+   },
+   {
+    "word": "arriva",
+    "gr": "arrivare",
+    "en": "to arrive",
+    "fr": "arriver"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Da quando cambia la regola dello stipendio?",
+    "choices": [
+     "Da luglio 2027",
+     "Da domani mattina",
+     "Dal 1850"
+    ],
+    "quote": "Da luglio 2027 lo stipendio dovrà arrivare su un conto con il solo nome del lavoratore.",
+    "quote_en": "From July 2027, salaries will have to go into an account in the worker's name only."
+   },
+   {
+    "q": "Quante donne in Italia non hanno un conto in banca?",
+    "choices": [
+     "Il 16%",
+     "Il 300%",
+     "Il 99,9%"
+    ],
+    "quote": "In Italia il 16% delle donne non ha un conto in banca.",
+    "quote_en": "In Italy, 16% of women do not have a bank account."
+   },
+   {
+    "q": "Quanto costa un conto all'anno?",
+    "choices": [
+     "Circa 101 euro",
+     "Un caffè",
+     "Un milione di euro"
+    ],
+    "quote": "Un conto costa circa 101 euro all'anno.",
+    "quote_en": "An account costs about 101 euros a year."
+   }
+  ],
+  "bonus": {
+   "q": "Il governo vuole cambiare la regola?",
+   "q_en": "Does the government want to change the rule?",
+   "answer": "yes",
+   "quote": "Adesso il governo vuole cambiare la regola.",
+   "quote_en": "Now the government wants to change the rule."
+  }
  }
 ]
