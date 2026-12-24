@@ -27,6 +27,10 @@
   "fr": "augmenter",
   "en": "to go up, to increase"
  },
+ "bouger": {
+  "fr": "bouger",
+  "en": "to move"
+ },
  "changer": {
   "fr": "changer",
   "en": "to change"
@@ -187,6 +191,10 @@
   "fr": "pouvoir",
   "en": "to be able to, can"
  },
+ "promettre": {
+  "fr": "promettre",
+  "en": "to promise"
+ },
  "préparer": {
   "fr": "préparer",
   "en": "to prepare"
@@ -302,6 +310,10 @@
  "voir": {
   "fr": "voir",
   "en": "to see"
+ },
+ "voter": {
+  "fr": "voter",
+  "en": "to vote"
  },
  "vouloir": {
   "fr": "vouloir",
