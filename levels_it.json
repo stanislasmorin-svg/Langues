@@ -131,6 +131,10 @@
   "base": "sembrare",
   "level": "A1"
  },
+ "Spesso": {
+  "base": "Spesso",
+  "level": "A1"
+ },
  "Spiega": {
   "base": "spiegare",
   "level": "A1"
@@ -446,6 +450,10 @@
  "bambini": {
   "base": "bambino",
   "level": "A1"
+ },
+ "banca": {
+  "base": "banca",
+  "level": "A2"
  },
  "bancarelle": {
   "base": "bancarelle",
@@ -803,6 +811,14 @@
   "base": "conto",
   "level": "A1"
  },
+ "conto": {
+  "base": "conto",
+  "level": "A1"
+ },
+ "contrari": {
+  "base": "contrario",
+  "level": "A2"
+ },
  "contratto": {
   "base": "contratto",
   "level": "A1"
@@ -820,6 +836,10 @@
   "level": "B1"
  },
  "coppia": {
+  "base": "coppia",
+  "level": "A2"
+ },
+ "coppie": {
   "base": "coppia",
   "level": "A2"
  },
@@ -908,6 +928,10 @@
   "level": "A1"
  },
  "deciderà": {
+  "base": "decidere",
+  "level": "A1"
+ },
+ "decidono": {
   "base": "decidere",
   "level": "A1"
  },
@@ -1001,6 +1025,10 @@
  },
  "domenica": {
   "base": "domenica",
+  "level": "A1"
+ },
+ "donne": {
+  "base": "donna",
   "level": "A1"
  },
  "dopo": {
@@ -1319,6 +1347,10 @@
   "base": "giudice",
   "level": "A2"
  },
+ "giusta": {
+  "base": "giusto",
+  "level": "A1"
+ },
  "già": {
   "base": "già",
   "level": "A1"
@@ -1497,6 +1529,10 @@
  },
  "lavorare": {
   "base": "lavorare",
+  "level": "A1"
+ },
+ "lavoratore": {
+  "base": "lavoratore",
   "level": "A1"
  },
  "lavoratori": {
@@ -2359,6 +2395,10 @@
   "base": "regalo",
   "level": "B2"
  },
+ "regalo": {
+  "base": "regalo",
+  "level": "B2"
+ },
  "regista": {
   "base": "regista",
   "level": "A2"
@@ -2937,6 +2977,10 @@
  },
  "tempo": {
   "base": "tempo",
+  "level": "A1"
+ },
+ "tenere": {
+  "base": "tenere",
   "level": "A1"
  },
  "tengono": {
