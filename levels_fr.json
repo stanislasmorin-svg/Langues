@@ -147,6 +147,10 @@
   "base": "ancien",
   "level": "A1"
  },
+ "ancienne": {
+  "base": "ancien",
+  "level": "A1"
+ },
  "apportent": {
   "base": "apporter",
   "level": "A1"
@@ -191,6 +195,10 @@
   "base": "billet",
   "level": "A1"
  },
+ "bouger": {
+  "base": "bouger",
+  "level": "B1"
+ },
  "boutique": {
   "base": "boutique",
   "level": "A1"
@@ -210,6 +218,10 @@
  "canapé": {
   "base": "canapé",
   "level": "B2"
+ },
+ "changent": {
+  "base": "changer",
+  "level": "A1"
  },
  "chantent": {
   "base": "chanter",
@@ -271,8 +283,16 @@
   "base": "content",
   "level": "A1"
  },
+ "contents": {
+  "base": "content",
+  "level": "A1"
+ },
  "contre": {
   "base": "contre",
+  "level": "A1"
+ },
+ "course": {
+  "base": "course",
   "level": "A1"
  },
  "coûte": {
@@ -301,6 +321,10 @@
  },
  "devra": {
   "base": "devoir",
+  "level": "A1"
+ },
+ "dimanche": {
+  "base": "dimanche",
   "level": "A1"
  },
  "dirige": {
@@ -391,6 +415,10 @@
   "base": "frère",
   "level": "A1"
  },
+ "fâchés": {
+  "base": "fâchés",
+  "level": "C2+"
+ },
  "gardait": {
   "base": "garder",
   "level": "A1"
@@ -459,9 +487,17 @@
   "base": "lancer",
   "level": "A2"
  },
+ "lendemain": {
+  "base": "lendemain",
+  "level": "A1"
+ },
  "logement": {
   "base": "logement",
   "level": "A2"
+ },
+ "loin": {
+  "base": "loin",
+  "level": "A1"
  },
  "lumière": {
   "base": "lumière",
@@ -481,6 +517,10 @@
  },
  "maintenant": {
   "base": "maintenant",
+  "level": "A1"
+ },
+ "mairie": {
+  "base": "mairie",
   "level": "A1"
  },
  "maisons": {
@@ -691,7 +731,15 @@
   "base": "prix",
   "level": "A1"
  },
+ "promet": {
+  "base": "promettre",
+  "level": "A1"
+ },
  "préparent": {
+  "base": "préparer",
+  "level": "A1"
+ },
+ "préparer": {
   "base": "préparer",
   "level": "A1"
  },
@@ -751,6 +799,10 @@
   "base": "rire",
   "level": "A1"
  },
+ "rue": {
+  "base": "rue",
+  "level": "A1"
+ },
  "répondent": {
   "base": "répondre",
   "level": "A1"
@@ -774,6 +826,10 @@
  "salaires": {
   "base": "salaire",
   "level": "B1"
+ },
+ "samedi": {
+  "base": "samedi",
+  "level": "A1"
  },
  "santé": {
   "base": "santé",
@@ -831,6 +887,10 @@
   "base": "tableau",
   "level": "A1"
  },
+ "temps": {
+  "base": "temps",
+  "level": "A1"
+ },
  "terrain": {
   "base": "terrain",
   "level": "A2"
@@ -852,6 +912,10 @@
   "level": "C2+"
  },
  "travaillait": {
+  "base": "travailler",
+  "level": "A1"
+ },
+ "travailler": {
   "base": "travailler",
   "level": "A1"
  },
@@ -947,6 +1011,10 @@
   "base": "augmenter",
   "level": "B1"
  },
+ "vont choisir": {
+  "base": "choisir",
+  "level": "A1"
+ },
  "vont monter": {
   "base": "monter",
   "level": "A1"
@@ -958,6 +1026,10 @@
  "vont préparer": {
   "base": "préparer",
   "level": "A1"
+ },
+ "vont voter": {
+  "base": "voter",
+  "level": "B1"
  },
  "écoles": {
   "base": "école",
