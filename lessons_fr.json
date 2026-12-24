@@ -3904,5 +3904,308 @@
    "quote": "Elle pèse deux kilos.",
    "quote_en": "It weighs two kilos."
   }
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Les Français voteront plus tôt",
+  "title_en": "The French will vote earlier",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-a-avance-les-dates-du-scrutin-aux-11-et-25-avril-jean-luc-melenchon-denonce-une-situation-insupportable-8393151d-a7db-45e3-9e4b-7c72cbc202e8"
+  },
+  "paragraphs": [
+   "En 2027, les Français **vont choisir** (are going to choose) un nouveau **président** (president). Les dates de l'**élection** (election) **changent** (are changing). Les gens **vont voter** (are going to vote) une **semaine** (week) **plus tôt** (earlier). Le premier **tour** (round) aura lieu le **dimanche** (Sunday) 11 avril. Le **deuxième** (second) tour aura lieu le 25 avril.",
+   "**Avant** (before), le deuxième tour était le 2 mai. C'est le **lendemain** (the day after) du 1er-Mai. Ce jour-là, beaucoup de gens **marchent** (march) dans la **rue** (street). Avec l'**ancienne** (old) date, les **employés** (staff) de la **mairie** (town hall) devaient **travailler** (work) le 1er-Mai. Ils devaient **préparer** (prepare) le vote.",
+   "Très **loin** (far), de l'autre **côté** (side) de l'**océan** (ocean), certains Français votent le **samedi** (Saturday). Pour eux, ce sera le 10 et le 24 avril.",
+   "Beaucoup de **partis** (parties) sont **contents** (happy). D'autres sont **fâchés** (angry). Ils disent que les gens ont **moins** (less) de **temps** (time) pour s'**inscrire** (register) sur les **listes** (lists). Le **gouvernement** (government) **promet** (promises) : les dates ne vont plus **bouger** (move). Et une grande **course** (race) de **vélo** (bike) **tombe** (falls) le même jour que le premier tour !"
+  ],
+  "paragraphs_en": [
+   "In 2027, the French are going to choose a new president. The election dates are changing. People are going to vote one week earlier. The first round will take place on Sunday 11 April. The second round will take place on 25 April.",
+   "Before, the second round was on 2 May. That is the day after May Day. On that day, a lot of people march in the street. With the old date, town hall staff had to work on May Day. They had to prepare the vote.",
+   "Very far away, on the other side of the ocean, some French people vote on Saturday. For them, it will be 10 and 24 April.",
+   "Many parties are happy. Others are angry. They say people have less time to register on the electoral lists. The government promises: the dates will not move again. And a big bike race falls on the same day as the first round!"
+  ],
+  "lemma": {
+   "vont choisir": "choisir",
+   "changent": "changer",
+   "vont voter": "voter",
+   "travailler": "travailler",
+   "préparer": "préparer",
+   "promet": "promettre",
+   "bouger": "bouger"
+  },
+  "examples": {
+   "vont choisir": [
+    [
+     "Ils vont choisir un film ce soir.",
+     "They're going to choose a film tonight."
+    ],
+    [
+     "Je choisis toujours le même gâteau.",
+     "I always choose the same cake."
+    ]
+   ],
+   "changent": [
+    [
+     "Les horaires du bus changent demain.",
+     "The bus times change tomorrow."
+    ],
+    [
+     "Je change de train à Lyon.",
+     "I change trains in Lyon."
+    ]
+   ],
+   "vont voter": [
+    [
+     "Mes parents vont voter dimanche.",
+     "My parents are going to vote on Sunday."
+    ],
+    [
+     "Je vote toujours le matin.",
+     "I always vote in the morning."
+    ]
+   ],
+   "semaine": [
+    [
+     "Je travaille trois jours par semaine.",
+     "I work three days a week."
+    ],
+    [
+     "La semaine prochaine, je suis en vacances.",
+     "Next week, I'm on holiday."
+    ]
+   ],
+   "dimanche": [
+    [
+     "Le marché est ouvert le dimanche.",
+     "The market is open on Sundays."
+    ],
+    [
+     "On mange chez ma mère dimanche.",
+     "We're eating at my mum's on Sunday."
+    ]
+   ],
+   "Avant": [
+    [
+     "Avant, j'habitais à Lyon.",
+     "Before, I used to live in Lyon."
+    ],
+    [
+     "Avant, il y avait un café ici.",
+     "Before, there was a café here."
+    ]
+   ],
+   "lendemain": [
+    [
+     "Je suis parti le lendemain matin.",
+     "I left the next morning."
+    ],
+    [
+     "Le lendemain de la fête, je dors.",
+     "The day after the party, I sleep."
+    ]
+   ],
+   "rue": [
+    [
+     "J'habite dans cette rue.",
+     "I live on this street."
+    ],
+    [
+     "La rue est fermée ce matin.",
+     "The street is closed this morning."
+    ]
+   ],
+   "ancienne": [
+    [
+     "Mon ancienne voisine m'a appelé.",
+     "My old neighbour called me."
+    ],
+    [
+     "C'est une ancienne gare.",
+     "It's an old station."
+    ]
+   ],
+   "mairie": [
+    [
+     "La mairie ferme à midi.",
+     "The town hall closes at noon."
+    ],
+    [
+     "Je vais à la mairie pour mes papiers.",
+     "I'm going to the town hall for my papers."
+    ]
+   ],
+   "travailler": [
+    [
+     "Je dois travailler samedi.",
+     "I have to work on Saturday."
+    ],
+    [
+     "Je travaille près de la gare.",
+     "I work near the station."
+    ]
+   ],
+   "préparer": [
+    [
+     "Il faut préparer le dîner.",
+     "We need to make dinner."
+    ],
+    [
+     "Je prépare le café.",
+     "I'm making the coffee."
+    ]
+   ],
+   "loin": [
+    [
+     "La gare est loin d'ici.",
+     "The station is far from here."
+    ],
+    [
+     "Mon bureau n'est pas loin.",
+     "My office isn't far."
+    ]
+   ],
+   "samedi": [
+    [
+     "Je fais les courses le samedi.",
+     "I do the shopping on Saturdays."
+    ],
+    [
+     "On se voit samedi ?",
+     "Shall we meet on Saturday?"
+    ]
+   ],
+   "contents": [
+    [
+     "Les enfants sont contents.",
+     "The children are happy."
+    ],
+    [
+     "Nous sommes contents de te voir.",
+     "We're happy to see you."
+    ]
+   ],
+   "fâchés": [
+    [
+     "Les voisins sont fâchés.",
+     "The neighbours are angry."
+    ],
+    [
+     "Ils sont fâchés à cause du bruit.",
+     "They're angry because of the noise."
+    ]
+   ],
+   "temps": [
+    [
+     "Je n'ai pas le temps ce matin.",
+     "I don't have time this morning."
+    ],
+    [
+     "Prends ton temps !",
+     "Take your time!"
+    ]
+   ],
+   "promet": [
+    [
+     "Il promet de rentrer tôt.",
+     "He promises to come home early."
+    ],
+    [
+     "Je promets d'appeler ce soir.",
+     "I promise to call tonight."
+    ]
+   ],
+   "bouger": [
+    [
+     "Je ne veux pas bouger du canapé.",
+     "I don't want to move from the sofa."
+    ],
+    [
+     "Mon chat ne bouge pas de la journée.",
+     "My cat doesn't move all day."
+    ]
+   ],
+   "course": [
+    [
+     "Mon fils gagne la course.",
+     "My son wins the race."
+    ],
+    [
+     "La course commence à dix heures.",
+     "The race starts at ten o'clock."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "lendemain",
+    "gr": "lendemain",
+    "en": "the day after",
+    "fr": ""
+   },
+   {
+    "word": "mairie",
+    "gr": "mairie",
+    "en": "town hall",
+    "fr": ""
+   },
+   {
+    "word": "vont choisir",
+    "gr": "choisir",
+    "en": "to choose",
+    "fr": ""
+   },
+   {
+    "word": "promet",
+    "gr": "promettre",
+    "en": "to promise",
+    "fr": ""
+   },
+   {
+    "word": "bouger",
+    "gr": "bouger",
+    "en": "to move",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quel jour aura lieu le premier tour ?",
+    "choices": [
+     "Le dimanche 11 avril",
+     "Le jour de Noël",
+     "Le 30 février"
+    ],
+    "quote": "Le premier tour aura lieu le dimanche 11 avril.",
+    "quote_en": "The first round will take place on Sunday 11 April."
+   },
+   {
+    "q": "Que font beaucoup de gens le 1er-Mai ?",
+    "choices": [
+     "Ils marchent dans la rue",
+     "Ils dorment à la mairie",
+     "Ils nagent dans la rue"
+    ],
+    "quote": "Ce jour-là, beaucoup de gens marchent dans la rue.",
+    "quote_en": "On that day, a lot of people march in the street."
+   },
+   {
+    "q": "Quel jour votent certains Français très loin ?",
+    "choices": [
+     "Le samedi",
+     "Le 32 avril",
+     "Tous les jours à minuit"
+    ],
+    "quote": "Très loin, de l'autre côté de l'océan, certains Français votent le samedi.",
+    "quote_en": "Very far away, on the other side of the ocean, some French people vote on Saturday."
+   }
+  ],
+  "bonus": {
+   "q": "Une course de vélo a lieu le même jour que le premier tour ?",
+   "q_en": "Is a bike race taking place on the same day as the first round?",
+   "answer": "yes",
+   "quote": "Et une grande course de vélo tombe le même jour que le premier tour !",
+   "quote_en": "And a big bike race falls on the same day as the first round!"
+  }
  }
 ]
