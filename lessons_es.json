@@ -2118,5 +2118,310 @@
    "quote": "Es un plato frío de carne.",
    "quote_en": "It is a cold meat dish."
   }
+ },
+ {
+  "date": "2026-12-24",
+  "title": "¿Cuánto cuesta la cena de Navidad?",
+  "title_en": "How much does Christmas dinner cost?",
+  "source": {
+   "name": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2026/12/22/entre-33-mil-y-55-mil-cuanto-cuesta-la-cena-de-navidad-y-cuales-son-los-menus-mas-baratos.shtml"
+  },
+  "paragraphs": [
+   "En Chile, la **cena** (dinner) de Navidad **cuesta** (costs) más cada **año** (year). Un **estudio** (study) de la **empresa** (company) XTB **comparó** (compared) cinco **menús** (menus). Cada menú es para cuatro **personas** (people). **Incluye** (it includes) carne, **ensaladas** (salads), pan, **bebidas** (drinks) y **postre** (dessert).",
+   "El menú más **barato** (cheap) es con **pollo** (chicken). Son unos 33.000 pesos. Con **pavo** (turkey), el menú cuesta unos 40.000 pesos. El más **caro** (expensive) es con **salmón** (salmon). Son unos 55.000 pesos.",
+   "Los **precios** (prices) **subieron** (went up) mucho **desde** (since) 2021. Los **limones** (lemons), la **cebolla** (onion) y la **papa** (potato) están más caros. El pan de Pascua subió un 62 %. En Chile, el pan de Pascua es un pan **dulce** (sweet) con **frutas** (fruits) **secas** (dried) para Navidad.",
+   "Con pollo, la cena es casi el 6 % del **sueldo** (wage) mínimo. Para una **experta** (expert), **elegir** (choosing) la carne es lo más **importante** (important). Las **familias** (families) **deben** (must) **pensar** (think) en este **gasto** (expense) junto con otros **pagos** (payments) del mes.",
+   "Y tú, ¿qué **vas a comer** (are you going to eat) en Navidad?"
+  ],
+  "paragraphs_en": [
+   "In Chile, Christmas dinner costs more every year. A study by the company XTB compared five menus. Each menu is for four people. It includes meat, salads, bread, drinks and dessert.",
+   "The cheapest menu is the one with chicken. It comes to about 33,000 pesos. With turkey, the menu costs about 40,000 pesos. The most expensive one is with salmon. It comes to about 55,000 pesos.",
+   "Prices have gone up a lot since 2021. Lemons, onions and potatoes are more expensive. Pan de Pascua went up 62%. In Chile, pan de Pascua is a sweet bread with dried fruit for Christmas.",
+   "With chicken, dinner is almost 6% of the minimum wage. For one expert, choosing the meat is the most important thing. Families must think about this expense along with the month's other payments.",
+   "And you, what are you going to eat at Christmas?"
+  ],
+  "lemma": {
+   "cuesta": "costar",
+   "comparó": "comparar",
+   "Incluye": "incluir",
+   "subieron": "subir",
+   "elegir": "elegir",
+   "deben": "deber",
+   "vas a comer": "comer"
+  },
+  "examples": {
+   "cena": [
+    [
+     "La cena está lista a las nueve.",
+     "Dinner is ready at nine."
+    ],
+    [
+     "Hoy la cena es en mi casa.",
+     "Tonight dinner is at my house."
+    ]
+   ],
+   "cuesta": [
+    [
+     "¿Cuánto cuesta este celular?",
+     "How much does this phone cost?"
+    ],
+    [
+     "El pasaje cuesta dos dólares.",
+     "The bus fare costs two dollars."
+    ]
+   ],
+   "estudio": [
+    [
+     "El estudio habla del agua.",
+     "The study talks about water."
+    ],
+    [
+     "Leí un estudio muy interesante.",
+     "I read a very interesting study."
+    ]
+   ],
+   "comparó": [
+    [
+     "Mi mamá comparó los precios.",
+     "My mom compared the prices."
+    ],
+    [
+     "Siempre comparo dos tiendas antes de comprar.",
+     "I always compare two stores before buying."
+    ]
+   ],
+   "personas": [
+    [
+     "Hay diez personas en la fila.",
+     "There are ten people in line."
+    ],
+    [
+     "Estas personas son muy amables.",
+     "These people are very kind."
+    ]
+   ],
+   "Incluye": [
+    [
+     "Incluye el desayuno y la cena.",
+     "It includes breakfast and dinner."
+    ],
+    [
+     "El precio incluye el transporte.",
+     "The price includes transportation."
+    ]
+   ],
+   "bebidas": [
+    [
+     "Las bebidas están en el refrigerador.",
+     "The drinks are in the fridge."
+    ],
+    [
+     "¿Qué bebidas quieren ustedes?",
+     "What drinks do you all want?"
+    ]
+   ],
+   "postre": [
+    [
+     "De postre, quiero helado.",
+     "For dessert, I want ice cream."
+    ],
+    [
+     "Mi abuela prepara un postre rico.",
+     "My grandma makes a tasty dessert."
+    ]
+   ],
+   "barato": [
+    [
+     "Este jugo es muy barato.",
+     "This juice is very cheap."
+    ],
+    [
+     "Busco un hotel barato.",
+     "I'm looking for a cheap hotel."
+    ]
+   ],
+   "pollo": [
+    [
+     "Hoy comemos pollo con arroz.",
+     "Today we're eating chicken with rice."
+    ],
+    [
+     "El pollo está en el horno.",
+     "The chicken is in the oven."
+    ]
+   ],
+   "caro": [
+    [
+     "Ese carro es muy caro.",
+     "That car is very expensive."
+    ],
+    [
+     "El taxi es más caro que el bus.",
+     "The taxi is more expensive than the bus."
+    ]
+   ],
+   "precios": [
+    [
+     "Los precios cambian cada semana.",
+     "Prices change every week."
+    ],
+    [
+     "Aquí los precios son buenos.",
+     "The prices are good here."
+    ]
+   ],
+   "subieron": [
+    [
+     "Los pasajes subieron en enero.",
+     "Fares went up in January."
+    ],
+    [
+     "El precio del pan sube cada mes.",
+     "The price of bread goes up every month."
+    ]
+   ],
+   "dulce": [
+    [
+     "Este café está muy dulce.",
+     "This coffee is very sweet."
+    ],
+    [
+     "Me gusta el pan dulce.",
+     "I like sweet bread."
+    ]
+   ],
+   "sueldo": [
+    [
+     "Mi sueldo llega el viernes.",
+     "My paycheck arrives on Friday."
+    ],
+    [
+     "Ella quiere un sueldo mejor.",
+     "She wants a better salary."
+    ]
+   ],
+   "elegir": [
+    [
+     "No sé qué elegir.",
+     "I don't know what to choose."
+    ],
+    [
+     "Yo elijo la sopa de pollo.",
+     "I choose the chicken soup."
+    ]
+   ],
+   "importante": [
+    [
+     "Dormir bien es muy importante.",
+     "Sleeping well is very important."
+    ],
+    [
+     "Mañana tengo una reunión importante.",
+     "Tomorrow I have an important meeting."
+    ]
+   ],
+   "deben": [
+    [
+     "Los niños deben dormir temprano.",
+     "The kids must go to bed early."
+    ],
+    [
+     "Ustedes deben llegar a las ocho.",
+     "You all must arrive at eight."
+    ]
+   ],
+   "gasto": [
+    [
+     "El alquiler es mi mayor gasto.",
+     "Rent is my biggest expense."
+    ],
+    [
+     "Este gasto no es necesario.",
+     "This expense isn't necessary."
+    ]
+   ],
+   "vas a comer": [
+    [
+     "¿Qué vas a comer hoy?",
+     "What are you going to eat today?"
+    ],
+    [
+     "Mi hijo come fruta en la tarde.",
+     "My son eats fruit in the afternoon."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "postre",
+    "gr": "postre",
+    "en": "dessert",
+    "fr": ""
+   },
+   {
+    "word": "barato",
+    "gr": "barato",
+    "en": "cheap",
+    "fr": ""
+   },
+   {
+    "word": "comparó",
+    "gr": "comparar",
+    "en": "to compare",
+    "fr": ""
+   },
+   {
+    "word": "subieron",
+    "gr": "subir",
+    "en": "to go up",
+    "fr": ""
+   },
+   {
+    "word": "Incluye",
+    "gr": "incluir",
+    "en": "to include",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Para cuántas personas es cada menú?",
+    "choices": [
+     "Para cuatro personas",
+     "Para cuatro mil gatos",
+     "Para medio pingüino"
+    ],
+    "quote": "Cada menú es para cuatro personas.",
+    "quote_en": "Each menu is for four people."
+   },
+   {
+    "q": "¿Cuál es el menú más barato?",
+    "choices": [
+     "El menú con pollo",
+     "El menú con dinosaurio",
+     "El menú con piedras de colores"
+    ],
+    "quote": "El menú más barato es con pollo.",
+    "quote_en": "The cheapest menu is the one with chicken."
+   },
+   {
+    "q": "¿Desde qué año subieron mucho los precios?",
+    "choices": [
+     "Desde 2021",
+     "Desde el año 1",
+     "Desde mañana por la tarde"
+    ],
+    "quote": "Los precios subieron mucho desde 2021.",
+    "quote_en": "Prices have gone up a lot since 2021."
+   }
+  ],
+  "bonus": {
+   "q": "¿El menú con salmón es el más caro?",
+   "q_en": "Is the salmon menu the most expensive?",
+   "answer": "yes",
+   "quote": "El más caro es con salmón.",
+   "quote_en": "The most expensive one is with salmon."
+  }
  }
 ]
