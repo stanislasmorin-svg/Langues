@@ -27,6 +27,10 @@
   "fr": "augmenter",
   "en": "to go up, to increase"
  },
+ "avoir": {
+  "fr": "avoir",
+  "en": "to have"
+ },
  "bouger": {
   "fr": "bouger",
   "en": "to move"
@@ -86,6 +90,10 @@
  "donner": {
   "fr": "donner",
   "en": "to give"
+ },
+ "entrer": {
+  "fr": "entrer",
+  "en": "to enter, to go in"
  },
  "envoyer": {
   "fr": "envoyer",
@@ -174,6 +182,10 @@
  "payer": {
   "fr": "payer",
   "en": "to pay"
+ },
+ "peindre": {
+  "fr": "peindre",
+  "en": "to paint"
  },
  "perdre": {
   "fr": "perdre",
@@ -275,6 +287,10 @@
   "fr": "se moquer",
   "en": "to make fun of"
  },
+ "se regarder": {
+  "fr": "se regarder",
+  "en": "to look at each other"
+ },
  "se réchauffer": {
   "fr": "se réchauffer",
   "en": "to warm up"
@@ -298,6 +314,10 @@
  "trouver": {
   "fr": "trouver",
   "en": "to find"
+ },
+ "utiliser": {
+  "fr": "utiliser",
+  "en": "to use"
  },
  "vendre": {
   "fr": "vendre",

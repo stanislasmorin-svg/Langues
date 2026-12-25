@@ -2616,8 +2616,17 @@
     "herodote.net"
    ],
    "episodes": 2,
-   "plan": [],
-   "faits": []
+   "plan": [
+    "Les peintres de la Préhistoire (il y a environ 20 000 ans)",
+    "Quatre adolescents découvrent la grotte (1940)"
+   ],
+   "faits": [
+    {
+     "n": 1,
+     "titre": "Les peintres de la Préhistoire (il y a environ 20 000 ans)",
+     "date": "2026-12-25"
+    }
+   ]
   },
   {
    "sujet": "Vercingétorix et les Gaulois",
