@@ -3,6 +3,10 @@
   "fr": "baisser",
   "en": "to lower"
  },
+ "abitare": {
+  "fr": "habiter",
+  "en": "to live"
+ },
  "accendere": {
   "fr": "allumer",
   "en": "to light, to turn on"
@@ -502,6 +506,10 @@
  "scaldare": {
   "fr": "chauffer, réchauffer",
   "en": "to heat, to warm"
+ },
+ "scavare": {
+  "fr": "creuser",
+  "en": "to dig"
  },
  "scegliere": {
   "fr": "choisir",

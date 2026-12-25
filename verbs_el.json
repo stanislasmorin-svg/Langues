@@ -23,6 +23,10 @@
   "fr": "suivre",
   "en": "to follow"
  },
+ "ακουμπάω": {
+  "fr": "poser, toucher",
+  "en": "to rest, to touch"
+ },
  "ακούω": {
   "fr": "écouter, entendre",
   "en": "to listen, to hear"
@@ -319,6 +323,10 @@
   "fr": "couvrir",
   "en": "to cover"
  },
+ "κατάγομαι": {
+  "fr": "être originaire de",
+  "en": "to come from"
+ },
  "καταλαβαίνω": {
   "fr": "comprendre",
   "en": "to understand"
@@ -547,6 +555,10 @@
   "fr": "attraper",
   "en": "to catch"
  },
+ "πιστεύω": {
+  "fr": "croire",
+  "en": "to believe"
+ },
  "πληρώνω": {
   "fr": "payer",
   "en": "to pay"
@@ -647,9 +659,17 @@
   "fr": "participer",
   "en": "to take part"
  },
+ "συμφωνώ": {
+  "fr": "être d'accord",
+  "en": "to agree"
+ },
  "συναντιέμαι": {
   "fr": "se retrouver",
   "en": "to meet"
+ },
+ "συνδυάζω": {
+  "fr": "combiner, associer",
+  "en": "to combine"
  },
  "συνεχίζω": {
   "fr": "continuer",

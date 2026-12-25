@@ -20397,5 +20397,385 @@
    "quote": "Adesso il governo vuole cambiare la regola.",
    "quote_en": "Now the government wants to change the rule."
   }
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Roma apre le grotte sotto il Campidoglio",
+  "title_fr": "Rome ouvre les grottes sous le Capitole",
+  "title_en": "Rome opens the caves under the Capitoline Hill",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/campidoglio-grottoni-apertura-roma/613987/"
+  },
+  "paragraphs": [
+   "A Roma, sotto il **colle** (hill) del Campidoglio, ci sono delle **grotte** (caves) **antiche** (ancient). **Si chiamano** (they are called) «Grottoni». Per la prima volta, tutti possono **visitarle** (visit them). Sono **grandi** (big): **quasi** (almost) 2.500 metri quadrati, su due **piani** (floors).",
+   "Gli antichi Romani **scavavano** (dug) qui per **prendere** (to get) l'**acqua** (water). **Sopra** (above) c'era il **tempio** (temple) di Giove. Nel Medioevo, nelle grotte c'erano **negozi** (shops), **cantine** (cellars) e **grano** (grain).",
+   "Ci sono anche **storie** (stories) **strane** (strange). Al tempo del fascismo, in due grotte **vivevano** (lived) un **lupo** (wolf) **vero** (real) e un'**aquila** (eagle). Durante la **guerra** (war), la **gente** (people) **si nascondeva** (hid) qui dalle bombe. Dopo, per molti anni, le grotte sono **rimaste** (stayed) **chiuse** (closed).",
+   "Oggi ci sono sette **sale** (rooms) con **oggetti** (objects) antichi e vecchie foto. Nell'**ultima** (last) sala c'è un video sulla **roccia** (rock). Le visite sono solo con una **guida** (guide), in gruppi di dieci persone. A dicembre si può andare il 26, 27, 29 e 30. Il **biglietto** (ticket) **costa** (costs) 8 euro. Per chi **abita** (lives) a Roma è **gratis** (free)."
+  ],
+  "paragraphs_en": [
+   "In Rome, under the Capitoline Hill, there are some ancient caves. They are called “Grottoni”. For the first time, everyone can visit them. They are big: almost 2,500 square metres, on two floors.",
+   "The ancient Romans dug here to get water. Above stood the temple of Jupiter. In the Middle Ages, the caves held shops, cellars and grain.",
+   "There are also strange stories. In the Fascist era, a real wolf and an eagle lived in two of the caves. During the war, people hid here from the bombs. Afterwards, the caves stayed closed for many years.",
+   "Today there are seven rooms with ancient objects and old photos. In the last room there is a video on the rock. Visits are only with a guide, in groups of ten people. In December you can go on the 26th, 27th, 29th and 30th. The ticket costs 8 euros. For people who live in Rome it is free."
+  ],
+  "fr": {
+   "colle": "colline",
+   "grotte": "grottes",
+   "antiche": "anciennes",
+   "Si chiamano": "elles s'appellent",
+   "visitarle": "les visiter",
+   "grandi": "grandes",
+   "quasi": "presque",
+   "piani": "étages",
+   "scavavano": "creusaient",
+   "prendere": "prendre",
+   "acqua": "eau",
+   "Sopra": "au-dessus",
+   "tempio": "temple",
+   "negozi": "magasins",
+   "cantine": "caves",
+   "grano": "blé",
+   "storie": "histoires",
+   "strane": "bizarres",
+   "vivevano": "vivaient",
+   "lupo": "loup",
+   "vero": "vrai",
+   "aquila": "aigle",
+   "guerra": "guerre",
+   "gente": "gens",
+   "si nascondeva": "se cachaient",
+   "rimaste": "restées",
+   "chiuse": "fermées",
+   "sale": "salles",
+   "oggetti": "objets",
+   "ultima": "dernière",
+   "roccia": "roche",
+   "guida": "guide",
+   "biglietto": "billet",
+   "costa": "coûte",
+   "abita": "habite",
+   "gratis": "gratuit"
+  },
+  "lemma": {
+   "scavavano": "scavare",
+   "prendere": "prendere",
+   "vivevano": "vivere",
+   "costa": "costare",
+   "abita": "abitare"
+  },
+  "examples": {
+   "grotte": [
+    [
+     "Al mare ci sono tante grotte.",
+     "There are lots of caves by the sea.",
+     "Il y a beaucoup de grottes au bord de la mer."
+    ],
+    [
+     "Le grotte sono fresche d'estate.",
+     "The caves are cool in summer.",
+     "Les grottes sont fraîches en été."
+    ]
+   ],
+   "colle": [
+    [
+     "Dal colle si vede tutta Roma.",
+     "From the hill you can see all of Rome.",
+     "De la colline, on voit tout Rome."
+    ],
+    [
+     "Abito vicino a un piccolo colle.",
+     "I live near a small hill.",
+     "J'habite près d'une petite colline."
+    ]
+   ],
+   "quasi": [
+    [
+     "Sono quasi le otto.",
+     "It's almost eight.",
+     "Il est presque huit heures."
+    ],
+    [
+     "Il treno è quasi pieno.",
+     "The train is almost full.",
+     "Le train est presque plein."
+    ]
+   ],
+   "piani": [
+    [
+     "Il palazzo ha sei piani.",
+     "The building has six floors.",
+     "L'immeuble a six étages."
+    ],
+    [
+     "Salgo tre piani a piedi.",
+     "I walk up three floors.",
+     "Je monte trois étages à pied."
+    ]
+   ],
+   "scavavano": [
+    [
+     "I bambini scavavano buche sulla spiaggia.",
+     "The children were digging holes on the beach.",
+     "Les enfants creusaient des trous sur la plage."
+    ],
+    [
+     "In giardino scavo un piccolo buco.",
+     "In the garden I dig a small hole.",
+     "Dans le jardin, je creuse un petit trou."
+    ]
+   ],
+   "prendere": [
+    [
+     "Vado a prendere il pane.",
+     "I'm going to get bread.",
+     "Je vais chercher du pain."
+    ],
+    [
+     "Adesso prendo l'acqua dal frigo.",
+     "I'm getting the water from the fridge now.",
+     "Je prends l'eau dans le frigo."
+    ]
+   ],
+   "acqua": [
+    [
+     "Bevo molta acqua d'estate.",
+     "I drink a lot of water in summer.",
+     "Je bois beaucoup d'eau en été."
+    ],
+    [
+     "L'acqua del mare è fredda.",
+     "The sea water is cold.",
+     "L'eau de la mer est froide."
+    ]
+   ],
+   "Sopra": [
+    [
+     "Sopra il bar c'è una palestra.",
+     "Above the bar there's a gym.",
+     "Au-dessus du bar, il y a une salle de sport."
+    ],
+    [
+     "Sopra il letto c'è una lampada.",
+     "There's a lamp above the bed.",
+     "Il y a une lampe au-dessus du lit."
+    ]
+   ],
+   "negozi": [
+    [
+     "I negozi chiudono alle otto.",
+     "The shops close at eight.",
+     "Les magasins ferment à huit heures."
+    ],
+    [
+     "In centro ci sono tanti negozi.",
+     "There are lots of shops in the centre.",
+     "Il y a beaucoup de magasins dans le centre."
+    ]
+   ],
+   "storie": [
+    [
+     "Il nonno racconta sempre storie.",
+     "Grandpa always tells stories.",
+     "Papi raconte toujours des histoires."
+    ],
+    [
+     "Leggo storie ai bambini la sera.",
+     "I read stories to the children in the evening.",
+     "Le soir, je lis des histoires aux enfants."
+    ]
+   ],
+   "strane": [
+    [
+     "Oggi succedono cose strane.",
+     "Strange things are happening today.",
+     "Il se passe des choses bizarres aujourd'hui."
+    ],
+    [
+     "Queste scarpe sono un po' strane.",
+     "These shoes are a bit strange.",
+     "Ces chaussures sont un peu bizarres."
+    ]
+   ],
+   "vivevano": [
+    [
+     "I miei nonni vivevano in campagna.",
+     "My grandparents lived in the countryside.",
+     "Mes grands-parents vivaient à la campagne."
+    ],
+    [
+     "Adesso vivo in un piccolo appartamento.",
+     "Now I live in a small flat.",
+     "Maintenant, je vis dans un petit appartement."
+    ]
+   ],
+   "vero": [
+    [
+     "È un albero di Natale vero.",
+     "It's a real Christmas tree.",
+     "C'est un vrai sapin de Noël."
+    ],
+    [
+     "Lui è un amico vero.",
+     "He's a true friend.",
+     "C'est un véritable ami."
+    ]
+   ],
+   "gente": [
+    [
+     "C'è tanta gente al mercato.",
+     "There are lots of people at the market.",
+     "Il y a beaucoup de monde au marché."
+    ],
+    [
+     "La gente qui è molto gentile.",
+     "People here are very kind.",
+     "Les gens ici sont très gentils."
+    ]
+   ],
+   "chiuse": [
+    [
+     "Le finestre sono chiuse.",
+     "The windows are closed.",
+     "Les fenêtres sont fermées."
+    ],
+    [
+     "Oggi le scuole sono chiuse.",
+     "Today the schools are closed.",
+     "Aujourd'hui, les écoles sont fermées."
+    ]
+   ],
+   "ultima": [
+    [
+     "Questa è l'ultima fermata.",
+     "This is the last stop.",
+     "C'est le dernier arrêt."
+    ],
+    [
+     "Prendo l'ultima fetta di torta.",
+     "I'll take the last slice of cake.",
+     "Je prends la dernière part de gâteau."
+    ]
+   ],
+   "biglietto": [
+    [
+     "Ho dimenticato il biglietto a casa.",
+     "I left the ticket at home.",
+     "J'ai oublié le billet à la maison."
+    ],
+    [
+     "Un biglietto per Napoli, per favore.",
+     "A ticket to Naples, please.",
+     "Un billet pour Naples, s'il vous plaît."
+    ]
+   ],
+   "costa": [
+    [
+     "Quanto costa questo caffè?",
+     "How much is this coffee?",
+     "Combien coûte ce café ?"
+    ],
+    [
+     "Le mele costano poco al mercato.",
+     "Apples are cheap at the market.",
+     "Les pommes ne coûtent pas cher au marché."
+    ]
+   ],
+   "abita": [
+    [
+     "Mia sorella abita a Milano.",
+     "My sister lives in Milan.",
+     "Ma sœur habite à Milan."
+    ],
+    [
+     "Io abito al terzo piano.",
+     "I live on the third floor.",
+     "J'habite au troisième étage."
+    ]
+   ],
+   "gratis": [
+    [
+     "Il concerto in piazza è gratis.",
+     "The concert in the square is free.",
+     "Le concert sur la place est gratuit."
+    ],
+    [
+     "Per i bambini il museo è gratis.",
+     "The museum is free for children.",
+     "Le musée est gratuit pour les enfants."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "scavavano",
+    "gr": "scavare",
+    "en": "to dig",
+    "fr": "creuser"
+   },
+   {
+    "word": "colle",
+    "gr": "colle",
+    "en": "hill",
+    "fr": "colline"
+   },
+   {
+    "word": "abita",
+    "gr": "abitare",
+    "en": "to live",
+    "fr": "habiter"
+   },
+   {
+    "word": "piani",
+    "gr": "piani",
+    "en": "floors",
+    "fr": "étages"
+   },
+   {
+    "word": "costa",
+    "gr": "costare",
+    "en": "to cost",
+    "fr": "coûter"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanto costa il biglietto?",
+    "choices": [
+     "8 euro",
+     "800 euro",
+     "8 centesimi"
+    ],
+    "quote": "Il biglietto costa 8 euro.",
+    "quote_en": "The ticket costs 8 euros."
+   },
+   {
+    "q": "Quale animale viveva in una grotta?",
+    "choices": [
+     "Un lupo",
+     "Un pinguino",
+     "Una giraffa"
+    ],
+    "quote": "Al tempo del fascismo, in due grotte vivevano un lupo vero e un'aquila.",
+    "quote_en": "In the Fascist era, a real wolf and an eagle lived in two of the caves."
+   },
+   {
+    "q": "Che cosa c'era sopra le grotte?",
+    "choices": [
+     "Il tempio di Giove",
+     "Un aeroporto",
+     "Uno stadio"
+    ],
+    "quote": "Sopra c'era il tempio di Giove.",
+    "quote_en": "Above stood the temple of Jupiter."
+   }
+  ],
+  "bonus": {
+   "q": "Le grotte sono rimaste aperte per molti anni?",
+   "q_en": "Did the caves stay open for many years?",
+   "answer": "no",
+   "quote": "Dopo, per molti anni, le grotte sono rimaste chiuse.",
+   "quote_en": "Afterwards, the caves stayed closed for many years."
+  }
  }
 ]

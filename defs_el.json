@@ -4,6 +4,11 @@
   "def": "Η γιορτή της 25ης Δεκεμβρίου, με δέντρο και δώρα.",
   "en": "The holiday of 25 December, with a tree and presents."
  },
+ "άδειος": {
+  "t": "a",
+  "def": "Κάτι που δεν έχει τίποτα μέσα.",
+  "en": "Something that has nothing inside."
+ },
  "άνθρωπος": {
   "t": "n",
   "def": "Κάθε άντρας, κάθε γυναίκα ή κάθε παιδί.",
@@ -48,6 +53,11 @@
   "t": "v",
   "def": "Το κάνω με τα αυτιά μου.",
   "en": "I do it with my ears."
+ },
+ "αλλάζω": {
+  "t": "v",
+  "def": "Κάνω κάτι διαφορετικό από ό,τι ήταν πριν.",
+  "en": "I make something different from what it was before."
  },
  "ανοίγω": {
   "t": "v",
@@ -108,6 +118,16 @@
   "t": "n",
   "def": "Χώρος με τραπέζι και υπολογιστή, όπου δουλεύουμε.",
   "en": "A room with a desk and a computer, where we work."
+ },
+ "γυναίκα": {
+  "t": "n",
+  "def": "Ενήλικος άνθρωπος, όπως η μητέρα ή η γιαγιά.",
+  "en": "An adult person, like a mother or a grandmother."
+ },
+ "γωνία": {
+  "t": "n",
+  "def": "Το σημείο όπου συναντιούνται δύο δρόμοι ή δύο τοίχοι.",
+  "en": "The point where two streets or two walls meet."
  },
  "δίνω": {
   "t": "v",
@@ -188,6 +208,11 @@
   "t": "a",
   "def": "Κάτι που έχει υψηλή θερμοκρασία, όχι κρύο.",
   "en": "Something that has a high temperature, not cold."
+ },
+ "ζω": {
+  "t": "v",
+  "def": "Η καρδιά μου χτυπάει και αναπνέω.",
+  "en": "My heart beats and I breathe."
  },
  "ζωή": {
   "t": "n",
@@ -279,6 +304,11 @@
   "def": "Χώρος όπου πουλάνε πράγματα στους ανθρώπους.",
   "en": "A place where they sell things to people."
  },
+ "μαγειρεύω": {
+  "t": "v",
+  "def": "Ετοιμάζω φαγητό στην κατσαρόλα ή στον φούρνο.",
+  "en": "I prepare food in a pot or in the oven."
+ },
  "μαθαίνω": {
   "t": "v",
   "def": "Αποκτώ καινούργιες γνώσεις, για παράδειγμα στο σχολείο.",
@@ -298,6 +328,11 @@
   "t": "a",
   "def": "Έχει το χρώμα της νύχτας.",
   "en": "It has the colour of the night."
+ },
+ "μεσημέρι": {
+  "t": "n",
+  "def": "Η ώρα της μέρας ανάμεσα στο πρωί και στο απόγευμα.",
+  "en": "The time of day between morning and afternoon."
  },
  "μητέρα": {
   "t": "n",
@@ -403,6 +438,11 @@
   "t": "v",
   "def": "Κινούμαι από εδώ προς ένα άλλο μέρος.",
   "en": "I move from here to another place."
+ },
+ "πιάτο": {
+  "t": "n",
+  "def": "Στρογγυλό αντικείμενο όπου βάζουμε το φαγητό για να το φάμε.",
+  "en": "A round object where we put food to eat it."
  },
  "πληρώνω": {
   "t": "v",
@@ -534,6 +574,11 @@
   "def": "Άνθρωπος που αγαπάμε και περνάμε καλά μαζί του.",
   "en": "A person we love and have a good time with."
  },
+ "φαγητό": {
+  "t": "n",
+  "def": "Αυτό που τρώμε για να ζήσουμε.",
+  "en": "What we eat in order to live."
+ },
  "φεύγω": {
   "t": "v",
   "def": "Πηγαίνω μακριά από ένα μέρος.",
@@ -598,6 +643,11 @@
   "t": "n",
   "def": "Το κόκκινο, το μπλε και το πράσινο είναι τέτοια.",
   "en": "Red, blue and green are examples of it."
+ },
+ "χώρα": {
+  "t": "n",
+  "def": "Ένα κράτος, όπως η Ελλάδα ή η Γαλλία.",
+  "en": "A state, like Greece or France."
  },
  "ψήνω": {
   "t": "v",
