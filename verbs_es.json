@@ -15,6 +15,10 @@
   "fr": "cambiar",
   "en": "to change"
  },
+ "caminar": {
+  "fr": "caminar",
+  "en": "to walk"
+ },
  "cerrar": {
   "fr": "cerrar",
   "en": "to close"
@@ -34,6 +38,10 @@
  "compartir": {
   "fr": "compartir",
   "en": "to share"
+ },
+ "comprar": {
+  "fr": "comprar",
+  "en": "to buy"
  },
  "cortar": {
   "fr": "cortar",
@@ -114,6 +122,10 @@
  "parar": {
   "fr": "parar",
   "en": "to stop"
+ },
+ "participar": {
+  "fr": "participar",
+  "en": "to take part"
  },
  "pasar": {
   "fr": "pasar",

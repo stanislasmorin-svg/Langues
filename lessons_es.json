@@ -2423,5 +2423,310 @@
    "quote": "El más caro es con salmón.",
    "quote_en": "The most expensive one is with salmon."
   }
+ },
+ {
+  "date": "2026-12-25",
+  "title": "La feria de los santos en Cusco",
+  "title_en": "The saints' fair in Cusco",
+  "source": {
+   "name": "Andina",
+   "url": "https://andina.pe/agencia/noticia-cusco-maestros-artesanos-nuevos-talentos-y-emprendedores-participan-santurantikuy-1104872.aspx"
+  },
+  "paragraphs": [
+   "En Perú, la **ciudad** (city) de Cusco tiene una **feria** (fair) de Navidad muy **especial** (special). Se **llama** (it is called) Santurantikuy. También **tiene** (it has) otro **nombre** (name): la \"venta de santos\". Este año, la feria **abrió** (opened) en la Plaza Mayor.",
+   "Más de mil **artesanos** (artisans) **participan** (take part). **Venden** (they sell) **esculturas** (sculptures), **pinturas** (paintings), **muebles** (furniture) y **cerámica** (pottery). Hay **nacimientos** (nativity scenes) andinos muy **bonitos** (pretty). En ellos, la Sagrada Familia tiene **caras** (faces) de Cusco.",
+   "Los artesanos también **hacen** (make) **trajes** (costumes) de **baile** (dance) muy **pequeños** (small). Son para las **figuras** (figures) del Niño Jesús. Este año, la feria tiene un **espacio** (space) **nuevo** (new) de **pastelería** (pastry).",
+   "**Familias** (families), **turistas** (tourists) y **visitantes** (visitors) **caminan** (walk) entre los **puestos** (stalls). **Antes** (before), la feria era solo el 24 de diciembre. **Ahora** (now) **dura** (it lasts) **varios** (several) días. Desde 2019, es **Patrimonio** (Heritage) Cultural de la Nación.",
+   "Y tú, ¿qué **vas a comprar** (are you going to buy) en una feria de Navidad?"
+  ],
+  "paragraphs_en": [
+   "In Peru, the city of Cusco has a very special Christmas fair. It is called Santurantikuy. It also has another name: the \"sale of saints\". This year, the fair opened in the Plaza Mayor.",
+   "More than a thousand artisans take part. They sell sculptures, paintings, furniture and pottery. There are very pretty Andean nativity scenes. In them, the Holy Family has the faces of people from Cusco.",
+   "The artisans also make tiny dance costumes. They are for the figures of the Baby Jesus. This year, the fair has a new space for pastry.",
+   "Families, tourists and visitors walk among the stalls. Before, the fair was only on December 24. Now it lasts several days. Since 2019, it has been a Cultural Heritage of the Nation.",
+   "And you, what are you going to buy at a Christmas fair?"
+  ],
+  "lemma": {
+   "abrió": "abrir",
+   "participan": "participar",
+   "Venden": "vender",
+   "hacen": "hacer",
+   "caminan": "caminar",
+   "dura": "durar",
+   "vas a comprar": "comprar"
+  },
+  "examples": {
+   "feria": [
+    [
+     "La feria abre a las diez.",
+     "The fair opens at ten."
+    ],
+    [
+     "Vamos a la feria el sábado.",
+     "We're going to the fair on Saturday."
+    ]
+   ],
+   "nombre": [
+    [
+     "¿Cuál es tu nombre?",
+     "What's your name?"
+    ],
+    [
+     "Mi perro tiene un nombre raro.",
+     "My dog has a strange name."
+    ]
+   ],
+   "abrió": [
+    [
+     "La tienda abrió muy temprano.",
+     "The store opened very early."
+    ],
+    [
+     "Mi papá abre la puerta.",
+     "My dad opens the door."
+    ]
+   ],
+   "artesanos": [
+    [
+     "Los artesanos trabajan con madera.",
+     "The artisans work with wood."
+    ],
+    [
+     "Hay artesanos en el mercado.",
+     "There are artisans at the market."
+    ]
+   ],
+   "participan": [
+    [
+     "Mis hijos participan en el concurso.",
+     "My kids are taking part in the contest."
+    ],
+    [
+     "Yo participo en el coro.",
+     "I take part in the choir."
+    ]
+   ],
+   "Venden": [
+    [
+     "Venden jugo en la esquina.",
+     "They sell juice on the corner."
+    ],
+    [
+     "Yo vendo frutas en el mercado.",
+     "I sell fruit at the market."
+    ]
+   ],
+   "pinturas": [
+    [
+     "Las pinturas son de mi abuela.",
+     "The paintings are my grandma's."
+    ],
+    [
+     "Me gustan las pinturas de colores.",
+     "I like colorful paintings."
+    ]
+   ],
+   "muebles": [
+    [
+     "Los muebles son de madera.",
+     "The furniture is made of wood."
+    ],
+    [
+     "Necesitamos muebles para la sala.",
+     "We need furniture for the living room."
+    ]
+   ],
+   "nacimientos": [
+    [
+     "Hay nacimientos en todas las iglesias.",
+     "There are nativity scenes in every church."
+    ],
+    [
+     "Mi abuela colecciona nacimientos pequeños.",
+     "My grandma collects small nativity scenes."
+    ]
+   ],
+   "bonitos": [
+    [
+     "Tus zapatos son muy bonitos.",
+     "Your shoes are very pretty."
+    ],
+    [
+     "Compramos unos platos bonitos.",
+     "We bought some pretty plates."
+    ]
+   ],
+   "caras": [
+    [
+     "Los niños pintan caras felices.",
+     "The kids paint happy faces."
+    ],
+    [
+     "Hoy veo muchas caras nuevas.",
+     "Today I see a lot of new faces."
+    ]
+   ],
+   "hacen": [
+    [
+     "Ellos hacen pan los domingos.",
+     "They make bread on Sundays."
+    ],
+    [
+     "Mi mamá hace tamales en Navidad.",
+     "My mom makes tamales at Christmas."
+    ]
+   ],
+   "trajes": [
+    [
+     "Los trajes están en el clóset.",
+     "The costumes are in the closet."
+    ],
+    [
+     "Los bailarines llevan trajes de colores.",
+     "The dancers wear colorful costumes."
+    ]
+   ],
+   "baile": [
+    [
+     "El baile empieza a las ocho.",
+     "The dance starts at eight."
+    ],
+    [
+     "Me gusta mucho este baile.",
+     "I really like this dance."
+    ]
+   ],
+   "pequeños": [
+    [
+     "Los perros pequeños ladran mucho.",
+     "Small dogs bark a lot."
+    ],
+    [
+     "Tengo dos hermanos pequeños.",
+     "I have two little brothers."
+    ]
+   ],
+   "nuevo": [
+    [
+     "Tengo un celular nuevo.",
+     "I have a new phone."
+    ],
+    [
+     "El colegio tiene un profesor nuevo.",
+     "The school has a new teacher."
+    ]
+   ],
+   "turistas": [
+    [
+     "Muchos turistas visitan el museo.",
+     "Lots of tourists visit the museum."
+    ],
+    [
+     "Los turistas toman muchas fotos.",
+     "The tourists take lots of photos."
+    ]
+   ],
+   "caminan": [
+    [
+     "Ellos caminan al colegio.",
+     "They walk to school."
+    ],
+    [
+     "Yo camino por el parque cada día.",
+     "I walk through the park every day."
+    ]
+   ],
+   "dura": [
+    [
+     "La película dura dos horas.",
+     "The movie lasts two hours."
+    ],
+    [
+     "La clase dura una hora.",
+     "The class lasts one hour."
+    ]
+   ],
+   "vas a comprar": [
+    [
+     "¿Qué vas a comprar hoy?",
+     "What are you going to buy today?"
+    ],
+    [
+     "Siempre compro pan en la mañana.",
+     "I always buy bread in the morning."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "feria",
+    "gr": "feria",
+    "en": "fair",
+    "fr": ""
+   },
+   {
+    "word": "trajes",
+    "gr": "trajes",
+    "en": "costumes",
+    "fr": ""
+   },
+   {
+    "word": "Venden",
+    "gr": "vender",
+    "en": "to sell",
+    "fr": ""
+   },
+   {
+    "word": "caminan",
+    "gr": "caminar",
+    "en": "to walk",
+    "fr": ""
+   },
+   {
+    "word": "dura",
+    "gr": "durar",
+    "en": "to last",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Dónde abrió la feria este año?",
+    "choices": [
+     "En la Plaza Mayor",
+     "En la luna",
+     "En el fondo del mar"
+    ],
+    "quote": "Este año, la feria abrió en la Plaza Mayor.",
+    "quote_en": "This year, the fair opened in the Plaza Mayor."
+   },
+   {
+    "q": "¿Cuántos artesanos participan?",
+    "choices": [
+     "Más de mil",
+     "Solo un señor con sombrero",
+     "Tres llamas y un gato"
+    ],
+    "quote": "Más de mil artesanos participan.",
+    "quote_en": "More than a thousand artisans take part."
+   },
+   {
+    "q": "¿Para quién son los trajes pequeños?",
+    "choices": [
+     "Para las figuras del Niño Jesús",
+     "Para los pingüinos del zoológico",
+     "Para las sillas de la cocina"
+    ],
+    "quote": "Son para las figuras del Niño Jesús.",
+    "quote_en": "They are for the figures of the Baby Jesus."
+   }
+  ],
+  "bonus": {
+   "q": "¿La feria dura solo un día?",
+   "q_en": "Does the fair last only one day?",
+   "answer": "no",
+   "quote": "Ahora dura varios días.",
+   "quote_en": "Now it lasts several days."
+  }
  }
 ]
