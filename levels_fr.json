@@ -183,6 +183,10 @@
   "base": "autre",
   "level": "A1"
  },
+ "avaient": {
+  "base": "avoir",
+  "level": "A1"
+ },
  "avant": {
   "base": "avant",
   "level": "A1"
@@ -194,6 +198,14 @@
  "billet": {
   "base": "billet",
   "level": "A1"
+ },
+ "bois": {
+  "base": "bois",
+  "level": "A1"
+ },
+ "bouche": {
+  "base": "bouche",
+  "level": "A2"
  },
  "bouger": {
   "base": "bouger",
@@ -214,6 +226,10 @@
  "bûche": {
   "base": "bûche",
   "level": "B2"
+ },
+ "cachée": {
+  "base": "cachée",
+  "level": "C2+"
  },
  "canapé": {
   "base": "canapé",
@@ -443,8 +459,16 @@
   "base": "gratuit",
   "level": "A1"
  },
+ "grotte": {
+  "base": "grotte",
+  "level": "A1"
+ },
  "gâteau": {
   "base": "gâteau",
+  "level": "A1"
+ },
+ "habitaient": {
+  "base": "habiter",
   "level": "A1"
  },
  "habite": {
@@ -567,8 +591,20 @@
   "base": "monde",
   "level": "A1"
  },
+ "montaient": {
+  "base": "monter",
+  "level": "A1"
+ },
  "monter": {
   "base": "monter",
+  "level": "A1"
+ },
+ "morceaux": {
+  "base": "morceau",
+  "level": "A1"
+ },
+ "murs": {
+  "base": "mur",
   "level": "A1"
  },
  "méchante": {
@@ -591,12 +627,20 @@
   "base": "neige",
   "level": "A1"
  },
+ "noir": {
+  "base": "noir",
+  "level": "A1"
+ },
  "nouvelle": {
   "base": "nouvelle",
   "level": "A1"
  },
  "offrent": {
   "base": "offrir",
+  "level": "A1"
+ },
+ "oiseau": {
+  "base": "oiseau",
   "level": "A1"
  },
  "ont acheté": {
@@ -633,6 +677,10 @@
  },
  "ont répété": {
   "base": "répéter",
+  "level": "A1"
+ },
+ "ont trouvé": {
+  "base": "trouver",
   "level": "A1"
  },
  "ont vu": {
@@ -689,6 +737,10 @@
  },
  "payer": {
   "base": "payer",
+  "level": "A2"
+ },
+ "peindre": {
+  "base": "peindre",
   "level": "A2"
  },
  "peluches": {
@@ -827,6 +879,10 @@
   "base": "salaire",
   "level": "B1"
  },
+ "salle": {
+  "base": "salle",
+  "level": "A1"
+ },
  "samedi": {
   "base": "samedi",
   "level": "A1"
@@ -841,6 +897,10 @@
  },
  "se moquent": {
   "base": "se moquer",
+  "level": "C2+"
+ },
+ "se regardent": {
+  "base": "se regarder",
   "level": "C2+"
  },
  "se réchauffe": {
@@ -873,6 +933,10 @@
  },
  "sont allés": {
   "base": "aller",
+  "level": "A1"
+ },
+ "sont entrés": {
+  "base": "entrer",
   "level": "A1"
  },
  "sourit": {
@@ -939,6 +1003,10 @@
   "base": "tête",
   "level": "A1"
  },
+ "utilisaient": {
+  "base": "utiliser",
+  "level": "A1"
+ },
  "va coûter": {
   "base": "coûter",
   "level": "A1"
@@ -1002,6 +1070,10 @@
  "vitesse": {
   "base": "vitesse",
   "level": "B1"
+ },
+ "voit": {
+  "base": "voir",
+  "level": "A1"
  },
  "voiture": {
   "base": "voiture",
