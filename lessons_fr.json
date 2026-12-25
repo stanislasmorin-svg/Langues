@@ -4207,5 +4207,311 @@
    "quote": "Et une grande course de vélo tombe le même jour que le premier tour !",
    "quote_en": "And a big bike race falls on the same day as the first round!"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Les peintres de Lascaux (1/2)",
+  "title_en": "The painters of Lascaux (1/2)",
+  "source": {
+   "name": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+  },
+  "paragraphs": [
+   "Lascaux est une **grotte** (cave) en Dordogne, en France. Elle est **cachée** (hidden) dans une **colline** (hill). Il y a environ 21 000 ans, des hommes **sont entrés** (went in) dans cette grotte. Ils n'**habitaient** (lived) pas là. Ils **venaient** (came) pour **peindre** (paint).",
+   "Il faisait très **noir** (dark) dans la grotte. Les peintres **avaient** (had) des lampes avec de la **graisse** (fat) d'animal. Pour peindre en haut des **murs** (walls), ils **montaient** (climbed) sur des **morceaux** (pieces) de **bois** (wood). Ils **utilisaient** (used) des **couleurs** (colours) de la **terre** (earth) : noir, **rouge** (red), **jaune** (yellow) et **blanc** (white). Parfois, ils **soufflaient** (blew) la couleur avec la **bouche** (mouth).",
+   "Sur les murs, il y a plus de 1 900 animaux : des **chevaux** (horses), des bisons, des **cerfs** (deer)… Dans une grande **salle** (room), des **taureaux** (bulls) géants **se regardent** (look at each other). Certains font cinq mètres de long ! Au fond d'un **trou** (hole), on **voit** (sees) un homme avec une **tête** (head) d'**oiseau** (bird).",
+   "Les **chercheurs** (researchers) **ont trouvé** (found) aussi des **outils** (tools) et des **coquillages** (shells). Aujourd'hui, Lascaux est **célèbre** (famous) dans le monde entier."
+  ],
+  "paragraphs_en": [
+   "Lascaux is a cave in the Dordogne, in France. It is hidden in a hill. About 21,000 years ago, people went into this cave. They did not live there. They came to paint.",
+   "It was very dark in the cave. The painters had lamps with animal fat. To paint high up on the walls, they climbed onto pieces of wood. They used colours from the earth: black, red, yellow and white. Sometimes they blew the colour with their mouth.",
+   "On the walls there are more than 1,900 animals: horses, bison, deer… In a big room, giant bulls look at each other. Some are five metres long! At the bottom of a hole, you can see a man with a bird's head.",
+   "Researchers also found tools and shells. Today, Lascaux is famous all over the world."
+  ],
+  "lemma": {
+   "sont entrés": "entrer",
+   "habitaient": "habiter",
+   "venaient": "venir",
+   "peindre": "peindre",
+   "avaient": "avoir",
+   "montaient": "monter",
+   "utilisaient": "utiliser",
+   "se regardent": "se regarder",
+   "voit": "voir",
+   "ont trouvé": "trouver"
+  },
+  "examples": {
+   "grotte": [
+    [
+     "On visite une grotte cet été.",
+     "We're visiting a cave this summer."
+    ],
+    [
+     "La grotte est froide et humide.",
+     "The cave is cold and damp."
+    ]
+   ],
+   "cachée": [
+    [
+     "La clé est cachée sous le paillasson.",
+     "The key is hidden under the doormat."
+    ],
+    [
+     "La boulangerie est cachée dans une petite rue.",
+     "The bakery is hidden in a little street."
+    ]
+   ],
+   "sont entrés": [
+    [
+     "Les enfants sont entrés dans la cuisine.",
+     "The children went into the kitchen."
+    ],
+    [
+     "J'entre dans le café.",
+     "I go into the café."
+    ]
+   ],
+   "habitaient": [
+    [
+     "Mes parents habitaient près de la gare.",
+     "My parents lived near the station."
+    ],
+    [
+     "J'habite au troisième étage.",
+     "I live on the third floor."
+    ]
+   ],
+   "venaient": [
+    [
+     "Mes amis venaient souvent le dimanche.",
+     "My friends often came on Sundays."
+    ],
+    [
+     "Tu viens au cinéma ce soir ?",
+     "Are you coming to the cinema tonight?"
+    ]
+   ],
+   "peindre": [
+    [
+     "Je vais peindre la cuisine en bleu.",
+     "I'm going to paint the kitchen blue."
+    ],
+    [
+     "Elle peint les volets de la maison.",
+     "She's painting the shutters of the house."
+    ]
+   ],
+   "noir": [
+    [
+     "L'hiver, il fait noir très tôt.",
+     "In winter, it gets dark very early."
+    ],
+    [
+     "Il fait noir dans le couloir.",
+     "It's dark in the hallway."
+    ]
+   ],
+   "avaient": [
+    [
+     "Ils avaient un petit chien.",
+     "They had a little dog."
+    ],
+    [
+     "Nous avons une voiture rouge.",
+     "We have a red car."
+    ]
+   ],
+   "murs": [
+    [
+     "Les murs de ma chambre sont blancs.",
+     "The walls of my bedroom are white."
+    ],
+    [
+     "On repeint les murs du salon.",
+     "We're repainting the living room walls."
+    ]
+   ],
+   "montaient": [
+    [
+     "Les enfants montaient l'escalier en courant.",
+     "The children ran up the stairs."
+    ],
+    [
+     "Je monte sur une chaise.",
+     "I climb onto a chair."
+    ]
+   ],
+   "morceaux": [
+    [
+     "Je prends deux morceaux de sucre.",
+     "I take two lumps of sugar."
+    ],
+    [
+     "Il reste des morceaux de pizza.",
+     "There are some pieces of pizza left."
+    ]
+   ],
+   "bois": [
+    [
+     "La table de la cuisine est en bois.",
+     "The kitchen table is made of wood."
+    ],
+    [
+     "On met du bois dans la cheminée.",
+     "We put some wood in the fireplace."
+    ]
+   ],
+   "utilisaient": [
+    [
+     "Mes grands-parents utilisaient une vieille radio.",
+     "My grandparents used an old radio."
+    ],
+    [
+     "J'utilise mon vélo pour aller au travail.",
+     "I use my bike to get to work."
+    ]
+   ],
+   "bouche": [
+    [
+     "Ne parle pas la bouche pleine !",
+     "Don't talk with your mouth full!"
+    ],
+    [
+     "Il a du chocolat autour de la bouche.",
+     "He has chocolate around his mouth."
+    ]
+   ],
+   "salle": [
+    [
+     "La salle de bains est à gauche.",
+     "The bathroom is on the left."
+    ],
+    [
+     "La salle du cinéma est pleine.",
+     "The cinema auditorium is full."
+    ]
+   ],
+   "se regardent": [
+    [
+     "Les deux chats se regardent.",
+     "The two cats look at each other."
+    ],
+    [
+     "Ils se regardent et ils rient.",
+     "They look at each other and laugh."
+    ]
+   ],
+   "voit": [
+    [
+     "On voit la mer de la fenêtre.",
+     "You can see the sea from the window."
+    ],
+    [
+     "Je vois mon voisin tous les matins.",
+     "I see my neighbour every morning."
+    ]
+   ],
+   "tête": [
+    [
+     "Il a un bonnet sur la tête.",
+     "He has a woolly hat on his head."
+    ],
+    [
+     "J'ai mal à la tête ce matin.",
+     "I have a headache this morning."
+    ]
+   ],
+   "oiseau": [
+    [
+     "Un oiseau chante dans le jardin.",
+     "A bird is singing in the garden."
+    ],
+    [
+     "Mon voisin a un oiseau jaune.",
+     "My neighbour has a yellow bird."
+    ]
+   ],
+   "ont trouvé": [
+    [
+     "Ils ont trouvé un bon restaurant.",
+     "They found a good restaurant."
+    ],
+    [
+     "Je trouve mes clés dans mon sac.",
+     "I find my keys in my bag."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "grotte",
+    "gr": "grotte",
+    "en": "cave",
+    "fr": ""
+   },
+   {
+    "word": "bouche",
+    "gr": "bouche",
+    "en": "mouth",
+    "fr": ""
+   },
+   {
+    "word": "habitaient",
+    "gr": "habiter",
+    "en": "to live",
+    "fr": ""
+   },
+   {
+    "word": "montaient",
+    "gr": "monter",
+    "en": "to climb, to go up",
+    "fr": ""
+   },
+   {
+    "word": "ont trouvé",
+    "gr": "trouver",
+    "en": "to find",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi les hommes venaient dans la grotte ?",
+    "choices": [
+     "Pour peindre",
+     "Pour faire du ski",
+     "Pour regarder la télé"
+    ],
+    "quote": "Ils venaient pour peindre.",
+    "quote_en": "They came to paint."
+   },
+   {
+    "q": "Qu'est-ce que les peintres avaient pour voir ?",
+    "choices": [
+     "Des lampes",
+     "Des téléphones",
+     "Des lunettes de soleil"
+    ],
+    "quote": "Les peintres avaient des lampes avec de la graisse d'animal.",
+    "quote_en": "The painters had lamps with animal fat."
+   },
+   {
+    "q": "L'homme au fond du trou a une tête de quoi ?",
+    "choices": [
+     "D'oiseau",
+     "De télévision",
+     "De pizza"
+    ],
+    "quote": "Au fond d'un trou, on voit un homme avec une tête d'oiseau.",
+    "quote_en": "At the bottom of a hole, you can see a man with a bird's head."
+   }
+  ],
+  "bonus": {
+   "q": "Est-ce que les hommes habitaient dans la grotte ?",
+   "q_en": "Did the people live in the cave?",
+   "answer": "no",
+   "quote": "Ils n'habitaient pas là.",
+   "quote_en": "They did not live there."
+  }
  }
 ]
