@@ -67,6 +67,10 @@
   "fr": "connaître",
   "en": "to know"
  },
+ "courir": {
+  "fr": "courir",
+  "en": "to run"
+ },
  "coûter": {
   "fr": "coûter",
   "en": "to cost"
@@ -75,9 +79,21 @@
   "fr": "critiquer",
   "en": "to criticise"
  },
+ "croire": {
+  "fr": "croire",
+  "en": "to believe, to think"
+ },
  "demander": {
   "fr": "demander",
   "en": "to ask"
+ },
+ "descendre": {
+  "fr": "descendre",
+  "en": "to go down, to get off"
+ },
+ "devenir": {
+  "fr": "devenir",
+  "en": "to become"
  },
  "devoir": {
   "fr": "devoir",
@@ -90,6 +106,10 @@
  "donner": {
   "fr": "donner",
   "en": "to give"
+ },
+ "découvrir": {
+  "fr": "découvrir",
+  "en": "to discover"
  },
  "entrer": {
   "fr": "entrer",
@@ -127,6 +147,10 @@
   "fr": "habiter",
   "en": "to live"
  },
+ "jeter": {
+  "fr": "jeter",
+  "en": "to throw, to throw away"
+ },
  "jouer": {
   "fr": "jouer",
   "en": "to play"
@@ -154,6 +178,10 @@
  "monter": {
   "fr": "monter",
   "en": "to go up, to get on"
+ },
+ "montrer": {
+  "fr": "montrer",
+  "en": "to show"
  },
  "mourir": {
   "fr": "mourir",
@@ -235,6 +263,10 @@
   "fr": "regarder",
   "en": "to watch, to look at"
  },
+ "rentrer": {
+  "fr": "rentrer",
+  "en": "to come home, to go back"
+ },
  "ressembler": {
   "fr": "ressembler",
   "en": "to look like, to resemble"
@@ -286,6 +318,10 @@
  "se moquer": {
   "fr": "se moquer",
   "en": "to make fun of"
+ },
+ "se promener": {
+  "fr": "se promener",
+  "en": "to go for a walk"
  },
  "se regarder": {
   "fr": "se regarder",

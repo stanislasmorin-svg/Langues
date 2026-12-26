@@ -2610,7 +2610,7 @@
   {
    "sujet": "Lascaux, la grotte",
    "type": "événement",
-   "fait": null,
+   "fait": "2026-12-26",
    "sources": [
     "fr.wikipedia.org",
     "herodote.net"
@@ -2625,6 +2625,11 @@
      "n": 1,
      "titre": "Les peintres de la Préhistoire (il y a environ 20 000 ans)",
      "date": "2026-12-25"
+    },
+    {
+     "n": 2,
+     "titre": "Quatre adolescents découvrent la grotte (1940)",
+     "date": "2026-12-26"
     }
    ]
   },
