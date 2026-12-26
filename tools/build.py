@@ -573,6 +573,19 @@ def quiz_items(s, lang, outdir, all_lemmas):
     return out
 
 QUIZ_JS = r"""
+// Souffle de maintien (comme sur les pages de cours, 26/12) : sans lui, les écouteurs Bluetooth
+// s'endorment entre deux questions et coupent le début des questions audio. Il démarre au premier
+// toucher dans le quiz et s'arrête 60 s après le dernier toucher.
+(function(){var C=window.AudioContext||window.webkitAudioContext,ctx=null,keep=null,buf=null,idle=null;if(!C)return;
+ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+ function mk(){var n=2*ctx.sampleRate,d,k,s=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0;buf=ctx.createBuffer(1,n,ctx.sampleRate);d=buf.getChannelData(0);
+  for(k=0;k<n;k++){var w=Math.random()*2-1;b0=0.99886*b0+w*0.0555179;b1=0.99332*b1+w*0.0750759;b2=0.96900*b2+w*0.1538520;
+   b3=0.86650*b3+w*0.3104856;b4=0.55000*b4+w*0.5329522;b5=-0.7616*b5-w*0.0168980;d[k]=b0+b1+b2+b3+b4+b5+b6+w*0.5362;b6=w*0.115926;s+=d[k]*d[k]}
+  var g=0.0017/Math.sqrt(s/n);for(k=0;k<n;k++)d[k]*=g}
+ function stop(){if(keep){try{keep.stop()}catch(e){}keep=null}}
+ function wake(){try{if(!ctx)ctx=new C();if(ctx.state!=='running')ctx.resume();if(!keep){if(!buf)mk();keep=ctx.createBufferSource();keep.buffer=buf;keep.loop=true;keep.connect(ctx.destination);keep.start(0)}
+  clearTimeout(idle);idle=setTimeout(stop,60000)}catch(e){}}
+ ['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,wake,true)});})();
 function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var BD=false,BOK=null,i=0,score=0,miss=[],$=function(x){return document.getElementById(x)},AU=new Audio(),N=D.length;
 var CH=parseInt(new URLSearchParams(location.search).get('challenge'),10);if(!(CH>=0&&CH<=N))CH=null;
