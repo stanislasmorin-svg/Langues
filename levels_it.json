@@ -175,6 +175,10 @@
   "base": "abbassare",
   "level": "B1"
  },
+ "abete": {
+  "base": "abete",
+  "level": "C2"
+ },
  "abita": {
   "base": "abitare",
   "level": "B1"
@@ -531,6 +535,10 @@
   "base": "brevetto",
   "level": "C2"
  },
+ "brilla": {
+  "base": "brillare",
+  "level": "C1"
+ },
  "brutta": {
   "base": "brutto",
   "level": "A2"
@@ -737,6 +745,10 @@
  },
  "colline": {
   "base": "collina",
+  "level": "B2"
+ },
+ "colorate": {
+  "base": "colorato",
   "level": "B2"
  },
  "colpisce": {
@@ -1011,6 +1023,10 @@
   "base": "disegno",
   "level": "A1"
  },
+ "disegno": {
+  "base": "disegno",
+  "level": "A1"
+ },
  "diventa": {
   "base": "diventare",
   "level": "A1"
@@ -1234,6 +1250,10 @@
  "formaggio": {
   "base": "formaggio",
   "level": "C1"
+ },
+ "formano": {
+  "base": "formare",
+  "level": "A1"
  },
  "forse": {
   "base": "forse",
@@ -1711,6 +1731,10 @@
   "base": "mattino",
   "level": "B1"
  },
+ "mercatino": {
+  "base": "mercatino",
+  "level": "C2+"
+ },
  "mese": {
   "base": "mese",
   "level": "A1"
@@ -1731,6 +1755,10 @@
   "base": "metropolitana",
   "level": "B1"
  },
+ "mettono": {
+  "base": "mettere",
+  "level": "A1"
+ },
  "metà": {
   "base": "metà",
   "level": "A1"
@@ -1742,6 +1770,10 @@
  "mezzogiorno": {
   "base": "mezzogiorno",
   "level": "B2"
+ },
+ "migliore": {
+  "base": "migliore",
+  "level": "A1"
  },
  "migliori": {
   "base": "migliore",
@@ -2563,6 +2595,10 @@
   "base": "riva",
   "level": "C1"
  },
+ "rivista": {
+  "base": "rivista",
+  "level": "A2"
+ },
  "rovinare": {
   "base": "rovinare",
   "level": "B2"
@@ -2742,6 +2778,10 @@
  "sfida": {
   "base": "sfidare",
   "level": "C1"
+ },
+ "si accende": {
+  "base": "si",
+  "level": "A1"
  },
  "si ammala": {
   "base": "ammalarsi",
@@ -2923,6 +2963,10 @@
   "base": "statua",
   "level": "C1"
  },
+ "stella": {
+  "base": "stella",
+  "level": "A2"
+ },
  "stesso": {
   "base": "stesso",
   "level": "A1"
@@ -3082,6 +3126,10 @@
  "tradizionali": {
   "base": "tradizionale",
   "level": "A2"
+ },
+ "tradizione": {
+  "base": "tradizione",
+  "level": "A1"
  },
  "traghetto": {
   "base": "traghetto",
@@ -3315,6 +3363,10 @@
   "base": "volo",
   "level": "B1"
  },
+ "volontari": {
+  "base": "volontario",
+  "level": "B1"
+ },
  "volta": {
   "base": "volta",
   "level": "A1"
@@ -3342,6 +3394,10 @@
  "zie": {
   "base": "zia",
   "level": "C2+"
+ },
+ "è nata": {
+  "base": "nascere",
+  "level": "A1"
  },
  "è rimasto": {
   "base": "rimanere",
