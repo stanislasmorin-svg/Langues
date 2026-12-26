@@ -19,6 +19,10 @@
   "fr": "caminar",
   "en": "to walk"
  },
+ "celebrar": {
+  "fr": "celebrar",
+  "en": "to celebrate"
+ },
  "cerrar": {
   "fr": "cerrar",
   "en": "to close"
@@ -155,6 +159,10 @@
   "fr": "querer",
   "en": "to want"
  },
+ "recordar": {
+  "fr": "recordar",
+  "en": "to remember"
+ },
  "reunirse": {
   "fr": "reunirse",
   "en": "to get together, to meet"
@@ -170,6 +178,14 @@
  "tener": {
   "fr": "tener",
   "en": "to have"
+ },
+ "terminar": {
+  "fr": "terminar",
+  "en": "to end"
+ },
+ "tocar": {
+  "fr": "tocar",
+  "en": "to play"
  },
  "usar": {
   "fr": "usar",

@@ -2728,5 +2728,312 @@
    "quote": "Ahora dura varios días.",
    "quote_en": "Now it lasts several days."
   }
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Cinco días de salsa en Cali",
+  "title_en": "Five days of salsa in Cali",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/26/el-encuentro-de-melomanos-y-coleccionistas-llega-a-su-edicion-35-en-la-feria-de-cali-todos-los-detalles/"
+  },
+  "paragraphs": [
+   "En Colombia, la ciudad de Cali **celebra** (is celebrating) su feria. Hoy **empieza** (starts) allí un **encuentro** (gathering) muy **especial** (special). Es para los **melómanos** (music lovers) y los **coleccionistas** (collectors) de salsa. Es la **edición** (edition) número 35. El encuentro **nació** (was born) en 1991.",
+   "El encuentro **va a durar** (is going to last) cinco días, del 26 al 30 de diciembre. **Abre** (it opens) todos los días a las tres de la **tarde** (afternoon). **Termina** (it ends) a la una de la **madrugada** (early morning). La **entrada** (entry) es **gratis** (free).",
+   "De día, unos melómanos **ponen** (put on) **canciones** (songs) y **recuerdan** (remember) a grandes **artistas** (artists). De **noche** (night), **tocan** (play) las **orquestas** (bands). También hay una **exposición** (exhibition) de **discos** (records), **instrumentos** (instruments), **libros** (books) y **revistas** (magazines).",
+   "Los **niños** (children) también **participan** (take part). Cada día, veinte niños **suben** (go up) al **escenario** (stage). Ellos **eligen** (choose) la música y **se presentan** (perform) con orquestas **juveniles** (youth). Todos los **vendedores** (sellers) y artistas son de Cali.",
+   "Y tú, ¿qué canción **vas a bailar** (are you going to dance to) esta noche?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, the city of Cali is celebrating its fair. Today a very special gathering starts there. It is for salsa music lovers and collectors. It is the 35th edition. The gathering was born in 1991.",
+   "The gathering is going to last five days, from December 26 to 30. It opens every day at three in the afternoon. It ends at one in the early morning. Entry is free.",
+   "During the day, some music lovers put on songs and remember great artists. At night, the bands play. There is also an exhibition of records, instruments, books and magazines.",
+   "Children take part too. Each day, twenty children go up on stage. They choose the music and perform with youth bands. All the sellers and artists are from Cali.",
+   "And you, what song are you going to dance to tonight?"
+  ],
+  "lemma": {
+   "celebra": "celebrar",
+   "empieza": "empezar",
+   "va a durar": "durar",
+   "Abre": "abrir",
+   "Termina": "terminar",
+   "recuerdan": "recordar",
+   "tocan": "tocar",
+   "participan": "participar",
+   "suben": "subir"
+  },
+  "examples": {
+   "celebra": [
+    [
+     "Mi abuela celebra su cumpleaños hoy.",
+     "My grandma is celebrating her birthday today."
+    ],
+    [
+     "Yo celebro la Navidad en familia.",
+     "I celebrate Christmas with my family."
+    ]
+   ],
+   "empieza": [
+    [
+     "La película empieza a las ocho.",
+     "The movie starts at eight."
+    ],
+    [
+     "Mi clase empieza muy temprano.",
+     "My class starts very early."
+    ]
+   ],
+   "encuentro": [
+    [
+     "El encuentro es en el parque.",
+     "The meeting is in the park."
+    ],
+    [
+     "Fue un encuentro muy bonito.",
+     "It was a really nice get-together."
+    ]
+   ],
+   "especial": [
+    [
+     "Hoy es un día especial.",
+     "Today is a special day."
+    ],
+    [
+     "Mi mamá hace una sopa especial.",
+     "My mom makes a special soup."
+    ]
+   ],
+   "coleccionistas": [
+    [
+     "Los coleccionistas buscan monedas viejas.",
+     "Collectors look for old coins."
+    ],
+    [
+     "Mis tíos son coleccionistas de carros.",
+     "My uncles are car collectors."
+    ]
+   ],
+   "va a durar": [
+    [
+     "La reunión va a durar una hora.",
+     "The meeting is going to last an hour."
+    ],
+    [
+     "Este celular dura todo el día.",
+     "This cell phone lasts all day."
+    ]
+   ],
+   "Abre": [
+    [
+     "Abre la ventana, por favor.",
+     "Open the window, please."
+    ],
+    [
+     "La panadería abre a las seis.",
+     "The bakery opens at six."
+    ]
+   ],
+   "Termina": [
+    [
+     "Termina tu tarea antes de jugar.",
+     "Finish your homework before playing."
+    ],
+    [
+     "La fiesta termina a medianoche.",
+     "The party ends at midnight."
+    ]
+   ],
+   "entrada": [
+    [
+     "La entrada del museo es gratis.",
+     "Entry to the museum is free."
+    ],
+    [
+     "Te espero en la entrada.",
+     "I'll wait for you at the entrance."
+    ]
+   ],
+   "gratis": [
+    [
+     "El café es gratis hoy.",
+     "The coffee is free today."
+    ],
+    [
+     "Los niños entran gratis.",
+     "Children get in free."
+    ]
+   ],
+   "canciones": [
+    [
+     "Me gustan las canciones de amor.",
+     "I like love songs."
+    ],
+    [
+     "Mi hija canta canciones en inglés.",
+     "My daughter sings songs in English."
+    ]
+   ],
+   "recuerdan": [
+    [
+     "Mis papás recuerdan su primer viaje.",
+     "My parents remember their first trip."
+    ],
+    [
+     "Ellos recuerdan bien a su profesor.",
+     "They remember their teacher well."
+    ]
+   ],
+   "noche": [
+    [
+     "Esta noche vamos a cenar afuera.",
+     "Tonight we're going out for dinner."
+    ],
+    [
+     "Me gusta caminar de noche.",
+     "I like walking at night."
+    ]
+   ],
+   "tocan": [
+    [
+     "Ellos tocan la guitarra muy bien.",
+     "They play the guitar very well."
+    ],
+    [
+     "Mis amigos tocan en una banda.",
+     "My friends play in a band."
+    ]
+   ],
+   "discos": [
+    [
+     "Mi papá guarda sus discos viejos.",
+     "My dad keeps his old records."
+    ],
+    [
+     "Compramos dos discos en la feria.",
+     "We bought two records at the fair."
+    ]
+   ],
+   "libros": [
+    [
+     "Tengo muchos libros en mi cuarto.",
+     "I have a lot of books in my room."
+    ],
+    [
+     "Los libros están en la mesa.",
+     "The books are on the table."
+    ]
+   ],
+   "niños": [
+    [
+     "Los niños juegan en el parque.",
+     "The kids are playing in the park."
+    ],
+    [
+     "Mis niños comen papas fritas.",
+     "My kids are eating French fries."
+    ]
+   ],
+   "participan": [
+    [
+     "Todos participan en la clase.",
+     "Everyone takes part in the class."
+    ],
+    [
+     "Mis vecinos participan en la carrera.",
+     "My neighbors are taking part in the race."
+    ]
+   ],
+   "suben": [
+    [
+     "Los turistas suben a la montaña.",
+     "The tourists climb the mountain."
+    ],
+    [
+     "Ellos suben al bus aquí.",
+     "They get on the bus here."
+    ]
+   ],
+   "escenario": [
+    [
+     "El cantante sale al escenario.",
+     "The singer comes out on stage."
+    ],
+    [
+     "El escenario es muy grande.",
+     "The stage is very big."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "discos",
+    "gr": "discos",
+    "en": "records",
+    "fr": ""
+   },
+   {
+    "word": "escenario",
+    "gr": "escenario",
+    "en": "stage",
+    "fr": ""
+   },
+   {
+    "word": "celebra",
+    "gr": "celebrar",
+    "en": "to celebrate",
+    "fr": ""
+   },
+   {
+    "word": "recuerdan",
+    "gr": "recordar",
+    "en": "to remember",
+    "fr": ""
+   },
+   {
+    "word": "suben",
+    "gr": "subir",
+    "en": "to go up",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuántos días va a durar el encuentro?",
+    "choices": [
+     "Cinco días",
+     "Trescientos años",
+     "Medio minuto"
+    ],
+    "quote": "El encuentro va a durar cinco días, del 26 al 30 de diciembre.",
+    "quote_en": "The gathering is going to last five days, from December 26 to 30."
+   },
+   {
+    "q": "¿Qué hay en la exposición?",
+    "choices": [
+     "Discos, instrumentos, libros y revistas",
+     "Pingüinos con sombrero",
+     "Carros voladores"
+    ],
+    "quote": "También hay una exposición de discos, instrumentos, libros y revistas.",
+    "quote_en": "There is also an exhibition of records, instruments, books and magazines."
+   },
+   {
+    "q": "¿Cuántos niños suben al escenario cada día?",
+    "choices": [
+     "Veinte niños",
+     "Un millón de niños",
+     "Ningún niño, solo perros"
+    ],
+    "quote": "Cada día, veinte niños suben al escenario.",
+    "quote_en": "Each day, twenty children go up on stage."
+   }
+  ],
+  "bonus": {
+   "q": "¿La entrada es gratis?",
+   "q_en": "Is entry free?",
+   "answer": "yes",
+   "quote": "La entrada es gratis.",
+   "quote_en": "Entry is free."
+  }
  }
 ]
