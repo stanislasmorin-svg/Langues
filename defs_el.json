@@ -391,8 +391,8 @@
  },
  "μυρίζω": {
   "t": "v",
-  "def": "Καταλαβαίνω κάτι με τη μύτη μου.",
-  "en": "I notice something with my nose."
+  "def": "Το κάνω με τη μύτη μου.",
+  "en": "I do it with my nose."
  },
  "νερό": {
   "t": "n",
@@ -681,8 +681,8 @@
  },
  "χρόνος": {
   "t": "n",
-  "def": "Δώδεκα μήνες, από τον Ιανουάριο ως τον Δεκέμβριο.",
-  "en": "Twelve months, from January to December."
+  "def": "Αυτό που μετράμε με το ρολόι.",
+  "en": "What we measure with a clock."
  },
  "χρώμα": {
   "t": "n",
