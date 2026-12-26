@@ -11,6 +11,10 @@
   "fr": "allumer",
   "en": "to light, to turn on"
  },
+ "accendersi": {
+  "fr": "s'allumer",
+  "en": "to light up, to come on"
+ },
  "accogliere": {
   "fr": "accueillir",
   "en": "to welcome"
@@ -66,6 +70,10 @@
  "bloccare": {
   "fr": "bloquer",
   "en": "to block"
+ },
+ "brillare": {
+  "fr": "briller",
+  "en": "to shine"
  },
  "cadere": {
   "fr": "tomber",
@@ -210,6 +218,10 @@
  "firmare": {
   "fr": "signer",
   "en": "to sign"
+ },
+ "formare": {
+  "fr": "former",
+  "en": "to form"
  },
  "funzionare": {
   "fr": "fonctionner",

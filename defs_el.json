@@ -134,6 +134,11 @@
   "def": "Βάζω κάτι στα χέρια ενός άλλου ανθρώπου.",
   "en": "I put something into another person's hands."
  },
+ "δείχνω": {
+  "t": "v",
+  "def": "Βάζω κάτι μπροστά σε κάποιον για να το δει.",
+  "en": "I put something in front of someone so they can see it."
+ },
  "διακοπές": {
   "t": "n",
   "def": "Μέρες χωρίς δουλειά ή σχολείο, συχνά σε άλλο μέρος.",
@@ -143,6 +148,11 @@
   "t": "v",
   "def": "Από πολλά πράγματα, παίρνω αυτό που θέλω.",
   "en": "From many things, I take the one I want."
+ },
+ "διαφορετικός": {
+  "t": "a",
+  "def": "Κάτι που δεν είναι ίδιο με κάτι άλλο.",
+  "en": "Something that is not the same as something else."
  },
  "δοκιμάζω": {
   "t": "v",
@@ -158,6 +168,11 @@
   "t": "v",
   "def": "Κάνω μια εργασία για να βγάζω χρήματα.",
   "en": "I do a job to earn money."
+ },
+ "δρόμος": {
+  "t": "n",
+  "def": "Το μέρος όπου περνούν τα αυτοκίνητα και οι άνθρωποι.",
+  "en": "The place where cars and people go by."
  },
  "δωμάτιο": {
   "t": "n",
@@ -254,6 +269,11 @@
   "def": "Η πιο ζεστή εποχή, με διακοπές και θάλασσα.",
   "en": "The hottest season, with holidays and the sea."
  },
+ "καράβι": {
+  "t": "n",
+  "def": "Μεγάλη βάρκα που πάει τον κόσμο στα νησιά.",
+  "en": "A big boat that takes people to the islands."
+ },
  "καρδιά": {
   "t": "n",
   "def": "Χτυπάει μέσα στο στήθος μας όλη μέρα.",
@@ -274,6 +294,11 @@
   "def": "Το αντίθετο του «ανοίγω».",
   "en": "The opposite of 'to open'."
  },
+ "κλειστός": {
+  "t": "a",
+  "def": "Κάτι όπου δεν μπορείς να μπεις τώρα, όπως ένα μαγαζί τη νύχτα.",
+  "en": "Something you can't go into right now, like a shop at night."
+ },
  "κυβέρνηση": {
   "t": "n",
   "def": "Ο πρωθυπουργός και οι υπουργοί που διοικούν τη χώρα.",
@@ -283,6 +308,11 @@
   "t": "v",
   "def": "Εκφράζω κάτι με λόγια.",
   "en": "I express something in words."
+ },
+ "λιμάνι": {
+  "t": "n",
+  "def": "Μέρος στη θάλασσα όπου σταματούν τα πλοία.",
+  "en": "A place by the sea where ships stop."
  },
  "μένω": {
   "t": "v",
@@ -338,6 +368,11 @@
   "t": "n",
   "def": "Η γυναίκα που μας γέννησε.",
   "en": "The woman who gave birth to us."
+ },
+ "μικρός": {
+  "t": "a",
+  "def": "Κάτι που δεν έχει μεγάλο μέγεθος.",
+  "en": "Something that is not large in size."
  },
  "μιλάω": {
   "t": "v",
@@ -549,6 +584,11 @@
   "def": "Πηγαίνω με τα πόδια πολύ γρήγορα.",
   "en": "I go on foot very fast."
  },
+ "τραβάω": {
+  "t": "v",
+  "def": "Φέρνω κάτι προς το μέρος μου με δύναμη.",
+  "en": "I bring something towards me with force."
+ },
  "τραγούδι": {
   "t": "n",
   "def": "Μουσική με λόγια, που λέμε με τη φωνή.",
@@ -604,6 +644,11 @@
   "def": "Κάτι που φτιάχτηκε ή μαζεύτηκε πριν από λίγο.",
   "en": "Something that was made or picked a short time ago."
  },
+ "φτάνω": {
+  "t": "v",
+  "def": "Τελειώνω το ταξίδι μου στο μέρος που ήθελα.",
+  "en": "I finish my journey at the place I wanted."
+ },
  "φτιάχνω": {
   "t": "v",
   "def": "Κάνω κάτι καινούργιο με τα χέρια μου.",
@@ -643,6 +688,11 @@
   "t": "n",
   "def": "Το κόκκινο, το μπλε και το πράσινο είναι τέτοια.",
   "en": "Red, blue and green are examples of it."
+ },
+ "χωριό": {
+  "t": "n",
+  "def": "Μικρό μέρος με λίγα σπίτια, έξω από την πόλη.",
+  "en": "A small place with few houses, outside the city."
  },
  "χώρα": {
   "t": "n",

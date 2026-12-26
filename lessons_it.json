@@ -20777,5 +20777,389 @@
    "quote": "Dopo, per molti anni, le grotte sono rimaste chiuse.",
    "quote_en": "Afterwards, the caves stayed closed for many years."
   }
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Gubbio: la montagna diventa un albero",
+  "title_fr": "Gubbio : la montagne devient un sapin",
+  "title_en": "Gubbio: the mountain becomes a tree",
+  "source": {
+   "name": "SiViaggia",
+   "url": "https://siviaggia.it/notizie/albero-natale-gubbio-elogio-forbes/613840/"
+  },
+  "paragraphs": [
+   "Gubbio è un piccolo **borgo** (village) in Umbria. Ogni dicembre, **sopra** (above) la città, **si accende** (lights up) un albero di Natale **speciale** (special). Non è un **vero** (real) albero. È un **disegno** (drawing) fatto di **luci** (lights) sul **monte** (mount) Ingino.",
+   "**Centinaia** (hundreds) di luci **colorate** (coloured) **formano** (form) un grande **abete** (fir tree). **In cima** (at the top) **brilla** (shines) una **stella** (star). Le luci le **mettono** (put) i **volontari** (volunteers), ogni anno. Si può anche **adottare** (adopt) una luce e **dedicarla** (dedicate it) a una persona **cara** (dear).",
+   "La **tradizione** (tradition) **è nata** (was born) nel 1981, più di quarant'anni fa. Nel 1991 l'albero **è entrato** (entered) nel Guinness dei **primati** (records). È il più grande del mondo!",
+   "Adesso anche la **rivista** (magazine) americana Forbes **parla** (talks) di Gubbio. Per Forbes è uno dei cinque **posti** (places) del mondo dove le luci **raccontano** (tell) le tradizioni.",
+   "L'albero **si vede** (can be seen) **gratis** (for free) **fino al** (until) 10 gennaio. Il posto **migliore** (best) è piazza Quaranta Martiri, poco prima del **tramonto** (sunset). In piazza ci sono anche un **mercatino** (market), una **pista di pattinaggio** (ice rink) e una **ruota panoramica** (Ferris wheel)."
+  ],
+  "paragraphs_en": [
+   "Gubbio is a small village in Umbria. Every December, above the town, a special Christmas tree lights up. It is not a real tree. It is a drawing made of lights on Mount Ingino.",
+   "Hundreds of coloured lights form a big fir tree. At the top a star shines. Volunteers put up the lights every year. You can also adopt a light and dedicate it to someone dear.",
+   "The tradition was born in 1981, more than forty years ago. In 1991 the tree entered the Guinness Book of Records. It is the biggest in the world!",
+   "Now the American magazine Forbes is also talking about Gubbio. For Forbes it is one of five places in the world where lights tell local traditions.",
+   "You can see the tree for free until 10 January. The best spot is Piazza Quaranta Martiri, just before sunset. In the square there is also a little market, an ice rink and a Ferris wheel."
+  ],
+  "fr": {
+   "borgo": "bourg, village",
+   "sopra": "au-dessus de",
+   "si accende": "s'allume",
+   "speciale": "spécial",
+   "vero": "vrai",
+   "disegno": "dessin",
+   "luci": "lumières",
+   "monte": "mont",
+   "Centinaia": "des centaines",
+   "colorate": "colorées",
+   "formano": "forment",
+   "abete": "sapin",
+   "In cima": "au sommet",
+   "brilla": "brille",
+   "stella": "étoile",
+   "mettono": "mettent",
+   "volontari": "bénévoles",
+   "adottare": "adopter",
+   "dedicarla": "la dédier",
+   "cara": "chère",
+   "tradizione": "tradition",
+   "è nata": "est née",
+   "è entrato": "est entré",
+   "primati": "records",
+   "rivista": "magazine",
+   "parla": "parle",
+   "posti": "endroits",
+   "raccontano": "racontent",
+   "si vede": "se voit",
+   "gratis": "gratuitement",
+   "fino al": "jusqu'au",
+   "migliore": "meilleur",
+   "tramonto": "coucher du soleil",
+   "mercatino": "petit marché",
+   "pista di pattinaggio": "patinoire",
+   "ruota panoramica": "grande roue"
+  },
+  "lemma": {
+   "si accende": "accendersi",
+   "formano": "formare",
+   "brilla": "brillare",
+   "mettono": "mettere",
+   "è nata": "nascere",
+   "parla": "parlare",
+   "raccontano": "raccontare"
+  },
+  "examples": {
+   "borgo": [
+    [
+     "Il borgo è pieno di turisti.",
+     "The village is full of tourists.",
+     "Le village est plein de touristes."
+    ],
+    [
+     "Abito in un borgo vicino a Siena.",
+     "I live in a village near Siena.",
+     "J'habite dans un village près de Sienne."
+    ]
+   ],
+   "si accende": [
+    [
+     "La luce si accende da sola.",
+     "The light comes on by itself.",
+     "La lumière s'allume toute seule."
+    ],
+    [
+     "Il riscaldamento si accende alle sei.",
+     "The heating comes on at six.",
+     "Le chauffage s'allume à six heures."
+    ]
+   ],
+   "vero": [
+    [
+     "Non è un vero problema.",
+     "It's not a real problem.",
+     "Ce n'est pas un vrai problème."
+    ],
+    [
+     "Questo è un vero caffè italiano.",
+     "This is a real Italian coffee.",
+     "C'est un vrai café italien."
+    ]
+   ],
+   "disegno": [
+    [
+     "Il disegno di mia figlia è bellissimo.",
+     "My daughter's drawing is beautiful.",
+     "Le dessin de ma fille est magnifique."
+    ],
+    [
+     "Metto il disegno sul frigorifero.",
+     "I'm putting the drawing on the fridge.",
+     "Je mets le dessin sur le frigo."
+    ]
+   ],
+   "luci": [
+    [
+     "Spegni le luci, per favore.",
+     "Turn off the lights, please.",
+     "Éteins les lumières, s'il te plaît."
+    ],
+    [
+     "Le luci in via del Corso sono bellissime.",
+     "The lights on Via del Corso are beautiful.",
+     "Les lumières de la Via del Corso sont superbes."
+    ]
+   ],
+   "colorate": [
+    [
+     "Ho comprato delle tazze colorate.",
+     "I bought some colourful mugs.",
+     "J'ai acheté des tasses colorées."
+    ],
+    [
+     "Le case di Burano sono colorate.",
+     "The houses in Burano are colourful.",
+     "Les maisons de Burano sont colorées."
+    ]
+   ],
+   "formano": [
+    [
+     "I bambini formano un cerchio.",
+     "The children form a circle.",
+     "Les enfants forment un cercle."
+    ],
+    [
+     "Per la partita formiamo due squadre.",
+     "For the match we form two teams.",
+     "Pour le match, on forme deux équipes."
+    ]
+   ],
+   "abete": [
+    [
+     "Il nostro abete è alto due metri.",
+     "Our fir tree is two metres tall.",
+     "Notre sapin fait deux mètres."
+    ],
+    [
+     "Compriamo un abete al mercato.",
+     "We're buying a fir tree at the market.",
+     "On achète un sapin au marché."
+    ]
+   ],
+   "brilla": [
+    [
+     "Il mare brilla sotto il sole.",
+     "The sea sparkles in the sun.",
+     "La mer brille sous le soleil."
+    ],
+    [
+     "Stasera la luna brilla tantissimo.",
+     "Tonight the moon is shining brightly.",
+     "Ce soir, la lune brille beaucoup."
+    ]
+   ],
+   "stella": [
+    [
+     "Sull'albero mettiamo una stella dorata.",
+     "We put a golden star on the tree.",
+     "On met une étoile dorée sur le sapin."
+    ],
+    [
+     "Da qui vedo una stella cadente!",
+     "From here I can see a shooting star!",
+     "D'ici, je vois une étoile filante !"
+    ]
+   ],
+   "mettono": [
+    [
+     "I vicini mettono le luci sul balcone.",
+     "The neighbours put lights on the balcony.",
+     "Les voisins mettent des lumières sur le balcon."
+    ],
+    [
+     "Metto sempre il latte nel caffè.",
+     "I always put milk in my coffee.",
+     "Je mets toujours du lait dans mon café."
+    ]
+   ],
+   "volontari": [
+    [
+     "I volontari puliscono la spiaggia.",
+     "The volunteers clean the beach.",
+     "Les bénévoles nettoient la plage."
+    ],
+    [
+     "Cerchiamo volontari per la festa.",
+     "We're looking for volunteers for the party.",
+     "On cherche des bénévoles pour la fête."
+    ]
+   ],
+   "tradizione": [
+    [
+     "Il panettone è una tradizione di Natale.",
+     "Panettone is a Christmas tradition.",
+     "Le panettone est une tradition de Noël."
+    ],
+    [
+     "In famiglia abbiamo una tradizione speciale.",
+     "In our family we have a special tradition.",
+     "Dans la famille, on a une tradition spéciale."
+    ]
+   ],
+   "è nata": [
+    [
+     "Mia nipote è nata a ottobre.",
+     "My niece was born in October.",
+     "Ma nièce est née en octobre."
+    ],
+    [
+     "In questo ospedale nascono molti bambini.",
+     "Many babies are born in this hospital.",
+     "Beaucoup de bébés naissent dans cet hôpital."
+    ]
+   ],
+   "rivista": [
+    [
+     "Leggo una rivista sul treno.",
+     "I read a magazine on the train.",
+     "Je lis un magazine dans le train."
+    ],
+    [
+     "Questa rivista costa tre euro.",
+     "This magazine costs three euros.",
+     "Ce magazine coûte trois euros."
+    ]
+   ],
+   "parla": [
+    [
+     "Mio padre parla sempre di calcio.",
+     "My father always talks about football.",
+     "Mon père parle toujours de foot."
+    ],
+    [
+     "Io parlo un po' di greco.",
+     "I speak a little Greek.",
+     "Je parle un peu grec."
+    ]
+   ],
+   "raccontano": [
+    [
+     "I nonni raccontano storie del paese.",
+     "Grandparents tell stories about the village.",
+     "Les grands-parents racontent des histoires du village."
+    ],
+    [
+     "La sera racconto una favola a mio figlio.",
+     "In the evening I tell my son a fairy tale.",
+     "Le soir, je raconte une histoire à mon fils."
+    ]
+   ],
+   "tramonto": [
+    [
+     "Ci vediamo al tramonto sulla spiaggia.",
+     "See you at sunset on the beach.",
+     "On se voit au coucher du soleil sur la plage."
+    ],
+    [
+     "Il tramonto da qui è stupendo.",
+     "The sunset from here is gorgeous.",
+     "Le coucher de soleil d'ici est superbe."
+    ]
+   ],
+   "migliore": [
+    [
+     "Questa è la pizzeria migliore del quartiere.",
+     "This is the best pizzeria in the neighbourhood.",
+     "C'est la meilleure pizzeria du quartier."
+    ],
+    [
+     "Giulia è la mia migliore amica.",
+     "Giulia is my best friend.",
+     "Giulia est ma meilleure amie."
+    ]
+   ],
+   "mercatino": [
+    [
+     "Domenica andiamo al mercatino di Natale.",
+     "On Sunday we're going to the Christmas market.",
+     "Dimanche, on va au marché de Noël."
+    ],
+    [
+     "Il mercatino apre alle dieci.",
+     "The market opens at ten.",
+     "Le marché ouvre à dix heures."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "brilla",
+    "gr": "brillare",
+    "en": "to shine",
+    "fr": "briller"
+   },
+   {
+    "word": "abete",
+    "gr": "abete",
+    "en": "fir tree",
+    "fr": "sapin"
+   },
+   {
+    "word": "raccontano",
+    "gr": "raccontare",
+    "en": "to tell",
+    "fr": "raconter"
+   },
+   {
+    "word": "mettono",
+    "gr": "mettere",
+    "en": "to put",
+    "fr": "mettre"
+   },
+   {
+    "word": "tramonto",
+    "gr": "tramonto",
+    "en": "sunset",
+    "fr": "coucher du soleil"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In quale anno è nata la tradizione?",
+    "choices": [
+     "Nel 1981",
+     "Nel 1081",
+     "Nel 2081"
+    ],
+    "quote": "La tradizione è nata nel 1981, più di quarant'anni fa.",
+    "quote_en": "The tradition was born in 1981, more than forty years ago."
+   },
+   {
+    "q": "Chi mette le luci?",
+    "choices": [
+     "I volontari",
+     "Gli astronauti",
+     "I pesci del lago"
+    ],
+    "quote": "Le luci le mettono i volontari, ogni anno.",
+    "quote_en": "Volunteers put up the lights every year."
+   },
+   {
+    "q": "Fino a quando si vede l'albero?",
+    "choices": [
+     "Fino al 10 gennaio",
+     "Fino a Ferragosto",
+     "Per cinque minuti"
+    ],
+    "quote": "L'albero si vede gratis fino al 10 gennaio.",
+    "quote_en": "You can see the tree for free until 10 January."
+   }
+  ],
+  "bonus": {
+   "q": "Sull'albero c'è una stella?",
+   "q_en": "Is there a star on the tree?",
+   "answer": "yes",
+   "quote": "In cima brilla una stella.",
+   "quote_en": "At the top a star shines."
+  }
  }
 ]

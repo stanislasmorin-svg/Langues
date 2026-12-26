@@ -519,6 +519,10 @@
   "fr": "se garer",
   "en": "to park"
  },
+ "παρουσιάζω": {
+  "fr": "présenter",
+  "en": "to present"
+ },
  "πεθαίνω": {
   "fr": "mourir",
   "en": "to die"
@@ -706,6 +710,10 @@
  "τρέχω": {
   "fr": "courir",
   "en": "to run"
+ },
+ "τραβάω": {
+  "fr": "tirer, prendre (une photo)",
+  "en": "to pull, to take (a photo)"
  },
  "τραγουδάω": {
   "fr": "chanter",

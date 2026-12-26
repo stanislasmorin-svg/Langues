@@ -34110,5 +34110,1158 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Η Ελλάδα του Φρεντ Μπουασονά",
+  "title_fr": "La Grèce de Fred Boissonnas",
+  "title_en": "Fred Boissonnas's Greece",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/culture/photography/ypirxe-pote-ayti-i-ellada"
+  },
+  "paragraphs": [
+   "Στη Θεσσαλονίκη **άνοιξε** (opened) μια νέα **έκθεση** (exhibition). Είναι στο **λιμάνι** (port), στο **Μουσείο** (Museum) Φωτογραφίας. Εκεί **βλέπουμε** (we see) πάνω από 150 **παλιές** (old) **φωτογραφίες** (photos). Τις **τράβηξε** (took) ο Φρεντ Μπουασονά, ένας **φωτογράφος** (photographer) από την **Ελβετία** (Switzerland).",
+   "Ο Μπουασονά **ήρθε** (came) στην Ελλάδα το 1903. **Ήθελε** (he wanted) **να φωτογραφίσει** (to photograph) τον Παρνασσό. Μετά **ταξίδεψε** (he travelled) **ξανά** (again), το 1908 και το 1911. Πήγε στους **Δελφούς** (Delphi), στα Μετέωρα και στην Ακρόπολη. Με ένα **μικρό** (small) **καράβι** (boat) **γύρισε** (went around) τις Κυκλάδες και **έφτασε** (reached) στην Κρήτη.",
+   "Οι φωτογραφίες **δείχνουν** (show) μια Ελλάδα πολύ **διαφορετική** (different). Τα **νησιά** (islands) είναι **σχεδόν** (almost) **άδεια** (empty). Βλέπουμε **βοσκούς** (shepherds), **χωριά** (villages) και **απλούς** (ordinary) ανθρώπους. Δεν υπάρχουν καλοί **δρόμοι** (roads) ούτε πολλά **τρένα** (trains).",
+   "Το 2004 το ελληνικό **κράτος** (state) **αγόρασε** (bought) τις ελληνικές φωτογραφίες του. Είναι 11.372! Η έκθεση **θα μείνει** (will stay) **ανοιχτή** (open) **μέχρι** (until) τις 25 Απριλίου. Τη Δευτέρα το μουσείο είναι **κλειστό** (closed)."
+  ],
+  "paragraphs_en": [
+   "A new exhibition has opened in Thessaloniki. It is at the port, in the Museum of Photography. There we see more than 150 old photos. They were taken by Fred Boissonnas, a photographer from Switzerland.",
+   "Boissonnas came to Greece in 1903. He wanted to photograph Mount Parnassus. Then he travelled again, in 1908 and in 1911. He went to Delphi, to Meteora and to the Acropolis. With a small boat he went around the Cyclades and reached Crete.",
+   "The photos show a very different Greece. The islands are almost empty. We see shepherds, villages and ordinary people. There are no good roads and not many trains.",
+   "In 2004 the Greek state bought his Greek photos. There are 11,372 of them! The exhibition will stay open until 25 April. On Mondays the museum is closed."
+  ],
+  "fr": {
+   "άνοιξε": "a ouvert",
+   "έκθεση": "exposition",
+   "λιμάνι": "port",
+   "Μουσείο": "musée",
+   "βλέπουμε": "nous voyons",
+   "παλιές": "vieilles",
+   "φωτογραφίες": "photos",
+   "τράβηξε": "a pris",
+   "φωτογράφος": "photographe",
+   "Ελβετία": "Suisse",
+   "ήρθε": "est venu",
+   "Ήθελε": "il voulait",
+   "να φωτογραφίσει": "photographier",
+   "ταξίδεψε": "il a voyagé",
+   "ξανά": "de nouveau",
+   "Δελφούς": "Delphes",
+   "μικρό": "petit",
+   "καράβι": "bateau",
+   "γύρισε": "a fait le tour de",
+   "έφτασε": "est arrivé",
+   "δείχνουν": "montrent",
+   "διαφορετική": "différente",
+   "νησιά": "îles",
+   "σχεδόν": "presque",
+   "άδεια": "vides",
+   "βοσκούς": "bergers",
+   "χωριά": "villages",
+   "απλούς": "simples",
+   "δρόμοι": "routes",
+   "τρένα": "trains",
+   "κράτος": "État",
+   "αγόρασε": "a acheté",
+   "θα μείνει": "restera",
+   "ανοιχτή": "ouverte",
+   "μέχρι": "jusqu'à",
+   "κλειστό": "fermé"
+  },
+  "lemma": {
+   "άνοιξε": "ανοίγω",
+   "βλέπουμε": "βλέπω",
+   "τράβηξε": "τραβάω",
+   "ήρθε": "έρχομαι",
+   "Ήθελε": "θέλω",
+   "ταξίδεψε": "ταξιδεύω",
+   "έφτασε": "φτάνω",
+   "δείχνουν": "δείχνω",
+   "αγόρασε": "αγοράζω",
+   "θα μείνει": "μένω"
+  },
+  "examples": {
+   "άνοιξε": [
+    [
+     "Ο φούρνος άνοιξε στις επτά.",
+     "The bakery opened at seven.",
+     "La boulangerie a ouvert à sept heures."
+    ],
+    [
+     "Κάθε πρωί ανοίγω το παράθυρο.",
+     "Every morning I open the window.",
+     "Chaque matin, j'ouvre la fenêtre."
+    ]
+   ],
+   "έκθεση": [
+    [
+     "Η έκθεση είναι δωρεάν σήμερα.",
+     "The exhibition is free today.",
+     "L'exposition est gratuite aujourd'hui."
+    ],
+    [
+     "Πάμε σε μια έκθεση το Σάββατο;",
+     "Shall we go to an exhibition on Saturday?",
+     "On va voir une expo samedi ?"
+    ]
+   ],
+   "λιμάνι": [
+    [
+     "Περιμένω τη Μαρία στο λιμάνι.",
+     "I'm waiting for Maria at the port.",
+     "J'attends Maria au port."
+    ],
+    [
+     "Στο λιμάνι έχει πολύ κόσμο σήμερα.",
+     "The port is very busy today.",
+     "Il y a beaucoup de monde au port aujourd'hui."
+    ]
+   ],
+   "βλέπουμε": [
+    [
+     "Απόψε βλέπουμε μια ταινία.",
+     "Tonight we're watching a film.",
+     "Ce soir, on regarde un film."
+    ],
+    [
+     "Δεν βλέπω καλά χωρίς γυαλιά.",
+     "I can't see well without glasses.",
+     "Je ne vois pas bien sans lunettes."
+    ]
+   ],
+   "τράβηξε": [
+    [
+     "Ποιος τράβηξε αυτή τη φωτογραφία;",
+     "Who took this photo?",
+     "Qui a pris cette photo ?"
+    ],
+    [
+     "Πάντα τραβάω φωτογραφίες στις διακοπές.",
+     "I always take photos on holiday.",
+     "Je prends toujours des photos en vacances."
+    ]
+   ],
+   "ήρθε": [
+    [
+     "Ο φίλος μου ήρθε από το Παρίσι.",
+     "My friend came from Paris.",
+     "Mon ami est venu de Paris."
+    ],
+    [
+     "Περίμενε λίγο, έρχομαι αμέσως!",
+     "Wait a moment, I'm coming right away!",
+     "Attends un peu, j'arrive tout de suite !"
+    ]
+   ],
+   "Ήθελε": [
+    [
+     "Ήθελε ένα ζεστό τσάι με μέλι.",
+     "She wanted a hot tea with honey.",
+     "Elle voulait un thé chaud avec du miel."
+    ],
+    [
+     "Σήμερα θέλω έναν καφέ με γάλα.",
+     "Today I want a coffee with milk.",
+     "Aujourd'hui, je veux un café au lait."
+    ]
+   ],
+   "ταξίδεψε": [
+    [
+     "Η γιαγιά ταξίδεψε με το τρένο.",
+     "Grandma travelled by train.",
+     "Mamie a voyagé en train."
+    ],
+    [
+     "Το καλοκαίρι ταξιδεύω στα νησιά.",
+     "In summer I travel to the islands.",
+     "L'été, je voyage dans les îles."
+    ]
+   ],
+   "μικρό": [
+    [
+     "Το διαμέρισμα είναι μικρό αλλά ωραίο.",
+     "The flat is small but nice.",
+     "L'appartement est petit mais joli."
+    ],
+    [
+     "Θέλω ένα μικρό νερό, παρακαλώ.",
+     "I'd like a small bottle of water, please.",
+     "Je voudrais une petite bouteille d'eau, s'il vous plaît."
+    ]
+   ],
+   "καράβι": [
+    [
+     "Το καράβι για τη Νάξο αργεί.",
+     "The boat to Naxos is late.",
+     "Le bateau pour Naxos est en retard."
+    ],
+    [
+     "Παίρνουμε το καράβι στις οκτώ.",
+     "We're taking the boat at eight.",
+     "On prend le bateau à huit heures."
+    ]
+   ],
+   "έφτασε": [
+    [
+     "Το λεωφορείο έφτασε με καθυστέρηση.",
+     "The bus arrived late.",
+     "Le bus est arrivé en retard."
+    ],
+    [
+     "Σε πέντε λεπτά φτάνω στο σπίτι.",
+     "I'll be home in five minutes.",
+     "J'arrive à la maison dans cinq minutes."
+    ]
+   ],
+   "δείχνουν": [
+    [
+     "Οι πινακίδες δείχνουν τον δρόμο.",
+     "The signs show the way.",
+     "Les panneaux indiquent le chemin."
+    ],
+    [
+     "Σου δείχνω το καινούργιο μου σπίτι.",
+     "I'm showing you my new house.",
+     "Je te montre ma nouvelle maison."
+    ]
+   ],
+   "διαφορετική": [
+    [
+     "Η Αθήνα είναι πολύ διαφορετική τη νύχτα.",
+     "Athens is very different at night.",
+     "Athènes est très différente la nuit."
+    ],
+    [
+     "Θέλω μια διαφορετική μπλούζα.",
+     "I want a different top.",
+     "Je veux un haut différent."
+    ]
+   ],
+   "νησιά": [
+    [
+     "Τα νησιά είναι όμορφα τον Μάιο.",
+     "The islands are beautiful in May.",
+     "Les îles sont belles en mai."
+    ],
+    [
+     "Ποια νησιά σου αρέσουν πιο πολύ;",
+     "Which islands do you like best?",
+     "Quelles îles préfères-tu ?"
+    ]
+   ],
+   "άδεια": [
+    [
+     "Τα ράφια στο σούπερ μάρκετ είναι άδεια.",
+     "The shelves at the supermarket are empty.",
+     "Les rayons du supermarché sont vides."
+    ],
+    [
+     "Τα ποτήρια μας είναι ήδη άδεια!",
+     "Our glasses are already empty!",
+     "Nos verres sont déjà vides !"
+    ]
+   ],
+   "χωριά": [
+    [
+     "Τα χωριά της Κρήτης είναι ήσυχα.",
+     "Crete's villages are quiet.",
+     "Les villages de Crète sont calmes."
+    ],
+    [
+     "Το Πάσχα πάμε στα χωριά μας.",
+     "At Easter we go to our home villages.",
+     "À Pâques, on va dans nos villages."
+    ]
+   ],
+   "δρόμοι": [
+    [
+     "Οι δρόμοι είναι άδειοι τον Αύγουστο.",
+     "The roads are empty in August.",
+     "Les routes sont vides en août."
+    ],
+    [
+     "Οι δρόμοι εδώ είναι πολύ στενοί.",
+     "The roads here are very narrow.",
+     "Les routes ici sont très étroites."
+    ]
+   ],
+   "αγόρασε": [
+    [
+     "Η μαμά αγόρασε φρέσκο ψωμί.",
+     "Mum bought fresh bread.",
+     "Maman a acheté du pain frais."
+    ],
+    [
+     "Κάθε Σάββατο αγοράζω φρούτα στη λαϊκή.",
+     "Every Saturday I buy fruit at the street market.",
+     "Chaque samedi, j'achète des fruits au marché."
+    ]
+   ],
+   "θα μείνει": [
+    [
+     "Ο Νίκος θα μείνει σπίτι απόψε.",
+     "Nikos will stay home tonight.",
+     "Nikos restera à la maison ce soir."
+    ],
+    [
+     "Απόψε μένω σπίτι με τα παιδιά.",
+     "Tonight I'm staying home with the kids.",
+     "Ce soir, je reste à la maison avec les enfants."
+    ]
+   ],
+   "κλειστό": [
+    [
+     "Το φαρμακείο είναι κλειστό την Κυριακή.",
+     "The pharmacy is closed on Sundays.",
+     "La pharmacie est fermée le dimanche."
+    ],
+    [
+     "Το μαγαζί είναι κλειστό για διακοπές.",
+     "The shop is closed for the holidays.",
+     "Le magasin est fermé pour les vacances."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "έφτασε",
+    "gr": "φτάνω",
+    "en": "to arrive, to reach",
+    "fr": "arriver"
+   },
+   {
+    "word": "καράβι",
+    "gr": "καράβι",
+    "en": "boat",
+    "fr": "bateau"
+   },
+   {
+    "word": "δείχνουν",
+    "gr": "δείχνω",
+    "en": "to show",
+    "fr": "montrer"
+   },
+   {
+    "word": "αγόρασε",
+    "gr": "αγοράζω",
+    "en": "to buy",
+    "fr": "acheter"
+   },
+   {
+    "word": "χωριά",
+    "gr": "χωριά",
+    "en": "villages",
+    "fr": "villages"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πού είναι η νέα έκθεση;",
+    "choices": [
+     "Στο λιμάνι",
+     "Στο αεροδρόμιο",
+     "Σε ένα σούπερ μάρκετ"
+    ],
+    "quote": "Είναι στο λιμάνι, στο Μουσείο Φωτογραφίας.",
+    "quote_en": "It is at the port, in the Museum of Photography."
+   },
+   {
+    "q": "Πότε ήρθε ο Μπουασονά στην Ελλάδα;",
+    "choices": [
+     "Το 1903",
+     "Το 2025",
+     "Το 1503"
+    ],
+    "quote": "Ο Μπουασονά ήρθε στην Ελλάδα το 1903.",
+    "quote_en": "Boissonnas came to Greece in 1903."
+   },
+   {
+    "q": "Ποια μέρα είναι κλειστό το μουσείο;",
+    "choices": [
+     "Τη Δευτέρα",
+     "Κάθε μέρα",
+     "Μόνο το 1903"
+    ],
+    "quote": "Τη Δευτέρα το μουσείο είναι κλειστό.",
+    "quote_en": "On Mondays the museum is closed."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Ο Μπουασονά πήγε στους Δελφούς;",
+    "q_en": "Did Boissonnas go to Delphi?",
+    "answer": "yes",
+    "quote": "Πήγε στους Δελφούς, στα Μετέωρα και στην Ακρόπολη.",
+    "quote_en": "He went to Delphi, to Meteora and to the Acropolis."
+   },
+   {
+    "q": "Τα νησιά είναι γεμάτα κόσμο;",
+    "q_en": "Are the islands full of people?",
+    "answer": "no",
+    "quote": "Τα νησιά είναι σχεδόν άδεια.",
+    "quote_en": "The islands are almost empty."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Παλιές φωτογραφίες της Ελλάδας",
+    "title_fr": "De vieilles photos de la Grèce",
+    "title_en": "Old photos of Greece",
+    "paragraphs": [
+     "Στη **Θεσσαλονίκη** (Thessaloniki) έχει μια **νέα** (new) **έκθεση** (exhibition). Είναι σε ένα **μουσείο** (museum) στο **λιμάνι** (port). Εκεί **βλέπεις** (you see) **πάνω από** (more than) 150 **φωτογραφίες** (photos). Είναι πολύ **παλιές** (old).",
+     "Τις **τράβηξε** (took) ο Φρεντ Μπουασονά. **Ήταν** (he was) **φωτογράφος** (photographer) από την **Ελβετία** (Switzerland). **Ήρθε** (he came) στην Ελλάδα το 1903. Μετά ήρθε **ξανά** (again), δύο **φορές** (times).",
+     "**Πήγε** (he went) στα **βουνά** (mountains) και στα **νησιά** (islands). **Ταξίδεψε** (he travelled) με ένα **μικρό** (small) **καράβι** (boat). **Είδε** (he saw) τους **Δελφούς** (Delphi) και την Κρήτη. **Ανέβηκε** (he went up) και στην Ακρόπολη.",
+     "Στις φωτογραφίες τα νησιά είναι **ήσυχα** (quiet). Είναι **σχεδόν** (almost) **άδεια** (empty). Βλέπουμε **βοσκούς** (shepherds) στο βουνό. Δεν έχει πολλούς δρόμους. Η **ζωή** (life) είναι **απλή** (simple).",
+     "Το 2004 το ελληνικό κράτος αγόρασε τις φωτογραφίες του. Η έκθεση **θα μείνει** (will stay) **ανοιχτή** (open) ως τον **Απρίλιο** (April). Τη **Δευτέρα** (Monday) το μουσείο είναι **κλειστό** (closed)."
+    ],
+    "paragraphs_en": [
+     "There is a new exhibition in Thessaloniki. It is in a museum at the port. There you see more than 150 photos. They are very old.",
+     "They were taken by Fred Boissonnas. He was a photographer from Switzerland. He came to Greece in 1903. Then he came again, two times.",
+     "He went to the mountains and to the islands. He travelled with a small boat. He saw Delphi and Crete. He also went up to the Acropolis.",
+     "In the photos the islands are quiet. They are almost empty. We see shepherds on the mountain. There are not many roads. Life is simple.",
+     "In 2004 the Greek state bought his photos. The exhibition will stay open until April. On Mondays the museum is closed."
+    ],
+    "fr": {
+     "Θεσσαλονίκη": "Thessalonique",
+     "νέα": "nouvelle",
+     "έκθεση": "exposition",
+     "μουσείο": "musée",
+     "λιμάνι": "port",
+     "βλέπεις": "tu vois",
+     "πάνω από": "plus de",
+     "φωτογραφίες": "photos",
+     "παλιές": "vieilles",
+     "τράβηξε": "a pris",
+     "Ήταν": "il était",
+     "φωτογράφος": "photographe",
+     "Ελβετία": "Suisse",
+     "Ήρθε": "il est venu",
+     "ξανά": "de nouveau",
+     "φορές": "fois",
+     "Πήγε": "il est allé",
+     "βουνά": "montagnes",
+     "νησιά": "îles",
+     "Ταξίδεψε": "il a voyagé",
+     "μικρό": "petit",
+     "καράβι": "bateau",
+     "Είδε": "il a vu",
+     "Δελφούς": "Delphes",
+     "Ανέβηκε": "il est monté",
+     "ήσυχα": "calmes",
+     "σχεδόν": "presque",
+     "άδεια": "vides",
+     "βοσκούς": "bergers",
+     "ζωή": "vie",
+     "απλή": "simple",
+     "θα μείνει": "restera",
+     "ανοιχτή": "ouverte",
+     "Απρίλιο": "avril",
+     "Δευτέρα": "lundi",
+     "κλειστό": "fermé"
+    },
+    "lemma": {
+     "βλέπεις": "βλέπω",
+     "τράβηξε": "τραβάω",
+     "Ήρθε": "έρχομαι",
+     "Ταξίδεψε": "ταξιδεύω",
+     "Είδε": "βλέπω",
+     "θα μείνει": "μένω"
+    },
+    "examples": {
+     "έκθεση": [
+      [
+       "Η έκθεση ανοίγει στις δέκα.",
+       "The exhibition opens at ten.",
+       "L'exposition ouvre à dix heures."
+      ],
+      [
+       "Η έκθεση έχει ωραίους πίνακες.",
+       "The exhibition has lovely paintings.",
+       "L'exposition a de beaux tableaux."
+      ]
+     ],
+     "μουσείο": [
+      [
+       "Το μουσείο είναι κοντά στο σπίτι μου.",
+       "The museum is near my house.",
+       "Le musée est près de chez moi."
+      ],
+      [
+       "Πάμε στο μουσείο με τα παιδιά.",
+       "Let's go to the museum with the kids.",
+       "Allons au musée avec les enfants."
+      ]
+     ],
+     "λιμάνι": [
+      [
+       "Περιμένω τη Μαρία στο λιμάνι.",
+       "I'm waiting for Maria at the port.",
+       "J'attends Maria au port."
+      ],
+      [
+       "Στο λιμάνι έχει πολύ κόσμο σήμερα.",
+       "The port is very busy today.",
+       "Il y a beaucoup de monde au port aujourd'hui."
+      ]
+     ],
+     "βλέπεις": [
+      [
+       "Από εδώ βλέπεις τη θάλασσα.",
+       "From here you can see the sea.",
+       "D'ici, on voit la mer."
+      ],
+      [
+       "Δεν βλέπω καλά χωρίς γυαλιά.",
+       "I can't see well without glasses.",
+       "Je ne vois pas bien sans lunettes."
+      ]
+     ],
+     "παλιές": [
+      [
+       "Έχω παλιές φωτογραφίες της γιαγιάς.",
+       "I have old photos of my grandma.",
+       "J'ai de vieilles photos de ma grand-mère."
+      ],
+      [
+       "Οι παλιές πόρτες είναι πολύ όμορφες.",
+       "The old doors are very beautiful.",
+       "Les vieilles portes sont très belles."
+      ]
+     ],
+     "τράβηξε": [
+      [
+       "Ποιος τράβηξε αυτή τη φωτογραφία;",
+       "Who took this photo?",
+       "Qui a pris cette photo ?"
+      ],
+      [
+       "Πάντα τραβάω φωτογραφίες στις διακοπές.",
+       "I always take photos on holiday.",
+       "Je prends toujours des photos en vacances."
+      ]
+     ],
+     "Ήρθε": [
+      [
+       "Ήρθε κιόλας ο ταχυδρόμος;",
+       "Has the postman come already?",
+       "Le facteur est déjà passé ?"
+      ],
+      [
+       "Περίμενε λίγο, έρχομαι αμέσως!",
+       "Wait a moment, I'm coming right away!",
+       "Attends un peu, j'arrive tout de suite !"
+      ]
+     ],
+     "ξανά": [
+      [
+       "Θα έρθω ξανά την Παρασκευή.",
+       "I'll come again on Friday.",
+       "Je reviendrai vendredi."
+      ],
+      [
+       "Πες το ξανά, δεν άκουσα.",
+       "Say it again, I didn't hear.",
+       "Redis-le, je n'ai pas entendu."
+      ]
+     ],
+     "βουνά": [
+      [
+       "Τον χειμώνα τα βουνά έχουν χιόνι.",
+       "In winter there is snow on the mountains.",
+       "En hiver, il y a de la neige sur les montagnes."
+      ],
+      [
+       "Μου αρέσουν πολύ τα βουνά.",
+       "I really like the mountains.",
+       "J'aime beaucoup la montagne."
+      ]
+     ],
+     "νησιά": [
+      [
+       "Τα νησιά είναι όμορφα τον Μάιο.",
+       "The islands are beautiful in May.",
+       "Les îles sont belles en mai."
+      ],
+      [
+       "Ποια νησιά σου αρέσουν πιο πολύ;",
+       "Which islands do you like best?",
+       "Quelles îles préfères-tu ?"
+      ]
+     ],
+     "Ταξίδεψε": [
+      [
+       "Ταξίδεψε με το τρένο ως τη Λάρισα.",
+       "She travelled by train to Larissa.",
+       "Elle est allée en train jusqu'à Larissa."
+      ],
+      [
+       "Το καλοκαίρι ταξιδεύω στα νησιά.",
+       "In summer I travel to the islands.",
+       "L'été, je voyage dans les îles."
+      ]
+     ],
+     "μικρό": [
+      [
+       "Το διαμέρισμα είναι μικρό αλλά ωραίο.",
+       "The flat is small but nice.",
+       "L'appartement est petit mais joli."
+      ],
+      [
+       "Θέλω ένα μικρό νερό, παρακαλώ.",
+       "I'd like a small bottle of water, please.",
+       "Je voudrais une petite bouteille d'eau, s'il vous plaît."
+      ]
+     ],
+     "καράβι": [
+      [
+       "Το καράβι για τη Νάξο αργεί.",
+       "The boat to Naxos is late.",
+       "Le bateau pour Naxos est en retard."
+      ],
+      [
+       "Παίρνουμε το καράβι στις οκτώ.",
+       "We're taking the boat at eight.",
+       "On prend le bateau à huit heures."
+      ]
+     ],
+     "Είδε": [
+      [
+       "Είδε τη Μαρία στο σούπερ μάρκετ.",
+       "He saw Maria at the supermarket.",
+       "Il a vu Maria au supermarché."
+      ],
+      [
+       "Κάθε μέρα βλέπω τον γείτονα στο ασανσέρ.",
+       "Every day I see my neighbour in the lift.",
+       "Chaque jour, je vois mon voisin dans l'ascenseur."
+      ]
+     ],
+     "ήσυχα": [
+      [
+       "Τα βράδια εδώ είναι ήσυχα.",
+       "The evenings here are quiet.",
+       "Les soirées ici sont calmes."
+      ],
+      [
+       "Τα χωριά τον χειμώνα είναι ήσυχα.",
+       "Villages are quiet in winter.",
+       "Les villages sont calmes en hiver."
+      ]
+     ],
+     "άδεια": [
+      [
+       "Τα ράφια στο σούπερ μάρκετ είναι άδεια.",
+       "The shelves at the supermarket are empty.",
+       "Les rayons du supermarché sont vides."
+      ],
+      [
+       "Τα ποτήρια μας είναι ήδη άδεια!",
+       "Our glasses are already empty!",
+       "Nos verres sont déjà vides !"
+      ]
+     ],
+     "ζωή": [
+      [
+       "Η ζωή στην Αθήνα είναι ακριβή.",
+       "Life in Athens is expensive.",
+       "La vie à Athènes est chère."
+      ],
+      [
+       "Η ζωή στο χωριό είναι πιο ήρεμη.",
+       "Life in the village is calmer.",
+       "La vie au village est plus calme."
+      ]
+     ],
+     "θα μείνει": [
+      [
+       "Ο Νίκος θα μείνει σπίτι απόψε.",
+       "Nikos will stay home tonight.",
+       "Nikos restera à la maison ce soir."
+      ],
+      [
+       "Απόψε μένω σπίτι με τα παιδιά.",
+       "Tonight I'm staying home with the kids.",
+       "Ce soir, je reste à la maison avec les enfants."
+      ]
+     ],
+     "Δευτέρα": [
+      [
+       "Τη Δευτέρα αρχίζει το σχολείο.",
+       "School starts on Monday.",
+       "L'école commence lundi."
+      ],
+      [
+       "Η λαϊκή είναι κάθε Δευτέρα.",
+       "The street market is every Monday.",
+       "Le marché a lieu tous les lundis."
+      ]
+     ],
+     "κλειστό": [
+      [
+       "Το φαρμακείο είναι κλειστό την Κυριακή.",
+       "The pharmacy is closed on Sundays.",
+       "La pharmacie est fermée le dimanche."
+      ],
+      [
+       "Το μαγαζί είναι κλειστό για διακοπές.",
+       "The shop is closed for the holidays.",
+       "Le magasin est fermé pour les vacances."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "Ταξίδεψε",
+      "gr": "ταξιδεύω",
+      "en": "to travel",
+      "fr": "voyager"
+     },
+     {
+      "word": "καράβι",
+      "gr": "καράβι",
+      "en": "boat",
+      "fr": "bateau"
+     },
+     {
+      "word": "Ήρθε",
+      "gr": "έρχομαι",
+      "en": "to come",
+      "fr": "venir"
+     },
+     {
+      "word": "τράβηξε",
+      "gr": "τραβάω",
+      "en": "to take (a photo), to pull",
+      "fr": "prendre (une photo), tirer"
+     },
+     {
+      "word": "βουνά",
+      "gr": "βουνά",
+      "en": "mountains",
+      "fr": "montagnes"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πού είναι η έκθεση;",
+      "choices": [
+       "Στο λιμάνι",
+       "Σε έναν φούρνο",
+       "Στο φεγγάρι"
+      ],
+      "quote": "Είναι σε ένα μουσείο στο λιμάνι.",
+      "quote_en": "It is in a museum at the port."
+     },
+     {
+      "q": "Από πού ήταν ο Φρεντ Μπουασονά;",
+      "choices": [
+       "Από την Ελβετία",
+       "Από τον Άρη",
+       "Από την κουζίνα"
+      ],
+      "quote": "Ήταν φωτογράφος από την Ελβετία.",
+      "quote_en": "He was a photographer from Switzerland."
+     },
+     {
+      "q": "Με τι ταξίδεψε;",
+      "choices": [
+       "Με ένα μικρό καράβι",
+       "Με ένα πατίνι",
+       "Με ένα διαστημόπλοιο"
+      ],
+      "quote": "Ταξίδεψε με ένα μικρό καράβι.",
+      "quote_en": "He travelled with a small boat."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Το μουσείο είναι ανοιχτό τη Δευτέρα;",
+      "q_en": "Is the museum open on Mondays?",
+      "answer": "no",
+      "quote": "Τη Δευτέρα το μουσείο είναι κλειστό.",
+      "quote_en": "On Mondays the museum is closed."
+     }
+    ]
+   },
+   "3": {
+    "title": "Φρεντ Μπουασονά: η Ελλάδα πριν από 120 χρόνια",
+    "title_fr": "Fred Boissonnas : la Grèce il y a 120 ans",
+    "title_en": "Fred Boissonnas: Greece 120 years ago",
+    "paragraphs": [
+     "Στη Θεσσαλονίκη **άνοιξε** (opened) μια μεγάλη **έκθεση** (exhibition) στις 19 Δεκεμβρίου. **Βρίσκεται** (it is located) στο Μουσείο Φωτογραφίας, στο **λιμάνι** (port) της πόλης. **Παρουσιάζει** (it presents) πάνω από 150 φωτογραφίες του Ελβετού Φρεντ Μπουασονά. Δίπλα τους υπάρχουν τα **πολυτελή** (luxurious) του άλμπουμ και παλιά **γράμματα** (letters).",
+     "Ο Μπουασονά ήρθε **για πρώτη φορά** (for the first time) στην Ελλάδα το 1903. Ένας Σκωτσέζος **λόρδος** (lord) του **ζήτησε** (asked) να φωτογραφίσει τον Παρνασσό. **Επέστρεψε** (he returned) το 1908 και πήγε στους Δελφούς και στα Μετέωρα. Το 1911 **γύρισε** (went around) τις Κυκλάδες με ένα μικρό **ιστιοφόρο** (sailing boat).",
+     "Οι **εικόνες** (pictures) του **δείχνουν** (show) μια χώρα που **μοιάζει** (seems) σχεδόν **φανταστική** (imaginary). Τα νησιά είναι σχεδόν **ανέγγιχτα** (untouched) και οι δρόμοι είναι **λίγοι** (few). Τον **ενδιέφεραν** (interested him) οι **απλοί** (ordinary) άνθρωποι, όπως οι **βοσκοί** (shepherds). Το 1919 ο Βενιζέλος του ζήτησε μια έκθεση στο Παρίσι. Την είδαν περίπου 40.000 **επισκέπτες** (visitors).",
+     "Το 2004 το **υπουργείο** (ministry) Πολιτισμού **αγόρασε** (bought) το ελληνικό **αρχείο** (archive) του. **Περιέχει** (it contains) 11.372 φωτογραφίες, που σήμερα **φυλάει** (keeps) το μουσείο. Η έκθεση **θα διαρκέσει** (will last) **μέχρι** (until) τις 25 Απριλίου."
+    ],
+    "paragraphs_en": [
+     "A big exhibition opened in Thessaloniki on 19 December. It is in the Museum of Photography, at the city's port. It presents more than 150 photos by the Swiss photographer Fred Boissonnas. Next to them are his luxurious albums and old letters.",
+     "Boissonnas came to Greece for the first time in 1903. A Scottish lord asked him to photograph Mount Parnassus. He returned in 1908 and went to Delphi and Meteora. In 1911 he sailed around the Cyclades in a small sailing boat.",
+     "His pictures show a country that seems almost imaginary. The islands are almost untouched and there are few roads. He was interested in ordinary people, like shepherds. In 1919 Venizelos asked him for an exhibition in Paris. About 40,000 visitors saw it.",
+     "In 2004 the Ministry of Culture bought his Greek archive. It contains 11,372 photos, which the museum keeps today. The exhibition will last until 25 April."
+    ],
+    "fr": {
+     "άνοιξε": "a ouvert",
+     "έκθεση": "exposition",
+     "Βρίσκεται": "elle se trouve",
+     "λιμάνι": "port",
+     "Παρουσιάζει": "elle présente",
+     "πολυτελή": "luxueux",
+     "γράμματα": "lettres",
+     "για πρώτη φορά": "pour la première fois",
+     "λόρδος": "lord",
+     "ζήτησε": "a demandé",
+     "Επέστρεψε": "il est revenu",
+     "γύρισε": "a fait le tour de",
+     "ιστιοφόρο": "voilier",
+     "εικόνες": "images",
+     "δείχνουν": "montrent",
+     "μοιάζει": "semble",
+     "φανταστική": "imaginaire",
+     "ανέγγιχτα": "intactes",
+     "λίγοι": "peu nombreux",
+     "ενδιέφεραν": "intéressaient",
+     "απλοί": "simples",
+     "βοσκοί": "bergers",
+     "επισκέπτες": "visiteurs",
+     "υπουργείο": "ministère",
+     "αγόρασε": "a acheté",
+     "αρχείο": "archives",
+     "Περιέχει": "il contient",
+     "φυλάει": "garde",
+     "θα διαρκέσει": "durera",
+     "μέχρι": "jusqu'à"
+    },
+    "lemma": {
+     "άνοιξε": "ανοίγω",
+     "Βρίσκεται": "βρίσκομαι",
+     "Παρουσιάζει": "παρουσιάζω",
+     "ζήτησε": "ζητάω",
+     "Επέστρεψε": "επιστρέφω",
+     "δείχνουν": "δείχνω",
+     "μοιάζει": "μοιάζω",
+     "αγόρασε": "αγοράζω",
+     "φυλάει": "φυλάω"
+    },
+    "examples": {
+     "άνοιξε": [
+      [
+       "Ο φούρνος άνοιξε στις επτά.",
+       "The bakery opened at seven.",
+       "La boulangerie a ouvert à sept heures."
+      ],
+      [
+       "Κάθε πρωί ανοίγω το παράθυρο.",
+       "Every morning I open the window.",
+       "Chaque matin, j'ouvre la fenêtre."
+      ]
+     ],
+     "έκθεση": [
+      [
+       "Η έκθεση είναι δωρεάν σήμερα.",
+       "The exhibition is free today.",
+       "L'exposition est gratuite aujourd'hui."
+      ],
+      [
+       "Πάμε σε μια έκθεση το Σάββατο;",
+       "Shall we go to an exhibition on Saturday?",
+       "On va voir une expo samedi ?"
+      ]
+     ],
+     "Βρίσκεται": [
+      [
+       "Βρίσκεται κοντά στο μετρό;",
+       "Is it near the metro?",
+       "C'est près du métro ?"
+      ],
+      [
+       "Τώρα βρίσκομαι στη δουλειά, σε παίρνω μετά.",
+       "I'm at work now, I'll call you later.",
+       "Là, je suis au travail, je te rappelle après."
+      ]
+     ],
+     "λιμάνι": [
+      [
+       "Περιμένω τη Μαρία στο λιμάνι.",
+       "I'm waiting for Maria at the port.",
+       "J'attends Maria au port."
+      ],
+      [
+       "Στο λιμάνι έχει πολύ κόσμο σήμερα.",
+       "The port is very busy today.",
+       "Il y a beaucoup de monde au port aujourd'hui."
+      ]
+     ],
+     "Παρουσιάζει": [
+      [
+       "Παρουσιάζει τις ειδήσεις κάθε βράδυ.",
+       "She presents the news every evening.",
+       "Elle présente le journal tous les soirs."
+      ],
+      [
+       "Αύριο παρουσιάζω το σχέδιο στη δουλειά.",
+       "Tomorrow I'm presenting the plan at work.",
+       "Demain, je présente le projet au travail."
+      ]
+     ],
+     "γράμματα": [
+      [
+       "Η γιαγιά κρατάει όλα τα γράμματα.",
+       "Grandma keeps all the letters.",
+       "Mamie garde toutes les lettres."
+      ],
+      [
+       "Δεν γράφουμε πια γράμματα με το χέρι.",
+       "We don't write letters by hand anymore.",
+       "On n'écrit plus de lettres à la main."
+      ]
+     ],
+     "ζήτησε": [
+      [
+       "Ο Γιάννης ζήτησε τον λογαριασμό.",
+       "Giannis asked for the bill.",
+       "Giannis a demandé l'addition."
+      ],
+      [
+       "Στην ταβέρνα πάντα ζητάω χωριάτικη.",
+       "At the taverna I always ask for a Greek salad.",
+       "À la taverne, je demande toujours une salade grecque."
+      ]
+     ],
+     "Επέστρεψε": [
+      [
+       "Επέστρεψε από τη Γερμανία μετά από χρόνια.",
+       "He came back from Germany after many years.",
+       "Il est revenu d'Allemagne après des années."
+      ],
+      [
+       "Κάθε βράδυ επιστρέφω σπίτι με το μετρό.",
+       "Every evening I go back home by metro.",
+       "Chaque soir, je rentre chez moi en métro."
+      ]
+     ],
+     "εικόνες": [
+      [
+       "Οι εικόνες στο βιβλίο είναι πολύχρωμες.",
+       "The pictures in the book are colourful.",
+       "Les images du livre sont colorées."
+      ],
+      [
+       "Το παιδί κοιτάζει τις εικόνες στο παραμύθι.",
+       "The child is looking at the pictures in the storybook.",
+       "L'enfant regarde les images du livre de contes."
+      ]
+     ],
+     "δείχνουν": [
+      [
+       "Οι πινακίδες δείχνουν τον δρόμο.",
+       "The signs show the way.",
+       "Les panneaux indiquent le chemin."
+      ],
+      [
+       "Σου δείχνω το καινούργιο μου σπίτι.",
+       "I'm showing you my new house.",
+       "Je te montre ma nouvelle maison."
+      ]
+     ],
+     "μοιάζει": [
+      [
+       "Το σπίτι μοιάζει άδειο απόψε.",
+       "The house seems empty tonight.",
+       "La maison a l'air vide ce soir."
+      ],
+      [
+       "Με αυτό το παλτό μοιάζω πιο ψηλός.",
+       "In this coat I look taller.",
+       "Avec ce manteau, j'ai l'air plus grand."
+      ]
+     ],
+     "φανταστική": [
+      [
+       "Είναι μια φανταστική ιστορία, όχι αληθινή.",
+       "It's a made-up story, not a true one.",
+       "C'est une histoire imaginaire, pas une vraie."
+      ],
+      [
+       "Η χώρα στο παραμύθι είναι φανταστική.",
+       "The country in the fairy tale is imaginary.",
+       "Le pays du conte est imaginaire."
+      ]
+     ],
+     "λίγοι": [
+      [
+       "Σήμερα στο γραφείο είμαστε λίγοι.",
+       "There are only a few of us at the office today.",
+       "Aujourd'hui, on est peu nombreux au bureau."
+      ],
+      [
+       "Στο λεωφορείο ήταν λίγοι επιβάτες.",
+       "There were few passengers on the bus.",
+       "Il y avait peu de passagers dans le bus."
+      ]
+     ],
+     "απλοί": [
+      [
+       "Είναι απλοί άνθρωποι, πολύ ζεστοί.",
+       "They're ordinary people, very warm.",
+       "Ce sont des gens simples, très chaleureux."
+      ],
+      [
+       "Οι γείτονές μας είναι απλοί και καλοί.",
+       "Our neighbours are simple, kind people.",
+       "Nos voisins sont simples et gentils."
+      ]
+     ],
+     "βοσκοί": [
+      [
+       "Οι βοσκοί ζουν στο βουνό το καλοκαίρι.",
+       "Shepherds live on the mountain in summer.",
+       "Les bergers vivent dans la montagne en été."
+      ],
+      [
+       "Στο χωριό μας έχουν μείνει λίγοι βοσκοί.",
+       "Only a few shepherds are left in our village.",
+       "Il reste peu de bergers dans notre village."
+      ]
+     ],
+     "επισκέπτες": [
+      [
+       "Το μουσείο έχει πολλούς επισκέπτες.",
+       "The museum has many visitors.",
+       "Le musée a beaucoup de visiteurs."
+      ],
+      [
+       "Οι επισκέπτες πληρώνουν πέντε ευρώ.",
+       "Visitors pay five euros.",
+       "Les visiteurs paient cinq euros."
+      ]
+     ],
+     "υπουργείο": [
+      [
+       "Το υπουργείο είναι κλειστό σήμερα.",
+       "The ministry is closed today.",
+       "Le ministère est fermé aujourd'hui."
+      ],
+      [
+       "Η αδερφή μου δουλεύει σε υπουργείο.",
+       "My sister works at a ministry.",
+       "Ma sœur travaille dans un ministère."
+      ]
+     ],
+     "αγόρασε": [
+      [
+       "Η μαμά αγόρασε φρέσκο ψωμί.",
+       "Mum bought fresh bread.",
+       "Maman a acheté du pain frais."
+      ],
+      [
+       "Κάθε Σάββατο αγοράζω φρούτα στη λαϊκή.",
+       "Every Saturday I buy fruit at the street market.",
+       "Chaque samedi, j'achète des fruits au marché."
+      ]
+     ],
+     "αρχείο": [
+      [
+       "Η εφημερίδα έχει μεγάλο αρχείο φωτογραφιών.",
+       "The newspaper has a big photo archive.",
+       "Le journal a de grandes archives photo."
+      ],
+      [
+       "Στο αρχείο της πόλης υπάρχουν παλιοί χάρτες.",
+       "The city archive has old maps.",
+       "Les archives de la ville ont de vieilles cartes."
+      ]
+     ],
+     "φυλάει": [
+      [
+       "Η γιαγιά φυλάει τα κλειδιά στο συρτάρι.",
+       "Grandma keeps the keys in the drawer.",
+       "Mamie garde les clés dans le tiroir."
+      ],
+      [
+       "Πάντα φυλάω τις αποδείξεις μου.",
+       "I always keep my receipts.",
+       "Je garde toujours mes tickets de caisse."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "Επέστρεψε",
+      "gr": "επιστρέφω",
+      "en": "to return",
+      "fr": "revenir, rentrer"
+     },
+     {
+      "word": "φυλάει",
+      "gr": "φυλάω",
+      "en": "to keep",
+      "fr": "garder"
+     },
+     {
+      "word": "επισκέπτες",
+      "gr": "επισκέπτες",
+      "en": "visitors",
+      "fr": "visiteurs"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Γιατί ήρθε ο Μπουασονά το 1903;",
+      "choices": [
+       "Για να φωτογραφίσει τον Παρνασσό",
+       "Για να φωτογραφίσει την Ακρόπολη",
+       "Για να ζωγραφίσει τα νησιά"
+      ],
+      "quote": "Ένας Σκωτσέζος λόρδος του ζήτησε να φωτογραφίσει τον Παρνασσό.",
+      "quote_en": "A Scottish lord asked him to photograph Mount Parnassus."
+     },
+     {
+      "q": "Πώς γύρισε τις Κυκλάδες το 1911;",
+      "choices": [
+       "Με ένα μικρό ιστιοφόρο",
+       "Με ένα μεγάλο ατμόπλοιο",
+       "Με ένα αερόστατο"
+      ],
+      "quote": "Το 1911 γύρισε τις Κυκλάδες με ένα μικρό ιστιοφόρο.",
+      "quote_en": "In 1911 he sailed around the Cyclades in a small sailing boat."
+     },
+     {
+      "q": "Πόσοι είδαν την έκθεση στο Παρίσι;",
+      "choices": [
+       "Περίπου 40.000",
+       "Περίπου 4.000",
+       "Περίπου 400.000"
+      ],
+      "quote": "Την είδαν περίπου 40.000 επισκέπτες.",
+      "quote_en": "About 40,000 visitors saw it."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Ο Μπουασονά πήγε στα Μετέωρα;",
+      "q_en": "Did Boissonnas go to Meteora?",
+      "answer": "yes",
+      "quote": "Επέστρεψε το 1908 και πήγε στους Δελφούς και στα Μετέωρα.",
+      "quote_en": "He returned in 1908 and went to Delphi and Meteora."
+     },
+     {
+      "q": "Η έκθεση έχει μόνο δέκα φωτογραφίες;",
+      "q_en": "Does the exhibition have only ten photos?",
+      "answer": "no",
+      "quote": "Παρουσιάζει πάνω από 150 φωτογραφίες του Ελβετού Φρεντ Μπουασονά.",
+      "quote_en": "It presents more than 150 photos by the Swiss photographer Fred Boissonnas."
+     },
+     {
+      "q": "Το μουσείο φυλάει σήμερα το αρχείο;",
+      "q_en": "Does the museum keep the archive today?",
+      "answer": "yes",
+      "quote": "Περιέχει 11.372 φωτογραφίες, που σήμερα φυλάει το μουσείο.",
+      "quote_en": "It contains 11,372 photos, which the museum keeps today."
+     }
+    ]
+   }
+  }
  }
 ]
