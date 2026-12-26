@@ -4513,5 +4513,315 @@
    "quote": "Ils n'habitaient pas là.",
    "quote_en": "They did not live there."
   }
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Le chien qui a trouvé Lascaux (2/2)",
+  "title_en": "The dog who found Lascaux (2/2)",
+  "source": {
+   "name": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+  },
+  "paragraphs": [
+   "En septembre 1940, Marcel Ravidat **se promène** (is walking) près de Montignac, en Dordogne. Il est avec son **chien** (dog), Robot. Le chien **court** (runs) après un **lapin** (rabbit). Le lapin **disparaît** (disappears) dans un **trou** (hole), sous un **arbre** (tree) tombé.",
+   "Marcel **jette** (throws) des **pierres** (stones) dans le trou. Elles **tombent** (fall) longtemps. Quatre jours après, Marcel **revient** (comes back) avec trois **copains** (friends) : Georges, Simon et Jacques. Ils **apportent** (bring) une **lampe** (lamp) à **huile** (oil) et un **couteau** (knife). Ils **descendent** (go down) dans le trou. Sur les murs, ils **découvrent** (discover) des **peintures** (paintings) magnifiques !",
+   "Jacques **rentre** (comes home) à la maison plein de **poussière** (dust). Il **raconte** (tells) tout à ses parents. Ils **préviennent** (tell) un ancien **instituteur** (primary school teacher), Léon Laval. D'abord, il **croit** (thinks it is) à une **blague** (joke). Puis un ancien **élève** (pupil) lui **montre** (shows) des **dessins** (drawings) de la grotte.",
+   "Ensuite, un grand **savant** (scientist), Henri Breuil, vient voir la grotte. Pour lui, les peintures sont **vraies** (genuine). Les garçons **gardent** (guard) la grotte jour et **nuit** (night). Mais ils **font payer** (charge) l'**entrée** (entry) deux francs ! Le 27 décembre 1940, la grotte **devient** (becomes) un monument historique."
+  ],
+  "paragraphs_en": [
+   "In September 1940, Marcel Ravidat is out walking near Montignac, in the Dordogne. He is with his dog, Robot. The dog runs after a rabbit. The rabbit disappears into a hole, under a fallen tree.",
+   "Marcel throws stones into the hole. They fall for a long time. Four days later, Marcel comes back with three friends: Georges, Simon and Jacques. They bring an oil lamp and a knife. They go down into the hole. On the walls, they discover wonderful paintings!",
+   "Jacques comes home covered in dust. He tells his parents everything. They tell a former primary school teacher, Léon Laval. At first, he thinks it is a joke. Then a former pupil shows him drawings of the cave.",
+   "Next, a great scientist, Henri Breuil, comes to see the cave. For him, the paintings are genuine. The boys guard the cave day and night. But they charge two francs to get in! On 27 December 1940, the cave becomes a historic monument."
+  ],
+  "lemma": {
+   "se promène": "se promener",
+   "court": "courir",
+   "jette": "jeter",
+   "tombent": "tomber",
+   "revient": "revenir",
+   "apportent": "apporter",
+   "descendent": "descendre",
+   "découvrent": "découvrir",
+   "rentre": "rentrer",
+   "raconte": "raconter",
+   "croit": "croire",
+   "montre": "montrer",
+   "gardent": "garder",
+   "devient": "devenir"
+  },
+  "examples": {
+   "se promène": [
+    [
+     "Elle se promène dans le parc.",
+     "She's taking a walk in the park."
+    ],
+    [
+     "Je me promène avec mon chien.",
+     "I'm going for a walk with my dog."
+    ]
+   ],
+   "chien": [
+    [
+     "Mon chien dort sur le canapé.",
+     "My dog is sleeping on the sofa."
+    ],
+    [
+     "Le chien du voisin aboie.",
+     "The neighbour's dog is barking."
+    ]
+   ],
+   "court": [
+    [
+     "Il court pour attraper le bus.",
+     "He's running to catch the bus."
+    ],
+    [
+     "Je cours tous les matins.",
+     "I go running every morning."
+    ]
+   ],
+   "trou": [
+    [
+     "Il y a un trou dans ma chaussette.",
+     "There's a hole in my sock."
+    ],
+    [
+     "Attention au trou dans la rue !",
+     "Watch out for the hole in the street!"
+    ]
+   ],
+   "jette": [
+    [
+     "Il jette les papiers à la poubelle.",
+     "He throws the papers in the bin."
+    ],
+    [
+     "Je jette le vieux pain.",
+     "I'm throwing away the old bread."
+    ]
+   ],
+   "tombent": [
+    [
+     "Les feuilles tombent en automne.",
+     "The leaves fall in autumn."
+    ],
+    [
+     "Je tombe souvent dans l'escalier.",
+     "I often fall on the stairs."
+    ]
+   ],
+   "revient": [
+    [
+     "Mon frère revient ce soir.",
+     "My brother is coming back tonight."
+    ],
+    [
+     "Je reviens dans cinq minutes.",
+     "I'll be back in five minutes."
+    ]
+   ],
+   "apportent": [
+    [
+     "Les invités apportent du vin.",
+     "The guests are bringing some wine."
+    ],
+    [
+     "J'apporte un gâteau ce soir.",
+     "I'm bringing a cake tonight."
+    ]
+   ],
+   "couteau": [
+    [
+     "Passe-moi le couteau, s'il te plaît.",
+     "Pass me the knife, please."
+    ],
+    [
+     "Ce couteau ne coupe pas bien.",
+     "This knife doesn't cut well."
+    ]
+   ],
+   "descendent": [
+    [
+     "Les enfants descendent l'escalier.",
+     "The children are coming down the stairs."
+    ],
+    [
+     "Je descends du bus ici.",
+     "I'm getting off the bus here."
+    ]
+   ],
+   "découvrent": [
+    [
+     "Ils découvrent un petit restaurant.",
+     "They discover a little restaurant."
+    ],
+    [
+     "Je découvre la ville à vélo.",
+     "I'm discovering the city by bike."
+    ]
+   ],
+   "rentre": [
+    [
+     "Papa rentre tard ce soir.",
+     "Dad is coming home late tonight."
+    ],
+    [
+     "Je rentre à la maison à pied.",
+     "I'm walking home."
+    ]
+   ],
+   "poussière": [
+    [
+     "Il y a de la poussière sur l'étagère.",
+     "There's dust on the shelf."
+    ],
+    [
+     "Je fais la poussière dans le salon.",
+     "I'm dusting the living room."
+    ]
+   ],
+   "raconte": [
+    [
+     "Ma grand-mère raconte une histoire.",
+     "My grandmother is telling a story."
+    ],
+    [
+     "Je te raconte ma journée.",
+     "I'll tell you about my day."
+    ]
+   ],
+   "croit": [
+    [
+     "Mon fils croit au père Noël.",
+     "My son believes in Father Christmas."
+    ],
+    [
+     "Je crois qu'il va pleuvoir.",
+     "I think it's going to rain."
+    ]
+   ],
+   "blague": [
+    [
+     "Il raconte toujours la même blague.",
+     "He always tells the same joke."
+    ],
+    [
+     "C'est une blague ou c'est vrai ?",
+     "Is that a joke or is it true?"
+    ]
+   ],
+   "montre": [
+    [
+     "Elle montre ses photos de vacances.",
+     "She's showing her holiday photos."
+    ],
+    [
+     "Je te montre le chemin.",
+     "I'll show you the way."
+    ]
+   ],
+   "gardent": [
+    [
+     "Deux chiens gardent la maison.",
+     "Two dogs guard the house."
+    ],
+    [
+     "Je garde le chat de ma voisine.",
+     "I'm looking after my neighbour's cat."
+    ]
+   ],
+   "entrée": [
+    [
+     "L'entrée du musée est gratuite.",
+     "Entry to the museum is free."
+    ],
+    [
+     "On paie l'entrée à la caisse.",
+     "You pay for entry at the ticket desk."
+    ]
+   ],
+   "devient": [
+    [
+     "Le café devient froid.",
+     "The coffee is getting cold."
+    ],
+    [
+     "Je deviens fou avec ce bruit !",
+     "I'm going mad with this noise!"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "couteau",
+    "gr": "couteau",
+    "en": "knife",
+    "fr": ""
+   },
+   {
+    "word": "poussière",
+    "gr": "poussière",
+    "en": "dust",
+    "fr": ""
+   },
+   {
+    "word": "jette",
+    "gr": "jeter",
+    "en": "to throw",
+    "fr": ""
+   },
+   {
+    "word": "croit",
+    "gr": "croire",
+    "en": "to believe",
+    "fr": ""
+   },
+   {
+    "word": "gardent",
+    "gr": "garder",
+    "en": "to guard, to keep",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qui court après le lapin ?",
+    "choices": [
+     "Le chien",
+     "Le boulanger",
+     "Une vache"
+    ],
+    "quote": "Le chien court après un lapin.",
+    "quote_en": "The dog runs after a rabbit."
+   },
+   {
+    "q": "Qu'est-ce que les garçons apportent ?",
+    "choices": [
+     "Une lampe et un couteau",
+     "Un piano",
+     "Une télévision"
+    ],
+    "quote": "Ils apportent une lampe à huile et un couteau.",
+    "quote_en": "They bring an oil lamp and a knife."
+   },
+   {
+    "q": "Combien coûte l'entrée ?",
+    "choices": [
+     "Deux francs",
+     "Mille euros",
+     "Un lapin"
+    ],
+    "quote": "Mais ils font payer l'entrée deux francs !",
+    "quote_en": "But they charge two francs to get in!"
+   }
+  ],
+  "bonus": {
+   "q": "Léon Laval croit d'abord à une blague ?",
+   "q_en": "Does Léon Laval think it is a joke at first?",
+   "answer": "yes",
+   "quote": "D'abord, il croit à une blague.",
+   "quote_en": "At first, he thinks it is a joke."
+  }
  }
 ]

@@ -199,6 +199,10 @@
   "base": "billet",
   "level": "A1"
  },
+ "blague": {
+  "base": "blague",
+  "level": "A1"
+ },
  "bois": {
   "base": "bois",
   "level": "A1"
@@ -311,8 +315,20 @@
   "base": "course",
   "level": "A1"
  },
+ "court": {
+  "base": "courir",
+  "level": "A1"
+ },
+ "couteau": {
+  "base": "couteau",
+  "level": "B1"
+ },
  "coûte": {
   "base": "coûter",
+  "level": "A1"
+ },
+ "croit": {
+  "base": "croire",
   "level": "A1"
  },
  "d'accord": {
@@ -333,6 +349,14 @@
  },
  "dernier": {
   "base": "dernier",
+  "level": "A1"
+ },
+ "descendent": {
+  "base": "descendre",
+  "level": "A1"
+ },
+ "devient": {
+  "base": "devenir",
   "level": "A1"
  },
  "devra": {
@@ -367,6 +391,10 @@
   "base": "drôle",
   "level": "A1"
  },
+ "découvrent": {
+  "base": "découvrir",
+  "level": "A1"
+ },
  "déjà": {
   "base": "déjà",
   "level": "A1"
@@ -377,6 +405,10 @@
  },
  "entreprise": {
   "base": "entreprise",
+  "level": "A1"
+ },
+ "entrée": {
+  "base": "entrée",
   "level": "A1"
  },
  "environ": {
@@ -439,6 +471,10 @@
   "base": "garder",
   "level": "A1"
  },
+ "gardent": {
+  "base": "garder",
+  "level": "A1"
+ },
  "garder": {
   "base": "garder",
   "level": "A1"
@@ -481,6 +517,10 @@
  },
  "immeuble": {
   "base": "immeuble",
+  "level": "A1"
+ },
+ "jette": {
+  "base": "jeter",
   "level": "A1"
  },
  "jouait": {
@@ -597,6 +637,10 @@
  },
  "monter": {
   "base": "monter",
+  "level": "A1"
+ },
+ "montre": {
+  "base": "montrer",
   "level": "A1"
  },
  "morceaux": {
@@ -767,6 +811,10 @@
   "base": "plusieurs",
   "level": "A1"
  },
+ "poussière": {
+  "base": "poussière",
+  "level": "A2"
+ },
  "pouvaient": {
   "base": "pouvoir",
   "level": "A1"
@@ -815,6 +863,10 @@
   "base": "quelque",
   "level": "A1"
  },
+ "raconte": {
+  "base": "raconter",
+  "level": "A1"
+ },
  "ramasse": {
   "base": "ramasser",
   "level": "A2"
@@ -829,6 +881,10 @@
  },
  "regarder": {
   "base": "regarder",
+  "level": "A1"
+ },
+ "rentre": {
+  "base": "rentrer",
   "level": "A1"
  },
  "ressemble à": {
@@ -897,6 +953,10 @@
  },
  "se moquent": {
   "base": "se moquer",
+  "level": "C2+"
+ },
+ "se promène": {
+  "base": "se promener",
   "level": "C2+"
  },
  "se regardent": {
@@ -990,6 +1050,10 @@
  "tristes": {
   "base": "triste",
   "level": "A1"
+ },
+ "trou": {
+  "base": "trou",
+  "level": "B1"
  },
  "trouve": {
   "base": "trouver",
