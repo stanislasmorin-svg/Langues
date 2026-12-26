@@ -154,7 +154,7 @@ var ALL=[].map.call(document.querySelectorAll('.vocab .card'),function(c){var ex
 var ch=parseInt(new URLSearchParams(location.search).get('challenge'),10); if(!(ch>=0&&ch<=10))ch=null;
 if(ch!==null){$('wqTitle').textContent='A friend scored '+ch+'/10. Can you beat them?';$('wqStart').textContent='Accept the challenge →';}
 var D=[],i=0,score=0,miss=[],AU=new Audio(),TAG0=$('tag').textContent;
-var DF=(typeof DEFS!=='undefined'&&DEFS.length>=8)?DEFS:[],NODEF={'λέω':'μιλάω','μιλάω':'λέω'};
+var DF=(typeof DEFS!=='undefined'&&DEFS.length>=8)?DEFS:[],NODEF={'λέω':'μιλάω','μιλάω':'λέω','χρόνος':'χρονιά','χρονιά':'χρόνος'};
 function pickSet(){var nd=DF.length?3:0,dset=sh(DF.slice()).slice(0,nd).map(function(d){return {d:1,gr:d.w,def:d.def,den:d.en,t:d.t}}),used={};
  dset.forEach(function(d){used[d.gr]=1});
  var pool=sh(ALL.slice()),seen={},out=[];for(var k=0;k<pool.length&&out.length<10-nd;k++){var w=pool[k];if(seen[w.gr]||used[w.gr])continue;seen[w.gr]=1;out.push(w)}
