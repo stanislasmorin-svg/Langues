@@ -21161,5 +21161,389 @@
    "quote": "In cima brilla una stella.",
    "quote_en": "At the top a star shines."
   }
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Freddo e neve per Capodanno?",
+  "title_fr": "Froid et neige pour le Nouvel An ?",
+  "title_en": "Cold and snow for New Year?",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/25/meteo-capodanno-1-gennaio-previsioni/"
+  },
+  "paragraphs": [
+   "Quest'anno il Natale è stato **mite** (mild), **soprattutto** (especially) al **Nord** (North). A Milano il **termometro** (thermometer) **ha segnato** (showed) quasi 16 **gradi** (degrees). È stato quasi un **primato** (record) per Natale.",
+   "Ma per **Capodanno** (New Year's) il **tempo** (weather) **potrebbe** (could) **cambiare** (change). Tra il 30 e il 31 dicembre può **arrivare** (arrive) **aria** (air) **fredda** (cold) dal Nord Europa. In alcune **zone** (areas) le **temperature** (temperatures) possono **scendere** (go down) di più di 10 gradi.",
+   "Secondo gli **esperti** (experts), il **brutto** (bad) tempo può **cominciare** (begin) giovedì 31, al Centro e al Nord. Ci sarà **pioggia** (rain). Sulle Alpi può **nevicare** (snow) anche sotto i mille **metri** (metres). Venerdì 1° gennaio il **maltempo** (bad weather) va anche al **Sud** (South) e in Sicilia, con **vento** (wind) **forte** (strong).",
+   "Il colonnello Mario Giuliacci **pensa** (thinks) a un'aria molto **gelida** (icy), con **neve** (snow) anche molto in **basso** (low). Ma niente è **sicuro** (certain). Non **sappiamo** (we know) ancora se nevicherà in **pianura** (the lowlands). Tutto **dipende** (depends) dalla **strada** (path) del maltempo."
+  ],
+  "paragraphs_en": [
+   "This year Christmas was mild, especially in the North. In Milan the thermometer showed almost 16 degrees. It was almost a record for Christmas.",
+   "But for New Year the weather could change. Between 30 and 31 December, cold air may arrive from Northern Europe. In some areas temperatures may drop by more than 10 degrees.",
+   "According to the experts, the bad weather may begin on Thursday the 31st, in the Centre and the North. There will be rain. On the Alps it may snow even below a thousand metres. On Friday 1 January the bad weather also moves to the South and Sicily, with strong wind.",
+   "Colonel Mario Giuliacci expects very icy air, with snow even at very low altitudes. But nothing is certain. We don't know yet if it will snow in the lowlands. Everything depends on the path of the bad weather."
+  ],
+  "fr": {
+   "mite": "doux",
+   "soprattutto": "surtout",
+   "Nord": "Nord",
+   "termometro": "thermomètre",
+   "ha segnato": "a indiqué",
+   "gradi": "degrés",
+   "primato": "record",
+   "Capodanno": "Nouvel An",
+   "tempo": "temps",
+   "potrebbe": "pourrait",
+   "cambiare": "changer",
+   "arrivare": "arriver",
+   "aria": "air",
+   "fredda": "froid",
+   "zone": "zones",
+   "temperature": "températures",
+   "scendere": "baisser",
+   "esperti": "experts",
+   "brutto": "mauvais",
+   "cominciare": "commencer",
+   "pioggia": "pluie",
+   "nevicare": "neiger",
+   "metri": "mètres",
+   "maltempo": "mauvais temps",
+   "Sud": "Sud",
+   "vento": "vent",
+   "forte": "fort",
+   "pensa": "pense",
+   "gelida": "glacial",
+   "neve": "neige",
+   "basso": "bas",
+   "sicuro": "sûr",
+   "sappiamo": "savons",
+   "pianura": "plaine",
+   "dipende": "dépend",
+   "strada": "chemin"
+  },
+  "lemma": {
+   "ha segnato": "segnare",
+   "potrebbe": "potere",
+   "cambiare": "cambiare",
+   "arrivare": "arrivare",
+   "scendere": "scendere",
+   "cominciare": "cominciare",
+   "nevicare": "nevicare",
+   "pensa": "pensare",
+   "dipende": "dipendere"
+  },
+  "examples": {
+   "mite": [
+    [
+     "Oggi il clima è mite.",
+     "The weather is mild today.",
+     "Aujourd'hui, le temps est doux."
+    ],
+    [
+     "A Roma l'inverno è mite.",
+     "In Rome the winter is mild.",
+     "À Rome, l'hiver est doux."
+    ]
+   ],
+   "termometro": [
+    [
+     "Il termometro è sul balcone.",
+     "The thermometer is on the balcony.",
+     "Le thermomètre est sur le balcon."
+    ],
+    [
+     "Dov'è il termometro per la febbre?",
+     "Where's the fever thermometer?",
+     "Où est le thermomètre pour la fièvre ?"
+    ]
+   ],
+   "ha segnato": [
+    [
+     "Il termometro ha segnato zero gradi.",
+     "The thermometer showed zero degrees.",
+     "Le thermomètre a indiqué zéro degré."
+    ],
+    [
+     "L'orologio della cucina segna le otto.",
+     "The kitchen clock says eight o'clock.",
+     "L'horloge de la cuisine indique huit heures."
+    ]
+   ],
+   "gradi": [
+    [
+     "Fuori ci sono cinque gradi.",
+     "It's five degrees outside.",
+     "Il fait cinq degrés dehors."
+    ],
+    [
+     "In casa ci sono venti gradi.",
+     "It's twenty degrees in the house.",
+     "Il fait vingt degrés à la maison."
+    ]
+   ],
+   "tempo": [
+    [
+     "Che tempo fa oggi?",
+     "What's the weather like today?",
+     "Quel temps fait-il aujourd'hui ?"
+    ],
+    [
+     "Il tempo è bello al mare.",
+     "The weather is nice at the seaside.",
+     "Il fait beau à la mer."
+    ]
+   ],
+   "potrebbe": [
+    [
+     "Domani potrebbe piovere tutto il giorno.",
+     "Tomorrow it could rain all day.",
+     "Demain, il pourrait pleuvoir toute la journée."
+    ],
+    [
+     "Scusi, posso aprire la finestra?",
+     "Excuse me, can I open the window?",
+     "Excusez-moi, je peux ouvrir la fenêtre ?"
+    ]
+   ],
+   "cambiare": [
+    [
+     "Voglio cambiare casa l'anno prossimo.",
+     "I want to move house next year.",
+     "Je veux changer de maison l'année prochaine."
+    ],
+    [
+     "Ogni lunedì cambio treno a Bologna.",
+     "Every Monday I change trains in Bologna.",
+     "Chaque lundi, je change de train à Bologne."
+    ]
+   ],
+   "arrivare": [
+    [
+     "Il treno deve arrivare alle dieci.",
+     "The train is due to arrive at ten.",
+     "Le train doit arriver à dix heures."
+    ],
+    [
+     "Di solito arrivo a casa alle sette.",
+     "I usually get home at seven.",
+     "D'habitude, j'arrive à la maison à sept heures."
+    ]
+   ],
+   "fredda": [
+    [
+     "L'acqua del mare è fredda.",
+     "The sea water is cold.",
+     "L'eau de la mer est froide."
+    ],
+    [
+     "Questa birra non è abbastanza fredda.",
+     "This beer isn't cold enough.",
+     "Cette bière n'est pas assez fraîche."
+    ]
+   ],
+   "scendere": [
+    [
+     "Devo scendere alla prossima fermata.",
+     "I have to get off at the next stop.",
+     "Je dois descendre au prochain arrêt."
+    ],
+    [
+     "Io scendo dall'autobus in piazza.",
+     "I get off the bus in the square.",
+     "Je descends du bus sur la place."
+    ]
+   ],
+   "esperti": [
+    [
+     "Gli esperti consigliano di bere acqua.",
+     "Experts advise drinking water.",
+     "Les experts conseillent de boire de l'eau."
+    ],
+    [
+     "Al negozio ci sono esperti di vino.",
+     "There are wine experts at the shop.",
+     "Au magasin, il y a des experts en vin."
+    ]
+   ],
+   "brutto": [
+    [
+     "Oggi fa brutto tempo.",
+     "The weather is bad today.",
+     "Aujourd'hui, il fait mauvais."
+    ],
+    [
+     "Questo film è proprio brutto.",
+     "This film is really bad.",
+     "Ce film est vraiment mauvais."
+    ]
+   ],
+   "cominciare": [
+    [
+     "Il corso deve cominciare lunedì.",
+     "The course is due to begin on Monday.",
+     "Le cours doit commencer lundi."
+    ],
+    [
+     "Ogni giorno comincio a lavorare alle nove.",
+     "Every day I start work at nine.",
+     "Chaque jour, je commence à travailler à neuf heures."
+    ]
+   ],
+   "pioggia": [
+    [
+     "Prendi l'ombrello, arriva la pioggia.",
+     "Take the umbrella, the rain is coming.",
+     "Prends le parapluie, la pluie arrive."
+    ],
+    [
+     "Mi piace camminare sotto la pioggia.",
+     "I like walking in the rain.",
+     "J'aime marcher sous la pluie."
+    ]
+   ],
+   "nevicare": [
+    [
+     "Domani può nevicare in montagna.",
+     "Tomorrow it may snow in the mountains.",
+     "Demain, il peut neiger en montagne."
+    ],
+    [
+     "Qui nevica quasi ogni inverno.",
+     "It snows here almost every winter.",
+     "Ici, il neige presque chaque hiver."
+    ]
+   ],
+   "vento": [
+    [
+     "C'è molto vento oggi.",
+     "It's very windy today.",
+     "Il y a beaucoup de vent aujourd'hui."
+    ],
+    [
+     "Il vento chiude la porta.",
+     "The wind slams the door shut.",
+     "Le vent ferme la porte."
+    ]
+   ],
+   "forte": [
+    [
+     "Il caffè è troppo forte.",
+     "The coffee is too strong.",
+     "Le café est trop fort."
+    ],
+    [
+     "Mio fratello è molto forte.",
+     "My brother is very strong.",
+     "Mon frère est très fort."
+    ]
+   ],
+   "pensa": [
+    [
+     "Luca pensa sempre alle vacanze.",
+     "Luca is always thinking about holidays.",
+     "Luca pense toujours aux vacances."
+    ],
+    [
+     "Io penso a te ogni giorno.",
+     "I think of you every day.",
+     "Je pense à toi chaque jour."
+    ]
+   ],
+   "sicuro": [
+    [
+     "Sei sicuro di questa strada?",
+     "Are you sure about this road?",
+     "Tu es sûr de cette route ?"
+    ],
+    [
+     "Questo quartiere è molto sicuro.",
+     "This neighbourhood is very safe.",
+     "Ce quartier est très sûr."
+    ]
+   ],
+   "dipende": [
+    [
+     "Tutto dipende dal prezzo del biglietto.",
+     "It all depends on the ticket price.",
+     "Tout dépend du prix du billet."
+    ],
+    [
+     "Per andare al lavoro dipendo dall'autobus.",
+     "I depend on the bus to get to work.",
+     "Pour aller au travail, je dépends du bus."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "scendere",
+    "gr": "scendere",
+    "en": "to go down, to get off",
+    "fr": "descendre, baisser"
+   },
+   {
+    "word": "dipende",
+    "gr": "dipendere",
+    "en": "to depend",
+    "fr": "dépendre"
+   },
+   {
+    "word": "nevicare",
+    "gr": "nevicare",
+    "en": "to snow",
+    "fr": "neiger"
+   },
+   {
+    "word": "pioggia",
+    "gr": "pioggia",
+    "en": "rain",
+    "fr": "pluie"
+   },
+   {
+    "word": "mite",
+    "gr": "mite",
+    "en": "mild",
+    "fr": "doux"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanti gradi ha segnato il termometro a Milano?",
+    "choices": [
+     "Quasi 16 gradi",
+     "Cento gradi",
+     "Meno 50 gradi"
+    ],
+    "quote": "A Milano il termometro ha segnato quasi 16 gradi.",
+    "quote_en": "In Milan the thermometer showed almost 16 degrees."
+   },
+   {
+    "q": "Da dove può arrivare l'aria fredda?",
+    "choices": [
+     "Dal Nord Europa",
+     "Dal Sahara",
+     "Dall'Equatore"
+    ],
+    "quote": "Tra il 30 e il 31 dicembre può arrivare aria fredda dal Nord Europa.",
+    "quote_en": "Between 30 and 31 December, cold air may arrive from Northern Europe."
+   },
+   {
+    "q": "Dove va il maltempo venerdì 1° gennaio?",
+    "choices": [
+     "Al Sud e in Sicilia",
+     "Sulla Luna",
+     "In Australia"
+    ],
+    "quote": "Venerdì 1° gennaio il maltempo va anche al Sud e in Sicilia, con vento forte.",
+    "quote_en": "On Friday 1 January the bad weather also moves to the South and Sicily, with strong wind."
+   }
+  ],
+  "bonus": {
+   "q": "A Natale ha fatto molto freddo al Nord?",
+   "q_en": "Was it very cold in the North at Christmas?",
+   "answer": "no",
+   "quote": "Quest'anno il Natale è stato mite, soprattutto al Nord.",
+   "quote_en": "This year Christmas was mild, especially in the North."
+  }
  }
 ]

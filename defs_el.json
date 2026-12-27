@@ -59,6 +59,11 @@
   "def": "Κάνω κάτι διαφορετικό από ό,τι ήταν πριν.",
   "en": "I make something different from what it was before."
  },
+ "αλλαγή": {
+  "t": "n",
+  "def": "Όταν κάτι γίνεται διαφορετικό από πριν.",
+  "en": "When something becomes different from before."
+ },
  "ανοίγω": {
   "t": "v",
   "def": "Το αντίθετο του «κλείνω».",
@@ -83,6 +88,11 @@
   "t": "v",
   "def": "Το κάνω με τα μάτια μου.",
   "en": "I do it with my eyes."
+ },
+ "βουλευτής": {
+  "t": "n",
+  "def": "Άνθρωπος που οι πολίτες εκλέγουν για να είναι στη Βουλή.",
+  "en": "A person whom citizens elect to sit in parliament."
  },
  "βράδυ": {
   "t": "n",
@@ -199,6 +209,11 @@
   "def": "Κτίριο όπου πηγαίνουν οι χριστιανοί για να προσευχηθούν.",
   "en": "A building where Christians go to pray."
  },
+ "εκλογή": {
+  "t": "n",
+  "def": "Η μέρα που οι πολίτες ψηφίζουν για τη Βουλή ή τον δήμο.",
+  "en": "The day when citizens vote for parliament or the town council."
+ },
  "επιστρέφω": {
   "t": "v",
   "def": "Πηγαίνω πάλι εκεί από όπου ήρθα.",
@@ -269,6 +284,11 @@
   "def": "Η πιο ζεστή εποχή, με διακοπές και θάλασσα.",
   "en": "The hottest season, with holidays and the sea."
  },
+ "κανόνας": {
+  "t": "n",
+  "def": "Οδηγία που πρέπει να ακολουθούν όλοι σε ένα παιχνίδι ή μια ομάδα.",
+  "en": "An instruction that everyone in a game or a group must follow."
+ },
  "καράβι": {
   "t": "n",
   "def": "Μεγάλη βάρκα που πάει τον κόσμο στα νησιά.",
@@ -303,6 +323,11 @@
   "t": "n",
   "def": "Ο πρωθυπουργός και οι υπουργοί που διοικούν τη χώρα.",
   "en": "The prime minister and the ministers who run the country."
+ },
+ "κόμμα": {
+  "t": "n",
+  "def": "Ομάδα ανθρώπων με κοινές ιδέες που θέλει να κυβερνήσει.",
+  "en": "A group of people with shared ideas who want to govern."
  },
  "λέω": {
   "t": "v",
@@ -394,6 +419,11 @@
   "def": "Το κάνω με τη μύτη μου.",
   "en": "I do it with my nose."
  },
+ "νέος": {
+  "t": "a",
+  "def": "Κάτι που ήρθε πρόσφατα και δεν είναι παλιό.",
+  "en": "Something that came recently and is not old."
+ },
  "νερό": {
   "t": "n",
   "def": "Το πίνουμε όταν διψάμε· είναι και στη θάλασσα.",
@@ -403,6 +433,11 @@
   "t": "n",
   "def": "Κομμάτι γης με θάλασσα γύρω γύρω.",
   "en": "A piece of land with sea all around."
+ },
+ "νόμος": {
+  "t": "n",
+  "def": "Κανόνας της χώρας που ψηφίζει η Βουλή.",
+  "en": "A rule of the country that parliament votes for."
  },
  "νύχτα": {
   "t": "n",
@@ -499,6 +534,11 @@
   "def": "Το πρώτο μέρος της μέρας, μετά τη νύχτα.",
   "en": "The first part of the day, after the night."
  },
+ "πρόβλημα": {
+  "t": "n",
+  "def": "Μια δύσκολη κατάσταση που θέλει λύση.",
+  "en": "A difficult situation that needs a solution."
+ },
  "πρόγραμμα": {
   "t": "n",
   "def": "Ένα σχέδιο με όσα θα κάνουμε και πότε.",
@@ -514,6 +554,11 @@
   "def": "Από εκεί μπαίνουμε και βγαίνουμε σε ένα δωμάτιο.",
   "en": "That's where we go in and out of a room."
  },
+ "σκέφτομαι": {
+  "t": "v",
+  "def": "Χρησιμοποιώ το μυαλό μου για να βρω μια ιδέα.",
+  "en": "I use my mind to find an idea."
+ },
  "σπίτι": {
   "t": "n",
   "def": "Το κτίριο όπου μένει μια οικογένεια.",
@@ -524,6 +569,11 @@
   "def": "Κάνω ένα γράμμα ή ένα μήνυμα να πάει σε κάποιον.",
   "en": "I make a letter or a message go to someone."
  },
+ "σταθερός": {
+  "t": "a",
+  "def": "Κάτι που δεν αλλάζει και δεν κουνιέται.",
+  "en": "Something that does not change or move."
+ },
  "σταθμός": {
   "t": "n",
   "def": "Εδώ σταματάνε τα τρένα ή το μετρό.",
@@ -533,6 +583,11 @@
   "t": "n",
   "def": "Αυτός που φτιάχνει ιστορίες για βιβλία.",
   "en": "The person who creates stories for books."
+ },
+ "συμφωνώ": {
+  "t": "v",
+  "def": "Έχω την ίδια γνώμη με κάποιον άλλο.",
+  "en": "I have the same opinion as someone else."
  },
  "συνταγή": {
   "t": "n",

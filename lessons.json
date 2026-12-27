@@ -35263,5 +35263,1160 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Αλλάζει ο εκλογικός νόμος;",
+  "title_fr": "La loi électorale va-t-elle changer ?",
+  "title_en": "Is the electoral law changing?",
+  "source": {
+   "name": "Proto Thema",
+   "url": "https://www.protothema.gr/politics/article/1932823/tholo-topio-kai-skiniko-fadasma-tou-89-ora-apofaseon-gia-ton-eklogiko-nomo/"
+  },
+  "paragraphs": [
+   "Ο πρωθυπουργός Κυριάκος Μητσοτάκης **σκέφτεται** (is thinking about) μια μεγάλη **αλλαγή** (change). Ίσως θέλει **νέους** (new) **κανόνες** (rules) για τις **εκλογές** (elections). Στις 30 Δεκεμβρίου **θα πει** (will tell) την **απόφασή** (decision) του στους **υπουργούς** (ministers).",
+   "Σήμερα ένα **κόμμα** (party) **μπαίνει** (gets into) στη **Βουλή** (parliament) με 3% των **ψήφων** (votes). Ένα **σχέδιο** (plan) λέει: όχι 3%, αλλά 5%. Ένα άλλο λέει: το πρώτο κόμμα **παίρνει** (gets) 50 **έδρες** (seats) **δώρο** (as a bonus).",
+   "Κάποιοι **βουλευτές** (MPs) της Νέας Δημοκρατίας **συμφωνούν** (agree). Λένε ότι έτσι η χώρα θα έχει **σταθερές** (stable) **κυβερνήσεις** (governments). Ο υπουργός Δικαιοσύνης λέει ότι η Βουλή θα είναι πιο **σοβαρή** (serious). Άλλοι **φοβούνται** (are worried), γιατί οι εκλογές είναι **κοντά** (near).",
+   "Τα κόμματα της **αντιπολίτευσης** (opposition) λένε «όχι». Το ΠΑΣΟΚ λέει ότι η **κυβέρνηση** (government) αλλάζει τους κανόνες για να **μείνει** (stay) στην **εξουσία** (power). Το ΚΚΕ **θέλει** (wants) εκλογές χωρίς έδρες δώρο.",
+   "Υπάρχει όμως ένα **πρόβλημα** (problem). Ο νέος **νόμος** (law) **ισχύει** (applies) αμέσως μόνο αν τον **ψηφίσουν** (vote for) 200 βουλευτές. Αυτό είναι πολύ **δύσκολο** (difficult). **Αλλιώς** (otherwise), ο νόμος θα ισχύει στις εκλογές μετά τις **επόμενες** (next). Ο πρωθυπουργός **θα αποφασίσει** (will decide) σε λίγες μέρες."
+  ],
+  "paragraphs_en": [
+   "Prime Minister Kyriakos Mitsotakis is thinking about a big change. He may want new rules for elections. On 30 December he will tell the ministers his decision.",
+   "Today a party gets into parliament with 3% of the votes. One plan says: not 3%, but 5%. Another says: the first party gets 50 seats as a bonus.",
+   "Some New Democracy MPs agree. They say the country would then have stable governments. The Justice Minister says parliament would be more serious. Others are worried, because the elections are near.",
+   "The opposition parties say \"no\". PASOK says the government is changing the rules to stay in power. The KKE wants elections without bonus seats.",
+   "But there is a problem. The new law applies straight away only if 200 MPs vote for it. That is very difficult. Otherwise, the law will apply at the elections after the next ones. The prime minister will decide in a few days."
+  ],
+  "fr": {
+   "σκέφτεται": "réfléchit à",
+   "αλλαγή": "changement",
+   "νέους": "nouveaux",
+   "κανόνες": "règles",
+   "εκλογές": "élections",
+   "θα πει": "dira",
+   "απόφασή": "décision",
+   "υπουργούς": "ministres",
+   "κόμμα": "parti",
+   "μπαίνει": "entre",
+   "Βουλή": "Parlement",
+   "ψήφων": "voix",
+   "σχέδιο": "projet",
+   "παίρνει": "obtient",
+   "έδρες": "sièges",
+   "δώρο": "en bonus",
+   "βουλευτές": "députés",
+   "συμφωνούν": "sont d'accord",
+   "σταθερές": "stables",
+   "κυβερνήσεις": "gouvernements",
+   "σοβαρή": "sérieux",
+   "φοβούνται": "s'inquiètent",
+   "κοντά": "proches",
+   "αντιπολίτευσης": "opposition",
+   "κυβέρνηση": "gouvernement",
+   "μείνει": "rester",
+   "εξουσία": "pouvoir",
+   "θέλει": "veut",
+   "πρόβλημα": "problème",
+   "νόμος": "loi",
+   "ισχύει": "s'applique",
+   "ψηφίσουν": "votent",
+   "δύσκολο": "difficile",
+   "Αλλιώς": "sinon",
+   "επόμενες": "prochaines",
+   "θα αποφασίσει": "décidera"
+  },
+  "lemma": {
+   "σκέφτεται": "σκέφτομαι",
+   "θα πει": "λέω",
+   "μπαίνει": "μπαίνω",
+   "παίρνει": "παίρνω",
+   "συμφωνούν": "συμφωνώ",
+   "φοβούνται": "φοβάμαι",
+   "μείνει": "μένω",
+   "θέλει": "θέλω"
+  },
+  "examples": {
+   "σκέφτεται": [
+    [
+     "Η Μαρία σκέφτεται ένα ταξίδι.",
+     "Maria is thinking about a trip.",
+     "Maria pense à un voyage."
+    ],
+    [
+     "Συχνά σκέφτομαι το καλοκαίρι.",
+     "I often think about the summer.",
+     "Je pense souvent à l'été."
+    ]
+   ],
+   "αλλαγή": [
+    [
+     "Έχουμε μια αλλαγή στο πρόγραμμα.",
+     "We have a change in the schedule.",
+     "Il y a un changement dans le programme."
+    ],
+    [
+     "Κάθε αλλαγή θέλει λίγο χρόνο.",
+     "Every change takes a little time.",
+     "Chaque changement demande un peu de temps."
+    ]
+   ],
+   "νέους": [
+    [
+     "Ο Νίκος έχει νέους γείτονες.",
+     "Nikos has new neighbours.",
+     "Nikos a de nouveaux voisins."
+    ],
+    [
+     "Βρήκα νέους φίλους στη γειτονιά.",
+     "I found new friends in the neighbourhood.",
+     "Je me suis fait de nouveaux amis dans le quartier."
+    ]
+   ],
+   "κανόνες": [
+    [
+     "Το σχολείο έχει αυστηρούς κανόνες.",
+     "The school has strict rules.",
+     "L'école a des règles strictes."
+    ],
+    [
+     "Στο σπίτι μας έχουμε κανόνες.",
+     "We have rules in our house.",
+     "Chez nous, il y a des règles."
+    ]
+   ],
+   "εκλογές": [
+    [
+     "Οι εκλογές είναι την Κυριακή.",
+     "The elections are on Sunday.",
+     "Les élections ont lieu dimanche."
+    ],
+    [
+     "Θα ψηφίσεις στις εκλογές;",
+     "Will you vote in the elections?",
+     "Tu vas voter aux élections ?"
+    ]
+   ],
+   "θα πει": [
+    [
+     "Η μαμά θα πει την αλήθεια.",
+     "Mum will tell the truth.",
+     "Maman dira la vérité."
+    ],
+    [
+     "Πάντα λέω καλημέρα στον γείτονα.",
+     "I always say good morning to the neighbour.",
+     "Je dis toujours bonjour au voisin."
+    ]
+   ],
+   "νόμος": [
+    [
+     "Ο νόμος ισχύει για όλους.",
+     "The law applies to everyone.",
+     "La loi s'applique à tous."
+    ],
+    [
+     "Αυτός ο νόμος είναι καινούργιος.",
+     "This law is new.",
+     "Cette loi est nouvelle."
+    ]
+   ],
+   "κόμμα": [
+    [
+     "Ποιο κόμμα θα ψηφίσεις;",
+     "Which party will you vote for?",
+     "Pour quel parti vas-tu voter ?"
+    ],
+    [
+     "Το κόμμα έχει νέο αρχηγό.",
+     "The party has a new leader.",
+     "Le parti a un nouveau chef."
+    ]
+   ],
+   "μπαίνει": [
+    [
+     "Ο ήλιος μπαίνει από το παράθυρο.",
+     "The sun comes in through the window.",
+     "Le soleil entre par la fenêtre."
+    ],
+    [
+     "Κάθε πρωί μπαίνω στο μετρό.",
+     "I get on the metro every morning.",
+     "Je prends le métro chaque matin."
+    ]
+   ],
+   "παίρνει": [
+    [
+     "Η Ελένη παίρνει το λεωφορείο.",
+     "Eleni takes the bus.",
+     "Eleni prend le bus."
+    ],
+    [
+     "Στον δρόμο παίρνω έναν καφέ.",
+     "I get a coffee on the way.",
+     "Je prends un café en chemin."
+    ]
+   ],
+   "βουλευτές": [
+    [
+     "Οι βουλευτές μιλάνε στη Βουλή.",
+     "The MPs speak in parliament.",
+     "Les députés parlent au Parlement."
+    ],
+    [
+     "Πολλοί βουλευτές ήρθαν στην πόλη.",
+     "Many MPs came to the town.",
+     "Beaucoup de députés sont venus en ville."
+    ]
+   ],
+   "συμφωνούν": [
+    [
+     "Οι γονείς μου δεν συμφωνούν ποτέ.",
+     "My parents never agree.",
+     "Mes parents ne sont jamais d'accord."
+    ],
+    [
+     "Ναι, συμφωνώ μαζί σου, πάμε σινεμά.",
+     "I agree with you, let's go to the cinema.",
+     "Je suis d'accord avec toi, allons au cinéma."
+    ]
+   ],
+   "σταθερές": [
+    [
+     "Οι τιμές εδώ είναι σταθερές.",
+     "Prices here are stable.",
+     "Ici, les prix sont stables."
+    ],
+    [
+     "Θέλω σταθερές ώρες στη δουλειά.",
+     "I want regular hours at work.",
+     "Je veux des horaires fixes au travail."
+    ]
+   ],
+   "φοβούνται": [
+    [
+     "Τα παιδιά φοβούνται το σκοτάδι.",
+     "The children are afraid of the dark.",
+     "Les enfants ont peur du noir."
+    ],
+    [
+     "Εγώ φοβάμαι λίγο τα σκυλιά.",
+     "I'm a little afraid of dogs.",
+     "J'ai un peu peur des chiens."
+    ]
+   ],
+   "κοντά": [
+    [
+     "Το φαρμακείο είναι κοντά.",
+     "The pharmacy is nearby.",
+     "La pharmacie est tout près."
+    ],
+    [
+     "Μένουμε κοντά στη θάλασσα.",
+     "We live near the sea.",
+     "Nous habitons près de la mer."
+    ]
+   ],
+   "κυβέρνηση": [
+    [
+     "Η κυβέρνηση έχει νέο σχέδιο.",
+     "The government has a new plan.",
+     "Le gouvernement a un nouveau projet."
+    ],
+    [
+     "Η κυβέρνηση μιλάει για τα σχολεία.",
+     "The government is talking about schools.",
+     "Le gouvernement parle des écoles."
+    ]
+   ],
+   "μείνει": [
+    [
+     "Θέλει να μείνει σπίτι απόψε.",
+     "She wants to stay home tonight.",
+     "Elle veut rester à la maison ce soir."
+    ],
+    [
+     "Απόψε μένω σπίτι με τα παιδιά.",
+     "Tonight I'm staying home with the kids.",
+     "Ce soir, je reste à la maison avec les enfants."
+    ]
+   ],
+   "θέλει": [
+    [
+     "Ο μικρός θέλει παγωτό.",
+     "The little one wants ice cream.",
+     "Le petit veut une glace."
+    ],
+    [
+     "Εγώ θέλω ένα νερό, παρακαλώ.",
+     "I'd like a water, please.",
+     "Je voudrais une eau, s'il vous plaît."
+    ]
+   ],
+   "πρόβλημα": [
+    [
+     "Έχω ένα πρόβλημα με το αυτοκίνητο.",
+     "I have a problem with the car.",
+     "J'ai un problème avec la voiture."
+    ],
+    [
+     "Δεν είναι πρόβλημα, έλα αύριο.",
+     "It's no problem, come tomorrow.",
+     "Ce n'est pas un problème, viens demain."
+    ]
+   ],
+   "δύσκολο": [
+    [
+     "Το μάθημα είναι πολύ δύσκολο.",
+     "The lesson is very difficult.",
+     "Le cours est très difficile."
+    ],
+    [
+     "Είναι δύσκολο να βρεις ταξί.",
+     "It's hard to find a taxi.",
+     "C'est difficile de trouver un taxi."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "συμφωνούν",
+    "gr": "συμφωνώ",
+    "en": "to agree",
+    "fr": "être d'accord"
+   },
+   {
+    "word": "φοβούνται",
+    "gr": "φοβάμαι",
+    "en": "to be afraid, to worry",
+    "fr": "avoir peur, s'inquiéter"
+   },
+   {
+    "word": "σταθερές",
+    "gr": "σταθερές",
+    "en": "stable",
+    "fr": "stables"
+   },
+   {
+    "word": "κανόνες",
+    "gr": "κανόνες",
+    "en": "rules",
+    "fr": "règles"
+   },
+   {
+    "word": "μείνει",
+    "gr": "μένω",
+    "en": "to stay",
+    "fr": "rester"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε θα πει ο πρωθυπουργός την απόφασή του;",
+    "choices": [
+     "Στις 30 Δεκεμβρίου",
+     "Τον Αύγουστο",
+     "Σε δέκα χρόνια"
+    ],
+    "quote": "Στις 30 Δεκεμβρίου θα πει την απόφασή του στους υπουργούς.",
+    "quote_en": "On 30 December he will tell the ministers his decision."
+   },
+   {
+    "q": "Με τι ποσοστό μπαίνει σήμερα ένα κόμμα στη Βουλή;",
+    "choices": [
+     "Με 3%",
+     "Με 90%",
+     "Με 75%"
+    ],
+    "quote": "Σήμερα ένα κόμμα μπαίνει στη Βουλή με 3% των ψήφων.",
+    "quote_en": "Today a party gets into parliament with 3% of the votes."
+   },
+   {
+    "q": "Πόσοι βουλευτές πρέπει να ψηφίσουν τον νόμο;",
+    "choices": [
+     "200 βουλευτές",
+     "2 βουλευτές",
+     "5.000 βουλευτές"
+    ],
+    "quote": "Ο νέος νόμος ισχύει αμέσως μόνο αν τον ψηφίσουν 200 βουλευτές.",
+    "quote_en": "The new law applies straight away only if 200 MPs vote for it."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Θέλει το ΚΚΕ εκλογές χωρίς έδρες δώρο;",
+    "q_en": "Does the KKE want elections without bonus seats?",
+    "answer": "yes",
+    "quote": "Το ΚΚΕ θέλει εκλογές χωρίς έδρες δώρο.",
+    "quote_en": "The KKE wants elections without bonus seats."
+   },
+   {
+    "q": "Συμφωνούν όλα τα κόμματα;",
+    "q_en": "Do all the parties agree?",
+    "answer": "no",
+    "quote": "Τα κόμματα της αντιπολίτευσης λένε «όχι».",
+    "quote_en": "The opposition parties say \"no\"."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Νέοι κανόνες για τις εκλογές;",
+    "title_fr": "De nouvelles règles pour les élections ?",
+    "title_en": "New rules for the elections?",
+    "paragraphs": [
+     "Σε λίγους **μήνες** (months) έχουμε **εκλογές** (elections). Ο **πρωθυπουργός** (prime minister) ίσως **θέλει** (wants) **νέους** (new) **κανόνες** (rules). Στις 30 Δεκεμβρίου **θα μιλήσει** (will speak) για αυτό. **Όλοι** (everyone) **περιμένουν** (are waiting).",
+     "Σήμερα ένα **κόμμα** (party) **χρειάζεται** (needs) 3% για τη **Βουλή** (parliament). Ένα **σχέδιο** (plan) λέει 5%. Ένα άλλο σχέδιο **δίνει** (gives) 50 **έδρες** (seats) **δώρο** (as a gift) στο **πρώτο** (first) κόμμα.",
+     "Κάποιοι **βουλευτές** (MPs) **λένε** (say) «ναι». Η χώρα θα έχει **σταθερή** (stable) **κυβέρνηση** (government), λένε. Άλλοι **ανησυχούν** (are worried). Οι εκλογές είναι πολύ **κοντά** (near).",
+     "Τα **άλλα** (other) κόμματα λένε «όχι». Δεν τους **αρέσει** (like) η **ιδέα** (idea). Το ΠΑΣΟΚ λέει ότι είναι **κακή** (bad) ιδέα. Το ΚΚΕ θέλει εκλογές χωρίς δώρο.",
+     "Υπάρχει και ένα **πρόβλημα** (problem). Για τις **επόμενες** (next) εκλογές, 200 βουλευτές **πρέπει** (must) να **ψηφίσουν** (vote for) τον νέο **νόμο** (law). Αυτό είναι πολύ **δύσκολο** (difficult). **Αλλιώς** (otherwise), ο νόμος **αρχίζει** (starts) **αργότερα** (later)."
+    ],
+    "paragraphs_en": [
+     "In a few months we have elections. The prime minister may want new rules. On 30 December he will speak about it. Everyone is waiting.",
+     "Today a party needs 3% to get into parliament. One plan says 5%. Another plan gives the first party 50 seats as a gift.",
+     "Some MPs say \"yes\". The country will have a stable government, they say. Others are worried. The elections are very near.",
+     "The other parties say \"no\". They don't like the idea. PASOK says it is a bad idea. The KKE wants elections without a gift.",
+     "There is also a problem. For the next elections, 200 MPs must vote for the new law. That is very difficult. Otherwise, the law starts later."
+    ],
+    "fr": {
+     "μήνες": "mois",
+     "εκλογές": "élections",
+     "πρωθυπουργός": "Premier ministre",
+     "θέλει": "veut",
+     "νέους": "nouvelles",
+     "κανόνες": "règles",
+     "θα μιλήσει": "parlera",
+     "Όλοι": "tout le monde",
+     "περιμένουν": "attendent",
+     "κόμμα": "parti",
+     "χρειάζεται": "a besoin de",
+     "Βουλή": "Parlement",
+     "σχέδιο": "projet",
+     "δίνει": "donne",
+     "έδρες": "sièges",
+     "δώρο": "en cadeau",
+     "πρώτο": "premier",
+     "βουλευτές": "députés",
+     "λένε": "disent",
+     "σταθερή": "stable",
+     "κυβέρνηση": "gouvernement",
+     "ανησυχούν": "s'inquiètent",
+     "κοντά": "proches",
+     "άλλα": "autres",
+     "αρέσει": "plaît",
+     "ιδέα": "idée",
+     "κακή": "mauvaise",
+     "πρόβλημα": "problème",
+     "επόμενες": "prochaines",
+     "πρέπει": "doivent",
+     "ψηφίσουν": "voter",
+     "νόμο": "loi",
+     "δύσκολο": "difficile",
+     "Αλλιώς": "sinon",
+     "αρχίζει": "commence",
+     "αργότερα": "plus tard"
+    },
+    "lemma": {
+     "θέλει": "θέλω",
+     "θα μιλήσει": "μιλάω",
+     "περιμένουν": "περιμένω",
+     "χρειάζεται": "χρειάζομαι",
+     "δίνει": "δίνω",
+     "λένε": "λέω",
+     "ανησυχούν": "ανησυχώ"
+    },
+    "examples": {
+     "μήνες": [
+      [
+       "Έμεινα στην Αθήνα έξι μήνες.",
+       "I stayed in Athens for six months.",
+       "Je suis resté six mois à Athènes."
+      ],
+      [
+       "Οι μήνες περνάνε γρήγορα.",
+       "The months go by quickly.",
+       "Les mois passent vite."
+      ]
+     ],
+     "εκλογές": [
+      [
+       "Οι εκλογές είναι την άνοιξη.",
+       "The elections are in the spring.",
+       "Les élections ont lieu au printemps."
+      ],
+      [
+       "Μιλάμε για τις εκλογές στο καφενείο.",
+       "We talk about the elections at the café.",
+       "On parle des élections au café."
+      ]
+     ],
+     "θέλει": [
+      [
+       "Η Άννα θέλει ένα τσάι.",
+       "Anna wants a tea.",
+       "Anna veut un thé."
+      ],
+      [
+       "Τώρα θέλω να πάω για ύπνο.",
+       "I want to go to bed.",
+       "Je veux aller me coucher."
+      ]
+     ],
+     "νέους": [
+      [
+       "Το καφέ έχει νέους σερβιτόρους.",
+       "The café has new waiters.",
+       "Le café a de nouveaux serveurs."
+      ],
+      [
+       "Ψάχνουμε νέους παίκτες για την ομάδα.",
+       "We're looking for new players for the team.",
+       "On cherche de nouveaux joueurs pour l'équipe."
+      ]
+     ],
+     "κανόνες": [
+      [
+       "Ο παππούς έχει τους δικούς του κανόνες.",
+       "Grandpa has his own rules.",
+       "Grand-père a ses propres règles."
+      ],
+      [
+       "Οι κανόνες του παιχνιδιού είναι απλοί.",
+       "The rules of the game are simple.",
+       "Les règles du jeu sont simples."
+      ]
+     ],
+     "θα μιλήσει": [
+      [
+       "Ο δάσκαλος θα μιλήσει στους γονείς.",
+       "The teacher will speak to the parents.",
+       "L'instituteur parlera aux parents."
+      ],
+      [
+       "Κάθε βράδυ μιλάω με τη μαμά.",
+       "I talk to Mum every evening.",
+       "Je parle avec maman tous les soirs."
+      ]
+     ],
+     "περιμένουν": [
+      [
+       "Οι φίλοι μας περιμένουν στο καφέ.",
+       "Our friends are waiting at the café.",
+       "Nos amis attendent au café."
+      ],
+      [
+       "Στη στάση περιμένω το λεωφορείο.",
+       "I'm waiting for the bus at the stop.",
+       "J'attends le bus à l'arrêt."
+      ]
+     ],
+     "κόμμα": [
+      [
+       "Αυτό το κόμμα είναι καινούργιο.",
+       "This party is new.",
+       "Ce parti est nouveau."
+      ],
+      [
+       "Ποιο κόμμα σου αρέσει;",
+       "Which party do you like?",
+       "Quel parti te plaît ?"
+      ]
+     ],
+     "χρειάζεται": [
+      [
+       "Το φυτό χρειάζεται νερό.",
+       "The plant needs water.",
+       "La plante a besoin d'eau."
+      ],
+      [
+       "Γρήγορα, χρειάζομαι ένα ταξί!",
+       "Quick, I need a taxi!",
+       "Vite, j'ai besoin d'un taxi !"
+      ]
+     ],
+     "σχέδιο": [
+      [
+       "Έχεις κάποιο σχέδιο για απόψε;",
+       "Do you have any plans for tonight?",
+       "Tu as un projet pour ce soir ?"
+      ],
+      [
+       "Το σχέδιο για το Σαββατοκύριακο είναι καλό.",
+       "The plan for the weekend is good.",
+       "Le programme du week-end est bien."
+      ]
+     ],
+     "δίνει": [
+      [
+       "Η γιαγιά δίνει γλυκά στα παιδιά.",
+       "Grandma gives sweets to the children.",
+       "Grand-mère donne des bonbons aux enfants."
+      ],
+      [
+       "Σου δίνω το κλειδί του σπιτιού.",
+       "I'm giving you the house key.",
+       "Je te donne la clé de la maison."
+      ]
+     ],
+     "βουλευτές": [
+      [
+       "Οι βουλευτές ψηφίζουν σήμερα.",
+       "The MPs are voting today.",
+       "Les députés votent aujourd'hui."
+      ],
+      [
+       "Δύο βουλευτές ήρθαν στο σχολείο.",
+       "Two MPs came to the school.",
+       "Deux députés sont venus à l'école."
+      ]
+     ],
+     "λένε": [
+      [
+       "Οι φίλοι μου λένε πολλά αστεία.",
+       "My friends tell lots of jokes.",
+       "Mes amis racontent beaucoup de blagues."
+      ],
+      [
+       "Πάντα λέω την αλήθεια στη μαμά μου.",
+       "I always tell my mum the truth.",
+       "Je dis toujours la vérité à ma mère."
+      ]
+     ],
+     "σταθερή": [
+      [
+       "Η θερμοκρασία είναι σταθερή σήμερα.",
+       "The temperature is steady today.",
+       "La température est stable aujourd'hui."
+      ],
+      [
+       "Θέλω μια σταθερή δουλειά.",
+       "I want a steady job.",
+       "Je veux un emploi stable."
+      ]
+     ],
+     "ανησυχούν": [
+      [
+       "Οι γονείς ανησυχούν για τα παιδιά.",
+       "Parents worry about their children.",
+       "Les parents s'inquiètent pour les enfants."
+      ],
+      [
+       "Εγώ ανησυχώ όταν αργείς να γυρίσεις.",
+       "I worry when you're late coming home.",
+       "Je m'inquiète quand tu rentres tard."
+      ]
+     ],
+     "κοντά": [
+      [
+       "Η στάση είναι κοντά στο σπίτι.",
+       "The stop is near the house.",
+       "L'arrêt est près de la maison."
+      ],
+      [
+       "Υπάρχει ένας φούρνος εδώ κοντά;",
+       "Is there a bakery near here?",
+       "Il y a une boulangerie près d'ici ?"
+      ]
+     ],
+     "κακή": [
+      [
+       "Η μέρα ήταν πολύ κακή.",
+       "The day was very bad.",
+       "La journée a été très mauvaise."
+      ],
+      [
+       "Αυτή είναι κακή ιδέα.",
+       "This is a bad idea.",
+       "C'est une mauvaise idée."
+      ]
+     ],
+     "ιδέα": [
+      [
+       "Έχω μια ιδέα για το δείπνο.",
+       "I have an idea for dinner.",
+       "J'ai une idée pour le dîner."
+      ],
+      [
+       "Καλή ιδέα, πάμε για καφέ!",
+       "Good idea, let's go for coffee!",
+       "Bonne idée, allons prendre un café !"
+      ]
+     ],
+     "πρόβλημα": [
+      [
+       "Το ασανσέρ έχει πρόβλημα πάλι.",
+       "The lift has a problem again.",
+       "L'ascenseur a encore un problème."
+      ],
+      [
+       "Κανένα πρόβλημα, σε περιμένω.",
+       "No problem, I'll wait for you.",
+       "Pas de problème, je t'attends."
+      ]
+     ],
+     "δύσκολο": [
+      [
+       "Το παζλ είναι δύσκολο.",
+       "The puzzle is difficult.",
+       "Le puzzle est difficile."
+      ],
+      [
+       "Δεν είναι δύσκολο, θα σε βοηθήσω.",
+       "It's not difficult, I'll help you.",
+       "Ce n'est pas difficile, je vais t'aider."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ανησυχούν",
+      "gr": "ανησυχώ",
+      "en": "to worry",
+      "fr": "s'inquiéter"
+     },
+     {
+      "word": "χρειάζεται",
+      "gr": "χρειάζομαι",
+      "en": "to need",
+      "fr": "avoir besoin de"
+     },
+     {
+      "word": "περιμένουν",
+      "gr": "περιμένω",
+      "en": "to wait",
+      "fr": "attendre"
+     },
+     {
+      "word": "σταθερή",
+      "gr": "σταθερή",
+      "en": "stable",
+      "fr": "stable"
+     },
+     {
+      "word": "κανόνες",
+      "gr": "κανόνες",
+      "en": "rules",
+      "fr": "règles"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πότε θα μιλήσει ο πρωθυπουργός;",
+      "choices": [
+       "Στις 30 Δεκεμβρίου",
+       "Το καλοκαίρι του 2050",
+       "Στις τρεις τα ξημερώματα"
+      ],
+      "quote": "Στις 30 Δεκεμβρίου θα μιλήσει για αυτό.",
+      "quote_en": "On 30 December he will speak about it."
+     },
+     {
+      "q": "Πόσες έδρες δώρο δίνει το άλλο σχέδιο;",
+      "choices": [
+       "50 έδρες",
+       "50.000 έδρες",
+       "Μισή έδρα"
+      ],
+      "quote": "Ένα άλλο σχέδιο δίνει 50 έδρες δώρο στο πρώτο κόμμα.",
+      "quote_en": "Another plan gives the first party 50 seats as a gift."
+     },
+     {
+      "q": "Πόσοι βουλευτές πρέπει να ψηφίσουν τον νόμο;",
+      "choices": [
+       "200",
+       "2",
+       "Ένα εκατομμύριο"
+      ],
+      "quote": "Για τις επόμενες εκλογές, 200 βουλευτές πρέπει να ψηφίσουν τον νέο νόμο.",
+      "quote_en": "For the next elections, 200 MPs must vote for the new law."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Λένε τα άλλα κόμματα «όχι»;",
+      "q_en": "Do the other parties say \"no\"?",
+      "answer": "yes",
+      "quote": "Τα άλλα κόμματα λένε «όχι».",
+      "quote_en": "The other parties say \"no\"."
+     }
+    ]
+   },
+   "3": {
+    "title": "Εκλογικός νόμος: τι θα αποφασίσει ο Μητσοτάκης;",
+    "title_fr": "Loi électorale : que va décider Mitsotakis ?",
+    "title_en": "Electoral law: what will Mitsotakis decide?",
+    "paragraphs": [
+     "Τις γιορτές, ο πρωθυπουργός Μητσοτάκης **σκέφτεται** (is considering) αν **θα αλλάξει** (will change) τον εκλογικό **νόμο** (law). Στις 30 Δεκεμβρίου **θα ανακοινώσει** (will announce) τις **αποφάσεις** (decisions) του στο υπουργικό **συμβούλιο** (council). Η πολιτική **ατμόσφαιρα** (atmosphere) είναι **βαριά** (heavy) λόγω των υποκλοπών.",
+     "Σήμερα ένα κόμμα **χρειάζεται** (needs) 3% για να μπει στη Βουλή. Υπάρχουν τρία **σενάρια** (scenarios). Το πρώτο **ανεβάζει** (raises) το **όριο** (threshold) στο 5%. Το δεύτερο **επαναφέρει** (brings back) τον νόμο Παυλόπουλου, με 50 έδρες δώρο. Το τρίτο **συνδυάζει** (combines) το 5% με όριο **αυτοδυναμίας** (majority on its own) 34% έως 37%.",
+     "Ο Μάξιμος Χαρακόπουλος και άλλοι βουλευτές της ΝΔ **υποστηρίζουν** (support) το 5%, επειδή θέλουν **σταθερές** (stable) κυβερνήσεις. Ο υπουργός Δικαιοσύνης λέει ότι με 5% η Βουλή θα είναι πιο **σοβαρή** (serious). Άλλοι βουλευτές όμως **ανησυχούν** (are worried), γιατί οι **κάλπες** (ballot boxes) είναι σε λίγους μήνες.",
+     "Η **αντιπολίτευση** (opposition) λέει «όχι». Ο Νίκος Ανδρουλάκης του ΠΑΣΟΚ μιλάει για «θεσμικό **κατήφορο** (downhill slide)». Το ΚΚΕ θέλει απλή **αναλογική** (proportional representation), ενώ η Ελληνική Λύση και η Νίκη δεν θέλουν **αλλαγή** (change) τόσο κοντά στις εκλογές.",
+     "Υπάρχει και το άρθρο 54 του **Συντάγματος** (Constitution). Ένας νέος νόμος **ισχύει** (applies) στις αμέσως επόμενες εκλογές μόνο αν τον ψηφίσουν 200 βουλευτές. Αλλιώς, ισχύει από τις **μεθεπόμενες** (the ones after next). Σήμερα, αυτό **φαίνεται** (seems) πολύ δύσκολο."
+    ],
+    "paragraphs_en": [
+     "Over the holidays, Prime Minister Mitsotakis is considering whether he will change the electoral law. On 30 December he will announce his decisions at the cabinet meeting. The political atmosphere is heavy because of the wiretapping affair.",
+     "Today a party needs 3% to get into parliament. There are three scenarios. The first raises the threshold to 5%. The second brings back the Pavlopoulos law, with 50 bonus seats. The third combines 5% with a threshold of 34% to 37% for a majority on its own.",
+     "Maximos Charakopoulos and other ND MPs support 5%, because they want stable governments. The Justice Minister says that with 5% parliament will be more serious. But other MPs are worried, because the ballot is only a few months away.",
+     "The opposition says \"no\". PASOK's Nikos Androulakis speaks of an \"institutional downhill slide\". The KKE wants pure proportional representation, while Elliniki Lysi and Niki don't want a change so close to the elections.",
+     "There is also Article 54 of the Constitution. A new law applies at the very next elections only if 200 MPs vote for it. Otherwise, it applies from the elections after next. Today, this seems very difficult."
+    ],
+    "fr": {
+     "σκέφτεται": "se demande",
+     "θα αλλάξει": "changera",
+     "νόμο": "loi",
+     "θα ανακοινώσει": "annoncera",
+     "αποφάσεις": "décisions",
+     "συμβούλιο": "conseil",
+     "ατμόσφαιρα": "atmosphère",
+     "βαριά": "lourde",
+     "χρειάζεται": "a besoin de",
+     "σενάρια": "scénarios",
+     "ανεβάζει": "relève",
+     "όριο": "seuil",
+     "επαναφέρει": "rétablit",
+     "συνδυάζει": "combine",
+     "αυτοδυναμίας": "majorité absolue à lui seul",
+     "υποστηρίζουν": "soutiennent",
+     "σταθερές": "stables",
+     "σοβαρή": "sérieux",
+     "ανησυχούν": "s'inquiètent",
+     "κάλπες": "urnes",
+     "αντιπολίτευση": "opposition",
+     "κατήφορο": "dérive",
+     "αναλογική": "proportionnelle",
+     "αλλαγή": "changement",
+     "Συντάγματος": "Constitution",
+     "ισχύει": "s'applique",
+     "μεθεπόμενες": "celles d'après",
+     "φαίνεται": "semble"
+    },
+    "lemma": {
+     "σκέφτεται": "σκέφτομαι",
+     "θα αλλάξει": "αλλάζω",
+     "θα ανακοινώσει": "ανακοινώνω",
+     "χρειάζεται": "χρειάζομαι",
+     "ανεβάζει": "ανεβάζω",
+     "επαναφέρει": "επαναφέρω",
+     "συνδυάζει": "συνδυάζω",
+     "υποστηρίζουν": "υποστηρίζω",
+     "ανησυχούν": "ανησυχώ",
+     "φαίνεται": "φαίνομαι"
+    },
+    "examples": {
+     "σκέφτεται": [
+      [
+       "Ο Πέτρος σκέφτεται να αλλάξει δουλειά.",
+       "Petros is thinking of changing jobs.",
+       "Petros pense à changer de travail."
+      ],
+      [
+       "Τώρα σκέφτομαι να μετακομίσω στη Θεσσαλονίκη.",
+       "I'm thinking of moving to Thessaloniki.",
+       "Je pense déménager à Thessalonique."
+      ]
+     ],
+     "θα αλλάξει": [
+      [
+       "Ο καιρός θα αλλάξει αύριο.",
+       "The weather will change tomorrow.",
+       "Le temps changera demain."
+      ],
+      [
+       "Περίμενε, αλλάζω ρούχα και έρχομαι.",
+       "Wait, I'm changing my clothes and coming.",
+       "Attends, je me change et j'arrive."
+      ]
+     ],
+     "νόμο": [
+      [
+       "Η Βουλή ψήφισε έναν νέο νόμο.",
+       "Parliament passed a new law.",
+       "Le Parlement a voté une nouvelle loi."
+      ],
+      [
+       "Δεν ξέρω αυτόν τον νόμο.",
+       "I don't know this law.",
+       "Je ne connais pas cette loi."
+      ]
+     ],
+     "θα ανακοινώσει": [
+      [
+       "Η εταιρεία θα ανακοινώσει τις νέες τιμές.",
+       "The company will announce the new prices.",
+       "L'entreprise annoncera les nouveaux prix."
+      ],
+      [
+       "Αύριο ανακοινώνω τα νέα στην οικογένεια.",
+       "Tomorrow I'm announcing the news to the family.",
+       "Demain, j'annonce la nouvelle à la famille."
+      ]
+     ],
+     "αποφάσεις": [
+      [
+       "Παίρνουμε τις αποφάσεις μαζί.",
+       "We make decisions together.",
+       "Nous prenons les décisions ensemble."
+      ],
+      [
+       "Οι μεγάλες αποφάσεις θέλουν χρόνο.",
+       "Big decisions take time.",
+       "Les grandes décisions prennent du temps."
+      ]
+     ],
+     "ατμόσφαιρα": [
+      [
+       "Η ατμόσφαιρα στο πάρτι ήταν υπέροχη.",
+       "The atmosphere at the party was great.",
+       "L'ambiance à la fête était super."
+      ],
+      [
+       "Αυτό το καφέ έχει ζεστή ατμόσφαιρα.",
+       "This café has a warm atmosphere.",
+       "Ce café a une ambiance chaleureuse."
+      ]
+     ],
+     "βαριά": [
+      [
+       "Η βαλίτσα μου είναι πολύ βαριά.",
+       "My suitcase is very heavy.",
+       "Ma valise est très lourde."
+      ],
+      [
+       "Η ατμόσφαιρα στο γραφείο είναι βαριά.",
+       "The atmosphere at the office is heavy.",
+       "L'ambiance au bureau est lourde."
+      ]
+     ],
+     "χρειάζεται": [
+      [
+       "Το σπίτι χρειάζεται βάψιμο.",
+       "The house needs painting.",
+       "La maison a besoin d'être repeinte."
+      ],
+      [
+       "Το απόγευμα χρειάζομαι λίγο ύπνο.",
+       "I need a little sleep in the afternoon.",
+       "J'ai besoin d'un peu de sommeil l'après-midi."
+      ]
+     ],
+     "συμβούλιο": [
+      [
+       "Το συμβούλιο του σχολείου μαζεύεται σήμερα.",
+       "The school council meets today.",
+       "Le conseil de l'école se réunit aujourd'hui."
+      ],
+      [
+       "Ο δήμαρχος μίλησε στο συμβούλιο.",
+       "The mayor spoke to the council.",
+       "Le maire a parlé au conseil."
+      ]
+     ],
+     "σενάρια": [
+      [
+       "Σκέφτομαι όλα τα σενάρια για αύριο.",
+       "I'm thinking through all the scenarios for tomorrow.",
+       "J'envisage tous les scénarios pour demain."
+      ],
+      [
+       "Τα σενάρια για τον καιρό αλλάζουν.",
+       "The weather scenarios keep changing.",
+       "Les scénarios pour la météo changent."
+      ]
+     ],
+     "ανεβάζει": [
+      [
+       "Ο Γιώργος ανεβάζει φωτογραφίες στο ίντερνετ.",
+       "Giorgos uploads photos to the internet.",
+       "Giorgos met des photos sur internet."
+      ],
+      [
+       "Συχνά ανεβάζω τα ψώνια στον τρίτο όροφο.",
+       "I often carry the shopping up to the third floor.",
+       "Je monte souvent les courses au troisième étage."
+      ]
+     ],
+     "όριο": [
+      [
+       "Το όριο ταχύτητας εδώ είναι πενήντα.",
+       "The speed limit here is fifty.",
+       "La limitation de vitesse ici est de cinquante."
+      ],
+      [
+       "Υπάρχει όριο στις αποσκευές;",
+       "Is there a limit on luggage?",
+       "Il y a une limite pour les bagages ?"
+      ]
+     ],
+     "επαναφέρει": [
+      [
+       "Το καφέ επαναφέρει το παλιό μενού.",
+       "The café is bringing back the old menu.",
+       "Le café remet l'ancien menu."
+      ],
+      [
+       "Στο κινητό επαναφέρω τις παλιές ρυθμίσεις.",
+       "I'm restoring the old settings on my phone.",
+       "Je remets les anciens réglages sur mon téléphone."
+      ]
+     ],
+     "συνδυάζει": [
+      [
+       "Η Σοφία συνδυάζει δουλειά και σπουδές.",
+       "Sofia combines work and studies.",
+       "Sofia combine travail et études."
+      ],
+      [
+       "Φέτος συνδυάζω το ταξίδι με διακοπές.",
+       "This year I'm combining the trip with a holiday.",
+       "Cette année, je combine le voyage avec des vacances."
+      ]
+     ],
+     "υποστηρίζουν": [
+      [
+       "Οι φίλοι μου με υποστηρίζουν πάντα.",
+       "My friends always support me.",
+       "Mes amis me soutiennent toujours."
+      ],
+      [
+       "Πάντα υποστηρίζω την ομάδα της πόλης μου.",
+       "I always support my town's team.",
+       "Je soutiens toujours l'équipe de ma ville."
+      ]
+     ],
+     "σταθερές": [
+      [
+       "Οι τιμές στο μανάβικο είναι σταθερές.",
+       "Prices at the greengrocer's are stable.",
+       "Les prix chez le marchand de légumes sont stables."
+      ],
+      [
+       "Θέλω σταθερές ώρες στη δουλειά.",
+       "I want regular hours at work.",
+       "Je veux des horaires fixes au travail."
+      ]
+     ],
+     "ανησυχούν": [
+      [
+       "Οι γείτονες ανησυχούν για τον θόρυβο.",
+       "The neighbours are worried about the noise.",
+       "Les voisins s'inquiètent du bruit."
+      ],
+      [
+       "Εγώ ανησυχώ για τις εξετάσεις του γιου μου.",
+       "I'm worried about my son's exams.",
+       "Je m'inquiète pour les examens de mon fils."
+      ]
+     ],
+     "κάλπες": [
+      [
+       "Οι κάλπες ανοίγουν στις επτά.",
+       "The polls open at seven.",
+       "Les bureaux de vote ouvrent à sept heures."
+      ],
+      [
+       "Οι κάλπες κλείνουν το βράδυ.",
+       "The polls close in the evening.",
+       "Les bureaux de vote ferment le soir."
+      ]
+     ],
+     "αντιπολίτευση": [
+      [
+       "Η αντιπολίτευση έχει άλλη γνώμη.",
+       "The opposition has a different opinion.",
+       "L'opposition a un autre avis."
+      ],
+      [
+       "Η αντιπολίτευση ζητάει εκλογές.",
+       "The opposition is calling for elections.",
+       "L'opposition demande des élections."
+      ]
+     ],
+     "φαίνεται": [
+      [
+       "Ο καιρός φαίνεται καλός σήμερα.",
+       "The weather looks good today.",
+       "Le temps a l'air beau aujourd'hui."
+      ],
+      [
+       "Σήμερα φαίνομαι λίγο κουρασμένος;",
+       "Do I look a bit tired today?",
+       "J'ai l'air un peu fatigué aujourd'hui ?"
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "υποστηρίζουν",
+      "gr": "υποστηρίζω",
+      "en": "to support",
+      "fr": "soutenir"
+     },
+     {
+      "word": "επαναφέρει",
+      "gr": "επαναφέρω",
+      "en": "to bring back",
+      "fr": "rétablir, ramener"
+     },
+     {
+      "word": "όριο",
+      "gr": "όριο",
+      "en": "threshold, limit",
+      "fr": "seuil, limite"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πού θα ανακοινώσει ο πρωθυπουργός τις αποφάσεις του;",
+      "choices": [
+       "Στο υπουργικό συμβούλιο",
+       "Στη Βουλή",
+       "Σε μια τηλεοπτική συνέντευξη"
+      ],
+      "quote": "Στις 30 Δεκεμβρίου θα ανακοινώσει τις αποφάσεις του στο υπουργικό συμβούλιο.",
+      "quote_en": "On 30 December he will announce his decisions at the cabinet meeting."
+     },
+     {
+      "q": "Τι κάνει το δεύτερο σενάριο;",
+      "choices": [
+       "Επαναφέρει τον νόμο Παυλόπουλου",
+       "Ανεβάζει το όριο στο 10%",
+       "Καταργεί το μπόνους"
+      ],
+      "quote": "Το δεύτερο επαναφέρει τον νόμο Παυλόπουλου, με 50 έδρες δώρο.",
+      "quote_en": "The second brings back the Pavlopoulos law, with 50 bonus seats."
+     },
+     {
+      "q": "Τι θέλει το ΚΚΕ;",
+      "choices": [
+       "Απλή αναλογική",
+       "Όριο 5%",
+       "50 έδρες δώρο"
+      ],
+      "quote": "Το ΚΚΕ θέλει απλή αναλογική, ενώ η Ελληνική Λύση και η Νίκη δεν θέλουν αλλαγή τόσο κοντά στις εκλογές.",
+      "quote_en": "The KKE wants pure proportional representation, while Elliniki Lysi and Niki don't want a change so close to the elections."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Λέει η αντιπολίτευση «ναι»;",
+      "q_en": "Does the opposition say \"yes\"?",
+      "answer": "no",
+      "quote": "Η αντιπολίτευση λέει «όχι».",
+      "quote_en": "The opposition says \"no\"."
+     },
+     {
+      "q": "Ανησυχούν κάποιοι βουλευτές για τις κάλπες;",
+      "q_en": "Are some MPs worried about the ballot?",
+      "answer": "yes",
+      "quote": "Άλλοι βουλευτές όμως ανησυχούν, γιατί οι κάλπες είναι σε λίγους μήνες.",
+      "quote_en": "But other MPs are worried, because the ballot is only a few months away."
+     },
+     {
+      "q": "Είναι εύκολο να ψηφίσουν τον νόμο 200 βουλευτές;",
+      "q_en": "Is it easy to get 200 MPs to vote for the law?",
+      "answer": "no",
+      "quote": "Σήμερα, αυτό φαίνεται πολύ δύσκολο.",
+      "quote_en": "Today, this seems very difficult."
+     }
+    ]
+   }
+  }
  }
 ]

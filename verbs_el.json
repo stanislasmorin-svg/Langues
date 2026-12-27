@@ -51,6 +51,10 @@
   "fr": "reconnaître",
   "en": "to recognise, to acknowledge"
  },
+ "ανακοινώνω": {
+  "fr": "annoncer",
+  "en": "to announce"
+ },
  "ανακυκλώνω": {
   "fr": "recycler",
   "en": "to recycle"
@@ -234,6 +238,10 @@
  "εξηγώ": {
   "fr": "expliquer",
   "en": "to explain"
+ },
+ "επαναφέρω": {
+  "fr": "rétablir, ramener",
+  "en": "to bring back, to restore"
  },
  "επιστρέφω": {
   "fr": "revenir",
@@ -735,6 +743,10 @@
   "fr": "calculer, estimer",
   "en": "to calculate, to estimate"
  },
+ "υποστηρίζω": {
+  "fr": "soutenir",
+  "en": "to support"
+ },
  "υπόσχομαι": {
   "fr": "promettre",
   "en": "to promise"
@@ -742,6 +754,10 @@
  "φέρνω": {
   "fr": "apporter, amener",
   "en": "to bring"
+ },
+ "φαίνομαι": {
+  "fr": "sembler, avoir l'air",
+  "en": "to seem, to look"
  },
  "φεύγω": {
   "fr": "partir",
