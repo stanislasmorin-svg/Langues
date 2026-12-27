@@ -4823,5 +4823,311 @@
    "quote": "D'abord, il croit à une blague.",
    "quote_en": "At first, he thinks it is a joke."
   }
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Un camembert américain ?",
+  "title_en": "An American camembert?",
+  "source": {
+   "name": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/farm-bill-texte-signe-donald-110547103.html"
+  },
+  "paragraphs": [
+   "Donald Trump **a signé** (has signed) une **nouvelle** (new) **loi** (law) pour les **agriculteurs** (farmers) américains. Cette loi **donne** (gives) beaucoup d'**argent** (money) aux **fermes** (farms) des États-Unis. Mais elle **inquiète** (worries) la France.",
+   "En Europe, certains **noms** (names) sont **protégés** (protected). Un **vrai** (real) camembert **vient** (comes) de France. Avec cette loi, les Américains **veulent** (want) **vendre** (to sell) leur **propre** (own) camembert. Ils **vont pouvoir** (will be able to) faire aussi du munster.",
+   "Le **chef** (boss) du **marché** (market) de Rungis **parle** (talks) d'un **coup dur** (hard blow). Yohann Barbe, un **responsable** (leader) des agriculteurs, est **en colère** (angry). Il **dit** (says) que les Américains veulent **voler** (to steal) la **cuisine** (food culture) française. Il **demande** (asks) à l'Europe une **taxe** (tax) sur les **produits** (products) américains.",
+   "L'Italie, l'Allemagne et les Pays-Bas sont aussi **touchés** (affected). Le **jambon** (ham) de la Forêt-Noire et le gouda sont sur la **liste** (list). Mais les **vendeurs** (sellers) américains de **lait** (milk) et de **fromage** (cheese) sont **contents** (happy). Pour eux, « parmesan » ou « feta » sont des **mots** (words) de tous les jours."
+  ],
+  "paragraphs_en": [
+   "Donald Trump has signed a new law for American farmers. This law gives a lot of money to farms in the United States. But it worries France.",
+   "In Europe, some names are protected. A real camembert comes from France. With this law, Americans want to sell their own camembert. They will also be able to make munster.",
+   "The boss of the Rungis market talks of a hard blow. Yohann Barbe, a farmers' leader, is angry. He says that the Americans want to steal French food culture. He asks Europe for a tax on American products.",
+   "Italy, Germany and the Netherlands are affected too. Black Forest ham and gouda are on the list. But American milk and cheese sellers are happy. For them, \"parmesan\" or \"feta\" are everyday words."
+  ],
+  "lemma": {
+   "a signé": "signer",
+   "donne": "donner",
+   "inquiète": "inquiéter",
+   "vient": "venir",
+   "veulent": "vouloir",
+   "vendre": "vendre",
+   "vont pouvoir": "pouvoir",
+   "parle": "parler",
+   "voler": "voler",
+   "demande": "demander"
+  },
+  "examples": {
+   "a signé": [
+    [
+     "Elle a signé le contrat ce matin.",
+     "She signed the contract this morning."
+    ],
+    [
+     "Je signe ici, en bas ?",
+     "Do I sign here, at the bottom?"
+    ]
+   ],
+   "loi": [
+    [
+     "Cette loi change tout.",
+     "This law changes everything."
+    ],
+    [
+     "La loi interdit de fumer ici.",
+     "The law bans smoking here."
+    ]
+   ],
+   "agriculteurs": [
+    [
+     "Les agriculteurs vendent au marché.",
+     "Farmers sell at the market."
+    ],
+    [
+     "Les agriculteurs se lèvent très tôt.",
+     "Farmers get up very early."
+    ]
+   ],
+   "donne": [
+    [
+     "Ma grand-mère donne des bonbons.",
+     "My grandmother gives out sweets."
+    ],
+    [
+     "Tu donnes ton adresse au livreur ?",
+     "Are you giving your address to the delivery man?"
+    ]
+   ],
+   "argent": [
+    [
+     "Je n'ai plus d'argent sur moi.",
+     "I have no money left on me."
+    ],
+    [
+     "Tu as de l'argent pour le bus ?",
+     "Do you have money for the bus?"
+    ]
+   ],
+   "inquiète": [
+    [
+     "Ce retard inquiète les voyageurs.",
+     "This delay worries the passengers."
+    ],
+    [
+     "Tu m'inquiètes, tu es tout pâle.",
+     "You worry me, you're very pale."
+    ]
+   ],
+   "noms": [
+    [
+     "J'oublie toujours les noms des gens.",
+     "I always forget people's names."
+    ],
+    [
+     "Écrivez vos noms sur la feuille.",
+     "Write your names on the sheet."
+    ]
+   ],
+   "vrai": [
+    [
+     "C'est un vrai ami.",
+     "He's a real friend."
+    ],
+    [
+     "Ce n'est pas un vrai diamant.",
+     "It isn't a real diamond."
+    ]
+   ],
+   "vient": [
+    [
+     "Ce pain vient de la boulangerie.",
+     "This bread comes from the bakery."
+    ],
+    [
+     "Ils viennent dîner ce soir.",
+     "They're coming for dinner tonight."
+    ]
+   ],
+   "veulent": [
+    [
+     "Les enfants veulent une glace.",
+     "The children want an ice cream."
+    ],
+    [
+     "Je veux un café, s'il vous plaît.",
+     "I'd like a coffee, please."
+    ]
+   ],
+   "vendre": [
+    [
+     "Je vais vendre mon vieux vélo.",
+     "I'm going to sell my old bike."
+    ],
+    [
+     "Il vend des fleurs au marché.",
+     "He sells flowers at the market."
+    ]
+   ],
+   "propre": [
+    [
+     "Il a sa propre chambre.",
+     "He has his own bedroom."
+    ],
+    [
+     "Elle veut sa propre voiture.",
+     "She wants her own car."
+    ]
+   ],
+   "vont pouvoir": [
+    [
+     "Ils vont pouvoir partir demain.",
+     "They'll be able to leave tomorrow."
+    ],
+    [
+     "Je peux ouvrir la fenêtre ?",
+     "Can I open the window?"
+    ]
+   ],
+   "parle": [
+    [
+     "Il parle trop fort au téléphone.",
+     "He talks too loudly on the phone."
+    ],
+    [
+     "Nous parlons avec la voisine.",
+     "We're talking with the neighbour."
+    ]
+   ],
+   "en colère": [
+    [
+     "Papa est en colère ce soir.",
+     "Dad is angry tonight."
+    ],
+    [
+     "Les clients sont en colère.",
+     "The customers are angry."
+    ]
+   ],
+   "voler": [
+    [
+     "Quelqu'un veut voler mon vélo.",
+     "Someone wants to steal my bike."
+    ],
+    [
+     "Le chat vole la viande sur la table.",
+     "The cat steals the meat from the table."
+    ]
+   ],
+   "demande": [
+    [
+     "Elle demande l'addition au serveur.",
+     "She asks the waiter for the bill."
+    ],
+    [
+     "Je demande mon chemin à un passant.",
+     "I ask a passer-by for directions."
+    ]
+   ],
+   "produits": [
+    [
+     "J'achète des produits frais.",
+     "I buy fresh products."
+    ],
+    [
+     "Ces produits viennent d'Italie.",
+     "These products come from Italy."
+    ]
+   ],
+   "lait": [
+    [
+     "Je bois du lait le matin.",
+     "I drink milk in the morning."
+    ],
+    [
+     "Il n'y a plus de lait.",
+     "There's no milk left."
+    ]
+   ],
+   "contents": [
+    [
+     "Les enfants sont contents.",
+     "The children are happy."
+    ],
+    [
+     "Nous sommes contents de te voir.",
+     "We're happy to see you."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "loi",
+    "gr": "loi",
+    "en": "law",
+    "fr": ""
+   },
+   {
+    "word": "en colère",
+    "gr": "en colère",
+    "en": "angry",
+    "fr": ""
+   },
+   {
+    "word": "inquiète",
+    "gr": "inquiéter",
+    "en": "to worry",
+    "fr": ""
+   },
+   {
+    "word": "voler",
+    "gr": "voler",
+    "en": "to steal",
+    "fr": ""
+   },
+   {
+    "word": "vont pouvoir",
+    "gr": "pouvoir",
+    "en": "to be able to, can",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qui a signé la nouvelle loi ?",
+    "choices": [
+     "Donald Trump",
+     "Le Père Noël",
+     "Un camembert"
+    ],
+    "quote": "Donald Trump a signé une nouvelle loi pour les agriculteurs américains.",
+    "quote_en": "Donald Trump has signed a new law for American farmers."
+   },
+   {
+    "q": "D'où vient un vrai camembert ?",
+    "choices": [
+     "De France",
+     "De la Lune",
+     "D'un volcan"
+    ],
+    "quote": "Un vrai camembert vient de France.",
+    "quote_en": "A real camembert comes from France."
+   },
+   {
+    "q": "Que demande Yohann Barbe à l'Europe ?",
+    "choices": [
+     "Une taxe",
+     "Un gâteau",
+     "Une chanson"
+    ],
+    "quote": "Il demande à l'Europe une taxe sur les produits américains.",
+    "quote_en": "He asks Europe for a tax on American products."
+   }
+  ],
+  "bonus": {
+   "q": "Les vendeurs américains sont-ils en colère ?",
+   "q_en": "Are the American sellers angry?",
+   "answer": "no",
+   "quote": "Mais les vendeurs américains de lait et de fromage sont contents.",
+   "quote_en": "But American milk and cheese sellers are happy."
+  }
  }
 ]
