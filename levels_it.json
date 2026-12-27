@@ -543,6 +543,10 @@
   "base": "brutto",
   "level": "A2"
  },
+ "brutto": {
+  "base": "brutto",
+  "level": "A2"
+ },
  "buie": {
   "base": "buio",
   "level": "B2"
@@ -758,6 +762,10 @@
  "colte": {
   "base": "colto",
   "level": "C2+"
+ },
+ "cominciare": {
+  "base": "cominciare",
+  "level": "A1"
  },
  "compie": {
   "base": "compiere",
@@ -999,6 +1007,10 @@
   "base": "difensore",
   "level": "B2"
  },
+ "dipende": {
+  "base": "dipendere",
+  "level": "A2"
+ },
  "dipinti": {
   "base": "dipintio",
   "level": "C2+"
@@ -1114,6 +1126,10 @@
  "escono": {
   "base": "uscire",
   "level": "A1"
+ },
+ "esperti": {
+  "base": "esperto",
+  "level": "A2"
  },
  "estate": {
   "base": "estate",
@@ -1259,6 +1275,10 @@
   "base": "forse",
   "level": "A1"
  },
+ "forte": {
+  "base": "forte",
+  "level": "A1"
+ },
  "forza": {
   "base": "forza",
   "level": "A1"
@@ -1273,6 +1293,10 @@
  },
  "frase": {
   "base": "frase",
+  "level": "A2"
+ },
+ "fredda": {
+  "base": "freddo",
   "level": "A2"
  },
  "freddo": {
@@ -1407,6 +1431,10 @@
   "base": "governo",
   "level": "A1"
  },
+ "gradi": {
+  "base": "grado",
+  "level": "A1"
+ },
  "grammi": {
   "base": "grammo",
   "level": "C2"
@@ -1482,6 +1510,10 @@
  "ha letto": {
   "base": "leggere",
   "level": "A1"
+ },
+ "ha segnato": {
+  "base": "segnare",
+  "level": "A2"
  },
  "illuminano": {
   "base": "illuminare",
@@ -1783,6 +1815,10 @@
   "base": "milione",
   "level": "A1"
  },
+ "mite": {
+  "base": "mite",
+  "level": "C2"
+ },
  "modello": {
   "base": "modello",
   "level": "A1"
@@ -1878,6 +1914,10 @@
  "neonati": {
   "base": "neonato",
   "level": "C2"
+ },
+ "nevicare": {
+  "base": "nevicare",
+  "level": "C2+"
  },
  "niente": {
   "base": "niente",
@@ -2115,6 +2155,10 @@
   "base": "pelle",
   "level": "A2"
  },
+ "pensa": {
+  "base": "pensare",
+  "level": "A1"
+ },
  "pensava": {
   "base": "pensare",
   "level": "A1"
@@ -2183,6 +2227,10 @@
   "base": "piccolo",
   "level": "A1"
  },
+ "pioggia": {
+  "base": "pioggia",
+  "level": "B1"
+ },
  "piscina": {
   "base": "piscina",
   "level": "C1"
@@ -2240,6 +2288,10 @@
   "level": "A1"
  },
  "potere": {
+  "base": "potere",
+  "level": "A1"
+ },
+ "potrebbe": {
   "base": "potere",
   "level": "A1"
  },
@@ -2799,6 +2851,10 @@
   "base": "incontrarsi",
   "level": "C2"
  },
+ "sicuro": {
+  "base": "sicuro",
+  "level": "A2"
+ },
  "siedono": {
   "base": "sedersi",
   "level": "C2"
@@ -3071,6 +3127,10 @@
   "base": "tenere",
   "level": "A1"
  },
+ "termometro": {
+  "base": "termometro",
+  "level": "C2"
+ },
  "terra": {
   "base": "terra",
   "level": "A1"
@@ -3258,6 +3318,10 @@
  "vengono": {
   "base": "venire",
   "level": "A1"
+ },
+ "vento": {
+  "base": "vento",
+  "level": "B1"
  },
  "verde": {
   "base": "verde",
