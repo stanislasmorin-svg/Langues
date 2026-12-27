@@ -3035,5 +3035,311 @@
    "quote": "La entrada es gratis.",
    "quote_en": "Entry is free."
   }
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Chile frena las apuestas en internet",
+  "title_en": "Chile puts the brakes on online betting",
+  "source": {
+   "name": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml"
+  },
+  "paragraphs": [
+   "En Chile, una **nueva** (new) **ley** (law) **cambia** (changes) las **apuestas** (bets) en internet. La ley trata sobre todo de los **sueldos** (salaries) públicos. Pero también trae **reglas** (rules) para el **juego** (gambling) en línea.",
+   "Ahora, las **páginas** (websites) de apuestas sin **permiso** (permission) están **prohibidas** (banned). Los **bancos** (banks) no **pueden** (can) **procesar** (process) **pagos** (payments) para esas apuestas. En tres meses, no **va a haber** (there is going to be) **publicidad** (advertising) en los **estadios** (stadiums) públicos. Tampoco va a estar en la **ropa** (clothes) de los **deportistas** (athletes).",
+   "La **empresa** (company) Betano **paró** (stopped) sus operaciones en Chile. Betano **patrocina** (sponsors) a clubes, influencers y medios. Según la empresa, todas las apuestas **abiertas** (open) **fueron pagadas** (were paid out) o **devueltas** (refunded).",
+   "El **Gobierno** (government) **piensa** (is thinking about) en un nuevo **proyecto** (bill) antes de marzo. Propone doce meses de **transición** (transition). Así, los clubes **van a cumplir** (are going to fulfill) sus **contratos** (contracts).",
+   "Las **opiniones** (opinions) están divididas. El senador Iván Flores **defiende** (defends) las nuevas reglas. El senador Rojo Edwards prefiere **regular** (to regulate) estas empresas. Él **teme** (fears) más apuestas ilegales.",
+   "Y tú, ¿qué **opinas** (do you think) de esta ley?"
+  ],
+  "paragraphs_en": [
+   "In Chile, a new law changes online betting. The law is mostly about public-sector salaries. But it also brings rules for online gambling.",
+   "Now, betting websites without permission are banned. Banks cannot process payments for those bets. In three months, there will be no advertising in public stadiums. It will not be on athletes' clothes either.",
+   "The company Betano stopped its operations in Chile. Betano sponsors clubs, influencers and media outlets. According to the company, all open bets were paid out or refunded.",
+   "The government is thinking about a new bill before March. It proposes a twelve-month transition. That way, clubs are going to fulfill their contracts.",
+   "Opinions are divided. Senator Iván Flores defends the new rules. Senator Rojo Edwards prefers to regulate these companies. He fears more illegal betting.",
+   "And you, what do you think of this law?"
+  ],
+  "lemma": {
+   "cambia": "cambiar",
+   "pueden": "poder",
+   "paró": "parar",
+   "piensa": "pensar",
+   "defiende": "defender",
+   "teme": "temer"
+  },
+  "examples": {
+   "nueva": [
+    [
+     "Tengo una nueva computadora.",
+     "I have a new computer."
+    ],
+    [
+     "Mi casa nueva es muy bonita.",
+     "My new house is very pretty."
+    ]
+   ],
+   "ley": [
+    [
+     "Esta ley es muy importante.",
+     "This law is very important."
+    ],
+    [
+     "La ley protege a los niños.",
+     "The law protects children."
+    ]
+   ],
+   "cambia": [
+    [
+     "El clima cambia mucho aquí.",
+     "The weather changes a lot here."
+    ],
+    [
+     "Mi hermano cambia de trabajo.",
+     "My brother is changing jobs."
+    ]
+   ],
+   "apuestas": [
+    [
+     "No me gustan las apuestas.",
+     "I don't like betting."
+    ],
+    [
+     "Las apuestas son un riesgo.",
+     "Bets are a risk."
+    ]
+   ],
+   "sueldos": [
+    [
+     "Los sueldos llegan cada mes.",
+     "Salaries come every month."
+    ],
+    [
+     "Ellos hablan de sus sueldos.",
+     "They talk about their salaries."
+    ]
+   ],
+   "reglas": [
+    [
+     "Las reglas del juego son fáciles.",
+     "The rules of the game are easy."
+    ],
+    [
+     "En mi casa hay reglas claras.",
+     "There are clear rules in my house."
+    ]
+   ],
+   "permiso": [
+    [
+     "Necesito permiso para salir.",
+     "I need permission to go out."
+    ],
+    [
+     "Pide permiso a tu mamá.",
+     "Ask your mom for permission."
+    ]
+   ],
+   "prohibidas": [
+    [
+     "Las fotos están prohibidas aquí.",
+     "Photos are not allowed here."
+    ],
+    [
+     "Las motos están prohibidas en el parque.",
+     "Motorcycles are banned in the park."
+    ]
+   ],
+   "bancos": [
+    [
+     "Los bancos abren a las nueve.",
+     "Banks open at nine."
+    ],
+    [
+     "Hay dos bancos en mi calle.",
+     "There are two banks on my street."
+    ]
+   ],
+   "pueden": [
+    [
+     "Los niños pueden jugar afuera.",
+     "The kids can play outside."
+    ],
+    [
+     "Ustedes pueden entrar ahora.",
+     "You can come in now."
+    ]
+   ],
+   "pagos": [
+    [
+     "Hago mis pagos con el celular.",
+     "I make my payments with my phone."
+    ],
+    [
+     "Los pagos en efectivo son rápidos.",
+     "Cash payments are quick."
+    ]
+   ],
+   "publicidad": [
+    [
+     "Hay mucha publicidad en la televisión.",
+     "There is a lot of advertising on TV."
+    ],
+    [
+     "Esta publicidad es muy divertida.",
+     "This ad is really funny."
+    ]
+   ],
+   "ropa": [
+    [
+     "Compro ropa en el mercado.",
+     "I buy clothes at the market."
+    ],
+    [
+     "Mi ropa está limpia.",
+     "My clothes are clean."
+    ]
+   ],
+   "empresa": [
+    [
+     "Mi papá trabaja en una empresa.",
+     "My dad works at a company."
+    ],
+    [
+     "Esa empresa vende jugo de naranja.",
+     "That company sells orange juice."
+    ]
+   ],
+   "paró": [
+    [
+     "El bus paró en la esquina.",
+     "The bus stopped at the corner."
+    ],
+    [
+     "El tren para en cada estación.",
+     "The train stops at every station."
+    ]
+   ],
+   "abiertas": [
+    [
+     "Las tiendas están abiertas hoy.",
+     "The stores are open today."
+    ],
+    [
+     "Deja las ventanas abiertas.",
+     "Leave the windows open."
+    ]
+   ],
+   "piensa": [
+    [
+     "Ella piensa en sus vacaciones.",
+     "She is thinking about her vacation."
+    ],
+    [
+     "Mi abuelo piensa mucho antes de hablar.",
+     "My grandpa thinks a lot before speaking."
+    ]
+   ],
+   "contratos": [
+    [
+     "Los contratos tienen muchas páginas.",
+     "The contracts have many pages."
+    ],
+    [
+     "Firmamos los contratos mañana.",
+     "We sign the contracts tomorrow."
+    ]
+   ],
+   "defiende": [
+    [
+     "Mi hermana me defiende siempre.",
+     "My sister always defends me."
+    ],
+    [
+     "El perro defiende la casa.",
+     "The dog guards the house."
+    ]
+   ],
+   "teme": [
+    [
+     "Mi gato teme al agua.",
+     "My cat is afraid of water."
+    ],
+    [
+     "Ella teme a los perros grandes.",
+     "She is afraid of big dogs."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "apuestas",
+    "gr": "apuestas",
+    "en": "bets",
+    "fr": ""
+   },
+   {
+    "word": "publicidad",
+    "gr": "publicidad",
+    "en": "advertising",
+    "fr": ""
+   },
+   {
+    "word": "cambia",
+    "gr": "cambiar",
+    "en": "to change",
+    "fr": ""
+   },
+   {
+    "word": "paró",
+    "gr": "parar",
+    "en": "to stop",
+    "fr": ""
+   },
+   {
+    "word": "defiende",
+    "gr": "defender",
+    "en": "to defend",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué no pueden procesar los bancos?",
+    "choices": [
+     "Pagos para esas apuestas",
+     "Helados de mango",
+     "Cartas para Papá Noel"
+    ],
+    "quote": "Los bancos no pueden procesar pagos para esas apuestas.",
+    "quote_en": "Banks cannot process payments for those bets."
+   },
+   {
+    "q": "¿Qué hizo la empresa Betano?",
+    "choices": [
+     "Paró sus operaciones en Chile",
+     "Abrió un zoológico en la Luna",
+     "Compró todos los volcanes"
+    ],
+    "quote": "La empresa Betano paró sus operaciones en Chile.",
+    "quote_en": "The company Betano stopped its operations in Chile."
+   },
+   {
+    "q": "¿Cuántos meses de transición propone el Gobierno?",
+    "choices": [
+     "Doce meses",
+     "Mil meses",
+     "Medio minuto"
+    ],
+    "quote": "Propone doce meses de transición.",
+    "quote_en": "It proposes a twelve-month transition."
+   }
+  ],
+  "bonus": {
+   "q": "¿Betano patrocina a los bancos?",
+   "q_en": "Does Betano sponsor the banks?",
+   "answer": "no",
+   "quote": "Betano patrocina a clubes, influencers y medios.",
+   "quote_en": "Betano sponsors clubs, influencers and media outlets."
+  }
  }
 ]
