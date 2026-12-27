@@ -147,6 +147,10 @@
   "fr": "habiter",
   "en": "to live"
  },
+ "inquiéter": {
+  "fr": "inquiéter",
+  "en": "to worry"
+ },
  "jeter": {
   "fr": "jeter",
   "en": "to throw, to throw away"
@@ -331,6 +335,10 @@
   "fr": "se réchauffer",
   "en": "to warm up"
  },
+ "signer": {
+  "fr": "signer",
+  "en": "to sign"
+ },
  "sourire": {
   "fr": "sourire",
   "en": "to smile"
@@ -366,6 +374,10 @@
  "voir": {
   "fr": "voir",
   "en": "to see"
+ },
+ "voler": {
+  "fr": "voler",
+  "en": "to steal, to fly"
  },
  "voter": {
   "fr": "voter",

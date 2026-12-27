@@ -123,9 +123,17 @@
   "base": "réparer",
   "level": "B1"
  },
+ "a signé": {
+  "base": "signer",
+  "level": "B1"
+ },
  "a trouvé": {
   "base": "trouver",
   "level": "A1"
+ },
+ "agriculteurs": {
+  "base": "agriculteur",
+  "level": "B1"
  },
  "aide": {
   "base": "aider",
@@ -379,6 +387,10 @@
   "base": "devoir",
   "level": "A1"
  },
+ "donne": {
+  "base": "donner",
+  "level": "A1"
+ },
  "donner": {
   "base": "donner",
   "level": "A1"
@@ -398,6 +410,10 @@
  "déjà": {
   "base": "déjà",
   "level": "A1"
+ },
+ "en colère": {
+  "base": "en colère",
+  "level": "C2+"
  },
  "enfants": {
   "base": "enfant",
@@ -519,6 +535,10 @@
   "base": "immeuble",
   "level": "A1"
  },
+ "inquiète": {
+  "base": "inquiéter",
+  "level": "A1"
+ },
  "jette": {
   "base": "jeter",
   "level": "A1"
@@ -547,6 +567,10 @@
   "base": "jusqu'au",
   "level": "C2+"
  },
+ "lait": {
+  "base": "lait",
+  "level": "A1"
+ },
  "lance": {
   "base": "lancer",
   "level": "A2"
@@ -557,6 +581,10 @@
  },
  "logement": {
   "base": "logement",
+  "level": "A2"
+ },
+ "loi": {
+  "base": "loi",
   "level": "A2"
  },
  "loin": {
@@ -673,6 +701,10 @@
  },
  "noir": {
   "base": "noir",
+  "level": "A1"
+ },
+ "noms": {
+  "base": "nom",
   "level": "A1"
  },
  "nouvelle": {
@@ -831,8 +863,16 @@
   "base": "prix",
   "level": "A1"
  },
+ "produits": {
+  "base": "produit",
+  "level": "A1"
+ },
  "promet": {
   "base": "promettre",
+  "level": "A1"
+ },
+ "propre": {
+  "base": "propre",
   "level": "A1"
  },
  "préparent": {
@@ -1095,6 +1135,10 @@
   "base": "vendre",
   "level": "A1"
  },
+ "vendre": {
+  "base": "vendre",
+  "level": "A1"
+ },
  "vendredi": {
   "base": "vendredi",
   "level": "A1"
@@ -1116,6 +1160,10 @@
   "level": "A1"
  },
  "viennent": {
+  "base": "venir",
+  "level": "A1"
+ },
+ "vient": {
   "base": "venir",
   "level": "A1"
  },
@@ -1143,6 +1191,10 @@
   "base": "voiture",
   "level": "A1"
  },
+ "voler": {
+  "base": "voler",
+  "level": "A1"
+ },
  "vont augmenter": {
   "base": "augmenter",
   "level": "B1"
@@ -1159,6 +1211,10 @@
   "base": "payer",
   "level": "A2"
  },
+ "vont pouvoir": {
+  "base": "pouvoir",
+  "level": "A1"
+ },
  "vont préparer": {
   "base": "préparer",
   "level": "A1"
@@ -1166,6 +1222,10 @@
  "vont voter": {
   "base": "voter",
   "level": "B1"
+ },
+ "vrai": {
+  "base": "vrai",
+  "level": "A1"
  },
  "écoles": {
   "base": "école",
