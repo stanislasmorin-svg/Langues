@@ -21923,12 +21923,781 @@
     "quote_en": "In 1600 he arrives in Paris for the wedding of the King of France."
    }
   ],
-  "bonus": {
-   "q": "Arlecchino è innamorato di Colombina?",
-   "q_en": "Is Harlequin in love with Colombina?",
-   "answer": "yes",
-   "quote": "Ed è innamorato di Colombina.",
-   "quote_en": "And he is in love with Colombina."
+  "audio_q": [
+   {
+    "q": "Arlecchino è innamorato di Colombina?",
+    "q_en": "Is Harlequin in love with Colombina?",
+    "answer": "yes",
+    "quote": "Ed è innamorato di Colombina.",
+    "quote_en": "And he is in love with Colombina."
+   },
+   {
+    "q": "Arlecchino porta una maschera bianca?",
+    "q_en": "Does Harlequin wear a white mask?",
+    "answer": "no",
+    "quote": "Sul viso ha una maschera nera.",
+    "quote_en": "On his face he has a black mask."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Arlecchino, un servo allegro (1/2)",
+    "title_fr": "Arlequin, un serviteur joyeux (1/2)",
+    "title_en": "Harlequin, a cheerful servant (1/2)",
+    "paragraphs": [
+     "Arlecchino è una **maschera** (mask) del **teatro** (theatre) italiano. È **nato** (was born) a Bergamo. È un **servo** (servant). È **povero** (poor). Ha sempre **fame** (hunger).",
+     "Il suo **nome** (name) forse **viene** (comes) dalla Francia. Lì c'era un **diavolo** (devil) **buffo** (funny) nelle **storie** (stories) antiche.",
+     "All'**inizio** (beginning) i suoi **vestiti** (clothes) sono **bianchi** (white). Poi arrivano **pezzi** (pieces) di **stoffa** (fabric) colorata. Dopo diventano **rombi** (diamonds) di tanti **colori** (colours).",
+     "Sul **viso** (face) **porta** (he wears) una maschera **nera** (black). Ha due piccole **corna** (horns). In **mano** (hand) ha un **bastone** (stick).",
+     "Arlecchino è **allegro** (cheerful). È anche **furbo** (cunning). **Salta** (he jumps) come un acrobata. Con l'**amico** (friend) Brighella **imbroglia** (tricks) il suo **padrone** (master). E **ama** (he loves) Colombina.",
+     "Un **attore** (actor) famoso è Tristano Martinelli. Nel 1600 **va** (he goes) a Parigi. C'è il **matrimonio** (wedding) del **re** (king) di Francia. Da allora la **gente** (people) ama Arlecchino."
+    ],
+    "paragraphs_en": [
+     "Harlequin is a mask of the Italian theatre. He was born in Bergamo. He is a servant. He is poor. He is always hungry.",
+     "His name may come from France. There was a funny devil in old stories there.",
+     "At first his clothes are white. Then come pieces of coloured fabric. Later they become diamonds of many colours.",
+     "On his face he wears a black mask. He has two little horns. In his hand he has a stick.",
+     "Harlequin is cheerful. He is also cunning. He jumps like an acrobat. With his friend Brighella he tricks his master. And he loves Colombina.",
+     "A famous actor is Tristano Martinelli. In 1600 he goes to Paris. There is the wedding of the King of France. Since then people have loved Harlequin."
+    ],
+    "fr": {
+     "maschera": "masque",
+     "teatro": "théâtre",
+     "nato": "né",
+     "servo": "serviteur",
+     "povero": "pauvre",
+     "fame": "faim",
+     "nome": "nom",
+     "viene": "vient",
+     "diavolo": "diable",
+     "buffo": "drôle",
+     "storie": "histoires",
+     "inizio": "début",
+     "vestiti": "vêtements",
+     "bianchi": "blancs",
+     "pezzi": "morceaux",
+     "stoffa": "tissu",
+     "rombi": "losanges",
+     "colori": "couleurs",
+     "viso": "visage",
+     "porta": "il porte",
+     "nera": "noir",
+     "corna": "cornes",
+     "mano": "main",
+     "bastone": "bâton",
+     "allegro": "joyeux",
+     "furbo": "malin",
+     "Salta": "il saute",
+     "amico": "ami",
+     "imbroglia": "il trompe",
+     "padrone": "maître",
+     "ama": "il aime",
+     "attore": "acteur",
+     "va": "il va",
+     "matrimonio": "mariage",
+     "re": "roi",
+     "gente": "gens"
+    },
+    "lemma": {
+     "viene": "venire",
+     "porta": "portare",
+     "Salta": "saltare",
+     "ama": "amare"
+    },
+    "examples": {
+     "maschera": [
+      [
+       "A Carnevale porto una maschera.",
+       "At Carnival I wear a mask.",
+       "Au carnaval, je porte un masque."
+      ],
+      [
+       "Questa maschera viene da Venezia.",
+       "This mask comes from Venice.",
+       "Ce masque vient de Venise."
+      ]
+     ],
+     "servo": [
+      [
+       "Il servo apre la porta.",
+       "The servant opens the door.",
+       "Le serviteur ouvre la porte."
+      ],
+      [
+       "Nel film, il servo è molto furbo.",
+       "In the film, the servant is very clever.",
+       "Dans le film, le serviteur est très malin."
+      ]
+     ],
+     "viene": [
+      [
+       "Questo formaggio viene dalla Sardegna.",
+       "This cheese comes from Sardinia.",
+       "Ce fromage vient de Sardaigne."
+      ],
+      [
+       "Io vengo da Atene, e tu?",
+       "I come from Athens, and you?",
+       "Je viens d'Athènes, et toi ?"
+      ]
+     ],
+     "porta": [
+      [
+       "Marco porta sempre gli occhiali.",
+       "Marco always wears glasses.",
+       "Marco porte toujours des lunettes."
+      ],
+      [
+       "Oggi porto il cappotto nuovo.",
+       "Today I'm wearing my new coat.",
+       "Aujourd'hui, je porte mon nouveau manteau."
+      ]
+     ],
+     "viso": [
+      [
+       "Lavati il viso con acqua fredda.",
+       "Wash your face with cold water.",
+       "Lave-toi le visage à l'eau froide."
+      ],
+      [
+       "Ha un viso molto simpatico.",
+       "He has a very friendly face.",
+       "Il a un visage très sympathique."
+      ]
+     ],
+     "bastone": [
+      [
+       "Il nonno cammina con il bastone.",
+       "Grandpa walks with a stick.",
+       "Grand-père marche avec une canne."
+      ],
+      [
+       "Il cane porta il bastone in bocca.",
+       "The dog carries the stick in its mouth.",
+       "Le chien porte le bâton dans sa gueule."
+      ]
+     ],
+     "allegro": [
+      [
+       "Oggi sei proprio allegro!",
+       "You're really cheerful today!",
+       "Tu es vraiment joyeux aujourd'hui !"
+      ],
+      [
+       "Mio padre è un uomo allegro.",
+       "My father is a cheerful man.",
+       "Mon père est un homme joyeux."
+      ]
+     ],
+     "furbo": [
+      [
+       "Il gatto è furbo: apre la porta.",
+       "The cat is clever: it opens the door.",
+       "Le chat est malin : il ouvre la porte."
+      ],
+      [
+       "Non fare il furbo con me!",
+       "Don't try to be clever with me!",
+       "Ne fais pas le malin avec moi !"
+      ]
+     ],
+     "Salta": [
+      [
+       "Salta sul letto tutta la mattina.",
+       "He jumps on the bed all morning.",
+       "Il saute sur le lit toute la matinée."
+      ],
+      [
+       "Io salto la corda ogni mattina.",
+       "I jump rope every morning.",
+       "Je saute à la corde tous les matins."
+      ]
+     ],
+     "padrone": [
+      [
+       "Il cane aspetta il suo padrone.",
+       "The dog is waiting for its master.",
+       "Le chien attend son maître."
+      ],
+      [
+       "Il padrone del bar è molto gentile.",
+       "The owner of the bar is very kind.",
+       "Le patron du bar est très gentil."
+      ]
+     ],
+     "povero": [
+      [
+       "Da giovane era povero ma felice.",
+       "When he was young he was poor but happy.",
+       "Jeune, il était pauvre mais heureux."
+      ],
+      [
+       "Il povero cane è tutto bagnato.",
+       "The poor dog is soaking wet.",
+       "Le pauvre chien est tout mouillé."
+      ]
+     ],
+     "fame": [
+      [
+       "Ho fame, andiamo a mangiare?",
+       "I'm hungry, shall we go and eat?",
+       "J'ai faim, on va manger ?"
+      ],
+      [
+       "Dopo la palestra ho sempre fame.",
+       "After the gym I'm always hungry.",
+       "Après la salle de sport, j'ai toujours faim."
+      ]
+     ],
+     "nome": [
+      [
+       "Qual è il tuo nome?",
+       "What is your name?",
+       "Quel est ton nom ?"
+      ],
+      [
+       "Scrivi il nome sulla busta.",
+       "Write the name on the envelope.",
+       "Écris le nom sur l'enveloppe."
+      ]
+     ],
+     "vestiti": [
+      [
+       "I vestiti sono nell'armadio.",
+       "The clothes are in the wardrobe.",
+       "Les vêtements sont dans l'armoire."
+      ],
+      [
+       "Domani compro vestiti nuovi per la festa.",
+       "Tomorrow I'm buying new clothes for the party.",
+       "Demain, j'achète de nouveaux vêtements pour la fête."
+      ]
+     ],
+     "bianchi": [
+      [
+       "Ho comprato due piatti bianchi.",
+       "I bought two white plates.",
+       "J'ai acheté deux assiettes blanches."
+      ],
+      [
+       "I muri della cucina sono bianchi.",
+       "The kitchen walls are white.",
+       "Les murs de la cuisine sont blancs."
+      ]
+     ],
+     "nera": [
+      [
+       "Prendo la borsa nera.",
+       "I'll take the black bag.",
+       "Je prends le sac noir."
+      ],
+      [
+       "La mia macchina è nera.",
+       "My car is black.",
+       "Ma voiture est noire."
+      ]
+     ],
+     "mano": [
+      [
+       "Dammi la mano per attraversare.",
+       "Give me your hand to cross.",
+       "Donne-moi la main pour traverser."
+      ],
+      [
+       "Ho una tazza in mano.",
+       "I have a cup in my hand.",
+       "J'ai une tasse à la main."
+      ]
+     ],
+     "amico": [
+      [
+       "Stasera esco con un amico.",
+       "Tonight I'm going out with a friend.",
+       "Ce soir, je sors avec un ami."
+      ],
+      [
+       "Il mio amico abita a Roma.",
+       "My friend lives in Rome.",
+       "Mon ami habite à Rome."
+      ]
+     ],
+     "ama": [
+      [
+       "Mia nonna ama il caffè forte.",
+       "My grandmother loves strong coffee.",
+       "Ma grand-mère adore le café fort."
+      ],
+      [
+       "Amo passeggiare la domenica mattina.",
+       "I love walking on Sunday mornings.",
+       "J'adore me promener le dimanche matin."
+      ]
+     ],
+     "matrimonio": [
+      [
+       "Sabato andiamo a un matrimonio.",
+       "On Saturday we're going to a wedding.",
+       "Samedi, on va à un mariage."
+      ],
+      [
+       "Il matrimonio è in campagna.",
+       "The wedding is in the countryside.",
+       "Le mariage est à la campagne."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "porta",
+      "gr": "portare",
+      "en": "to wear",
+      "fr": "porter"
+     },
+     {
+      "word": "Salta",
+      "gr": "saltare",
+      "en": "to jump",
+      "fr": "sauter"
+     },
+     {
+      "word": "viene",
+      "gr": "venire",
+      "en": "to come",
+      "fr": "venir"
+     },
+     {
+      "word": "bastone",
+      "gr": "bastone",
+      "en": "stick",
+      "fr": "bâton"
+     },
+     {
+      "word": "vestiti",
+      "gr": "vestiti",
+      "en": "clothes",
+      "fr": "vêtements"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dove è nato Arlecchino?",
+      "choices": [
+       "A Bergamo",
+       "In una pizza",
+       "Sotto il mare"
+      ],
+      "quote": "È nato a Bergamo.",
+      "quote_en": "He was born in Bergamo."
+     },
+     {
+      "q": "Di che colore è la sua maschera?",
+      "choices": [
+       "Nera",
+       "Fucsia con le stelline",
+       "Trasparente"
+      ],
+      "quote": "Sul viso porta una maschera nera.",
+      "quote_en": "On his face he wears a black mask."
+     },
+     {
+      "q": "Dove va Martinelli nel 1600?",
+      "choices": [
+       "A Parigi",
+       "Su Marte",
+       "Al supermercato"
+      ],
+      "quote": "Nel 1600 va a Parigi.",
+      "quote_en": "In 1600 he goes to Paris."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Arlecchino ha due piccole corna?",
+      "q_en": "Does Harlequin have two little horns?",
+      "answer": "yes",
+      "quote": "Ha due piccole corna.",
+      "quote_en": "He has two little horns."
+     }
+    ]
+   },
+   "3": {
+    "title": "Arlecchino, la maschera nata a Bergamo (1/2)",
+    "title_fr": "Arlequin, le masque né à Bergame (1/2)",
+    "title_en": "Harlequin, the mask born in Bergamo (1/2)",
+    "paragraphs": [
+     "Arlecchino è una delle **maschere** (masks) più **celebri** (famous) della commedia dell'arte. Il personaggio **nasce** (is born) a Bergamo, dove in dialetto si chiama Arlechì. È un servo povero e sempre affamato. **Discende** (he descends) dallo Zanni, il servo tipico di quel teatro.",
+     "Il suo nome forse **deriva** (derives) da Hellequin. Era un **diavolo** (devil) **buffo** (comic) delle **leggende** (legends) francesi del Medioevo. Per questo la sua maschera nera **ricorda** (recalls) il **ghigno** (grin) del demonio. Sulla **fronte** (forehead) c'è l'**accenno** (hint) di un piccolo **corno** (horn).",
+     "All'inizio **indossa** (he wears) una **tunica** (tunic) **larga** (loose) e bianca, **coperta** (covered) di **toppe** (patches) colorate. Nel Seicento le toppe diventano i famosi **rombi** (diamonds) di tanti colori.",
+     "Arlecchino è un servo allegro e **astuto** (cunning). Insieme all'amico Brighella **ostacola** (he thwarts) i **piani** (plans) del suo **padrone** (master), Pantalone. Intanto **corteggia** (he courts) Colombina con molta arguzia.",
+     "Il primo Arlecchino famoso è l'attore Tristano Martinelli, nato a Mantova. Nel 1600 **parte** (he leaves) per Parigi insieme ad altri **comici** (comic actors). Vanno alle **nozze** (wedding) del re Enrico IV e di Maria de' Medici. Martinelli **parlava** (used to talk) spesso con il **pubblico** (audience) durante lo spettacolo. Agli altri attori della compagnia questo non **piaceva** (was pleasing)."
+    ],
+    "paragraphs_en": [
+     "Harlequin is one of the most famous masks of the commedia dell'arte. The character is born in Bergamo, where in dialect he is called Arlechì. He is a poor servant and always hungry. He descends from the Zanni, the typical servant of that theatre.",
+     "His name may derive from Hellequin. He was a comic devil in French legends of the Middle Ages. This is why his black mask recalls the devil's grin. On his forehead there is the hint of a small horn.",
+     "At first he wears a loose white tunic, covered in coloured patches. In the 17th century the patches become the famous diamonds of many colours.",
+     "Harlequin is a cheerful and cunning servant. Together with his friend Brighella he thwarts the plans of his master, Pantalone. Meanwhile he courts Colombina with great wit.",
+     "The first famous Harlequin is the actor Tristano Martinelli, born in Mantua. In 1600 he leaves for Paris with other comic actors. They go to the wedding of King Henry IV and Marie de' Medici. Martinelli often talked with the audience during the show. The other actors in the company did not like this."
+    ],
+    "fr": {
+     "maschere": "masques",
+     "celebri": "célèbres",
+     "nasce": "naît",
+     "Discende": "il descend",
+     "deriva": "dérive",
+     "diavolo": "diable",
+     "buffo": "comique",
+     "leggende": "légendes",
+     "ricorda": "rappelle",
+     "ghigno": "rictus",
+     "accenno": "ébauche",
+     "corno": "corne",
+     "fronte": "front",
+     "indossa": "il porte",
+     "tunica": "tunique",
+     "larga": "ample",
+     "coperta": "couverte",
+     "toppe": "pièces (de tissu)",
+     "rombi": "losanges",
+     "astuto": "rusé",
+     "ostacola": "il contrecarre",
+     "piani": "plans",
+     "padrone": "maître",
+     "corteggia": "il courtise",
+     "parte": "il part",
+     "comici": "comédiens",
+     "nozze": "noces",
+     "parlava": "il parlait",
+     "pubblico": "public",
+     "piaceva": "plaisait"
+    },
+    "lemma": {
+     "nasce": "nascere",
+     "deriva": "derivare",
+     "ricorda": "ricordare",
+     "indossa": "indossare",
+     "ostacola": "ostacolare",
+     "corteggia": "corteggiare",
+     "parte": "partire",
+     "piaceva": "piacere"
+    },
+    "examples": {
+     "nasce": [
+      [
+       "Il bambino di Anna nasce a maggio.",
+       "Anna's baby is due in May.",
+       "Le bébé d'Anna naît en mai."
+      ],
+      [
+       "In primavera nascono i primi fiori.",
+       "In spring the first flowers come out.",
+       "Au printemps, les premières fleurs éclosent."
+      ]
+     ],
+     "toppe": [
+      [
+       "La nonna cuce toppe sui jeans.",
+       "Grandma sews patches on jeans.",
+       "Grand-mère coud des pièces sur les jeans."
+      ],
+      [
+       "Questa giacca ha due toppe sui gomiti.",
+       "This jacket has two patches on the elbows.",
+       "Cette veste a deux pièces aux coudes."
+      ]
+     ],
+     "fronte": [
+      [
+       "Il bambino ha la fronte calda.",
+       "The child's forehead is hot.",
+       "L'enfant a le front chaud."
+      ],
+      [
+       "Ho un livido sulla fronte.",
+       "I have a bruise on my forehead.",
+       "J'ai un bleu sur le front."
+      ]
+     ],
+     "padrone": [
+      [
+       "Il cane aspetta il suo padrone.",
+       "The dog is waiting for its master.",
+       "Le chien attend son maître."
+      ],
+      [
+       "Il padrone del bar è molto gentile.",
+       "The owner of the bar is very kind.",
+       "Le patron du bar est très gentil."
+      ]
+     ],
+     "nozze": [
+      [
+       "Le nozze sono a giugno.",
+       "The wedding is in June.",
+       "Le mariage est en juin."
+      ],
+      [
+       "Andiamo alle nozze di mia cugina.",
+       "We're going to my cousin's wedding.",
+       "Nous allons au mariage de ma cousine."
+      ]
+     ],
+     "maschere": [
+      [
+       "A Venezia vendono maschere bellissime.",
+       "In Venice they sell beautiful masks.",
+       "À Venise, on vend de très beaux masques."
+      ],
+      [
+       "A Carnevale i bambini mettono maschere.",
+       "At Carnival children put on masks.",
+       "Au carnaval, les enfants mettent des masques."
+      ]
+     ],
+     "celebri": [
+      [
+       "Questi sono i quadri più celebri.",
+       "These are the most famous paintings.",
+       "Ce sont les tableaux les plus célèbres."
+      ],
+      [
+       "Due cantanti celebri cenano qui stasera.",
+       "Two famous singers are dining here tonight.",
+       "Deux chanteurs célèbres dînent ici ce soir."
+      ]
+     ],
+     "deriva": [
+      [
+       "Questa parola deriva dal latino.",
+       "This word comes from Latin.",
+       "Ce mot vient du latin."
+      ],
+      [
+       "Molti errori derivano dalla fretta.",
+       "Many mistakes come from rushing.",
+       "Beaucoup d'erreurs viennent de la précipitation."
+      ]
+     ],
+     "buffo": [
+      [
+       "Il tuo cappello è molto buffo.",
+       "Your hat is very funny.",
+       "Ton chapeau est très drôle."
+      ],
+      [
+       "Mio fratello fa un verso buffo.",
+       "My brother makes a funny noise.",
+       "Mon frère fait un bruit rigolo."
+      ]
+     ],
+     "leggende": [
+      [
+       "La nonna racconta leggende antiche.",
+       "Grandma tells old legends.",
+       "Grand-mère raconte de vieilles légendes."
+      ],
+      [
+       "Mi piacciono le leggende di montagna.",
+       "I like mountain legends.",
+       "J'aime les légendes de montagne."
+      ]
+     ],
+     "ricorda": [
+      [
+       "Questo profumo ricorda l'estate.",
+       "This scent is reminiscent of summer.",
+       "Ce parfum rappelle l'été."
+      ],
+      [
+       "Non ricordo dove ho messo le chiavi.",
+       "I don't remember where I put the keys.",
+       "Je ne me souviens plus où j'ai mis les clés."
+      ]
+     ],
+     "indossa": [
+      [
+       "Oggi Marco indossa una giacca blu.",
+       "Today Marco is wearing a blue jacket.",
+       "Aujourd'hui, Marco porte une veste bleue."
+      ],
+      [
+       "Indosso il cappotto perché fa freddo.",
+       "I'm putting on my coat because it's cold.",
+       "Je mets mon manteau parce qu'il fait froid."
+      ]
+     ],
+     "larga": [
+      [
+       "Questa maglietta è troppo larga.",
+       "This T-shirt is too loose.",
+       "Ce t-shirt est trop large."
+      ],
+      [
+       "D'estate preferisco una gonna larga.",
+       "In summer I prefer a loose skirt.",
+       "L'été, je préfère une jupe ample."
+      ]
+     ],
+     "astuto": [
+      [
+       "La volpe è un animale astuto.",
+       "The fox is a cunning animal.",
+       "Le renard est un animal rusé."
+      ],
+      [
+       "Quel venditore è molto astuto.",
+       "That salesman is very cunning.",
+       "Ce vendeur est très rusé."
+      ]
+     ],
+     "ostacola": [
+      [
+       "La pioggia ostacola il traffico in città.",
+       "The rain is slowing down traffic in town.",
+       "La pluie gêne la circulation en ville."
+      ],
+      [
+       "I lavori ostacolano l'ingresso del negozio.",
+       "The roadworks are blocking the shop entrance.",
+       "Les travaux gênent l'entrée du magasin."
+      ]
+     ],
+     "piani": [
+      [
+       "Quali sono i tuoi piani per stasera?",
+       "What are your plans for tonight?",
+       "Quels sont tes projets pour ce soir ?"
+      ],
+      [
+       "Abbiamo cambiato piani per le vacanze.",
+       "We changed our plans for the holidays.",
+       "Nous avons changé nos projets pour les vacances."
+      ]
+     ],
+     "corteggia": [
+      [
+       "Luca corteggia la ragazza del bar.",
+       "Luca is courting the girl from the café.",
+       "Luca fait la cour à la fille du café."
+      ],
+      [
+       "In piazza i piccioni corteggiano le femmine.",
+       "In the square the pigeons court the females.",
+       "Sur la place, les pigeons font la cour aux femelles."
+      ]
+     ],
+     "parte": [
+      [
+       "Il treno parte alle otto.",
+       "The train leaves at eight.",
+       "Le train part à huit heures."
+      ],
+      [
+       "Domani parto per Milano.",
+       "Tomorrow I'm leaving for Milan.",
+       "Demain, je pars pour Milan."
+      ]
+     ],
+     "pubblico": [
+      [
+       "Il pubblico applaude a lungo.",
+       "The audience applauds for a long time.",
+       "Le public applaudit longtemps."
+      ],
+      [
+       "Stasera c'è molto pubblico al cinema.",
+       "There's a big audience at the cinema tonight.",
+       "Ce soir, il y a beaucoup de public au cinéma."
+      ]
+     ],
+     "piaceva": [
+      [
+       "Da bambino non mi piaceva il pesce.",
+       "As a child I didn't like fish.",
+       "Enfant, je n'aimais pas le poisson."
+      ],
+      [
+       "Mi piace il caffè senza zucchero.",
+       "I like coffee without sugar.",
+       "J'aime le café sans sucre."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ostacola",
+      "gr": "ostacolare",
+      "en": "to thwart",
+      "fr": "contrecarrer"
+     },
+     {
+      "word": "corteggia",
+      "gr": "corteggiare",
+      "en": "to court",
+      "fr": "courtiser"
+     },
+     {
+      "word": "larga",
+      "gr": "larga",
+      "en": "loose",
+      "fr": "ample"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Da quale personaggio discende Arlecchino?",
+      "choices": [
+       "Dallo Zanni",
+       "Da Pantalone",
+       "Da Pulcinella"
+      ],
+      "quote": "Discende dallo Zanni, il servo tipico di quel teatro.",
+      "quote_en": "He descends from the Zanni, the typical servant of that theatre."
+     },
+     {
+      "q": "Che cosa indossa Arlecchino all'inizio?",
+      "choices": [
+       "Una tunica larga e bianca",
+       "Un abito nero e stretto",
+       "Una giacca rossa"
+      ],
+      "quote": "All'inizio indossa una tunica larga e bianca, coperta di toppe colorate.",
+      "quote_en": "At first he wears a loose white tunic, covered in coloured patches."
+     },
+     {
+      "q": "Dove è nato Tristano Martinelli?",
+      "choices": [
+       "A Mantova",
+       "A Bergamo",
+       "A Venezia"
+      ],
+      "quote": "Il primo Arlecchino famoso è l'attore Tristano Martinelli, nato a Mantova.",
+      "quote_en": "The first famous Harlequin is the actor Tristano Martinelli, born in Mantua."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Arlecchino è sempre affamato?",
+      "q_en": "Is Harlequin always hungry?",
+      "answer": "yes",
+      "quote": "È un servo povero e sempre affamato.",
+      "quote_en": "He is a poor servant and always hungry."
+     },
+     {
+      "q": "Martinelli va a Parigi da solo?",
+      "q_en": "Does Martinelli go to Paris alone?",
+      "answer": "no",
+      "quote": "Nel 1600 parte per Parigi insieme ad altri comici.",
+      "quote_en": "In 1600 he leaves for Paris with other comic actors."
+     },
+     {
+      "q": "Martinelli parlava con il pubblico?",
+      "q_en": "Did Martinelli talk with the audience?",
+      "answer": "yes",
+      "quote": "Martinelli parlava spesso con il pubblico durante lo spettacolo.",
+      "quote_en": "Martinelli often talked with the audience during the show."
+     }
+    ]
+   }
   }
  }
 ]

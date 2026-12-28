@@ -147,6 +147,10 @@
   "fr": "courir",
   "en": "to run"
  },
+ "corteggiare": {
+  "fr": "courtiser",
+  "en": "to court"
+ },
  "costare": {
   "fr": "coûter",
   "en": "to cost"
@@ -170,6 +174,10 @@
  "decidere": {
   "fr": "décider",
   "en": "to decide"
+ },
+ "derivare": {
+  "fr": "dériver, venir de",
+  "en": "to derive, to come from"
  },
  "dipendere": {
   "fr": "dépendre",
@@ -275,6 +283,10 @@
   "fr": "se retrouver, se rencontrer",
   "en": "to meet"
  },
+ "indossare": {
+  "fr": "porter (un vêtement)",
+  "en": "to wear"
+ },
  "ingannare": {
   "fr": "tromper",
   "en": "to trick, to deceive"
@@ -346,6 +358,10 @@
  "ospitare": {
   "fr": "accueillir, héberger",
   "en": "to host"
+ },
+ "ostacolare": {
+  "fr": "contrecarrer, gêner",
+  "en": "to thwart, to hinder"
  },
  "ottenere": {
   "fr": "obtenir",
