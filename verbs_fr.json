@@ -19,6 +19,10 @@
   "fr": "apprendre",
   "en": "to learn"
  },
+ "arriver": {
+  "fr": "arriver",
+  "en": "to arrive"
+ },
  "arrêter": {
   "fr": "arrêter",
   "en": "to stop, to arrest"
@@ -66,6 +70,10 @@
  "connaître": {
   "fr": "connaître",
   "en": "to know"
+ },
+ "construire": {
+  "fr": "construire",
+  "en": "to build"
  },
  "courir": {
   "fr": "courir",
@@ -235,6 +243,10 @@
   "fr": "pouvoir",
   "en": "to be able to, can"
  },
+ "prendre": {
+  "fr": "prendre",
+  "en": "to take"
+ },
  "promettre": {
   "fr": "promettre",
   "en": "to promise"
@@ -330,6 +342,10 @@
  "se regarder": {
   "fr": "se regarder",
   "en": "to look at each other"
+ },
+ "se retrouver": {
+  "fr": "se retrouver",
+  "en": "to meet"
  },
  "se réchauffer": {
   "fr": "se réchauffer",

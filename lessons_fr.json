@@ -5129,5 +5129,311 @@
    "quote": "Mais les vendeurs américains de lait et de fromage sont contents.",
    "quote_en": "But American milk and cheese sellers are happy."
   }
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Les Gaulois face à César (1/4)",
+  "title_en": "The Gauls face Caesar (1/4)",
+  "source": {
+   "name": "Herodote",
+   "url": "https://www.herodote.net/La_guerre_des_Gaules_et_Vercingetorix-synthese-584.php"
+  },
+  "paragraphs": [
+   "Il y a plus de 2 000 ans, la France n'**existe** (exists) pas **encore** (yet). Le **pays** (country) **s'appelle** (is called) la Gaule. Il y a **environ** (about) 60 **peuples** (peoples). Dans **chaque** (each) peuple, il y a un **chef** (chief). Ils ne sont pas **souvent** (often) **d'accord** (in agreement). Le **sud** (south) est **déjà** (already) romain.",
+   "En 58 **avant** (before) Jésus-Christ, le Romain Jules César **arrive** (arrives) en Gaule avec une grande **armée** (army). Il **veut** (wants) **prendre** (to take) tout le pays. Il **gagne** (wins) **bataille** (battle) après bataille. Il **construit** (builds) même un **pont** (bridge) sur le Rhin, un grand **fleuve** (river), en dix jours !",
+   "En 54, César **traverse** (crosses) la **mer** (sea) vers l'Angleterre. Des Gaulois sont avec lui. **Parmi** (among) eux, il y a un très **jeune** (young) **soldat** (soldier) à **cheval** (horse). Il s'appelle Vercingétorix.",
+   "Mais les Gaulois sont **fâchés** (angry). César **a fait tuer** (had … killed) un chef gaulois. En 53, les chefs **se retrouvent** (meet) dans une **forêt** (forest), **près** (near) d'Orléans. Ils veulent **s'unir** (to unite) **contre** (against) Rome. Ils **choisissent** (choose) un chef de 20 ans : Vercingétorix !"
+  ],
+  "paragraphs_en": [
+   "More than 2,000 years ago, France does not exist yet. The country is called Gaul. There are about 60 peoples. In each people, there is a chief. They do not often agree. The south is already Roman.",
+   "In 58 BC, the Roman Julius Caesar arrives in Gaul with a large army. He wants to take the whole country. He wins battle after battle. He even builds a bridge over the Rhine, a great river, in ten days!",
+   "In 54, Caesar crosses the sea to England. Some Gauls are with him. Among them is a very young soldier on horseback. His name is Vercingetorix.",
+   "But the Gauls are angry. Caesar had a Gallic chief killed. In 53, the chiefs meet in a forest near Orléans. They want to unite against Rome. They choose a 20-year-old chief: Vercingetorix!"
+  ],
+  "lemma": {
+   "existe": "exister",
+   "s'appelle": "s'appeler",
+   "arrive": "arriver",
+   "veut": "vouloir",
+   "prendre": "prendre",
+   "gagne": "gagner",
+   "construit": "construire",
+   "traverse": "traverser",
+   "se retrouvent": "se retrouver",
+   "choisissent": "choisir"
+  },
+  "examples": {
+   "existe": [
+    [
+     "Ce café n'existe plus.",
+     "This café doesn't exist anymore."
+    ],
+    [
+     "Les fantômes n'existent pas.",
+     "Ghosts don't exist."
+    ]
+   ],
+   "encore": [
+    [
+     "Le bus n'est pas encore là.",
+     "The bus isn't here yet."
+    ],
+    [
+     "Je n'ai pas encore mangé.",
+     "I haven't eaten yet."
+    ]
+   ],
+   "pays": [
+    [
+     "J'aime beaucoup ce pays.",
+     "I really like this country."
+    ],
+    [
+     "Quel pays veux-tu visiter ?",
+     "Which country do you want to visit?"
+    ]
+   ],
+   "s'appelle": [
+    [
+     "Mon chat s'appelle Félix.",
+     "My cat is called Félix."
+    ],
+    [
+     "Comment tu t'appelles ?",
+     "What's your name?"
+    ]
+   ],
+   "chaque": [
+    [
+     "Je bois un café chaque matin.",
+     "I drink a coffee every morning."
+    ],
+    [
+     "Il y a un cadeau pour chaque enfant.",
+     "There's a present for each child."
+    ]
+   ],
+   "souvent": [
+    [
+     "Je vais souvent au marché.",
+     "I often go to the market."
+    ],
+    [
+     "Il pleut souvent à Brest.",
+     "It often rains in Brest."
+    ]
+   ],
+   "déjà": [
+    [
+     "Le train est déjà parti.",
+     "The train has already left."
+    ],
+    [
+     "Tu as déjà fini ?",
+     "Have you finished already?"
+    ]
+   ],
+   "arrive": [
+    [
+     "Le bus arrive dans cinq minutes.",
+     "The bus arrives in five minutes."
+    ],
+    [
+     "J'arrive à la maison à six heures.",
+     "I get home at six."
+    ]
+   ],
+   "veut": [
+    [
+     "Elle veut un chocolat chaud.",
+     "She wants a hot chocolate."
+    ],
+    [
+     "Je veux une baguette, s'il vous plaît.",
+     "I want a baguette, please."
+    ]
+   ],
+   "prendre": [
+    [
+     "Je vais prendre le métro.",
+     "I'm going to take the metro."
+    ],
+    [
+     "Je prends le bus tous les matins.",
+     "I take the bus every morning."
+    ]
+   ],
+   "gagne": [
+    [
+     "Notre équipe gagne toujours.",
+     "Our team always wins."
+    ],
+    [
+     "Tu gagnes à chaque fois !",
+     "You win every time!"
+    ]
+   ],
+   "construit": [
+    [
+     "Mon voisin construit une cabane.",
+     "My neighbour is building a cabin."
+    ],
+    [
+     "Ils construisent une nouvelle école.",
+     "They are building a new school."
+    ]
+   ],
+   "pont": [
+    [
+     "Le pont est fermé ce matin.",
+     "The bridge is closed this morning."
+    ],
+    [
+     "On traverse le pont à pied.",
+     "We cross the bridge on foot."
+    ]
+   ],
+   "traverse": [
+    [
+     "Il traverse la rue sans regarder.",
+     "He crosses the street without looking."
+    ],
+    [
+     "Je traverse le parc pour aller au travail.",
+     "I cross the park to get to work."
+    ]
+   ],
+   "mer": [
+    [
+     "La mer est froide aujourd'hui.",
+     "The sea is cold today."
+    ],
+    [
+     "On va à la mer dimanche.",
+     "We're going to the seaside on Sunday."
+    ]
+   ],
+   "jeune": [
+    [
+     "Mon médecin est très jeune.",
+     "My doctor is very young."
+    ],
+    [
+     "Ce jeune serveur est très gentil.",
+     "This young waiter is very nice."
+    ]
+   ],
+   "cheval": [
+    [
+     "Il y a un cheval dans le pré.",
+     "There's a horse in the field."
+    ],
+    [
+     "Mon oncle a un cheval blanc.",
+     "My uncle has a white horse."
+    ]
+   ],
+   "fâchés": [
+    [
+     "Les voisins sont fâchés contre nous.",
+     "The neighbours are angry with us."
+    ],
+    [
+     "Mes parents sont fâchés ce soir.",
+     "My parents are angry tonight."
+    ]
+   ],
+   "se retrouvent": [
+    [
+     "Les amis se retrouvent au café.",
+     "The friends meet at the café."
+    ],
+    [
+     "On se retrouve devant la gare ?",
+     "Shall we meet in front of the station?"
+    ]
+   ],
+   "choisissent": [
+    [
+     "Les enfants choisissent un gâteau.",
+     "The children choose a cake."
+    ],
+    [
+     "Je choisis toujours la même table.",
+     "I always choose the same table."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "pont",
+    "gr": "pont",
+    "en": "bridge",
+    "fr": ""
+   },
+   {
+    "word": "fâchés",
+    "gr": "fâchés",
+    "en": "angry",
+    "fr": ""
+   },
+   {
+    "word": "veut",
+    "gr": "vouloir",
+    "en": "to want",
+    "fr": ""
+   },
+   {
+    "word": "construit",
+    "gr": "construire",
+    "en": "to build",
+    "fr": ""
+   },
+   {
+    "word": "choisissent",
+    "gr": "choisir",
+    "en": "to choose",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Comment s'appelle le pays ?",
+    "choices": [
+     "La Gaule",
+     "La Pizza",
+     "Le Chocolat"
+    ],
+    "quote": "Le pays s'appelle la Gaule.",
+    "quote_en": "The country is called Gaul."
+   },
+   {
+    "q": "César construit le pont en combien de jours ?",
+    "choices": [
+     "En dix jours",
+     "En dix minutes",
+     "En mille ans"
+    ],
+    "quote": "Il construit même un pont sur le Rhin, un grand fleuve, en dix jours !",
+    "quote_en": "He even builds a bridge over the Rhine, a great river, in ten days!"
+   },
+   {
+    "q": "Où se retrouvent les chefs ?",
+    "choices": [
+     "Dans une forêt",
+     "Dans une piscine",
+     "Sur la Lune"
+    ],
+    "quote": "En 53, les chefs se retrouvent dans une forêt, près d'Orléans.",
+    "quote_en": "In 53, the chiefs meet in a forest near Orléans."
+   }
+  ],
+  "bonus": {
+   "q": "César traverse-t-il la mer ?",
+   "q_en": "Does Caesar cross the sea?",
+   "answer": "yes",
+   "quote": "En 54, César traverse la mer vers l'Angleterre.",
+   "quote_en": "In 54, Caesar crosses the sea to England."
+  }
  }
 ]

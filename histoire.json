@@ -2642,8 +2642,19 @@
     "herodote.net"
    ],
    "episodes": 4,
-   "plan": [],
-   "faits": []
+   "plan": [
+    "Les Gaulois face à César (58-53 av. J.-C.)",
+    "Vercingétorix soulève la Gaule (hiver 53-52 av. J.-C.)",
+    "La victoire de Gergovie (printemps 52 av. J.-C.)",
+    "Le siège d'Alésia et la reddition (septembre 52 av. J.-C.)"
+   ],
+   "faits": [
+    {
+     "n": 1,
+     "titre": "Les Gaulois face à César (58-53 av. J.-C.)",
+     "date": "2026-12-28"
+    }
+   ]
   },
   {
    "sujet": "Clovis",
