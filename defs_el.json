@@ -34,6 +34,11 @@
   "def": "Μας δίνει φως και ζέστη τη μέρα.",
   "en": "It gives us light and warmth during the day."
  },
+ "ήσυχος": {
+  "t": "a",
+  "def": "Κάτι που δεν έχει θόρυβο ούτε φασαρία.",
+  "en": "Something that has no noise or fuss."
+ },
  "αίτηση": {
   "t": "n",
   "def": "Χαρτί ή φόρμα όπου ζητάμε κάτι επίσημα.",
@@ -149,6 +154,16 @@
   "def": "Βάζω κάτι μπροστά σε κάποιον για να το δει.",
   "en": "I put something in front of someone so they can see it."
  },
+ "διάσημος": {
+  "t": "a",
+  "def": "Αυτός που τον ξέρουν πάρα πολλοί άνθρωποι.",
+  "en": "Someone who is known by a great many people."
+ },
+ "διαβάζω": {
+  "t": "v",
+  "def": "Κοιτάζω γράμματα και λέξεις και καταλαβαίνω τι λένε.",
+  "en": "I look at letters and words and understand what they say."
+ },
  "διακοπές": {
   "t": "n",
   "def": "Μέρες χωρίς δουλειά ή σχολείο, συχνά σε άλλο μέρος.",
@@ -163,6 +178,11 @@
   "t": "a",
   "def": "Κάτι που δεν είναι ίδιο με κάτι άλλο.",
   "en": "Something that is not the same as something else."
+ },
+ "διδάσκω": {
+  "t": "v",
+  "def": "Δείχνω σε άλλους, συνήθως σε μαθητές, πώς γίνεται κάτι.",
+  "en": "I show others, usually pupils, how something is done."
  },
  "δοκιμάζω": {
   "t": "v",
@@ -284,6 +304,11 @@
   "def": "Η πιο ζεστή εποχή, με διακοπές και θάλασσα.",
   "en": "The hottest season, with holidays and the sea."
  },
+ "καλώ": {
+  "t": "v",
+  "def": "Λέω σε κάποιον να έρθει σε μένα ή στη γιορτή μου.",
+  "en": "I ask someone to come to me or to my party."
+ },
  "κανόνας": {
   "t": "n",
   "def": "Οδηγία που πρέπει να ακολουθούν όλοι σε ένα παιχνίδι ή μια ομάδα.",
@@ -319,6 +344,11 @@
   "def": "Κάτι όπου δεν μπορείς να μπεις τώρα, όπως ένα μαγαζί τη νύχτα.",
   "en": "Something you can't go into right now, like a shop at night."
  },
+ "κρατάω": {
+  "t": "v",
+  "def": "Έχω κάτι στα χέρια μου ή το φυλάω για μένα.",
+  "en": "I have something in my hands or keep it for myself."
+ },
  "κυβέρνηση": {
   "t": "n",
   "def": "Ο πρωθυπουργός και οι υπουργοί που διοικούν τη χώρα.",
@@ -348,6 +378,11 @@
   "t": "n",
   "def": "Ο χρόνος από το πρωί ως το βράδυ.",
   "en": "The time from morning to evening."
+ },
+ "μέρος": {
+  "t": "n",
+  "def": "Ένας τόπος, ένα σημείο όπου μπορεί να πάει κανείς.",
+  "en": "A spot, a point where one can go."
  },
  "μήνας": {
   "t": "n",
@@ -379,10 +414,20 @@
   "def": "Κάτι που δεν είναι σκληρό, όπως ένα μαξιλάρι.",
   "en": "Something that is not hard, like a pillow."
  },
+ "μαξιλάρι": {
+  "t": "n",
+  "def": "Μαλακό πράγμα όπου βάζουμε το κεφάλι στο κρεβάτι.",
+  "en": "A soft thing where we put our head in bed."
+ },
  "μαύρος": {
   "t": "a",
   "def": "Έχει το χρώμα της νύχτας.",
   "en": "It has the colour of the night."
+ },
+ "μεγαλώνω": {
+  "t": "v",
+  "def": "Γίνομαι πιο ψηλός και πιο ώριμος με τα χρόνια.",
+  "en": "I become taller and more mature over the years."
  },
  "μεσημέρι": {
   "t": "n",
@@ -559,6 +604,11 @@
   "def": "Χρησιμοποιώ το μυαλό μου για να βρω μια ιδέα.",
   "en": "I use my mind to find an idea."
  },
+ "σκιά": {
+  "t": "n",
+  "def": "Το σκοτεινό σημείο που κάνει ένα δέντρο στον ήλιο.",
+  "en": "The dark spot a tree makes in the sun."
+ },
  "σπίτι": {
   "t": "n",
   "def": "Το κτίριο όπου μένει μια οικογένεια.",
@@ -734,6 +784,11 @@
   "def": "Δώδεκα μήνες, από τον Ιανουάριο ως τον Δεκέμβριο.",
   "en": "Twelve months, from January to December."
  },
+ "χρωστάω": {
+  "t": "v",
+  "def": "Πρέπει να δώσω πίσω χρήματα που πήρα από κάποιον.",
+  "en": "I have to give back money that I got from someone."
+ },
  "χρόνος": {
   "t": "n",
   "def": "Αυτό που μετράμε με το ρολόι.",
@@ -743,6 +798,11 @@
   "t": "n",
   "def": "Το κόκκινο, το μπλε και το πράσινο είναι τέτοια.",
   "en": "Red, blue and green are examples of it."
+ },
+ "χτίζω": {
+  "t": "v",
+  "def": "Φτιάχνω ένα σπίτι ή έναν τοίχο με πέτρες ή τούβλα.",
+  "en": "I make a house or a wall with stones or bricks."
  },
  "χωριό": {
   "t": "n",

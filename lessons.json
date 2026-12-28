@@ -36418,5 +36418,1170 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Ο Αλέξανδρος μαθητής του Αριστοτέλη (2/10)",
+  "title_fr": "Alexandre, élève d'Aristote (2/10)",
+  "title_en": "Alexander, Aristotle's pupil (2/10)",
+  "source": {
+   "name": "Πύλη για την Ελληνική Γλώσσα (Πλούταρχος, Αλέξανδρος 7-8)",
+   "url": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?text_id=103&page=4"
+  },
+  "paragraphs": [
+   "Ο Αλέξανδρος **μεγάλωνε** (was growing up) στην Πέλλα. Οι πρώτοι του **δάσκαλοι** (teachers) ήταν ο Λεωνίδας και ο Λυσίμαχος. Όταν ήταν 13 **χρονών** (years old), ο πατέρας του, ο Φίλιππος, **ήθελε** (wanted) έναν **καλύτερο** (better) δάσκαλο.",
+   "Ο Φίλιππος **κάλεσε** (invited) τον Αριστοτέλη. Ήταν ο πιο **διάσημος** (famous) **φιλόσοφος** (philosopher) της **εποχής** (era). Ο Αριστοτέλης ήταν από τα Στάγειρα. Η **πόλη** (town) του ήταν **κατεστραμμένη** (destroyed). Ο Φίλιππος την **έχτισε** (built) ξανά.",
+   "Ο βασιλιάς **έδωσε** (gave) στον δάσκαλο και στον μαθητή ένα **ήσυχο** (quiet) **μέρος** (place), το Νυμφαίο, κοντά στη Μίεζα. Εκεί ήταν το **σχολείο** (school) και το **σπίτι** (home) τους. Είχε **πέτρινα** (stone) **καθίσματα** (seats) και **δρόμους** (paths) με **σκιά** (shade).",
+   "Ο Αριστοτέλης **δίδαξε** (taught) στον Αλέξανδρο πώς να **ζει** (to live) σωστά και πώς να **κυβερνά** (to govern) μια **χώρα** (country). Χάρη σε αυτόν, **αγάπησε** (came to love) και την **ιατρική** (medicine).",
+   "Ο Αλέξανδρος **διάβαζε** (read) πολύ. Είχε ένα **αντίγραφο** (copy) της Ιλιάδας με **διορθώσεις** (corrections) του Αριστοτέλη. Το **κρατούσε** (kept) πάντα κάτω από το **μαξιλάρι** (pillow) του, μαζί με το **μαχαίρι** (knife) του.",
+   "Αγαπούσε τον δάσκαλό του σαν **πατέρα** (father). Έλεγε: «Στον πατέρα μου **χρωστάω** (I owe) τη **ζωή** (life). Στον δάσκαλό μου χρωστάω μια καλή ζωή.»"
+  ],
+  "paragraphs_en": [
+   "Alexander was growing up in Pella. His first teachers were Leonidas and Lysimachus. When he was 13 years old, his father, Philip, wanted a better teacher.",
+   "Philip invited Aristotle. He was the most famous philosopher of the time. Aristotle came from Stageira. His town had been destroyed. Philip built it again.",
+   "The king gave the teacher and the pupil a quiet place, the Nymphaeum, near Mieza. Their school and their home were there. It had stone seats and shady paths.",
+   "Aristotle taught Alexander how to live well and how to govern a country. Thanks to him, he also came to love medicine.",
+   "Alexander read a lot. He had a copy of the Iliad with corrections by Aristotle. He always kept it under his pillow, together with his knife.",
+   "He loved his teacher like a father. He used to say: \"I owe my life to my father. I owe a good life to my teacher.\""
+  ],
+  "fr": {
+   "μεγάλωνε": "grandissait",
+   "δάσκαλοι": "professeurs",
+   "χρονών": "ans",
+   "ήθελε": "voulait",
+   "καλύτερο": "meilleur",
+   "κάλεσε": "a invité",
+   "διάσημος": "célèbre",
+   "φιλόσοφος": "philosophe",
+   "εποχής": "époque",
+   "πόλη": "ville",
+   "κατεστραμμένη": "détruite",
+   "έχτισε": "a construit",
+   "έδωσε": "a donné",
+   "ήσυχο": "calme",
+   "μέρος": "endroit",
+   "σχολείο": "école",
+   "σπίτι": "maison",
+   "πέτρινα": "en pierre",
+   "καθίσματα": "sièges",
+   "δρόμους": "allées",
+   "σκιά": "ombre",
+   "δίδαξε": "a enseigné",
+   "ζει": "vivre",
+   "κυβερνά": "gouverner",
+   "χώρα": "pays",
+   "αγάπησε": "s'est mis à aimer",
+   "ιατρική": "médecine",
+   "διάβαζε": "lisait",
+   "αντίγραφο": "copie",
+   "διορθώσεις": "corrections",
+   "κρατούσε": "gardait",
+   "μαξιλάρι": "oreiller",
+   "μαχαίρι": "couteau",
+   "πατέρα": "père",
+   "χρωστάω": "je dois",
+   "ζωή": "vie"
+  },
+  "lemma": {
+   "μεγάλωνε": "μεγαλώνω",
+   "ήθελε": "θέλω",
+   "κάλεσε": "καλώ",
+   "έχτισε": "χτίζω",
+   "έδωσε": "δίνω",
+   "δίδαξε": "διδάσκω",
+   "ζει": "ζω",
+   "διάβαζε": "διαβάζω",
+   "κρατούσε": "κρατάω",
+   "χρωστάω": "χρωστάω"
+  },
+  "examples": {
+   "μεγάλωνε": [
+    [
+     "Ο Νίκος μεγάλωνε σε ένα χωριό.",
+     "Nikos was growing up in a village.",
+     "Nikos grandissait dans un village."
+    ],
+    [
+     "Εγώ μεγαλώνω δύο παιδιά μόνη μου.",
+     "I'm raising two kids on my own.",
+     "J'élève seule deux enfants."
+    ]
+   ],
+   "ήθελε": [
+    [
+     "Η Μαρία ήθελε έναν καφέ.",
+     "Maria wanted a coffee.",
+     "Maria voulait un café."
+    ],
+    [
+     "Δεν θέλω ζάχαρη στον καφέ.",
+     "I don't want sugar in my coffee.",
+     "Je ne veux pas de sucre dans mon café."
+    ]
+   ],
+   "κάλεσε": [
+    [
+     "Η Άννα κάλεσε φίλους για φαγητό.",
+     "Anna invited friends over for dinner.",
+     "Anna a invité des amis à manger."
+    ],
+    [
+     "Σε καλώ στη γιορτή μου.",
+     "I'm inviting you to my party.",
+     "Je t'invite à ma fête."
+    ]
+   ],
+   "έχτισε": [
+    [
+     "Ο παππούς έχτισε αυτό το σπίτι.",
+     "Grandpa built this house.",
+     "Grand-père a construit cette maison."
+    ],
+    [
+     "Φέτος χτίζω ένα μικρό σπίτι.",
+     "This year I'm building a small house.",
+     "Cette année, je construis une petite maison."
+    ]
+   ],
+   "έδωσε": [
+    [
+     "Μου έδωσε τα κλειδιά του.",
+     "He gave me his keys.",
+     "Il m'a donné ses clés."
+    ],
+    [
+     "Σου δίνω το τηλέφωνό μου.",
+     "I'm giving you my phone number.",
+     "Je te donne mon numéro de téléphone."
+    ]
+   ],
+   "δίδαξε": [
+    [
+     "Η γιαγιά μού δίδαξε μαγειρική.",
+     "Grandma taught me how to cook.",
+     "Grand-mère m'a appris à cuisiner."
+    ],
+    [
+     "Τα πρωινά διδάσκω αγγλικά σε παιδιά.",
+     "In the mornings I teach English to children.",
+     "Le matin, j'enseigne l'anglais aux enfants."
+    ]
+   ],
+   "ζει": [
+    [
+     "Η αδερφή μου ζει στην Αθήνα.",
+     "My sister lives in Athens.",
+     "Ma sœur vit à Athènes."
+    ],
+    [
+     "Εγώ ζω κοντά στη θάλασσα.",
+     "I live near the sea.",
+     "Moi, je vis près de la mer."
+    ]
+   ],
+   "διάβαζε": [
+    [
+     "Ο πατέρας διάβαζε την εφημερίδα.",
+     "Dad was reading the newspaper.",
+     "Papa lisait le journal."
+    ],
+    [
+     "Το βράδυ διαβάζω ένα βιβλίο.",
+     "In the evening I read a book.",
+     "Le soir, je lis un livre."
+    ]
+   ],
+   "κρατούσε": [
+    [
+     "Η μαμά κρατούσε όλα τα γράμματα.",
+     "Mum kept all the letters.",
+     "Maman gardait toutes les lettres."
+    ],
+    [
+     "Εγώ κρατάω τις αποδείξεις στο συρτάρι.",
+     "I keep the receipts in the drawer.",
+     "Je garde les tickets de caisse dans le tiroir."
+    ]
+   ],
+   "χρωστάω": [
+    [
+     "Σου χρωστάω δέκα ευρώ.",
+     "I owe you ten euros.",
+     "Je te dois dix euros."
+    ],
+    [
+     "Σου χρωστάω έναν καφέ!",
+     "I owe you a coffee!",
+     "Je te dois un café !"
+    ]
+   ],
+   "διάσημος": [
+    [
+     "Ο θείος μου είναι διάσημος μάγειρας.",
+     "My uncle is a famous cook.",
+     "Mon oncle est un cuisinier célèbre."
+    ],
+    [
+     "Αυτός ο τραγουδιστής είναι πολύ διάσημος.",
+     "This singer is very famous.",
+     "Ce chanteur est très célèbre."
+    ]
+   ],
+   "πόλη": [
+    [
+     "Η πόλη μας έχει μια ωραία πλατεία.",
+     "Our town has a nice square.",
+     "Notre ville a une jolie place."
+    ],
+    [
+     "Η Θεσσαλονίκη είναι μια όμορφη πόλη.",
+     "Thessaloniki is a beautiful city.",
+     "Thessalonique est une belle ville."
+    ]
+   ],
+   "ήσυχο": [
+    [
+     "Ψάχνουμε ένα ήσυχο καφέ για διάβασμα.",
+     "We're looking for a quiet café to study in.",
+     "Nous cherchons un café calme pour étudier."
+    ],
+    [
+     "Το χωριό μας είναι ήσυχο.",
+     "Our village is quiet.",
+     "Notre village est calme."
+    ]
+   ],
+   "μέρος": [
+    [
+     "Αυτό είναι το αγαπημένο μου μέρος.",
+     "This is my favourite place.",
+     "C'est mon endroit préféré."
+    ],
+    [
+     "Βρήκαμε ένα ωραίο μέρος για πικνίκ.",
+     "We found a nice spot for a picnic.",
+     "Nous avons trouvé un bel endroit pour pique-niquer."
+    ]
+   ],
+   "σχολείο": [
+    [
+     "Τα παιδιά πάνε σχολείο με τα πόδια.",
+     "The kids walk to school.",
+     "Les enfants vont à l'école à pied."
+    ],
+    [
+     "Το σχολείο τελειώνει στις δύο.",
+     "School finishes at two.",
+     "L'école finit à deux heures."
+    ]
+   ],
+   "σπίτι": [
+    [
+     "Γυρίζω σπίτι μετά τη δουλειά.",
+     "I go home after work.",
+     "Je rentre à la maison après le travail."
+    ],
+    [
+     "Το σπίτι μας έχει μεγάλο μπαλκόνι.",
+     "Our house has a big balcony.",
+     "Notre maison a un grand balcon."
+    ]
+   ],
+   "σκιά": [
+    [
+     "Καθόμαστε στη σκιά του δέντρου.",
+     "We're sitting in the shade of the tree.",
+     "Nous sommes assis à l'ombre de l'arbre."
+    ],
+    [
+     "Το καλοκαίρι ψάχνω πάντα σκιά.",
+     "In summer I always look for shade.",
+     "L'été, je cherche toujours l'ombre."
+    ]
+   ],
+   "χώρα": [
+    [
+     "Η Ελλάδα είναι μια μικρή χώρα.",
+     "Greece is a small country.",
+     "La Grèce est un petit pays."
+    ],
+    [
+     "Ποια χώρα θέλεις να επισκεφτείς;",
+     "Which country do you want to visit?",
+     "Quel pays veux-tu visiter ?"
+    ]
+   ],
+   "μαξιλάρι": [
+    [
+     "Το μαξιλάρι μου είναι πολύ μαλακό.",
+     "My pillow is very soft.",
+     "Mon oreiller est très moelleux."
+    ],
+    [
+     "Θέλω ένα ακόμα μαξιλάρι, παρακαλώ.",
+     "I'd like another pillow, please.",
+     "Je voudrais un autre oreiller, s'il vous plaît."
+    ]
+   ],
+   "ζωή": [
+    [
+     "Η ζωή στο νησί είναι ήρεμη.",
+     "Life on the island is calm.",
+     "La vie sur l'île est calme."
+    ],
+    [
+     "Αυτή είναι η ζωή!",
+     "This is the life!",
+     "C'est la belle vie !"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "χρωστάω",
+    "gr": "χρωστάω",
+    "en": "to owe",
+    "fr": "devoir (de l'argent)"
+   },
+   {
+    "word": "μαξιλάρι",
+    "gr": "μαξιλάρι",
+    "en": "pillow",
+    "fr": "oreiller"
+   },
+   {
+    "word": "κάλεσε",
+    "gr": "καλώ",
+    "en": "to invite",
+    "fr": "inviter"
+   },
+   {
+    "word": "ήσυχο",
+    "gr": "ήσυχο",
+    "en": "quiet",
+    "fr": "calme"
+   },
+   {
+    "word": "δίδαξε",
+    "gr": "διδάσκω",
+    "en": "to teach",
+    "fr": "enseigner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο χρονών ήταν ο Αλέξανδρος, όταν ο Φίλιππος ήθελε νέο δάσκαλο;",
+    "choices": [
+     "13 χρονών",
+     "90 χρονών",
+     "Δύο μηνών"
+    ],
+    "quote": "Όταν ήταν 13 χρονών, ο πατέρας του, ο Φίλιππος, ήθελε έναν καλύτερο δάσκαλο.",
+    "quote_en": "When he was 13 years old, his father, Philip, wanted a better teacher."
+   },
+   {
+    "q": "Από ποια πόλη ήταν ο Αριστοτέλης;",
+    "choices": [
+     "Από τα Στάγειρα",
+     "Από το Λονδίνο",
+     "Από τη Νέα Υόρκη"
+    ],
+    "quote": "Ο Αριστοτέλης ήταν από τα Στάγειρα.",
+    "quote_en": "Aristotle came from Stageira."
+   },
+   {
+    "q": "Πού κρατούσε ο Αλέξανδρος την Ιλιάδα;",
+    "choices": [
+     "Κάτω από το μαξιλάρι",
+     "Μέσα στο ψυγείο",
+     "Στη θάλασσα"
+    ],
+    "quote": "Το κρατούσε πάντα κάτω από το μαξιλάρι του, μαζί με το μαχαίρι του.",
+    "quote_en": "He always kept it under his pillow, together with his knife."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Ο Φίλιππος κάλεσε τον Αριστοτέλη;",
+    "q_en": "Did Philip invite Aristotle?",
+    "answer": "yes",
+    "quote": "Ο Φίλιππος κάλεσε τον Αριστοτέλη.",
+    "quote_en": "Philip invited Aristotle."
+   },
+   {
+    "q": "Το σχολείο είχε ξύλινα καθίσματα;",
+    "q_en": "Did the school have wooden seats?",
+    "answer": "no",
+    "quote": "Είχε πέτρινα καθίσματα και δρόμους με σκιά.",
+    "quote_en": "It had stone seats and shady paths."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Ο Αλέξανδρος πάει σχολείο (2/10)",
+    "title_fr": "Alexandre va à l'école (2/10)",
+    "title_en": "Alexander goes to school (2/10)",
+    "paragraphs": [
+     "Ο Αλέξανδρος ήταν 13 **χρονών** (years old). Ο **πατέρας** (father) του ήταν ο **βασιλιάς** (king) Φίλιππος. Ο Φίλιππος **ήθελε** (wanted) έναν **καλύτερο** (better) **δάσκαλο** (teacher) για τον **γιο** (son) του.",
+     "Ο Φίλιππος **φώναξε** (called) τον Αριστοτέλη. Ήταν ένας **σοφός** (wise) **άνθρωπος** (man), πολύ **γνωστός** (well-known). Ο Αριστοτέλης ήταν από τα Στάγειρα. Η **πόλη** (town) του ήταν **χαλασμένη** (in ruins). Ο Φίλιππος την **έφτιαξε** (made) ξανά.",
+     "Ο Αλέξανδρος και ο Αριστοτέλης **πήγαν** (went) σε ένα **όμορφο** (beautiful) **μέρος** (place), τη Μίεζα. Εκεί ήταν το **σχολείο** (school) τους. Είχε **πέτρες** (stones) για **να κάθονται** (to sit) και **δρόμους** (paths) με **σκιά** (shade).",
+     "Ο Αριστοτέλης του **μάθαινε** (taught) πώς να **ζει** (to live) **σωστά** (well). Του μάθαινε και **ιατρική** (medicine).",
+     "Ο Αλέξανδρος **διάβαζε** (read) πολύ. **Αγαπούσε** (he loved) ένα **βιβλίο** (book), την Ιλιάδα. Το **είχε** (had) **πάντα** (always) κάτω από το **μαξιλάρι** (pillow) του, μαζί με ένα **μαχαίρι** (knife).",
+     "Ο Αλέξανδρος έλεγε: «Ο πατέρας μου μού **έδωσε** (gave) τη **ζωή** (life). Ο δάσκαλός μου μού έδωσε μια **καλή** (good) ζωή.»"
+    ],
+    "paragraphs_en": [
+     "Alexander was 13 years old. His father was King Philip. Philip wanted a better teacher for his son.",
+     "Philip called Aristotle. He was a wise man, very well known. Aristotle came from Stageira. His town was in ruins. Philip built it again.",
+     "Alexander and Aristotle went to a beautiful place, Mieza. Their school was there. It had stones to sit on and shady paths.",
+     "Aristotle taught him how to live well. He also taught him medicine.",
+     "Alexander read a lot. He loved one book, the Iliad. He always had it under his pillow, together with a knife.",
+     "Alexander used to say: \"My father gave me life. My teacher gave me a good life.\""
+    ],
+    "fr": {
+     "χρονών": "ans",
+     "πατέρας": "père",
+     "βασιλιάς": "roi",
+     "ήθελε": "voulait",
+     "καλύτερο": "meilleur",
+     "δάσκαλο": "professeur",
+     "γιο": "fils",
+     "φώναξε": "a appelé",
+     "σοφός": "sage",
+     "άνθρωπος": "homme",
+     "γνωστός": "connu",
+     "πόλη": "ville",
+     "χαλασμένη": "en ruine",
+     "έφτιαξε": "a fait",
+     "πήγαν": "sont allés",
+     "όμορφο": "bel",
+     "μέρος": "endroit",
+     "σχολείο": "école",
+     "πέτρες": "pierres",
+     "να κάθονται": "s'asseoir",
+     "δρόμους": "allées",
+     "σκιά": "ombre",
+     "μάθαινε": "enseignait",
+     "ζει": "vivre",
+     "σωστά": "bien",
+     "ιατρική": "médecine",
+     "διάβαζε": "lisait",
+     "Αγαπούσε": "il aimait",
+     "βιβλίο": "livre",
+     "είχε": "avait",
+     "πάντα": "toujours",
+     "μαξιλάρι": "oreiller",
+     "μαχαίρι": "couteau",
+     "έδωσε": "a donné",
+     "ζωή": "vie",
+     "καλή": "bonne"
+    },
+    "lemma": {
+     "ήθελε": "θέλω",
+     "φώναξε": "φωνάζω",
+     "έφτιαξε": "φτιάχνω",
+     "πήγαν": "πηγαίνω",
+     "ζει": "ζω",
+     "διάβαζε": "διαβάζω",
+     "έδωσε": "δίνω"
+    },
+    "examples": {
+     "πατέρας": [
+      [
+       "Ο πατέρας μου μαγειρεύει πολύ ωραία.",
+       "My father cooks really well.",
+       "Mon père cuisine très bien."
+      ],
+      [
+       "Ο πατέρας της είναι γιατρός.",
+       "Her father is a doctor.",
+       "Son père est médecin."
+      ]
+     ],
+     "βασιλιάς": [
+      [
+       "Ο βασιλιάς έμενε σε ένα παλάτι.",
+       "The king lived in a palace.",
+       "Le roi vivait dans un palais."
+      ],
+      [
+       "Στο παραμύθι, ο βασιλιάς είναι καλός.",
+       "In the fairy tale, the king is kind.",
+       "Dans le conte, le roi est gentil."
+      ]
+     ],
+     "ήθελε": [
+      [
+       "Η Μαρία ήθελε έναν καφέ.",
+       "Maria wanted a coffee.",
+       "Maria voulait un café."
+      ],
+      [
+       "Δεν θέλω ζάχαρη στον καφέ.",
+       "I don't want sugar in my coffee.",
+       "Je ne veux pas de sucre dans mon café."
+      ]
+     ],
+     "δάσκαλο": [
+      [
+       "Έχουμε έναν νέο δάσκαλο φέτος.",
+       "We have a new teacher this year.",
+       "Nous avons un nouveau professeur cette année."
+      ],
+      [
+       "Ρώτα τον δάσκαλο για την εργασία.",
+       "Ask the teacher about the homework.",
+       "Demande au professeur pour les devoirs."
+      ]
+     ],
+     "γιο": [
+      [
+       "Πάω τον γιο μου στο σχολείο.",
+       "I take my son to school.",
+       "J'emmène mon fils à l'école."
+      ],
+      [
+       "Έχουν έναν γιο και δύο κόρες.",
+       "They have a son and two daughters.",
+       "Ils ont un fils et deux filles."
+      ]
+     ],
+     "φώναξε": [
+      [
+       "Η μαμά φώναξε τα παιδιά για φαγητό.",
+       "Mum called the kids to eat.",
+       "Maman a appelé les enfants pour manger."
+      ],
+      [
+       "Σε φωνάζω, αλλά δεν ακούς!",
+       "I'm calling you, but you don't hear!",
+       "Je t'appelle, mais tu n'entends pas !"
+      ]
+     ],
+     "σοφός": [
+      [
+       "Ο παππούς μου είναι σοφός άνθρωπος.",
+       "My grandfather is a wise man.",
+       "Mon grand-père est un homme sage."
+      ],
+      [
+       "Ένας σοφός μιλάει λίγο.",
+       "A wise man speaks little.",
+       "Un sage parle peu."
+      ]
+     ],
+     "γνωστός": [
+      [
+       "Αυτός ο ηθοποιός είναι πολύ γνωστός.",
+       "This actor is very well known.",
+       "Cet acteur est très connu."
+      ],
+      [
+       "Ο γιατρός μας είναι γνωστός στην πόλη.",
+       "Our doctor is well known in town.",
+       "Notre médecin est connu en ville."
+      ]
+     ],
+     "πόλη": [
+      [
+       "Η πόλη μας έχει μια ωραία πλατεία.",
+       "Our town has a nice square.",
+       "Notre ville a une jolie place."
+      ],
+      [
+       "Η Θεσσαλονίκη είναι μια όμορφη πόλη.",
+       "Thessaloniki is a beautiful city.",
+       "Thessalonique est une belle ville."
+      ]
+     ],
+     "έφτιαξε": [
+      [
+       "Ο παππούς έφτιαξε αυτό το τραπέζι.",
+       "Grandpa made this table.",
+       "Grand-père a fabriqué cette table."
+      ],
+      [
+       "Κάθε Κυριακή φτιάχνω ένα κέικ.",
+       "Every Sunday I make a cake.",
+       "Chaque dimanche, je fais un gâteau."
+      ]
+     ],
+     "πήγαν": [
+      [
+       "Τα παιδιά πήγαν στη θάλασσα.",
+       "The kids went to the beach.",
+       "Les enfants sont allés à la plage."
+      ],
+      [
+       "Κάθε πρωί πηγαίνω στη δουλειά με μετρό.",
+       "Every morning I go to work by metro.",
+       "Chaque matin, je vais au travail en métro."
+      ]
+     ],
+     "όμορφο": [
+      [
+       "Έχετε ένα πολύ όμορφο σπίτι!",
+       "You have a very beautiful house!",
+       "Vous avez une très belle maison !"
+      ],
+      [
+       "Τι όμορφο φόρεμα φοράς!",
+       "What a beautiful dress you're wearing!",
+       "Quelle jolie robe tu portes !"
+      ]
+     ],
+     "σχολείο": [
+      [
+       "Τα παιδιά πάνε σχολείο με τα πόδια.",
+       "The kids walk to school.",
+       "Les enfants vont à l'école à pied."
+      ],
+      [
+       "Το σχολείο τελειώνει στις δύο.",
+       "School finishes at two.",
+       "L'école finit à deux heures."
+      ]
+     ],
+     "σκιά": [
+      [
+       "Καθόμαστε στη σκιά του δέντρου.",
+       "We're sitting in the shade of the tree.",
+       "Nous sommes assis à l'ombre de l'arbre."
+      ],
+      [
+       "Το καλοκαίρι ψάχνω πάντα σκιά.",
+       "In summer I always look for shade.",
+       "L'été, je cherche toujours l'ombre."
+      ]
+     ],
+     "ζει": [
+      [
+       "Η αδερφή μου ζει στην Αθήνα.",
+       "My sister lives in Athens.",
+       "Ma sœur vit à Athènes."
+      ],
+      [
+       "Εγώ ζω κοντά στη θάλασσα.",
+       "I live near the sea.",
+       "Moi, je vis près de la mer."
+      ]
+     ],
+     "διάβαζε": [
+      [
+       "Ο πατέρας διάβαζε την εφημερίδα.",
+       "Dad was reading the newspaper.",
+       "Papa lisait le journal."
+      ],
+      [
+       "Το βράδυ διαβάζω ένα βιβλίο.",
+       "In the evening I read a book.",
+       "Le soir, je lis un livre."
+      ]
+     ],
+     "μαξιλάρι": [
+      [
+       "Το μαξιλάρι μου είναι πολύ μαλακό.",
+       "My pillow is very soft.",
+       "Mon oreiller est très moelleux."
+      ],
+      [
+       "Θέλω ένα ακόμα μαξιλάρι, παρακαλώ.",
+       "I'd like another pillow, please.",
+       "Je voudrais un autre oreiller, s'il vous plaît."
+      ]
+     ],
+     "μαχαίρι": [
+      [
+       "Δώσε μου ένα μαχαίρι για το ψωμί.",
+       "Give me a knife for the bread.",
+       "Donne-moi un couteau pour le pain."
+      ],
+      [
+       "Αυτό το μαχαίρι δεν κόβει καλά.",
+       "This knife doesn't cut well.",
+       "Ce couteau ne coupe pas bien."
+      ]
+     ],
+     "έδωσε": [
+      [
+       "Μου έδωσε τα κλειδιά του.",
+       "He gave me his keys.",
+       "Il m'a donné ses clés."
+      ],
+      [
+       "Σου δίνω το τηλέφωνό μου.",
+       "I'm giving you my phone number.",
+       "Je te donne mon numéro de téléphone."
+      ]
+     ],
+     "ζωή": [
+      [
+       "Η ζωή στο νησί είναι ήρεμη.",
+       "Life on the island is calm.",
+       "La vie sur l'île est calme."
+      ],
+      [
+       "Αυτή είναι η ζωή!",
+       "This is the life!",
+       "C'est la belle vie !"
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "φώναξε",
+      "gr": "φωνάζω",
+      "en": "to call",
+      "fr": "appeler"
+     },
+     {
+      "word": "έφτιαξε",
+      "gr": "φτιάχνω",
+      "en": "to make",
+      "fr": "faire, fabriquer"
+     },
+     {
+      "word": "μαξιλάρι",
+      "gr": "μαξιλάρι",
+      "en": "pillow",
+      "fr": "oreiller"
+     },
+     {
+      "word": "σοφός",
+      "gr": "σοφός",
+      "en": "wise",
+      "fr": "sage"
+     },
+     {
+      "word": "έδωσε",
+      "gr": "δίνω",
+      "en": "to give",
+      "fr": "donner"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πόσο χρονών ήταν ο Αλέξανδρος;",
+      "choices": [
+       "13 χρονών",
+       "80 χρονών",
+       "Ενός μηνός"
+      ],
+      "quote": "Ο Αλέξανδρος ήταν 13 χρονών.",
+      "quote_en": "Alexander was 13 years old."
+     },
+     {
+      "q": "Πού πήγαν ο Αλέξανδρος και ο Αριστοτέλης;",
+      "choices": [
+       "Στη Μίεζα",
+       "Στο φεγγάρι",
+       "Σε ένα αεροπλάνο"
+      ],
+      "quote": "Ο Αλέξανδρος και ο Αριστοτέλης πήγαν σε ένα όμορφο μέρος, τη Μίεζα.",
+      "quote_en": "Alexander and Aristotle went to a beautiful place, Mieza."
+     },
+     {
+      "q": "Τι είχε ο Αλέξανδρος κάτω από το μαξιλάρι του;",
+      "choices": [
+       "Ένα βιβλίο και ένα μαχαίρι",
+       "Ένα κινητό τηλέφωνο",
+       "Μια πίτσα"
+      ],
+      "quote": "Το είχε πάντα κάτω από το μαξιλάρι του, μαζί με ένα μαχαίρι.",
+      "quote_en": "He always had it under his pillow, together with a knife."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Ο Αριστοτέλης ήταν από την Αθήνα;",
+      "q_en": "Was Aristotle from Athens?",
+      "answer": "no",
+      "quote": "Ο Αριστοτέλης ήταν από τα Στάγειρα.",
+      "quote_en": "Aristotle came from Stageira."
+     }
+    ]
+   },
+   "3": {
+    "title": "Στη σχολή του Αριστοτέλη, στη Μίεζα (2/10)",
+    "title_fr": "À l'école d'Aristote, à Mieza (2/10)",
+    "title_en": "At Aristotle's school in Mieza (2/10)",
+    "paragraphs": [
+     "Όταν ο Αλέξανδρος έγινε 13 χρονών, είχε ήδη δύο **παιδαγωγούς** (tutors), τον Λεωνίδα και τον Λυσίμαχο. Ο Φίλιππος όμως **αναζητούσε** (was looking for) κάποιον πιο **μορφωμένο** (educated). Έτσι **κάλεσε** (invited) τον Αριστοτέλη, τον πιο **φημισμένο** (renowned) φιλόσοφο της εποχής.",
+     "Ως **αμοιβή** (payment), ο βασιλιάς **ξανάχτισε** (rebuilt) τα Στάγειρα, την **πατρίδα** (hometown) του φιλοσόφου, που είχε **καταστραφεί** (been destroyed). **Επέτρεψε** (he allowed) επίσης στους **κατοίκους** (residents) της να γυρίσουν πίσω.",
+     "Το σχολείο τους ήταν το Νυμφαίο, κοντά στη Μίεζα. Εκεί δάσκαλος και μαθητής **ζούσαν** (lived) και **μελετούσαν** (studied) μαζί. Ακόμα και στην εποχή του Πλουτάρχου, αιώνες αργότερα, ο κόσμος **έδειχνε** (showed) τα πέτρινα **έδρανα** (benches) και τους **σκιερούς** (shady) **περιπάτους** (walks).",
+     "Ο Αριστοτέλης δίδαξε στον νεαρό **ηθική** (ethics) και **πολιτική** (politics). Του **μετέδωσε** (passed on) επίσης την αγάπη για την ιατρική. Ο Αλέξανδρος είχε ένα αντίγραφο της Ιλιάδας, **διορθωμένο** (corrected) από τον δάσκαλό του. Το κρατούσε πάντα κάτω από το **μαξιλάρι** (pillow) του, δίπλα στο **στιλέτο** (dagger) του.",
+     "Ο Αλέξανδρος έλεγε ότι **χρωστούσε** (owed) στον πατέρα του «το ζην» και στον δάσκαλό του «το ευ ζην», δηλαδή μια καλή ζωή.",
+     "Σήμερα, οι **αρχαιολόγοι** (archaeologists) **ανασκάπτουν** (are excavating) το βασιλικό **γυμνάσιο** (gymnasium) της Μίεζας, κοντά στη Νάουσα. Τον Δεκέμβριο του 2026 **αποκάλυψαν** (uncovered) εκεί ένα **ψηφιδωτό** (mosaic) 150 τετραγωνικών μέτρων, με έναν **ανθισμένο** (blooming) κήπο."
+    ],
+    "paragraphs_en": [
+     "When Alexander turned 13, he already had two tutors, Leonidas and Lysimachus. But Philip was looking for someone more educated. So he invited Aristotle, the most renowned philosopher of the time.",
+     "As payment, the king rebuilt Stageira, the philosopher's hometown, which had been destroyed. He also allowed its residents to return.",
+     "Their school was the Nymphaeum, near Mieza. There, teacher and pupil lived and studied together. Even in Plutarch's time, centuries later, people still pointed out the stone benches and the shady walks.",
+     "Aristotle taught the young man ethics and politics. He also passed on to him a love of medicine. Alexander had a copy of the Iliad corrected by his teacher. He always kept it under his pillow, next to his dagger.",
+     "Alexander used to say that he owed his father \"living\" and his teacher \"living well\", that is, a good life.",
+     "Today, archaeologists are excavating the royal gymnasium of Mieza, near Naoussa. In December 2026 they uncovered a 150-square-metre mosaic there, showing a garden in bloom."
+    ],
+    "fr": {
+     "παιδαγωγούς": "précepteurs",
+     "αναζητούσε": "cherchait",
+     "μορφωμένο": "instruit",
+     "κάλεσε": "a invité",
+     "φημισμένο": "réputé",
+     "αμοιβή": "paiement",
+     "ξανάχτισε": "a reconstruit",
+     "πατρίδα": "ville natale",
+     "καταστραφεί": "été détruite",
+     "Επέτρεψε": "il a permis",
+     "κατοίκους": "habitants",
+     "ζούσαν": "vivaient",
+     "μελετούσαν": "étudiaient",
+     "έδειχνε": "montrait",
+     "έδρανα": "bancs",
+     "σκιερούς": "ombragées",
+     "περιπάτους": "promenades",
+     "ηθική": "morale",
+     "πολιτική": "politique",
+     "μετέδωσε": "a transmis",
+     "διορθωμένο": "corrigé",
+     "μαξιλάρι": "oreiller",
+     "στιλέτο": "poignard",
+     "χρωστούσε": "devait",
+     "αρχαιολόγοι": "archéologues",
+     "ανασκάπτουν": "fouillent",
+     "γυμνάσιο": "gymnase",
+     "αποκάλυψαν": "ont mis au jour",
+     "ψηφιδωτό": "mosaïque",
+     "ανθισμένο": "fleuri"
+    },
+    "lemma": {
+     "αναζητούσε": "αναζητώ",
+     "κάλεσε": "καλώ",
+     "ξανάχτισε": "ξαναχτίζω",
+     "Επέτρεψε": "επιτρέπω",
+     "ζούσαν": "ζω",
+     "μελετούσαν": "μελετώ",
+     "έδειχνε": "δείχνω",
+     "μετέδωσε": "μεταδίδω",
+     "χρωστούσε": "χρωστάω",
+     "αποκάλυψαν": "αποκαλύπτω"
+    },
+    "examples": {
+     "αναζητούσε": [
+      [
+       "Η εταιρεία αναζητούσε έναν οδηγό.",
+       "The company was looking for a driver.",
+       "L'entreprise cherchait un chauffeur."
+      ],
+      [
+       "Εδώ και μήνες αναζητώ σπίτι στο κέντρο.",
+       "For months I've been looking for a flat in the centre.",
+       "Depuis des mois, je cherche un logement dans le centre."
+      ]
+     ],
+     "μορφωμένο": [
+      [
+       "Θέλουν έναν μορφωμένο άνθρωπο για τη θέση.",
+       "They want an educated person for the job.",
+       "Ils veulent une personne instruite pour ce poste."
+      ],
+      [
+       "Το χωριό είχε έναν μορφωμένο παπά.",
+       "The village had an educated priest.",
+       "Le village avait un prêtre instruit."
+      ]
+     ],
+     "κάλεσε": [
+      [
+       "Η Άννα κάλεσε φίλους για φαγητό.",
+       "Anna invited friends over for dinner.",
+       "Anna a invité des amis à manger."
+      ],
+      [
+       "Σε καλώ στη γιορτή μου.",
+       "I'm inviting you to my party.",
+       "Je t'invite à ma fête."
+      ]
+     ],
+     "φημισμένο": [
+      [
+       "Πήγαμε σε ένα φημισμένο εστιατόριο.",
+       "We went to a famous restaurant.",
+       "Nous sommes allés dans un restaurant réputé."
+      ],
+      [
+       "Το νησί έχει ένα φημισμένο κρασί.",
+       "The island has a renowned wine.",
+       "L'île a un vin réputé."
+      ]
+     ],
+     "αμοιβή": [
+      [
+       "Η αμοιβή για αυτή τη δουλειά είναι καλή.",
+       "The pay for this job is good.",
+       "La paie pour ce travail est bonne."
+      ],
+      [
+       "Ο υδραυλικός ζήτησε μεγάλη αμοιβή.",
+       "The plumber asked for a big fee.",
+       "Le plombier a demandé un tarif élevé."
+      ]
+     ],
+     "πατρίδα": [
+      [
+       "Η πατρίδα μου είναι η Κρήτη.",
+       "My homeland is Crete.",
+       "Ma terre natale, c'est la Crète."
+      ],
+      [
+       "Μου λείπει πολύ η πατρίδα μου.",
+       "I really miss my homeland.",
+       "Mon pays me manque beaucoup."
+      ]
+     ],
+     "ξανάχτισε": [
+      [
+       "Ο δήμος ξανάχτισε την παλιά γέφυρα.",
+       "The town council rebuilt the old bridge.",
+       "La mairie a reconstruit le vieux pont."
+      ],
+      [
+       "Μετά τον σεισμό ξαναχτίζω το σπίτι μου.",
+       "After the earthquake I'm rebuilding my house.",
+       "Après le séisme, je reconstruis ma maison."
+      ]
+     ],
+     "Επέτρεψε": [
+      [
+       "Επέτρεψε στα παιδιά να παίξουν έξω.",
+       "She allowed the kids to play outside.",
+       "Elle a permis aux enfants de jouer dehors."
+      ],
+      [
+       "Δεν σου επιτρέπω να καπνίζεις εδώ.",
+       "I don't allow you to smoke here.",
+       "Je ne te permets pas de fumer ici."
+      ]
+     ],
+     "κατοίκους": [
+      [
+       "Ο δήμαρχος μίλησε στους κατοίκους.",
+       "The mayor spoke to the residents.",
+       "Le maire a parlé aux habitants."
+      ],
+      [
+       "Το χωριό έχει μόνο εκατό κατοίκους.",
+       "The village has only a hundred residents.",
+       "Le village n'a que cent habitants."
+      ]
+     ],
+     "ζούσαν": [
+      [
+       "Οι παππούδες μου ζούσαν στη Χαλκίδα.",
+       "My grandparents lived in Chalkida.",
+       "Mes grands-parents vivaient à Chalcis."
+      ],
+      [
+       "Εγώ ζω κοντά στη θάλασσα.",
+       "I live near the sea.",
+       "Moi, je vis près de la mer."
+      ]
+     ],
+     "μελετούσαν": [
+      [
+       "Οι φοιτητές μελετούσαν στη βιβλιοθήκη.",
+       "The students were studying in the library.",
+       "Les étudiants étudiaient à la bibliothèque."
+      ],
+      [
+       "Κάθε βράδυ μελετώ για τις εξετάσεις.",
+       "Every evening I study for the exams.",
+       "Chaque soir, j'étudie pour les examens."
+      ]
+     ],
+     "έδειχνε": [
+      [
+       "Ο ξεναγός έδειχνε τον δρόμο.",
+       "The guide was showing the way.",
+       "Le guide montrait le chemin."
+      ],
+      [
+       "Σου δείχνω το καινούργιο μου σπίτι.",
+       "I'm showing you my new flat.",
+       "Je te montre mon nouvel appartement."
+      ]
+     ],
+     "σκιερούς": [
+      [
+       "Το καλοκαίρι περπατάμε σε σκιερούς δρόμους.",
+       "In summer we walk along shady streets.",
+       "L'été, nous marchons dans des rues ombragées."
+      ],
+      [
+       "Το πάρκο έχει σκιερούς πάγκους.",
+       "The park has shady benches.",
+       "Le parc a des bancs ombragés."
+      ]
+     ],
+     "μετέδωσε": [
+      [
+       "Η μαμά μού μετέδωσε το χιούμορ της.",
+       "Mum passed her sense of humour on to me.",
+       "Maman m'a transmis son humour."
+      ],
+      [
+       "Στους μαθητές μου μεταδίδω το κέφι μου.",
+       "I pass my enthusiasm on to my students.",
+       "Je transmets mon enthousiasme à mes élèves."
+      ]
+     ],
+     "μαξιλάρι": [
+      [
+       "Το μαξιλάρι μου είναι πολύ μαλακό.",
+       "My pillow is very soft.",
+       "Mon oreiller est très moelleux."
+      ],
+      [
+       "Θέλω ένα ακόμα μαξιλάρι, παρακαλώ.",
+       "I'd like another pillow, please.",
+       "Je voudrais un autre oreiller, s'il vous plaît."
+      ]
+     ],
+     "χρωστούσε": [
+      [
+       "Μου χρωστούσε πενήντα ευρώ.",
+       "He owed me fifty euros.",
+       "Il me devait cinquante euros."
+      ],
+      [
+       "Σου χρωστάω έναν καφέ!",
+       "I owe you a coffee!",
+       "Je te dois un café !"
+      ]
+     ],
+     "αρχαιολόγοι": [
+      [
+       "Οι αρχαιολόγοι βρήκαν ένα παλιό αγγείο.",
+       "The archaeologists found an old vase.",
+       "Les archéologues ont trouvé un vieux vase."
+      ],
+      [
+       "Σήμερα μιλούν δύο αρχαιολόγοι στο μουσείο.",
+       "Two archaeologists are giving a talk at the museum today.",
+       "Aujourd'hui, deux archéologues parlent au musée."
+      ]
+     ],
+     "αποκάλυψαν": [
+      [
+       "Τα παιδιά αποκάλυψαν το μυστικό τους.",
+       "The kids revealed their secret.",
+       "Les enfants ont révélé leur secret."
+      ],
+      [
+       "Σήμερα σας αποκαλύπτω τη συνταγή μου.",
+       "Today I'm revealing my recipe to you.",
+       "Aujourd'hui, je vous révèle ma recette."
+      ]
+     ],
+     "ψηφιδωτό": [
+      [
+       "Στο μουσείο είδαμε ένα ψηφιδωτό.",
+       "At the museum we saw a mosaic.",
+       "Au musée, nous avons vu une mosaïque."
+      ],
+      [
+       "Το ψηφιδωτό έχει πολλά χρώματα.",
+       "The mosaic has many colours.",
+       "La mosaïque a beaucoup de couleurs."
+      ]
+     ],
+     "πολιτική": [
+      [
+       "Ο θείος μου μιλάει μόνο για πολιτική.",
+       "My uncle only talks about politics.",
+       "Mon oncle ne parle que de politique."
+      ],
+      [
+       "Δεν μου αρέσει η πολιτική.",
+       "I don't like politics.",
+       "Je n'aime pas la politique."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "αναζητούσε",
+      "gr": "αναζητώ",
+      "en": "to look for",
+      "fr": "chercher"
+     },
+     {
+      "word": "Επέτρεψε",
+      "gr": "επιτρέπω",
+      "en": "to allow",
+      "fr": "permettre"
+     },
+     {
+      "word": "αμοιβή",
+      "gr": "αμοιβή",
+      "en": "payment, fee",
+      "fr": "paiement, rémunération"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι έκανε ο Φίλιππος ως αμοιβή για τον Αριστοτέλη;",
+      "choices": [
+       "Ξανάχτισε τα Στάγειρα",
+       "Του χάρισε ένα άλογο",
+       "Τον έκανε στρατηγό"
+      ],
+      "quote": "Ως αμοιβή, ο βασιλιάς ξανάχτισε τα Στάγειρα, την πατρίδα του φιλοσόφου, που είχε καταστραφεί.",
+      "quote_en": "As payment, the king rebuilt Stageira, the philosopher's hometown, which had been destroyed."
+     },
+     {
+      "q": "Τι δίδαξε ο Αριστοτέλης στον νεαρό;",
+      "choices": [
+       "Ηθική και πολιτική",
+       "Ιππασία και τοξοβολία",
+       "Μουσική και χορό"
+      ],
+      "quote": "Ο Αριστοτέλης δίδαξε στον νεαρό ηθική και πολιτική.",
+      "quote_en": "Aristotle taught the young man ethics and politics."
+     },
+     {
+      "q": "Τι αποκάλυψαν οι αρχαιολόγοι τον Δεκέμβριο του 2026;",
+      "choices": [
+       "Ένα ψηφιδωτό",
+       "Ένα χρυσό στεφάνι",
+       "Τον τάφο του Αριστοτέλη"
+      ],
+      "quote": "Τον Δεκέμβριο του 2026 αποκάλυψαν εκεί ένα ψηφιδωτό 150 τετραγωνικών μέτρων, με έναν ανθισμένο κήπο.",
+      "quote_en": "In December 2026 they uncovered a 150-square-metre mosaic there, showing a garden in bloom."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Ο Αλέξανδρος είχε παιδαγωγούς πριν από τον Αριστοτέλη;",
+      "q_en": "Did Alexander have tutors before Aristotle?",
+      "answer": "yes",
+      "quote": "Όταν ο Αλέξανδρος έγινε 13 χρονών, είχε ήδη δύο παιδαγωγούς, τον Λεωνίδα και τον Λυσίμαχο.",
+      "quote_en": "When Alexander turned 13, he already had two tutors, Leonidas and Lysimachus."
+     },
+     {
+      "q": "Δάσκαλος και μαθητής ζούσαν χωριστά;",
+      "q_en": "Did the teacher and the pupil live apart?",
+      "answer": "no",
+      "quote": "Εκεί δάσκαλος και μαθητής ζούσαν και μελετούσαν μαζί.",
+      "quote_en": "There, teacher and pupil lived and studied together."
+     },
+     {
+      "q": "Η Μίεζα είναι κοντά στη Νάουσα;",
+      "q_en": "Is Mieza near Naoussa?",
+      "answer": "yes",
+      "quote": "Σήμερα, οι αρχαιολόγοι ανασκάπτουν το βασιλικό γυμνάσιο της Μίεζας, κοντά στη Νάουσα.",
+      "quote_en": "Today, archaeologists are excavating the royal gymnasium of Mieza, near Naoussa."
+     }
+    ]
+   }
+  }
  }
 ]

@@ -51,6 +51,10 @@
   "fr": "reconnaître",
   "en": "to recognise, to acknowledge"
  },
+ "αναζητώ": {
+  "fr": "chercher",
+  "en": "to look for"
+ },
  "ανακοινώνω": {
   "fr": "annoncer",
   "en": "to announce"
@@ -86,6 +90,10 @@
  "απεργώ": {
   "fr": "faire grève",
   "en": "to go on strike"
+ },
+ "αποκαλύπτω": {
+  "fr": "révéler, mettre au jour",
+  "en": "to reveal, to uncover"
  },
  "αποτυγχάνω": {
   "fr": "échouer",
@@ -195,6 +203,10 @@
   "fr": "déclarer, s'inscrire",
   "en": "to declare, to sign up"
  },
+ "διαβάζω": {
+  "fr": "lire, étudier",
+  "en": "to read, to study"
+ },
  "διαλέγω": {
   "fr": "choisir",
   "en": "to choose"
@@ -246,6 +258,10 @@
  "επιστρέφω": {
   "fr": "revenir",
   "en": "to come back"
+ },
+ "επιτρέπω": {
+  "fr": "permettre",
+  "en": "to allow"
  },
  "ετοιμάζω": {
   "fr": "préparer",
@@ -330,6 +346,10 @@
  "καλύπτω": {
   "fr": "couvrir",
   "en": "to cover"
+ },
+ "καλώ": {
+  "fr": "inviter, appeler",
+  "en": "to invite, to call"
  },
  "κατάγομαι": {
   "fr": "être originaire de",
@@ -431,6 +451,10 @@
   "fr": "étudier",
   "en": "to study"
  },
+ "μεταδίδω": {
+  "fr": "transmettre",
+  "en": "to pass on, to broadcast"
+ },
  "μετακομίζω": {
   "fr": "déménager",
   "en": "to move house"
@@ -482,6 +506,10 @@
  "ξέρω": {
   "fr": "savoir, connaître",
   "en": "to know"
+ },
+ "ξαναχτίζω": {
+  "fr": "reconstruire",
+  "en": "to rebuild"
  },
  "ξεκινάω": {
   "fr": "partir, commencer",
@@ -822,6 +850,10 @@
  "χρησιμοποιώ": {
   "fr": "utiliser",
   "en": "to use"
+ },
+ "χρωστάω": {
+  "fr": "devoir (de l'argent)",
+  "en": "to owe"
  },
  "χτίζω": {
   "fr": "construire",

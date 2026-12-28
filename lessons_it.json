@@ -21545,5 +21545,390 @@
    "quote": "Quest'anno il Natale è stato mite, soprattutto al Nord.",
    "quote_en": "This year Christmas was mild, especially in the North."
   }
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Arlecchino, il servo di Bergamo (1/2)",
+  "title_fr": "Arlequin, le serviteur de Bergame (1/2)",
+  "title_en": "Harlequin, the servant from Bergamo (1/2)",
+  "source": {
+   "name": "Wikipedia (it), « Arlecchino »",
+   "url": "https://it.wikipedia.org/wiki/Arlecchino"
+  },
+  "paragraphs": [
+   "Arlecchino è una **maschera** (mask) molto **famosa** (famous) del **teatro** (theatre) italiano. Questo personaggio **nasce** (is born) a Bergamo, nella commedia dell'arte. È un **servo** (servant) **povero** (poor) e sempre **affamato** (hungry).",
+   "Il suo **nome** (name) forse **viene** (comes) da Hellequin. Era un **diavolo** (devil) **buffo** (funny) delle **storie** (stories) francesi del Medioevo.",
+   "All'**inizio** (beginning) Arlecchino **porta** (wears) una **camicia** (shirt) e dei **pantaloni** (trousers) bianchi. Poi arrivano le **toppe** (patches) colorate. Nel Seicento diventano **rombi** (diamonds) di tanti **colori** (colours).",
+   "Sul **viso** (face) ha una maschera **nera** (black). Sulla **fronte** (forehead) ci sono due piccole **corna** (horns), come un diavolo. In **mano** (hand) tiene un **bastone** (stick) corto.",
+   "Arlecchino è **allegro** (cheerful) e **furbo** (cunning). **Salta** (he jumps) come un acrobata e **parla** (speaks) il **dialetto** (dialect) di Bergamo. Con l'amico Brighella **inganna** (tricks) il suo **padrone** (master), Pantalone. Ed è **innamorato** (in love) di Colombina.",
+   "Il primo Arlecchino che conosciamo è l'**attore** (actor) Tristano Martinelli. Nel 1600 **arriva** (arrives) a Parigi per le **nozze** (wedding) del re di Francia. Da allora Arlecchino è amato a Parigi e a Venezia."
+  ],
+  "paragraphs_en": [
+   "Harlequin is a very famous mask of the Italian theatre. This character was born in Bergamo, in the commedia dell'arte. He is a poor servant and always hungry.",
+   "His name may come from Hellequin. He was a funny devil in French stories of the Middle Ages.",
+   "At first Harlequin wears a white shirt and white trousers. Then come coloured patches. In the 17th century they become diamonds of many colours.",
+   "On his face he has a black mask. On his forehead there are two little horns, like a devil. In his hand he holds a short stick.",
+   "Harlequin is cheerful and cunning. He jumps like an acrobat and speaks the dialect of Bergamo. With his friend Brighella he tricks his master, Pantalone. And he is in love with Colombina.",
+   "The first Harlequin we know of is the actor Tristano Martinelli. In 1600 he arrives in Paris for the wedding of the King of France. Since then Harlequin has been loved in Paris and in Venice."
+  ],
+  "fr": {
+   "maschera": "masque",
+   "famosa": "célèbre",
+   "teatro": "théâtre",
+   "nasce": "naît",
+   "servo": "serviteur",
+   "povero": "pauvre",
+   "affamato": "affamé",
+   "nome": "nom",
+   "viene": "vient",
+   "diavolo": "diable",
+   "buffo": "drôle",
+   "storie": "histoires",
+   "inizio": "début",
+   "porta": "porte",
+   "camicia": "chemise",
+   "pantaloni": "pantalon",
+   "toppe": "pièces (de tissu)",
+   "rombi": "losanges",
+   "colori": "couleurs",
+   "viso": "visage",
+   "nera": "noir",
+   "fronte": "front",
+   "corna": "cornes",
+   "mano": "main",
+   "bastone": "bâton",
+   "allegro": "joyeux",
+   "furbo": "malin",
+   "Salta": "il saute",
+   "parla": "parle",
+   "dialetto": "dialecte",
+   "inganna": "trompe",
+   "padrone": "maître",
+   "innamorato": "amoureux",
+   "attore": "acteur",
+   "arriva": "arrive",
+   "nozze": "noces"
+  },
+  "lemma": {
+   "nasce": "nascere",
+   "viene": "venire",
+   "porta": "portare",
+   "Salta": "saltare",
+   "inganna": "ingannare",
+   "arriva": "arrivare"
+  },
+  "examples": {
+   "maschera": [
+    [
+     "A Carnevale porto una maschera.",
+     "At Carnival I wear a mask.",
+     "Au carnaval, je porte un masque."
+    ],
+    [
+     "Questa maschera viene da Venezia.",
+     "This mask comes from Venice.",
+     "Ce masque vient de Venise."
+    ]
+   ],
+   "nasce": [
+    [
+     "Il bambino di Anna nasce a maggio.",
+     "Anna's baby is due in May.",
+     "Le bébé d'Anna naît en mai."
+    ],
+    [
+     "In primavera nascono i primi fiori.",
+     "In spring the first flowers come out.",
+     "Au printemps, les premières fleurs éclosent."
+    ]
+   ],
+   "servo": [
+    [
+     "Il servo apre la porta.",
+     "The servant opens the door.",
+     "Le serviteur ouvre la porte."
+    ],
+    [
+     "Nel film, il servo è molto furbo.",
+     "In the film, the servant is very clever.",
+     "Dans le film, le serviteur est très malin."
+    ]
+   ],
+   "affamato": [
+    [
+     "Torno a casa sempre affamato.",
+     "I always come home starving.",
+     "Je rentre toujours affamé."
+    ],
+    [
+     "Il cane è affamato, dagli da mangiare.",
+     "The dog is hungry, feed him.",
+     "Le chien a faim, donne-lui à manger."
+    ]
+   ],
+   "viene": [
+    [
+     "Questo formaggio viene dalla Sardegna.",
+     "This cheese comes from Sardinia.",
+     "Ce fromage vient de Sardaigne."
+    ],
+    [
+     "Io vengo da Atene, e tu?",
+     "I come from Athens, and you?",
+     "Je viens d'Athènes, et toi ?"
+    ]
+   ],
+   "porta": [
+    [
+     "Marco porta sempre gli occhiali.",
+     "Marco always wears glasses.",
+     "Marco porte toujours des lunettes."
+    ],
+    [
+     "Oggi porto il cappotto nuovo.",
+     "Today I'm wearing my new coat.",
+     "Aujourd'hui, je porte mon nouveau manteau."
+    ]
+   ],
+   "camicia": [
+    [
+     "Questa camicia è troppo grande.",
+     "This shirt is too big.",
+     "Cette chemise est trop grande."
+    ],
+    [
+     "Stiro la camicia per domani.",
+     "I'm ironing the shirt for tomorrow.",
+     "Je repasse la chemise pour demain."
+    ]
+   ],
+   "pantaloni": [
+    [
+     "I pantaloni sono sulla sedia.",
+     "The trousers are on the chair.",
+     "Le pantalon est sur la chaise."
+    ],
+    [
+     "Compro dei pantaloni neri per il lavoro.",
+     "I'm buying some black trousers for work.",
+     "J'achète un pantalon noir pour le travail."
+    ]
+   ],
+   "toppe": [
+    [
+     "La nonna cuce toppe sui jeans.",
+     "Grandma sews patches on jeans.",
+     "Grand-mère coud des pièces sur les jeans."
+    ],
+    [
+     "Questa giacca ha due toppe sui gomiti.",
+     "This jacket has two patches on the elbows.",
+     "Cette veste a deux pièces aux coudes."
+    ]
+   ],
+   "viso": [
+    [
+     "Lavati il viso con acqua fredda.",
+     "Wash your face with cold water.",
+     "Lave-toi le visage à l'eau froide."
+    ],
+    [
+     "Ha un viso molto simpatico.",
+     "He has a very friendly face.",
+     "Il a un visage très sympathique."
+    ]
+   ],
+   "fronte": [
+    [
+     "Il bambino ha la fronte calda.",
+     "The child's forehead is hot.",
+     "L'enfant a le front chaud."
+    ],
+    [
+     "Ho un livido sulla fronte.",
+     "I have a bruise on my forehead.",
+     "J'ai un bleu sur le front."
+    ]
+   ],
+   "bastone": [
+    [
+     "Il nonno cammina con il bastone.",
+     "Grandpa walks with a stick.",
+     "Grand-père marche avec une canne."
+    ],
+    [
+     "Il cane porta il bastone in bocca.",
+     "The dog carries the stick in its mouth.",
+     "Le chien porte le bâton dans sa gueule."
+    ]
+   ],
+   "allegro": [
+    [
+     "Oggi sei proprio allegro!",
+     "You're really cheerful today!",
+     "Tu es vraiment joyeux aujourd'hui !"
+    ],
+    [
+     "Mio padre è un uomo allegro.",
+     "My father is a cheerful man.",
+     "Mon père est un homme joyeux."
+    ]
+   ],
+   "furbo": [
+    [
+     "Il gatto è furbo: apre la porta.",
+     "The cat is clever: it opens the door.",
+     "Le chat est malin : il ouvre la porte."
+    ],
+    [
+     "Non fare il furbo con me!",
+     "Don't try to be clever with me!",
+     "Ne fais pas le malin avec moi !"
+    ]
+   ],
+   "Salta": [
+    [
+     "Salta sul letto tutta la mattina.",
+     "He jumps on the bed all morning.",
+     "Il saute sur le lit toute la matinée."
+    ],
+    [
+     "Io salto la corda ogni mattina.",
+     "I jump rope every morning.",
+     "Je saute à la corde tous les matins."
+    ]
+   ],
+   "inganna": [
+    [
+     "Questo prezzo basso inganna molti clienti.",
+     "This low price fools many customers.",
+     "Ce prix bas trompe beaucoup de clients."
+    ],
+    [
+     "Non ti inganno, è la verità.",
+     "I'm not fooling you, it's the truth.",
+     "Je ne te trompe pas, c'est la vérité."
+    ]
+   ],
+   "padrone": [
+    [
+     "Il cane aspetta il suo padrone.",
+     "The dog is waiting for its master.",
+     "Le chien attend son maître."
+    ],
+    [
+     "Il padrone del bar è molto gentile.",
+     "The owner of the bar is very kind.",
+     "Le patron du bar est très gentil."
+    ]
+   ],
+   "innamorato": [
+    [
+     "Luca è innamorato di Giulia.",
+     "Luca is in love with Giulia.",
+     "Luca est amoureux de Giulia."
+    ],
+    [
+     "Sono innamorato di questa città.",
+     "I'm in love with this city.",
+     "Je suis amoureux de cette ville."
+    ]
+   ],
+   "arriva": [
+    [
+     "Il treno arriva alle otto.",
+     "The train arrives at eight.",
+     "Le train arrive à huit heures."
+    ],
+    [
+     "Arrivo tra dieci minuti!",
+     "I'll be there in ten minutes!",
+     "J'arrive dans dix minutes !"
+    ]
+   ],
+   "nozze": [
+    [
+     "Le nozze sono a giugno.",
+     "The wedding is in June.",
+     "Le mariage est en juin."
+    ],
+    [
+     "Andiamo alle nozze di mia cugina.",
+     "We're going to my cousin's wedding.",
+     "Nous allons au mariage de ma cousine."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "inganna",
+    "gr": "ingannare",
+    "en": "to trick",
+    "fr": "tromper"
+   },
+   {
+    "word": "porta",
+    "gr": "portare",
+    "en": "to wear",
+    "fr": "porter"
+   },
+   {
+    "word": "Salta",
+    "gr": "saltare",
+    "en": "to jump",
+    "fr": "sauter"
+   },
+   {
+    "word": "affamato",
+    "gr": "affamato",
+    "en": "hungry",
+    "fr": "affamé"
+   },
+   {
+    "word": "toppe",
+    "gr": "toppe",
+    "en": "patches",
+    "fr": "pièces (de tissu)"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dove nasce Arlecchino?",
+    "choices": [
+     "A Bergamo",
+     "Sulla Luna",
+     "In un frigorifero"
+    ],
+    "quote": "Questo personaggio nasce a Bergamo, nella commedia dell'arte.",
+    "quote_en": "This character was born in Bergamo, in the commedia dell'arte."
+   },
+   {
+    "q": "Che cosa tiene in mano Arlecchino?",
+    "choices": [
+     "Un bastone corto",
+     "Un telefono",
+     "Un ombrello rosa"
+    ],
+    "quote": "In mano tiene un bastone corto.",
+    "quote_en": "In his hand he holds a short stick."
+   },
+   {
+    "q": "In che anno Martinelli arriva a Parigi?",
+    "choices": [
+     "Nel 1600",
+     "Nel 2030",
+     "Ieri sera"
+    ],
+    "quote": "Nel 1600 arriva a Parigi per le nozze del re di Francia.",
+    "quote_en": "In 1600 he arrives in Paris for the wedding of the King of France."
+   }
+  ],
+  "bonus": {
+   "q": "Arlecchino è innamorato di Colombina?",
+   "q_en": "Is Harlequin in love with Colombina?",
+   "answer": "yes",
+   "quote": "Ed è innamorato di Colombina.",
+   "quote_en": "And he is in love with Colombina."
+  }
  }
 ]
