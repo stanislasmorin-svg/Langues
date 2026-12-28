@@ -123,6 +123,10 @@
   "base": "Sabato",
   "level": "A1"
  },
+ "Salta": {
+  "base": "saltare",
+  "level": "A2"
+ },
  "Scrisse": {
   "base": "scrivere",
   "level": "A1"
@@ -207,6 +211,10 @@
   "base": "acquisto",
   "level": "A2"
  },
+ "affamato": {
+  "base": "affamato",
+  "level": "C2"
+ },
  "affari": {
   "base": "affare",
   "level": "A2"
@@ -250,6 +258,10 @@
  "all'aperto": {
   "base": "a il aperto",
   "level": "C2+"
+ },
+ "allegro": {
+  "base": "allegro",
+  "level": "C1"
  },
  "allenatore": {
   "base": "allenatore",
@@ -483,6 +495,10 @@
   "base": "barca",
   "level": "B2"
  },
+ "bastone": {
+  "base": "bastone",
+  "level": "C1"
+ },
  "bella": {
   "base": "bello",
   "level": "A1"
@@ -594,6 +610,10 @@
  "camera": {
   "base": "camera",
   "level": "A1"
+ },
+ "camicia": {
+  "base": "camicia",
+  "level": "B1"
  },
  "cammina": {
   "base": "camminare",
@@ -1311,6 +1331,10 @@
   "base": "frire",
   "level": "C2+"
  },
+ "fronte": {
+  "base": "fronte",
+  "level": "A1"
+ },
  "funicolari": {
   "base": "funicolario",
   "level": "C2+"
@@ -1322,6 +1346,10 @@
  "funzionano": {
   "base": "funzionare",
   "level": "A2"
+ },
+ "furbo": {
+  "base": "furbo",
+  "level": "C1"
  },
  "gara": {
   "base": "gara",
@@ -1543,6 +1571,10 @@
   "base": "infanzia",
   "level": "B1"
  },
+ "inganna": {
+  "base": "ingannare",
+  "level": "C1"
+ },
  "ingresso": {
   "base": "ingresso",
   "level": "A2"
@@ -1554,6 +1586,10 @@
  "iniziate": {
   "base": "iniziare",
   "level": "A1"
+ },
+ "innamorato": {
+  "base": "innamorato",
+  "level": "B1"
  },
  "insegnò": {
   "base": "insegnare",
@@ -1759,6 +1795,10 @@
   "base": "mare",
   "level": "A1"
  },
+ "maschera": {
+  "base": "maschera",
+  "level": "B2"
+ },
  "mattino": {
   "base": "mattino",
   "level": "B1"
@@ -1951,6 +1991,10 @@
   "base": "notte",
   "level": "A1"
  },
+ "nozze": {
+  "base": "nozze",
+  "level": "B1"
+ },
  "nuota": {
   "base": "nuotare",
   "level": "C2"
@@ -2023,6 +2067,10 @@
   "base": "ottenere",
   "level": "A1"
  },
+ "padrone": {
+  "base": "padrone",
+  "level": "C1"
+ },
  "paese": {
   "base": "paese",
   "level": "A1"
@@ -2077,6 +2125,10 @@
  },
  "panno": {
   "base": "panno",
+  "level": "C1"
+ },
+ "pantaloni": {
+  "base": "pantaloni",
   "level": "C1"
  },
  "para": {
@@ -2819,6 +2871,10 @@
   "base": "servizio",
   "level": "A1"
  },
+ "servo": {
+  "base": "servo",
+  "level": "C1"
+ },
  "settimana": {
   "base": "settimana",
   "level": "A1"
@@ -3167,6 +3223,10 @@
   "base": "togliere",
   "level": "A2"
  },
+ "toppe": {
+  "base": "toppa",
+  "level": "C2"
+ },
  "torna": {
   "base": "tornare",
   "level": "A1"
@@ -3390,6 +3450,10 @@
  "visitatori": {
   "base": "visitatore",
   "level": "B1"
+ },
+ "viso": {
+  "base": "viso",
+  "level": "B2"
  },
  "visse": {
   "base": "vivere",
