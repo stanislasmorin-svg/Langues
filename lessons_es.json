@@ -3341,5 +3341,310 @@
    "quote": "Betano patrocina a clubes, influencers y medios.",
    "quote_en": "Betano sponsors clubs, influencers and media outlets."
   }
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Tres estrenos en Mar del Plata",
+  "title_en": "Three premieres in Mar del Plata",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/teleshow/2026/12/27/flavio-mendoza-lizy-tagliani-y-nicolas-cabre-levantaron-el-telon-en-mar-del-plata/"
+  },
+  "paragraphs": [
+   "En Argentina, el **verano** (summer) **empieza** (starts) con mucho **teatro** (theater). En la **ciudad** (city) de Mar del Plata, tres **obras** (plays) **se estrenaron** (opened) el 25 de diciembre. Sus **actores** (actors) son muy **famosos** (famous) en el país.",
+   "Flavio Mendoza **presenta** (presents) «7 Auras» en el **nuevo** (new) Arena Mar del Plata. El show **mezcla** (mixes) **baile** (dance), **acrobacias** (acrobatics), música y humor. El **escenario** (stage) **se mueve** (moves) y **cambia** (changes) de forma. Ya **vendieron** (they sold) diez mil **entradas** (tickets) antes del **estreno** (premiere).",
+   "Lizy Tagliani **actúa** (acts) en «La Revista del Cervantes», en el Teatro Radio City. Hay catorce **bailarines** (dancers) y doce **músicos** (musicians) **en vivo** (live). Ella es la **recepcionista** (receptionist) del **paraíso** (paradise). Al final, el **público** (audience) **aplaudió** (applauded) de pie.",
+   "En el Teatro Roxy, Nicolás Cabré y Mariano Martínez **trabajan** (work) **juntos** (together). ¡Es la **primera vez** (first time) en 23 años! Su obra se llama «Ni media palabra». Cuenta la **historia** (story) de tres **hombres** (men) y un **juego** (game).",
+   "La Revista **va a seguir** (is going to continue) hasta el 28 de febrero. Y tú, ¿qué show **quieres** (do you want) **ver** (to see)?"
+  ],
+  "paragraphs_en": [
+   "In Argentina, summer starts with lots of theater. In the city of Mar del Plata, three plays opened on December 25. Their actors are very famous in the country.",
+   "Flavio Mendoza presents “7 Auras” at the new Arena Mar del Plata. The show mixes dance, acrobatics, music and humor. The stage moves and changes shape. They had already sold ten thousand tickets before the premiere.",
+   "Lizy Tagliani acts in “La Revista del Cervantes”, at the Radio City Theater. There are fourteen dancers and twelve live musicians. She plays the receptionist of paradise. At the end, the audience gave a standing ovation.",
+   "At the Roxy Theater, Nicolás Cabré and Mariano Martínez work together. It's the first time in 23 years! Their play is called “Ni media palabra”. It tells the story of three men and a game.",
+   "La Revista is going to run until February 28. And you, which show do you want to see?"
+  ],
+  "lemma": {
+   "empieza": "empezar",
+   "mezcla": "mezclar",
+   "cambia": "cambiar",
+   "vendieron": "vender",
+   "aplaudió": "aplaudir",
+   "trabajan": "trabajar",
+   "quieres": "querer"
+  },
+  "examples": {
+   "verano": [
+    [
+     "En verano vamos a la playa.",
+     "In summer we go to the beach."
+    ],
+    [
+     "Me gusta mucho el verano.",
+     "I really like summer."
+    ]
+   ],
+   "empieza": [
+    [
+     "La clase empieza a las ocho.",
+     "Class starts at eight."
+    ],
+    [
+     "La película empieza ahora.",
+     "The movie starts now."
+    ]
+   ],
+   "teatro": [
+    [
+     "Vamos al teatro el sábado.",
+     "We're going to the theater on Saturday."
+    ],
+    [
+     "El teatro está en el centro.",
+     "The theater is downtown."
+    ]
+   ],
+   "ciudad": [
+    [
+     "Mi ciudad es pequeña y bonita.",
+     "My city is small and pretty."
+    ],
+    [
+     "Vivo en una ciudad grande.",
+     "I live in a big city."
+    ]
+   ],
+   "obras": [
+    [
+     "Vimos dos obras muy buenas.",
+     "We saw two very good plays."
+    ],
+    [
+     "Me gustan las obras de teatro.",
+     "I like stage plays."
+    ]
+   ],
+   "actores": [
+    [
+     "Los actores llegan temprano.",
+     "The actors arrive early."
+    ],
+    [
+     "Mis actores favoritos son muy graciosos.",
+     "My favorite actors are very funny."
+    ]
+   ],
+   "famosos": [
+    [
+     "Esos cantantes son muy famosos.",
+     "Those singers are very famous."
+    ],
+    [
+     "Los Andes son famosos en el mundo.",
+     "The Andes are famous around the world."
+    ]
+   ],
+   "nuevo": [
+    [
+     "Tengo un celular nuevo.",
+     "I have a new cell phone."
+    ],
+    [
+     "Mi carro nuevo es rojo.",
+     "My new car is red."
+    ]
+   ],
+   "mezcla": [
+    [
+     "Ella mezcla leche y café.",
+     "She mixes milk and coffee."
+    ],
+    [
+     "Mi abuela mezcla la harina.",
+     "My grandmother mixes the flour."
+    ]
+   ],
+   "baile": [
+    [
+     "El baile empieza a las diez.",
+     "The dance starts at ten."
+    ],
+    [
+     "Mi baile favorito es la cumbia.",
+     "My favorite dance is cumbia."
+    ]
+   ],
+   "escenario": [
+    [
+     "El cantante sube al escenario.",
+     "The singer goes up on stage."
+    ],
+    [
+     "El escenario es muy grande.",
+     "The stage is very big."
+    ]
+   ],
+   "cambia": [
+    [
+     "Mi hijo cambia de escuela.",
+     "My son is changing schools."
+    ],
+    [
+     "La ciudad cambia cada año.",
+     "The city changes every year."
+    ]
+   ],
+   "vendieron": [
+    [
+     "Ayer vendieron toda la fruta.",
+     "Yesterday they sold all the fruit."
+    ],
+    [
+     "Ellos venden pan en la esquina.",
+     "They sell bread on the corner."
+    ]
+   ],
+   "entradas": [
+    [
+     "Compré dos entradas para el cine.",
+     "I bought two movie tickets."
+    ],
+    [
+     "Las entradas están en mi bolso.",
+     "The tickets are in my bag."
+    ]
+   ],
+   "bailarines": [
+    [
+     "Los bailarines practican cada día.",
+     "The dancers practice every day."
+    ],
+    [
+     "Hay muchos bailarines en la fiesta.",
+     "There are lots of dancers at the party."
+    ]
+   ],
+   "público": [
+    [
+     "El público canta con la banda.",
+     "The audience sings with the band."
+    ],
+    [
+     "El público está muy contento.",
+     "The audience is very happy."
+    ]
+   ],
+   "aplaudió": [
+    [
+     "Mi papá aplaudió muy fuerte.",
+     "My dad clapped very loudly."
+    ],
+    [
+     "Los niños aplauden en la fiesta.",
+     "The children clap at the party."
+    ]
+   ],
+   "trabajan": [
+    [
+     "Mis padres trabajan en un banco.",
+     "My parents work at a bank."
+    ],
+    [
+     "Ellas trabajan los sábados.",
+     "They work on Saturdays."
+    ]
+   ],
+   "juntos": [
+    [
+     "Comemos juntos los domingos.",
+     "We eat together on Sundays."
+    ],
+    [
+     "Mis hermanos juegan juntos.",
+     "My brothers play together."
+    ]
+   ],
+   "quieres": [
+    [
+     "¿Quieres un vaso de jugo?",
+     "Do you want a glass of juice?"
+    ],
+    [
+     "¿Qué quieres para cenar?",
+     "What do you want for dinner?"
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "entradas",
+    "gr": "entradas",
+    "en": "tickets",
+    "fr": ""
+   },
+   {
+    "word": "escenario",
+    "gr": "escenario",
+    "en": "stage",
+    "fr": ""
+   },
+   {
+    "word": "vendieron",
+    "gr": "vender",
+    "en": "to sell",
+    "fr": ""
+   },
+   {
+    "word": "aplaudió",
+    "gr": "aplaudir",
+    "en": "to applaud",
+    "fr": ""
+   },
+   {
+    "word": "trabajan",
+    "gr": "trabajar",
+    "en": "to work",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué mezcla el show de Flavio Mendoza?",
+    "choices": [
+     "Baile, acrobacias, música y humor",
+     "Sopa, arena y zapatos",
+     "Nubes de chocolate"
+    ],
+    "quote": "El show mezcla baile, acrobacias, música y humor.",
+    "quote_en": "The show mixes dance, acrobatics, music and humor."
+   },
+   {
+    "q": "¿Cuántos bailarines hay en «La Revista del Cervantes»?",
+    "choices": [
+     "Catorce",
+     "Un millón",
+     "Medio bailarín"
+    ],
+    "quote": "Hay catorce bailarines y doce músicos en vivo.",
+    "quote_en": "There are fourteen dancers and twelve live musicians."
+   },
+   {
+    "q": "¿Qué hizo el público al final?",
+    "choices": [
+     "Aplaudió de pie",
+     "Se fue a la Luna",
+     "Cantó debajo del agua"
+    ],
+    "quote": "Al final, el público aplaudió de pie.",
+    "quote_en": "At the end, the audience gave a standing ovation."
+   }
+  ],
+  "bonus": {
+   "q": "¿Las obras se estrenaron en diciembre?",
+   "q_en": "Did the plays open in December?",
+   "answer": "yes",
+   "quote": "En la ciudad de Mar del Plata, tres obras se estrenaron el 25 de diciembre.",
+   "quote_en": "In the city of Mar del Plata, three plays opened on December 25."
+  }
  }
 ]

@@ -3,6 +3,10 @@
   "fr": "abrir",
   "en": "to open"
  },
+ "aplaudir": {
+  "fr": "aplaudir",
+  "en": "to applaud"
+ },
  "aprender": {
   "fr": "aprender",
   "en": "to learn"
@@ -119,6 +123,10 @@
   "fr": "llegar",
   "en": "to arrive"
  },
+ "mezclar": {
+  "fr": "mezclar",
+  "en": "to mix"
+ },
  "necesitar": {
   "fr": "necesitar",
   "en": "to need"
@@ -198,6 +206,10 @@
  "tocar": {
   "fr": "tocar",
   "en": "to play"
+ },
+ "trabajar": {
+  "fr": "trabajar",
+  "en": "to work"
  },
  "usar": {
   "fr": "usar",
