@@ -171,6 +171,10 @@
   "base": "argent",
   "level": "A1"
  },
+ "arrive": {
+  "base": "arriver",
+  "level": "A1"
+ },
  "assez": {
   "base": "assez",
   "level": "A1"
@@ -267,8 +271,16 @@
   "base": "cher",
   "level": "A1"
  },
+ "cheval": {
+  "base": "cheval",
+  "level": "A1"
+ },
  "chien": {
   "base": "chien",
+  "level": "A1"
+ },
+ "choisissent": {
+  "base": "choisir",
   "level": "A1"
  },
  "chères": {
@@ -306,6 +318,10 @@
  "connu": {
   "base": "connu",
   "level": "B2"
+ },
+ "construit": {
+  "base": "construire",
+  "level": "A1"
  },
  "content": {
   "base": "content",
@@ -415,6 +431,10 @@
   "base": "en colère",
   "level": "C2+"
  },
+ "encore": {
+  "base": "encore",
+  "level": "A1"
+ },
  "enfants": {
   "base": "enfant",
   "level": "A1"
@@ -483,6 +503,10 @@
   "base": "fâchés",
   "level": "C2+"
  },
+ "gagne": {
+  "base": "gagner",
+  "level": "A1"
+ },
  "gardait": {
   "base": "garder",
   "level": "A1"
@@ -541,6 +565,10 @@
  },
  "jette": {
   "base": "jeter",
+  "level": "A1"
+ },
+ "jeune": {
+  "base": "jeune",
   "level": "A1"
  },
  "jouait": {
@@ -641,6 +669,10 @@
  },
  "matin": {
   "base": "matin",
+  "level": "A1"
+ },
+ "mer": {
+  "base": "mer",
   "level": "A1"
  },
  "mesurer": {
@@ -815,6 +847,10 @@
   "base": "payer",
   "level": "A2"
  },
+ "pays": {
+  "base": "pays",
+  "level": "A1"
+ },
  "peindre": {
   "base": "peindre",
   "level": "A2"
@@ -843,6 +879,10 @@
   "base": "plusieurs",
   "level": "A1"
  },
+ "pont": {
+  "base": "pont",
+  "level": "A1"
+ },
  "poussière": {
   "base": "poussière",
   "level": "A2"
@@ -853,6 +893,10 @@
  },
  "premier": {
   "base": "premier",
+  "level": "A1"
+ },
+ "prendre": {
+  "base": "prendre",
   "level": "A1"
  },
  "preuves": {
@@ -1003,6 +1047,10 @@
   "base": "se regarder",
   "level": "C2+"
  },
+ "se retrouvent": {
+  "base": "se retrouver",
+  "level": "C2+"
+ },
  "se réchauffe": {
   "base": "se réchauffer",
   "level": "C2+"
@@ -1047,6 +1095,10 @@
   "base": "sous",
   "level": "A1"
  },
+ "souvent": {
+  "base": "souvent",
+  "level": "A1"
+ },
  "tableau": {
   "base": "tableau",
   "level": "A1"
@@ -1084,6 +1136,10 @@
   "level": "A1"
  },
  "traversait": {
+  "base": "traverser",
+  "level": "A1"
+ },
+ "traverse": {
   "base": "traverser",
   "level": "A1"
  },
