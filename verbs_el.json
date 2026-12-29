@@ -67,6 +67,10 @@
   "fr": "renouveler",
   "en": "to renew"
  },
+ "αναφέρω": {
+  "fr": "mentionner",
+  "en": "to mention"
+ },
  "ανεβάζω": {
   "fr": "monter, mettre en scène",
   "en": "to raise, to stage"
@@ -106,6 +110,10 @@
  "αρέσω": {
   "fr": "plaire",
   "en": "to please, to be liked"
+ },
+ "αρρωσταίνω": {
+  "fr": "tomber malade",
+  "en": "to get sick"
  },
  "αρχίζω": {
   "fr": "commencer",
@@ -246,6 +254,14 @@
  "εμφανίζομαι": {
   "fr": "apparaître, se présenter",
   "en": "to appear, to show up"
+ },
+ "ενημερώνω": {
+  "fr": "informer",
+  "en": "to inform"
+ },
+ "εξαρτώμαι": {
+  "fr": "dépendre",
+  "en": "to depend"
  },
  "εξηγώ": {
   "fr": "expliquer",
@@ -411,6 +427,10 @@
   "fr": "cacher",
   "en": "to hide"
  },
+ "κυκλοφορώ": {
+  "fr": "circuler",
+  "en": "to circulate, to get around"
+ },
  "κόβω": {
   "fr": "couper, arrêter",
   "en": "to cut, to quit"
@@ -418,6 +438,10 @@
  "λέω": {
   "fr": "dire",
   "en": "to say"
+ },
+ "λείπω": {
+  "fr": "être absent, manquer",
+  "en": "to be away, to be missing"
  },
  "λειτουργώ": {
   "fr": "fonctionner, marcher",
@@ -619,6 +643,10 @@
   "fr": "prendre soin de",
   "en": "to take care of"
  },
+ "προστατεύω": {
+  "fr": "protéger",
+  "en": "to protect"
+ },
  "προτείνω": {
   "fr": "proposer, recommander",
   "en": "to suggest, to recommend"
@@ -666,6 +694,10 @@
  "στέκομαι": {
   "fr": "se tenir debout",
   "en": "to stand"
+ },
+ "στέλνομαι": {
+  "fr": "être envoyé",
+  "en": "to be sent"
  },
  "στέλνω": {
   "fr": "envoyer",
@@ -766,6 +798,10 @@
  "τυπώνομαι": {
   "fr": "être imprimé",
   "en": "to be printed"
+ },
+ "υπογράφω": {
+  "fr": "signer",
+  "en": "to sign"
  },
  "υπολογίζω": {
   "fr": "calculer, estimer",

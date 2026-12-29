@@ -19,6 +19,10 @@
   "fr": "accueillir",
   "en": "to welcome"
  },
+ "accusare": {
+  "fr": "accuser",
+  "en": "to accuse"
+ },
  "aggiungere": {
   "fr": "ajouter",
   "en": "to add"
@@ -163,6 +167,10 @@
   "fr": "grandir",
   "en": "to grow up"
  },
+ "criticare": {
+  "fr": "critiquer",
+  "en": "to criticize"
+ },
  "curare": {
   "fr": "soigner",
   "en": "to treat, to look after"
@@ -178,6 +186,10 @@
  "derivare": {
   "fr": "dériver, venir de",
   "en": "to derive, to come from"
+ },
+ "difendere": {
+  "fr": "défendre",
+  "en": "to defend"
  },
  "dipendere": {
   "fr": "dépendre",
@@ -559,6 +571,10 @@
   "fr": "descendre",
   "en": "to go down, to get off"
  },
+ "scontrarsi": {
+  "fr": "s'affronter",
+  "en": "to clash"
+ },
  "scoprire": {
   "fr": "découvrir",
   "en": "to discover"
@@ -614,6 +630,10 @@
  "soffrire": {
   "fr": "souffrir",
   "en": "to suffer"
+ },
+ "sostenere": {
+  "fr": "soutenir",
+  "en": "to support"
  },
  "spendere": {
   "fr": "dépenser",
@@ -674,6 +694,10 @@
  "trasformare": {
   "fr": "transformer",
   "en": "to transform"
+ },
+ "trasmettere": {
+  "fr": "diffuser, transmettre",
+  "en": "to broadcast, to transmit"
  },
  "tremare": {
   "fr": "trembler",

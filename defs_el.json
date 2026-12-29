@@ -79,10 +79,20 @@
   "def": "Κάτι που δεν είναι κλειστό· μπορούμε να μπούμε.",
   "en": "Something that is not closed; we can go in."
  },
+ "αρρωσταίνω": {
+  "t": "v",
+  "def": "Αρχίζω να μην είμαι καλά στην υγεία μου.",
+  "en": "My health starts to get worse."
+ },
  "αρχίζω": {
   "t": "v",
   "def": "Κάνω το πρώτο βήμα σε κάτι καινούργιο.",
   "en": "I take the first step in something new."
+ },
+ "ασθενής": {
+  "t": "n",
+  "def": "Άρρωστος άνθρωπος που τον φροντίζει γιατρός.",
+  "en": "A sick person who is looked after by a doctor."
  },
  "βιβλίο": {
   "t": "n",
@@ -93,6 +103,11 @@
   "t": "v",
   "def": "Το κάνω με τα μάτια μου.",
   "en": "I do it with my eyes."
+ },
+ "βοηθάω": {
+  "t": "v",
+  "def": "Κάνω κάτι για κάποιον που με χρειάζεται.",
+  "en": "I do something for someone who needs me."
  },
  "βουλευτής": {
   "t": "n",
@@ -119,6 +134,11 @@
   "def": "Αυτός που μας βοηθάει όταν είμαστε άρρωστοι.",
   "en": "The person who helps us when we are ill."
  },
+ "γιορτή": {
+  "t": "n",
+  "def": "Ειδική μέρα του χρόνου, όπως τα Χριστούγεννα ή το Πάσχα.",
+  "en": "A special day of the year, like Christmas or Easter."
+ },
  "γνωστός": {
   "t": "a",
   "def": "Αυτός που τον ξέρουν πολλοί άνθρωποι.",
@@ -128,6 +148,11 @@
   "t": "v",
   "def": "Βάζω λέξεις στο χαρτί με ένα στυλό.",
   "en": "I put words on paper with a pen."
+ },
+ "γρίπη": {
+  "t": "n",
+  "def": "Αρρώστια του χειμώνα με πυρετό και βήχα.",
+  "en": "A winter illness with fever and cough."
  },
  "γραφείο": {
   "t": "n",
@@ -224,6 +249,11 @@
   "def": "Επτά μέρες, από τη Δευτέρα ως την Κυριακή.",
   "en": "Seven days, from Monday to Sunday."
  },
+ "ειδικός": {
+  "t": "n",
+  "def": "Άνθρωπος που ξέρει πολύ καλά ένα θέμα.",
+  "en": "A person who knows a subject very well."
+ },
  "εκκλησία": {
   "t": "n",
   "def": "Κτίριο όπου πηγαίνουν οι χριστιανοί για να προσευχηθούν.",
@@ -233,6 +263,11 @@
   "t": "n",
   "def": "Η μέρα που οι πολίτες ψηφίζουν για τη Βουλή ή τον δήμο.",
   "en": "The day when citizens vote for parliament or the town council."
+ },
+ "επισκέπτης": {
+  "t": "n",
+  "def": "Άνθρωπος που έρχεται για λίγο σε ένα σπίτι ή μέρος.",
+  "en": "A person who comes to a home or place for a short time."
  },
  "επιστρέφω": {
   "t": "v",
@@ -258,6 +293,11 @@
   "t": "a",
   "def": "Κάτι που έχει υψηλή θερμοκρασία, όχι κρύο.",
   "en": "Something that has a high temperature, not cold."
+ },
+ "ζητάω": {
+  "t": "v",
+  "def": "Λέω σε κάποιον ότι θέλω κάτι από αυτόν.",
+  "en": "I tell someone that I want something from them."
  },
  "ζω": {
   "t": "v",
@@ -369,6 +409,11 @@
   "def": "Μέρος στη θάλασσα όπου σταματούν τα πλοία.",
   "en": "A place by the sea where ships stop."
  },
+ "μάσκα": {
+  "t": "n",
+  "def": "Κάλυμμα για τη μύτη και το στόμα.",
+  "en": "A cover for the nose and mouth."
+ },
  "μένω": {
   "t": "v",
   "def": "Έχω το σπίτι μου σε ένα μέρος.",
@@ -398,6 +443,11 @@
   "t": "v",
   "def": "Ετοιμάζω φαγητό στην κατσαρόλα ή στον φούρνο.",
   "en": "I prepare food in a pot or in the oven."
+ },
+ "μαζεύομαι": {
+  "t": "v",
+  "def": "Πηγαίνω με άλλους ανθρώπους στο ίδιο μέρος.",
+  "en": "I go with other people to the same place."
  },
  "μαθαίνω": {
   "t": "v",
@@ -478,6 +528,11 @@
   "t": "n",
   "def": "Κομμάτι γης με θάλασσα γύρω γύρω.",
   "en": "A piece of land with sea all around."
+ },
+ "νοσοκομείο": {
+  "t": "n",
+  "def": "Μεγάλο κτίριο όπου οι γιατροί φροντίζουν τους αρρώστους.",
+  "en": "A big building where doctors look after sick people."
  },
  "νόμος": {
   "t": "n",
@@ -573,6 +628,11 @@
   "t": "a",
   "def": "Αυτός που έχει πολλά χρήματα.",
   "en": "Someone who has a lot of money."
+ },
+ "προστατεύω": {
+  "t": "v",
+  "def": "Φυλάω κάποιον ή κάτι από κίνδυνο.",
+  "en": "I keep someone or something safe from danger."
  },
  "πρωί": {
   "t": "n",
@@ -739,6 +799,11 @@
   "def": "Νέος που σπουδάζει στο πανεπιστήμιο.",
   "en": "A young person who studies at university."
  },
+ "φοράω": {
+  "t": "v",
+  "def": "Έχω πάνω μου ρούχα, παπούτσια ή γυαλιά.",
+  "en": "I have clothes, shoes or glasses on."
+ },
  "φούρνος": {
   "t": "n",
   "def": "Ζεστό κουτί στην κουζίνα για να ψήνουμε φαγητό.",
@@ -778,6 +843,11 @@
   "t": "n",
   "def": "Τα κέρματα και τα χαρτονομίσματα που έχουμε για να αγοράζουμε.",
   "en": "The coins and notes we have for buying things."
+ },
+ "χρειάζομαι": {
+  "t": "v",
+  "def": "Μου λείπει κάτι και πρέπει να το έχω.",
+  "en": "I lack something and must have it."
  },
  "χρονιά": {
   "t": "n",

@@ -22699,5 +22699,1154 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Oggi il Senato vota la legge di Bilancio",
+  "title_fr": "Aujourd'hui, le Sénat vote la loi de finances",
+  "title_en": "Today the Senate votes on the budget law",
+  "source": {
+   "name": "Sky TG24",
+   "url": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato"
+  },
+  "paragraphs": [
+   "Oggi è un **giorno** (day) importante. Il **Senato** (Senate) **vota** (votes) la **legge** (law) di Bilancio 2027. È la legge che **decide** (decides) come lo Stato **spende** (spends) i suoi **soldi** (money) l'anno **prossimo** (next).",
+   "La **Camera** (Chamber of Deputies) ha già detto sì il 22 dicembre. Il **governo** (government) di Giorgia Meloni ha chiesto la **fiducia** (confidence vote) dei senatori. Alle 11 **cominciano** (begin) gli **interventi** (speeches). Dopo le 12:30 i **senatori** (senators) votano uno per uno. Poi arriva il **voto** (vote) **finale** (final).",
+   "Cosa c'è nella legge? Meno **tasse** (taxes) per chi ha uno **stipendio** (salary) medio. Le **auto** (cars) fino a 80 kW non pagano più il **bollo** (car tax). E meno tasse per i **giovani** (young people) al primo **lavoro** (job) **stabile** (permanent).",
+   "La **maggioranza** (majority) **difende** (defends) la legge. **Dice** (it says) che **aiuta** (helps) **lavoratori** (workers), famiglie e **imprese** (businesses), senza nuovi **debiti** (debts). Per la Lega, i **conti** (accounts) sono in ordine e non ci sono **tagli** (cuts) alla **sanità** (healthcare).",
+   "L'**opposizione** (opposition) non è d'accordo. Il PD dice che non c'è niente per le **scuole** (schools) e per gli **affitti** (rents). Il Movimento 5 Stelle vuole più soldi per la sanità."
+  ],
+  "paragraphs_en": [
+   "Today is an important day. The Senate votes on the 2027 budget law. It is the law that decides how the State spends its money next year.",
+   "The Chamber of Deputies already said yes on 22 December. Giorgia Meloni's government asked the senators for a confidence vote. At 11 the speeches begin. After 12:30 the senators vote one by one. Then comes the final vote.",
+   "What is in the law? Lower taxes for people with an average salary. Cars up to 80 kW no longer pay the car tax. And lower taxes for young people in their first permanent job.",
+   "The majority defends the law. It says the law helps workers, families and businesses, without new debts. For the Lega, the accounts are in order and there are no cuts to healthcare.",
+   "The opposition does not agree. The PD says there is nothing for schools or for rents. The Five Star Movement wants more money for healthcare."
+  ],
+  "fr": {
+   "giorno": "jour",
+   "Senato": "Sénat",
+   "vota": "vote",
+   "legge": "loi",
+   "decide": "décide",
+   "spende": "dépense",
+   "soldi": "argent",
+   "prossimo": "prochain",
+   "Camera": "Chambre des députés",
+   "governo": "gouvernement",
+   "fiducia": "vote de confiance",
+   "cominciano": "commencent",
+   "interventi": "interventions",
+   "senatori": "sénateurs",
+   "voto": "vote",
+   "finale": "final",
+   "tasse": "impôts",
+   "stipendio": "salaire",
+   "auto": "voitures",
+   "bollo": "vignette auto",
+   "giovani": "jeunes",
+   "lavoro": "emploi",
+   "stabile": "stable",
+   "maggioranza": "majorité",
+   "difende": "défend",
+   "Dice": "elle dit",
+   "aiuta": "aide",
+   "lavoratori": "travailleurs",
+   "imprese": "entreprises",
+   "debiti": "dettes",
+   "conti": "comptes",
+   "tagli": "coupes",
+   "sanità": "santé",
+   "opposizione": "opposition",
+   "scuole": "écoles",
+   "affitti": "loyers"
+  },
+  "lemma": {
+   "vota": "votare",
+   "decide": "decidere",
+   "spende": "spendere",
+   "cominciano": "cominciare",
+   "difende": "difendere",
+   "aiuta": "aiutare"
+  },
+  "examples": {
+   "giorno": [
+    [
+     "Oggi è un giorno di sole.",
+     "Today is a sunny day.",
+     "Aujourd'hui, il fait beau."
+    ],
+    [
+     "Il giorno dopo andiamo al mare.",
+     "The next day we go to the seaside.",
+     "Le lendemain, nous allons à la mer."
+    ]
+   ],
+   "vota": [
+    [
+     "Mia nonna vota sempre la mattina.",
+     "My grandmother always votes in the morning.",
+     "Ma grand-mère vote toujours le matin."
+    ],
+    [
+     "Io voto nella scuola vicino a casa.",
+     "I vote at the school near my home.",
+     "Je vote à l'école près de chez moi."
+    ]
+   ],
+   "legge": [
+    [
+     "La legge vieta di fumare nei bar.",
+     "The law bans smoking in bars.",
+     "La loi interdit de fumer dans les bars."
+    ],
+    [
+     "Questa legge è nuova.",
+     "This law is new.",
+     "Cette loi est nouvelle."
+    ]
+   ],
+   "decide": [
+    [
+     "Chi decide dove andiamo a cena?",
+     "Who decides where we go for dinner?",
+     "Qui décide où on va dîner ?"
+    ],
+    [
+     "Stasera il film lo decido io.",
+     "Tonight I choose the film.",
+     "Ce soir, c'est moi qui choisis le film."
+    ]
+   ],
+   "spende": [
+    [
+     "Marco spende tanto per il caffè.",
+     "Marco spends a lot on coffee.",
+     "Marco dépense beaucoup en café."
+    ],
+    [
+     "Al mercato spendo poco.",
+     "At the market I spend little.",
+     "Au marché, je dépense peu."
+    ]
+   ],
+   "soldi": [
+    [
+     "Non ho soldi per il taxi.",
+     "I don't have money for the taxi.",
+     "Je n'ai pas d'argent pour le taxi."
+    ],
+    [
+     "I soldi sono nel portafoglio.",
+     "The money is in the wallet.",
+     "L'argent est dans le portefeuille."
+    ]
+   ],
+   "prossimo": [
+    [
+     "Ci vediamo il mese prossimo.",
+     "See you next month.",
+     "On se voit le mois prochain."
+    ],
+    [
+     "L'anno prossimo vado in Sicilia.",
+     "Next year I'm going to Sicily.",
+     "L'année prochaine, je vais en Sicile."
+    ]
+   ],
+   "governo": [
+    [
+     "Il governo cambia le regole.",
+     "The government is changing the rules.",
+     "Le gouvernement change les règles."
+    ],
+    [
+     "Il nuovo governo parla di scuole.",
+     "The new government is talking about schools.",
+     "Le nouveau gouvernement parle des écoles."
+    ]
+   ],
+   "cominciano": [
+    [
+     "Le lezioni cominciano alle otto.",
+     "Lessons begin at eight.",
+     "Les cours commencent à huit heures."
+    ],
+    [
+     "Io comincio a lavorare alle nove.",
+     "I start work at nine.",
+     "Je commence à travailler à neuf heures."
+    ]
+   ],
+   "tasse": [
+    [
+     "Pago le tasse online.",
+     "I pay my taxes online.",
+     "Je paie mes impôts en ligne."
+    ],
+    [
+     "Le tasse si pagano a giugno.",
+     "Taxes are paid in June.",
+     "Les impôts se paient en juin."
+    ]
+   ],
+   "stipendio": [
+    [
+     "Lo stipendio arriva a fine mese.",
+     "The salary comes at the end of the month.",
+     "Le salaire arrive à la fin du mois."
+    ],
+    [
+     "Con il primo stipendio compro una bici.",
+     "With my first salary I'm buying a bike.",
+     "Avec mon premier salaire, j'achète un vélo."
+    ]
+   ],
+   "giovani": [
+    [
+     "I giovani amano questa piazza.",
+     "Young people love this square.",
+     "Les jeunes adorent cette place."
+    ],
+    [
+     "Il bar è pieno di giovani.",
+     "The bar is full of young people.",
+     "Le bar est plein de jeunes."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in autobus.",
+     "I go to work by bus.",
+     "Je vais au travail en bus."
+    ],
+    [
+     "Il mio lavoro è vicino a casa.",
+     "My job is near my home.",
+     "Mon travail est près de chez moi."
+    ]
+   ],
+   "stabile": [
+    [
+     "Finalmente ha un contratto stabile.",
+     "She finally has a permanent contract.",
+     "Elle a enfin un contrat stable."
+    ],
+    [
+     "Cerca un lavoro stabile in città.",
+     "He's looking for a steady job in town.",
+     "Il cherche un emploi stable en ville."
+    ]
+   ],
+   "difende": [
+    [
+     "Il cane difende la casa.",
+     "The dog guards the house.",
+     "Le chien défend la maison."
+    ],
+    [
+     "Io difendo sempre mio fratello.",
+     "I always stand up for my brother.",
+     "Je défends toujours mon frère."
+    ]
+   ],
+   "aiuta": [
+    [
+     "Luca aiuta la nonna con la spesa.",
+     "Luca helps his grandma with the shopping.",
+     "Luca aide sa grand-mère à faire les courses."
+    ],
+    [
+     "Io aiuto mia figlia con i compiti.",
+     "I help my daughter with her homework.",
+     "J'aide ma fille à faire ses devoirs."
+    ]
+   ],
+   "scuole": [
+    [
+     "Le scuole riaprono il 7 gennaio.",
+     "Schools reopen on 7 January.",
+     "Les écoles rouvrent le 7 janvier."
+    ],
+    [
+     "In questo quartiere ci sono due scuole.",
+     "There are two schools in this neighborhood.",
+     "Il y a deux écoles dans ce quartier."
+    ]
+   ],
+   "affitti": [
+    [
+     "Gli affitti in centro sono cari.",
+     "Rents in the center are expensive.",
+     "Les loyers du centre sont chers."
+    ],
+    [
+     "Gli affitti si pagano ogni mese.",
+     "Rent is paid every month.",
+     "Les loyers se paient chaque mois."
+    ]
+   ],
+   "sanità": [
+    [
+     "In Italia la sanità è pubblica.",
+     "In Italy healthcare is public.",
+     "En Italie, le système de santé est public."
+    ],
+    [
+     "Lavoro nella sanità da dieci anni.",
+     "I've worked in healthcare for ten years.",
+     "Je travaille dans la santé depuis dix ans."
+    ]
+   ],
+   "maggioranza": [
+    [
+     "La maggioranza degli studenti prende il bus.",
+     "Most students take the bus.",
+     "La majorité des étudiants prend le bus."
+    ],
+    [
+     "In classe la maggioranza vuole la gita.",
+     "In class, most want the school trip.",
+     "En classe, la majorité veut la sortie scolaire."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "spende",
+    "gr": "spendere",
+    "en": "to spend",
+    "fr": "dépenser"
+   },
+   {
+    "word": "affitti",
+    "gr": "affitti",
+    "en": "rents",
+    "fr": "loyers"
+   },
+   {
+    "word": "cominciano",
+    "gr": "cominciare",
+    "en": "to begin",
+    "fr": "commencer"
+   },
+   {
+    "word": "stipendio",
+    "gr": "stipendio",
+    "en": "salary",
+    "fr": "salaire"
+   },
+   {
+    "word": "decide",
+    "gr": "decidere",
+    "en": "to decide",
+    "fr": "décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quando ha detto sì la Camera?",
+    "choices": [
+     "Il 22 dicembre",
+     "A Ferragosto",
+     "Nel Medioevo"
+    ],
+    "quote": "La Camera ha già detto sì il 22 dicembre.",
+    "quote_en": "The Chamber of Deputies already said yes on 22 December."
+   },
+   {
+    "q": "Quali auto non pagano più il bollo?",
+    "choices": [
+     "Le auto fino a 80 kW",
+     "Le auto rosse",
+     "Le auto dei calciatori"
+    ],
+    "quote": "Le auto fino a 80 kW non pagano più il bollo.",
+    "quote_en": "Cars up to 80 kW no longer pay the car tax."
+   },
+   {
+    "q": "Che cosa vuole il Movimento 5 Stelle?",
+    "choices": [
+     "Più soldi per la sanità",
+     "Più neve in città",
+     "Un nuovo mare"
+    ],
+    "quote": "Il Movimento 5 Stelle vuole più soldi per la sanità.",
+    "quote_en": "The Five Star Movement wants more money for healthcare."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "I giovani al primo lavoro stabile pagano meno tasse?",
+    "q_en": "Do young people in their first permanent job pay less tax?",
+    "answer": "yes",
+    "quote": "E meno tasse per i giovani al primo lavoro stabile.",
+    "quote_en": "And lower taxes for young people in their first permanent job."
+   },
+   {
+    "q": "I senatori votano di notte?",
+    "q_en": "Do the senators vote at night?",
+    "answer": "no",
+    "quote": "Dopo le 12:30 i senatori votano uno per uno.",
+    "quote_en": "After 12:30 the senators vote one by one."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Il Senato vota la legge sui soldi",
+    "title_fr": "Le Sénat vote la loi sur l'argent",
+    "title_en": "The Senate votes on the money law",
+    "paragraphs": [
+     "Oggi il **Senato** (Senate) **vota** (votes) una **legge** (law) molto **importante** (important). Questa legge **dice** (says) come lo **Stato** (State) **usa** (uses) i **soldi** (money) nel 2027.",
+     "La **Camera** (Chamber of Deputies) ha **già** (already) **votato** (voted) sì il 22 dicembre. Oggi, dopo le 12:30, i **senatori** (senators) **votano** (vote) uno per uno. Poi c'è il **voto** (vote) **finale** (final).",
+     "Cosa **cambia** (changes)? Le **famiglie** (families) **pagano** (pay) meno **tasse** (taxes) sullo **stipendio** (salary). Molte **macchine** (cars) non pagano più il **bollo** (car tax). I **giovani** (young people) con un **lavoro** (job) **fisso** (permanent) pagano meno tasse.",
+     "Il **governo** (government) **difende** (defends) la legge. **Secondo** (according to) il governo, la legge **aiuta** (helps) le famiglie e le **aziende** (companies).",
+     "L'**opposizione** (opposition) **critica** (criticizes) la legge. **Vuole** (it wants) più soldi per la **salute** (health), le **scuole** (schools) e gli **affitti** (rents). Governo e opposizione non sono d'accordo."
+    ],
+    "paragraphs_en": [
+     "Today the Senate votes on a very important law. This law says how the State uses its money in 2027.",
+     "The Chamber of Deputies already voted yes on 22 December. Today, after 12:30, the senators vote one by one. Then there is the final vote.",
+     "What changes? Families pay less tax on their salary. Many cars no longer pay the car tax. Young people with a permanent job pay less tax.",
+     "The government defends the law. According to the government, the law helps families and companies.",
+     "The opposition criticizes the law. It wants more money for health, schools and rents. The government and the opposition do not agree."
+    ],
+    "fr": {
+     "Senato": "Sénat",
+     "vota": "vote",
+     "legge": "loi",
+     "importante": "important",
+     "dice": "dit",
+     "Stato": "État",
+     "usa": "utilise",
+     "soldi": "argent",
+     "Camera": "Chambre des députés",
+     "già": "déjà",
+     "votato": "voté",
+     "senatori": "sénateurs",
+     "votano": "votent",
+     "voto": "vote",
+     "finale": "final",
+     "cambia": "change",
+     "famiglie": "familles",
+     "pagano": "paient",
+     "tasse": "impôts",
+     "stipendio": "salaire",
+     "macchine": "voitures",
+     "bollo": "vignette auto",
+     "giovani": "jeunes",
+     "lavoro": "emploi",
+     "fisso": "fixe",
+     "governo": "gouvernement",
+     "difende": "défend",
+     "Secondo": "selon",
+     "aiuta": "aide",
+     "aziende": "entreprises",
+     "opposizione": "opposition",
+     "critica": "critique",
+     "Vuole": "elle veut",
+     "salute": "santé",
+     "scuole": "écoles",
+     "affitti": "loyers"
+    },
+    "lemma": {
+     "vota": "votare",
+     "dice": "dire",
+     "usa": "usare",
+     "cambia": "cambiare",
+     "pagano": "pagare",
+     "aiuta": "aiutare",
+     "critica": "criticare"
+    },
+    "examples": {
+     "vota": [
+      [
+       "Mia nonna vota sempre la mattina.",
+       "My grandmother always votes in the morning.",
+       "Ma grand-mère vote toujours le matin."
+      ],
+      [
+       "Io voto nella scuola vicino a casa.",
+       "I vote at the school near my home.",
+       "Je vote à l'école près de chez moi."
+      ]
+     ],
+     "legge": [
+      [
+       "La legge vieta di fumare nei bar.",
+       "The law bans smoking in bars.",
+       "La loi interdit de fumer dans les bars."
+      ],
+      [
+       "Questa legge è nuova.",
+       "This law is new.",
+       "Cette loi est nouvelle."
+      ]
+     ],
+     "dice": [
+      [
+       "Mamma dice che fa freddo.",
+       "Mom says it's cold.",
+       "Maman dit qu'il fait froid."
+      ],
+      [
+       "Io dico sempre grazie.",
+       "I always say thank you.",
+       "Je dis toujours merci."
+      ]
+     ],
+     "usa": [
+      [
+       "Paolo usa la bici per andare al lavoro.",
+       "Paolo uses his bike to get to work.",
+       "Paolo prend son vélo pour aller au travail."
+      ],
+      [
+       "Io uso il telefono per pagare.",
+       "I use my phone to pay.",
+       "J'utilise mon téléphone pour payer."
+      ]
+     ],
+     "soldi": [
+      [
+       "Non ho soldi per il taxi.",
+       "I don't have money for the taxi.",
+       "Je n'ai pas d'argent pour le taxi."
+      ],
+      [
+       "I soldi sono nel portafoglio.",
+       "The money is in the wallet.",
+       "L'argent est dans le portefeuille."
+      ]
+     ],
+     "cambia": [
+      [
+       "Domani il tempo cambia.",
+       "Tomorrow the weather changes.",
+       "Demain, le temps change."
+      ],
+      [
+       "Io cambio sempre idea.",
+       "I always change my mind.",
+       "Je change toujours d'avis."
+      ]
+     ],
+     "pagano": [
+      [
+       "Gli amici pagano il caffè.",
+       "The friends pay for the coffee.",
+       "Les amis paient le café."
+      ],
+      [
+       "Io pago con la carta.",
+       "I pay by card.",
+       "Je paie par carte."
+      ]
+     ],
+     "tasse": [
+      [
+       "Pago le tasse online.",
+       "I pay my taxes online.",
+       "Je paie mes impôts en ligne."
+      ],
+      [
+       "Le tasse si pagano a giugno.",
+       "Taxes are paid in June.",
+       "Les impôts se paient en juin."
+      ]
+     ],
+     "stipendio": [
+      [
+       "Lo stipendio arriva a fine mese.",
+       "The salary comes at the end of the month.",
+       "Le salaire arrive à la fin du mois."
+      ],
+      [
+       "Con il primo stipendio compro una bici.",
+       "With my first salary I'm buying a bike.",
+       "Avec mon premier salaire, j'achète un vélo."
+      ]
+     ],
+     "macchine": [
+      [
+       "Le macchine sono ferme nel traffico.",
+       "The cars are stuck in traffic.",
+       "Les voitures sont bloquées dans les bouchons."
+      ],
+      [
+       "In centro ci sono troppe macchine.",
+       "There are too many cars in the center.",
+       "Il y a trop de voitures dans le centre."
+      ]
+     ],
+     "giovani": [
+      [
+       "I giovani amano questa piazza.",
+       "Young people love this square.",
+       "Les jeunes adorent cette place."
+      ],
+      [
+       "Il bar è pieno di giovani.",
+       "The bar is full of young people.",
+       "Le bar est plein de jeunes."
+      ]
+     ],
+     "lavoro": [
+      [
+       "Vado al lavoro in autobus.",
+       "I go to work by bus.",
+       "Je vais au travail en bus."
+      ],
+      [
+       "Il mio lavoro è vicino a casa.",
+       "My job is near my home.",
+       "Mon travail est près de chez moi."
+      ]
+     ],
+     "fisso": [
+      [
+       "Ho finalmente un lavoro fisso.",
+       "I finally have a permanent job.",
+       "J'ai enfin un emploi fixe."
+      ],
+      [
+       "Mio fratello cerca un posto fisso.",
+       "My brother is looking for a steady job.",
+       "Mon frère cherche un poste fixe."
+      ]
+     ],
+     "governo": [
+      [
+       "Il governo cambia le regole.",
+       "The government is changing the rules.",
+       "Le gouvernement change les règles."
+      ],
+      [
+       "Il nuovo governo parla di scuole.",
+       "The new government is talking about schools.",
+       "Le nouveau gouvernement parle des écoles."
+      ]
+     ],
+     "aiuta": [
+      [
+       "Luca aiuta la nonna con la spesa.",
+       "Luca helps his grandma with the shopping.",
+       "Luca aide sa grand-mère à faire les courses."
+      ],
+      [
+       "Io aiuto mia figlia con i compiti.",
+       "I help my daughter with her homework.",
+       "J'aide ma fille à faire ses devoirs."
+      ]
+     ],
+     "aziende": [
+      [
+       "Molte aziende chiudono ad agosto.",
+       "Many companies close in August.",
+       "Beaucoup d'entreprises ferment en août."
+      ],
+      [
+       "Le aziende cercano nuovi lavoratori.",
+       "Companies are looking for new workers.",
+       "Les entreprises cherchent de nouveaux employés."
+      ]
+     ],
+     "scuole": [
+      [
+       "Le scuole riaprono il 7 gennaio.",
+       "Schools reopen on 7 January.",
+       "Les écoles rouvrent le 7 janvier."
+      ],
+      [
+       "In questo quartiere ci sono due scuole.",
+       "There are two schools in this neighborhood.",
+       "Il y a deux écoles dans ce quartier."
+      ]
+     ],
+     "affitti": [
+      [
+       "Gli affitti in centro sono cari.",
+       "Rents in the center are expensive.",
+       "Les loyers du centre sont chers."
+      ],
+      [
+       "Gli affitti si pagano ogni mese.",
+       "Rent is paid every month.",
+       "Les loyers se paient chaque mois."
+      ]
+     ],
+     "critica": [
+      [
+       "Mia madre critica sempre la mia cucina.",
+       "My mother always criticizes my cooking.",
+       "Ma mère critique toujours ma cuisine."
+      ],
+      [
+       "Io non critico mai i miei amici.",
+       "I never criticize my friends.",
+       "Je ne critique jamais mes amis."
+      ]
+     ],
+     "già": [
+      [
+       "Hai già mangiato la pizza?",
+       "Have you already eaten the pizza?",
+       "Tu as déjà mangé la pizza ?"
+      ],
+      [
+       "Sono già le otto!",
+       "It's already eight o'clock!",
+       "Il est déjà huit heures !"
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "pagano",
+      "gr": "pagare",
+      "en": "to pay",
+      "fr": "payer"
+     },
+     {
+      "word": "affitti",
+      "gr": "affitti",
+      "en": "rents",
+      "fr": "loyers"
+     },
+     {
+      "word": "critica",
+      "gr": "criticare",
+      "en": "to criticize",
+      "fr": "critiquer"
+     },
+     {
+      "word": "stipendio",
+      "gr": "stipendio",
+      "en": "salary",
+      "fr": "salaire"
+     },
+     {
+      "word": "cambia",
+      "gr": "cambiare",
+      "en": "to change",
+      "fr": "changer"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Quando ha votato la Camera?",
+      "choices": [
+       "Il 22 dicembre",
+       "Ad agosto",
+       "Nel 1900"
+      ],
+      "quote": "La Camera ha già votato sì il 22 dicembre.",
+      "quote_en": "The Chamber of Deputies already voted yes on 22 December."
+     },
+     {
+      "q": "Chi non paga più il bollo?",
+      "choices": [
+       "Molte macchine",
+       "I gatti",
+       "Gli alberi"
+      ],
+      "quote": "Molte macchine non pagano più il bollo.",
+      "quote_en": "Many cars no longer pay the car tax."
+     },
+     {
+      "q": "Per cosa vuole più soldi l'opposizione?",
+      "choices": [
+       "Per le scuole",
+       "Per i fuochi d'artificio",
+       "Per le vacanze al mare"
+      ],
+      "quote": "Vuole più soldi per la salute, le scuole e gli affitti.",
+      "quote_en": "It wants more money for health, schools and rents."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Il governo difende la legge?",
+      "q_en": "Does the government defend the law?",
+      "answer": "yes",
+      "quote": "Il governo difende la legge.",
+      "quote_en": "The government defends the law."
+     }
+    ]
+   },
+   "3": {
+    "title": "Manovra 2027: fiducia al Senato e voto finale",
+    "title_fr": "Budget 2027 : vote de confiance au Sénat et vote final",
+    "title_en": "2027 budget: confidence vote in the Senate and final vote",
+    "paragraphs": [
+     "Il governo Meloni ha chiesto la **fiducia** (confidence vote) sulla legge di Bilancio 2027 nell'**aula** (chamber) del Senato. È l'ultima **manovra** (budget) di questa **legislatura** (parliamentary term). La Camera l'aveva già **approvata** (approved) il 22 dicembre.",
+     "Oggi, alle 11, cominciano le **dichiarazioni** (statements) di voto, **trasmesse** (broadcast) in **diretta** (live) TV. Verso le 12:30 i senatori sono **chiamati** (called) uno per uno, poi c'è il voto finale.",
+     "Durante il **dibattito** (debate), maggioranza e opposizione hanno continuato a **scontrarsi** (clash). Per Fratelli d'Italia la manovra **sostiene** (supports) lavoratori, famiglie e **imprese** (businesses), senza scaricare nuovi debiti sulle **generazioni** (generations) future. Forza Italia **ricorda** (recalls) il **taglio** (cut) dell'Irpef per il **ceto** (class) medio, lo stop al **bollo** (car tax) per le auto fino a 80 kW e meno tasse per il primo **contratto** (contract) stabile dei giovani. Secondo la Lega, i **conti** (public accounts) sono in **ordine** (order) senza tagli alla **sanità** (healthcare).",
+     "Il PD parla di una manovra di «**mancette** (small handouts) elettorali», che non fa nulla per le **borse** (grants) di studio e gli **affitti** (rents). Il Movimento 5 Stelle **accusa** (accuses) il governo sulla sanità: le Regioni **chiedevano** (were asking for) 6,8 miliardi in più, il ministro Schillaci ne voleva 5, ma il governo ne ha **stanziati** (allocated) solo 2,9."
+    ],
+    "paragraphs_en": [
+     "Giorgia Meloni's government has called a confidence vote on the 2027 budget law in the Senate chamber. It is the last budget of this parliamentary term. The Chamber of Deputies had already approved it on 22 December.",
+     "Today, at 11, the voting statements begin, broadcast live on TV. Around 12:30 the senators are called one by one, then comes the final vote.",
+     "During the debate, the majority and the opposition kept clashing. For Brothers of Italy, the budget supports workers, families and businesses, without passing new debts on to future generations. Forza Italia recalls the income tax cut for the middle class, the end of the car tax for cars up to 80 kW and lower taxes for young people's first permanent contract. According to the Lega, the public accounts are in order without cuts to healthcare.",
+     "The PD speaks of a budget of \"electoral handouts\" that does nothing for scholarships or rents. The Five Star Movement criticizes the government on healthcare: the Regions were asking for 6.8 billion more, health minister Schillaci wanted 5, but the government allocated only 2.9."
+    ],
+    "fr": {
+     "fiducia": "vote de confiance",
+     "aula": "hémicycle",
+     "manovra": "budget",
+     "legislatura": "législature",
+     "approvata": "approuvée",
+     "dichiarazioni": "déclarations",
+     "trasmesse": "diffusées",
+     "diretta": "direct",
+     "chiamati": "appelés",
+     "dibattito": "débat",
+     "scontrarsi": "s'affronter",
+     "sostiene": "soutient",
+     "imprese": "entreprises",
+     "generazioni": "générations",
+     "ricorda": "rappelle",
+     "taglio": "baisse",
+     "ceto": "classe",
+     "bollo": "vignette auto",
+     "contratto": "contrat",
+     "conti": "comptes publics",
+     "ordine": "ordre",
+     "sanità": "santé",
+     "mancette": "petits cadeaux",
+     "borse": "bourses",
+     "affitti": "loyers",
+     "accusa": "accuse",
+     "chiedevano": "demandaient",
+     "stanziati": "alloués"
+    },
+    "lemma": {
+     "approvata": "approvare",
+     "trasmesse": "trasmettere",
+     "chiamati": "chiamare",
+     "scontrarsi": "scontrarsi",
+     "sostiene": "sostenere",
+     "ricorda": "ricordare",
+     "accusa": "accusare",
+     "chiedevano": "chiedere"
+    },
+    "examples": {
+     "fiducia": [
+      [
+       "Ho fiducia nel mio medico.",
+       "I trust my doctor.",
+       "J'ai confiance en mon médecin."
+      ],
+      [
+       "La fiducia tra amici è importante.",
+       "Trust between friends is important.",
+       "La confiance entre amis est importante."
+      ]
+     ],
+     "approvata": [
+      [
+       "La gita è stata approvata dalla scuola.",
+       "The trip was approved by the school.",
+       "La sortie a été approuvée par l'école."
+      ],
+      [
+       "Il comune approva il nuovo parco.",
+       "The town council approves the new park.",
+       "La mairie approuve le nouveau parc."
+      ]
+     ],
+     "diretta": [
+      [
+       "La partita è in diretta stasera.",
+       "The match is live tonight.",
+       "Le match est en direct ce soir."
+      ],
+      [
+       "Guardo il concerto in diretta.",
+       "I'm watching the concert live.",
+       "Je regarde le concert en direct."
+      ]
+     ],
+     "dibattito": [
+      [
+       "Stasera c'è un dibattito in TV.",
+       "There's a debate on TV tonight.",
+       "Ce soir, il y a un débat à la télé."
+      ],
+      [
+       "Il dibattito è durato due ore.",
+       "The debate lasted two hours.",
+       "Le débat a duré deux heures."
+      ]
+     ],
+     "scontrarsi": [
+      [
+       "I due vicini continuano a scontrarsi.",
+       "The two neighbors keep clashing.",
+       "Les deux voisins continuent de s'affronter."
+      ],
+      [
+       "Mi scontro spesso con mio fratello.",
+       "I often clash with my brother.",
+       "Je me dispute souvent avec mon frère."
+      ]
+     ],
+     "sostiene": [
+      [
+       "Mio padre sostiene la squadra della città.",
+       "My father supports the city team.",
+       "Mon père soutient l'équipe de la ville."
+      ],
+      [
+       "Io sostengo sempre i miei amici.",
+       "I always support my friends.",
+       "Je soutiens toujours mes amis."
+      ]
+     ],
+     "generazioni": [
+      [
+       "Tre generazioni vivono in questa casa.",
+       "Three generations live in this house.",
+       "Trois générations vivent dans cette maison."
+      ],
+      [
+       "Le nuove generazioni guardano poco la TV.",
+       "Younger generations watch little TV.",
+       "Les nouvelles générations regardent peu la télé."
+      ]
+     ],
+     "ricorda": [
+      [
+       "La guida ricorda le regole del museo.",
+       "The guide reminds us of the museum rules.",
+       "Le guide rappelle les règles du musée."
+      ],
+      [
+       "Ti ricordo la cena di domani.",
+       "Just a reminder about tomorrow's dinner.",
+       "Je te rappelle le dîner de demain."
+      ]
+     ],
+     "taglio": [
+      [
+       "Il governo annuncia un taglio delle tasse.",
+       "The government announces a tax cut.",
+       "Le gouvernement annonce une baisse d'impôts."
+      ],
+      [
+       "Il negozio fa un taglio dei prezzi.",
+       "The shop is cutting its prices.",
+       "Le magasin baisse ses prix."
+      ]
+     ],
+     "contratto": [
+      [
+       "Domani firmo il contratto d'affitto.",
+       "Tomorrow I sign the lease.",
+       "Demain, je signe le bail."
+      ],
+      [
+       "Il contratto dura un anno.",
+       "The contract lasts one year.",
+       "Le contrat dure un an."
+      ]
+     ],
+     "accusa": [
+      [
+       "Il vicino accusa il cane del rumore.",
+       "The neighbor blames the dog for the noise.",
+       "Le voisin accuse le chien du bruit."
+      ],
+      [
+       "Io non accuso nessuno.",
+       "I'm not accusing anyone.",
+       "Je n'accuse personne."
+      ]
+     ],
+     "aula": [
+      [
+       "L'aula è piena di studenti.",
+       "The hall is full of students.",
+       "La salle est pleine d'étudiants."
+      ],
+      [
+       "Gli studenti aspettano fuori dall'aula.",
+       "The students are waiting outside the hall.",
+       "Les étudiants attendent devant la salle."
+      ]
+     ],
+     "trasmesse": [
+      [
+       "Le partite sono trasmesse anche online.",
+       "The matches are also broadcast online.",
+       "Les matchs sont aussi diffusés en ligne."
+      ],
+      [
+       "La radio trasmette musica tutta la notte.",
+       "The radio plays music all night.",
+       "La radio diffuse de la musique toute la nuit."
+      ]
+     ],
+     "chiamati": [
+      [
+       "I pazienti sono chiamati per nome.",
+       "Patients are called by name.",
+       "Les patients sont appelés par leur nom."
+      ],
+      [
+       "Io chiamo mia madre ogni sera.",
+       "I call my mother every evening.",
+       "J'appelle ma mère tous les soirs."
+      ]
+     ],
+     "imprese": [
+      [
+       "Le piccole imprese aprono nuovi negozi.",
+       "Small businesses are opening new shops.",
+       "Les petites entreprises ouvrent de nouvelles boutiques."
+      ],
+      [
+       "Molte imprese cercano giovani.",
+       "Many businesses are looking for young people.",
+       "Beaucoup d'entreprises cherchent des jeunes."
+      ]
+     ],
+     "bollo": [
+      [
+       "Devo pagare il bollo della macchina.",
+       "I have to pay the car tax.",
+       "Je dois payer la vignette de la voiture."
+      ],
+      [
+       "Il bollo scade a gennaio.",
+       "The car tax is due in January.",
+       "La vignette arrive à échéance en janvier."
+      ]
+     ],
+     "conti": [
+      [
+       "Facciamo i conti a fine mese.",
+       "We do the accounts at the end of the month.",
+       "Nous faisons les comptes à la fin du mois."
+      ],
+      [
+       "I conti di casa sono sul tavolo.",
+       "The household accounts are on the table.",
+       "Les comptes de la maison sont sur la table."
+      ]
+     ],
+     "sanità": [
+      [
+       "In Italia la sanità è pubblica.",
+       "In Italy healthcare is public.",
+       "En Italie, le système de santé est public."
+      ],
+      [
+       "Lavoro nella sanità da dieci anni.",
+       "I've worked in healthcare for ten years.",
+       "Je travaille dans la santé depuis dix ans."
+      ]
+     ],
+     "affitti": [
+      [
+       "Gli affitti in centro sono cari.",
+       "Rents in the center are expensive.",
+       "Les loyers du centre sont chers."
+      ],
+      [
+       "Gli affitti si pagano ogni mese.",
+       "Rent is paid every month.",
+       "Les loyers se paient chaque mois."
+      ]
+     ],
+     "chiedevano": [
+      [
+       "I bambini chiedevano un gelato.",
+       "The children were asking for an ice cream.",
+       "Les enfants demandaient une glace."
+      ],
+      [
+       "Io chiedo sempre il conto al bancone.",
+       "I always ask for the bill at the counter.",
+       "Je demande toujours l'addition au comptoir."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "sostiene",
+      "gr": "sostenere",
+      "en": "to support",
+      "fr": "soutenir"
+     },
+     {
+      "word": "accusa",
+      "gr": "accusare",
+      "en": "to accuse",
+      "fr": "accuser"
+     },
+     {
+      "word": "contratto",
+      "gr": "contratto",
+      "en": "contract",
+      "fr": "contrat"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Quando la Camera aveva approvato la manovra?",
+      "choices": [
+       "Il 22 dicembre",
+       "Il 29 dicembre",
+       "Il 22 novembre"
+      ],
+      "quote": "La Camera l'aveva già approvata il 22 dicembre.",
+      "quote_en": "The Chamber of Deputies had already approved it on 22 December."
+     },
+     {
+      "q": "Per quali auto c'è lo stop al bollo?",
+      "choices": [
+       "Per le auto fino a 80 kW",
+       "Solo per le auto elettriche",
+       "Per le auto fino a 150 kW"
+      ],
+      "quote": "Forza Italia ricorda il taglio dell'Irpef per il ceto medio, lo stop al bollo per le auto fino a 80 kW e meno tasse per il primo contratto stabile dei giovani.",
+      "quote_en": "Forza Italia recalls the income tax cut for the middle class, the end of the car tax for cars up to 80 kW and lower taxes for young people's first permanent contract."
+     },
+     {
+      "q": "Quanti miliardi voleva il ministro Schillaci?",
+      "choices": [
+       "5 miliardi",
+       "6,8 miliardi",
+       "2,9 miliardi"
+      ],
+      "quote": "Il Movimento 5 Stelle accusa il governo sulla sanità: le Regioni chiedevano 6,8 miliardi in più, il ministro Schillaci ne voleva 5, ma il governo ne ha stanziati solo 2,9.",
+      "quote_en": "The Five Star Movement criticizes the government on healthcare: the Regions were asking for 6.8 billion more, health minister Schillaci wanted 5, but the government allocated only 2.9."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Le dichiarazioni di voto sono in diretta TV?",
+      "q_en": "Are the voting statements live on TV?",
+      "answer": "yes",
+      "quote": "Oggi, alle 11, cominciano le dichiarazioni di voto, trasmesse in diretta TV.",
+      "quote_en": "Today, at 11, the voting statements begin, broadcast live on TV."
+     },
+     {
+      "q": "È la prima manovra di questa legislatura?",
+      "q_en": "Is it the first budget of this parliamentary term?",
+      "answer": "no",
+      "quote": "È l'ultima manovra di questa legislatura.",
+      "quote_en": "It is the last budget of this parliamentary term."
+     },
+     {
+      "q": "Secondo la Lega, i conti sono in ordine?",
+      "q_en": "According to the Lega, are the accounts in order?",
+      "answer": "yes",
+      "quote": "Secondo la Lega, i conti sono in ordine senza tagli alla sanità.",
+      "quote_en": "According to the Lega, the public accounts are in order without cuts to healthcare."
+     }
+    ]
+   }
+  }
  }
 ]

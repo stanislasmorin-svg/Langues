@@ -37583,5 +37583,1162 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Ξανά μάσκες στα νοσοκομεία",
+  "title_fr": "Retour des masques à l'hôpital",
+  "title_en": "Masks are back in hospitals",
+  "source": {
+   "name": "ΤΟ ΒΗΜΑ",
+   "url": "https://www.tovima.gr/2026/12/28/society/gripi-covid-ypoxreotiki-i-xrisi-maskas-sta-nosokomeia-epeigousa-odigia-tou-ypourgeiou-ygeias/"
+  },
+  "paragraphs": [
+   "Η **μάσκα** (mask) είναι ξανά **υποχρεωτική** (compulsory) στα **νοσοκομεία** (hospitals). Το **υπουργείο** (ministry) Υγείας **έστειλε** (sent) μια **επείγουσα** (urgent) **οδηγία** (instruction) τη Δευτέρα 28 Δεκεμβρίου.",
+   "Γιατί; Τώρα **κυκλοφορούν** (are going around) πολλοί **ιοί** (viruses): η **γρίπη** (flu), ο κορονοϊός και ένας ακόμα ιός, ο RSV. Οι **ειδικοί** (experts) του ΕΟΔΥ **ζήτησαν** (asked for) **προσοχή** (caution).",
+   "Ποιοι **φορούν** (wear) μάσκα; Οι **γιατροί** (doctors), οι **νοσηλευτές** (nurses) και όλοι οι **εργαζόμενοι** (workers) του νοσοκομείου. Μάσκα φορούν και οι **επισκέπτες** (visitors). Οι **ασθενείς** (patients) τη φορούν, αν **μπορούν** (they can). Τα νοσοκομεία πρέπει να ενημερώσουν τον κόσμο για τον νέο κανόνα.",
+   "Τις **γιορτές** (holidays) πολλοί άνθρωποι **μαζεύονται** (gather) σε **κλειστούς** (enclosed) **χώρους** (spaces). Έτσι οι ιοί **περνούν** (pass) **εύκολα** (easily) από άνθρωπο σε άνθρωπο. Η μάσκα **προστατεύει** (protects) τους παππούδες, τις γιαγιάδες και τους **αδύναμους** (weak) ασθενείς. **Βοηθά** (it helps) και τους γιατρούς να μην **αρρωστήσουν** (get sick).",
+   "Ο **κανόνας** (rule) **ισχύει** (applies) **αμέσως** (immediately). Δεν έχει **ημερομηνία** (date) για το **τέλος** (end). Θα κρατήσει όσο **χρειάζεται** (is needed). Αυτό θα το δείξουν τα νέα στοιχεία για τους ιούς."
+  ],
+  "paragraphs_en": [
+   "Masks are compulsory again in hospitals. The Ministry of Health sent an urgent instruction on Monday 28 December.",
+   "Why? Right now many viruses are going around: the flu, COVID and one more virus, RSV. The experts at EODY asked for caution.",
+   "Who wears a mask? Doctors, nurses and all the hospital's workers. Visitors wear a mask too. Patients wear one if they can. Hospitals must tell people about the new rule.",
+   "During the holidays many people gather in enclosed spaces. So viruses pass easily from person to person. The mask protects grandparents and weak patients. It also helps doctors not to get sick.",
+   "The rule applies immediately. It has no end date. It will last as long as needed. The new figures on the viruses will show this."
+  ],
+  "fr": {
+   "μάσκα": "masque",
+   "υποχρεωτική": "obligatoire",
+   "νοσοκομεία": "hôpitaux",
+   "υπουργείο": "ministère",
+   "έστειλε": "a envoyé",
+   "επείγουσα": "urgente",
+   "οδηγία": "consigne",
+   "κυκλοφορούν": "circulent",
+   "ιοί": "virus",
+   "γρίπη": "grippe",
+   "ειδικοί": "experts",
+   "ζήτησαν": "ont demandé",
+   "προσοχή": "prudence",
+   "φορούν": "portent",
+   "γιατροί": "médecins",
+   "νοσηλευτές": "infirmiers",
+   "εργαζόμενοι": "employés",
+   "επισκέπτες": "visiteurs",
+   "ασθενείς": "patients",
+   "μπορούν": "ils peuvent",
+   "γιορτές": "fêtes",
+   "μαζεύονται": "se réunissent",
+   "κλειστούς": "fermés",
+   "χώρους": "lieux",
+   "περνούν": "passent",
+   "εύκολα": "facilement",
+   "προστατεύει": "protège",
+   "αδύναμους": "fragiles",
+   "Βοηθά": "elle aide",
+   "αρρωστήσουν": "tomber malades",
+   "κανόνας": "règle",
+   "ισχύει": "s'applique",
+   "αμέσως": "immédiatement",
+   "ημερομηνία": "date",
+   "τέλος": "fin",
+   "χρειάζεται": "il faut"
+  },
+  "lemma": {
+   "έστειλε": "στέλνω",
+   "φορούν": "φοράω",
+   "μαζεύονται": "μαζεύομαι",
+   "προστατεύει": "προστατεύω",
+   "Βοηθά": "βοηθάω",
+   "ζήτησαν": "ζητάω",
+   "αρρωστήσουν": "αρρωσταίνω",
+   "χρειάζεται": "χρειάζομαι"
+  },
+  "examples": {
+   "μάσκα": [
+    [
+     "Φόρεσε τη μάσκα σου στο λεωφορείο.",
+     "Put your mask on on the bus.",
+     "Mets ton masque dans le bus."
+    ],
+    [
+     "Η μάσκα είναι στην τσάντα μου.",
+     "The mask is in my bag.",
+     "Le masque est dans mon sac."
+    ]
+   ],
+   "νοσοκομεία": [
+    [
+     "Τα νοσοκομεία έχουν πολύ κόσμο σήμερα.",
+     "The hospitals are very busy today.",
+     "Il y a beaucoup de monde dans les hôpitaux aujourd'hui."
+    ],
+    [
+     "Τα νοσοκομεία της πόλης είναι μεγάλα.",
+     "The city's hospitals are big.",
+     "Les hôpitaux de la ville sont grands."
+    ]
+   ],
+   "έστειλε": [
+    [
+     "Η Μαρία μού έστειλε ένα μήνυμα.",
+     "Maria sent me a message.",
+     "Maria m'a envoyé un message."
+    ],
+    [
+     "Κάθε μέρα στέλνω email στη δουλειά.",
+     "Every day I send emails at work.",
+     "Chaque jour, j'envoie des e-mails au travail."
+    ]
+   ],
+   "γρίπη": [
+    [
+     "Ο γιος μου έχει γρίπη.",
+     "My son has the flu.",
+     "Mon fils a la grippe."
+    ],
+    [
+     "Έκανα το εμβόλιο για τη γρίπη.",
+     "I got the flu shot.",
+     "Je me suis fait vacciner contre la grippe."
+    ]
+   ],
+   "φορούν": [
+    [
+     "Τα παιδιά φορούν σκούφους τον χειμώνα.",
+     "Children wear hats in winter.",
+     "Les enfants portent des bonnets en hiver."
+    ],
+    [
+     "Σήμερα φοράω το μπλε μου παλτό.",
+     "Today I'm wearing my blue coat.",
+     "Aujourd'hui, je porte mon manteau bleu."
+    ]
+   ],
+   "γιατροί": [
+    [
+     "Οι γιατροί δουλεύουν και τα Χριστούγεννα.",
+     "Doctors work at Christmas too.",
+     "Les médecins travaillent aussi à Noël."
+    ],
+    [
+     "Οι γιατροί της γειτονιάς είναι καλοί.",
+     "The doctors in the neighborhood are good.",
+     "Les médecins du quartier sont bons."
+    ]
+   ],
+   "επισκέπτες": [
+    [
+     "Έχουμε επισκέπτες απόψε για φαγητό.",
+     "We have guests for dinner tonight.",
+     "Nous avons des invités à dîner ce soir."
+    ],
+    [
+     "Οι επισκέπτες περιμένουν στην είσοδο.",
+     "The visitors are waiting at the entrance.",
+     "Les visiteurs attendent à l'entrée."
+    ]
+   ],
+   "ασθενείς": [
+    [
+     "Οι ασθενείς περιμένουν τον γιατρό.",
+     "The patients are waiting for the doctor.",
+     "Les patients attendent le médecin."
+    ],
+    [
+     "Ο γιατρός βλέπει είκοσι ασθενείς τη μέρα.",
+     "The doctor sees twenty patients a day.",
+     "Le médecin voit vingt patients par jour."
+    ]
+   ],
+   "γιορτές": [
+    [
+     "Τις γιορτές πάμε στο χωριό.",
+     "For the holidays we go to the village.",
+     "Pendant les fêtes, nous allons au village."
+    ],
+    [
+     "Καλές γιορτές σε όλους!",
+     "Happy holidays to everyone!",
+     "Bonnes fêtes à tous !"
+    ]
+   ],
+   "μαζεύονται": [
+    [
+     "Οι φίλοι μαζεύονται στο καφέ.",
+     "The friends get together at the café.",
+     "Les amis se retrouvent au café."
+    ],
+    [
+     "Κάθε Σάββατο μαζεύομαι με τους φίλους μου.",
+     "Every Saturday I get together with my friends.",
+     "Chaque samedi, je me retrouve avec mes amis."
+    ]
+   ],
+   "κλειστούς": [
+    [
+     "Μην καπνίζεις σε κλειστούς χώρους.",
+     "Don't smoke indoors.",
+     "Ne fume pas dans les lieux fermés."
+    ],
+    [
+     "Τα παιδιά παίζουν σε κλειστούς χώρους τον χειμώνα.",
+     "Children play indoors in winter.",
+     "En hiver, les enfants jouent à l'intérieur."
+    ]
+   ],
+   "προστατεύει": [
+    [
+     "Το κράνος προστατεύει το κεφάλι.",
+     "A helmet protects your head.",
+     "Le casque protège la tête."
+    ],
+    [
+     "Το καλοκαίρι προστατεύω το δέρμα μου.",
+     "In summer I protect my skin.",
+     "L'été, je protège ma peau."
+    ]
+   ],
+   "Βοηθά": [
+    [
+     "Βοηθά τη μητέρα του στην κουζίνα.",
+     "He helps his mother in the kitchen.",
+     "Il aide sa mère à la cuisine."
+    ],
+    [
+     "Κάθε απόγευμα βοηθάω τον γιο μου στα μαθήματα.",
+     "Every afternoon I help my son with his homework.",
+     "Chaque après-midi, j'aide mon fils à faire ses devoirs."
+    ]
+   ],
+   "κανόνας": [
+    [
+     "Αυτός ο κανόνας είναι πολύ απλός.",
+     "This rule is very simple.",
+     "Cette règle est très simple."
+    ],
+    [
+     "Ο κανόνας λέει: όχι κινητά στην τάξη.",
+     "The rule says: no phones in class.",
+     "La règle dit : pas de portables en classe."
+    ]
+   ],
+   "ειδικοί": [
+    [
+     "Οι ειδικοί λένε να πίνουμε νερό.",
+     "Experts say we should drink water.",
+     "Les experts disent qu'il faut boire de l'eau."
+    ],
+    [
+     "Οι ειδικοί περιμένουν πολύ κρύο αύριο.",
+     "Experts expect very cold weather tomorrow.",
+     "Les experts prévoient un grand froid demain."
+    ]
+   ],
+   "αμέσως": [
+    [
+     "Έλα εδώ αμέσως, σε παρακαλώ!",
+     "Come here right away, please!",
+     "Viens ici tout de suite, s'il te plaît !"
+    ],
+    [
+     "Ο σερβιτόρος έφερε αμέσως τον καφέ.",
+     "The waiter brought the coffee right away.",
+     "Le serveur a apporté le café tout de suite."
+    ]
+   ],
+   "εύκολα": [
+    [
+     "Βρήκαμε εύκολα το σπίτι σου.",
+     "We found your house easily.",
+     "Nous avons trouvé ta maison facilement."
+    ],
+    [
+     "Το παιδί μαθαίνει εύκολα αγγλικά.",
+     "The child learns English easily.",
+     "L'enfant apprend facilement l'anglais."
+    ]
+   ],
+   "ζήτησαν": [
+    [
+     "Οι πελάτες ζήτησαν τον λογαριασμό.",
+     "The customers asked for the bill.",
+     "Les clients ont demandé l'addition."
+    ],
+    [
+     "Στο καφέ ζητάω πάντα νερό.",
+     "At the café I always ask for water.",
+     "Au café, je demande toujours de l'eau."
+    ]
+   ],
+   "αρρωστήσουν": [
+    [
+     "Ντύσε καλά τα παιδιά να μην αρρωστήσουν.",
+     "Dress the kids warmly so they don't get sick.",
+     "Habille bien les enfants pour qu'ils ne tombent pas malades."
+    ],
+    [
+     "Κάθε χειμώνα αρρωσταίνω μία φορά.",
+     "Every winter I get sick once.",
+     "Chaque hiver, je tombe malade une fois."
+    ]
+   ],
+   "χρειάζεται": [
+    [
+     "Η σούπα χρειάζεται λίγο αλάτι.",
+     "The soup needs a little salt.",
+     "La soupe a besoin d'un peu de sel."
+    ],
+    [
+     "Τώρα χρειάζομαι έναν καφέ.",
+     "Right now I need a coffee.",
+     "Là, j'ai besoin d'un café."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ασθενείς",
+    "gr": "ασθενείς",
+    "en": "patients",
+    "fr": "patients"
+   },
+   {
+    "word": "μαζεύονται",
+    "gr": "μαζεύομαι",
+    "en": "to gather",
+    "fr": "se réunir"
+   },
+   {
+    "word": "προστατεύει",
+    "gr": "προστατεύω",
+    "en": "to protect",
+    "fr": "protéger"
+   },
+   {
+    "word": "κλειστούς",
+    "gr": "κλειστούς",
+    "en": "closed, enclosed",
+    "fr": "fermés"
+   },
+   {
+    "word": "αρρωστήσουν",
+    "gr": "αρρωσταίνω",
+    "en": "to get sick",
+    "fr": "tomber malade"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πότε έστειλε το υπουργείο την οδηγία;",
+    "choices": [
+     "Τη Δευτέρα 28 Δεκεμβρίου",
+     "Τον Αύγουστο",
+     "Πριν από δέκα χρόνια"
+    ],
+    "quote": "Το υπουργείο Υγείας έστειλε μια επείγουσα οδηγία τη Δευτέρα 28 Δεκεμβρίου.",
+    "quote_en": "The Ministry of Health sent an urgent instruction on Monday 28 December."
+   },
+   {
+    "q": "Τι κυκλοφορεί τώρα;",
+    "choices": [
+     "Πολλοί ιοί",
+     "Πολλά καράβια",
+     "Πολλοί μονόκεροι"
+    ],
+    "quote": "Τώρα κυκλοφορούν πολλοί ιοί: η γρίπη, ο κορονοϊός και ένας ακόμα ιός, ο RSV.",
+    "quote_en": "Right now many viruses are going around: the flu, COVID and one more virus, RSV."
+   },
+   {
+    "q": "Πού μαζεύονται πολλοί άνθρωποι τις γιορτές;",
+    "choices": [
+     "Σε κλειστούς χώρους",
+     "Στο φεγγάρι",
+     "Κάτω από τη θάλασσα"
+    ],
+    "quote": "Τις γιορτές πολλοί άνθρωποι μαζεύονται σε κλειστούς χώρους.",
+    "quote_en": "During the holidays many people gather in enclosed spaces."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Οι επισκέπτες φορούν μάσκα;",
+    "q_en": "Do visitors wear a mask?",
+    "answer": "yes",
+    "quote": "Μάσκα φορούν και οι επισκέπτες.",
+    "quote_en": "Visitors wear a mask too."
+   },
+   {
+    "q": "Ο κανόνας ισχύει από τον Μάρτιο;",
+    "q_en": "Does the rule apply from March?",
+    "answer": "no",
+    "quote": "Ο κανόνας ισχύει αμέσως.",
+    "quote_en": "The rule applies immediately."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Η μάσκα γυρίζει στο νοσοκομείο",
+    "title_fr": "Le masque revient à l'hôpital",
+    "title_en": "The mask is back at the hospital",
+    "paragraphs": [
+     "Στα **νοσοκομεία** (hospitals) η **μάσκα** (mask) **γυρίζει** (is coming back). Το **λέει** (says) το υπουργείο Υγείας. Η **οδηγία** (instruction) **ήρθε** (came) τη Δευτέρα, 28 Δεκεμβρίου.",
+     "Είναι χειμώνας. Τώρα πολλοί **άνθρωποι** (people) είναι **άρρωστοι** (sick). Έχουν **γρίπη** (flu) ή κορονοϊό. Οι **ιοί** (viruses) **περνούν** (pass) **γρήγορα** (quickly) από άνθρωπο σε άνθρωπο.",
+     "Ποιος **φοράει** (wears) μάσκα; Οι **γιατροί** (doctors) και οι **νοσηλευτές** (nurses) του νοσοκομείου. Οι **επισκέπτες** (visitors) **επίσης** (too). Και οι **ασθενείς** (patients), αν **μπορούν** (they can). Τα νοσοκομεία πρέπει να το πουν σε όλους.",
+     "Τώρα είναι **γιορτές** (holidays). Πολλοί άνθρωποι **κάθονται** (sit) **μαζί** (together) **μέσα** (inside). Η μάσκα **προστατεύει** (protects) τους **παππούδες** (grandfathers) και τις **γιαγιάδες** (grandmothers). **Βοηθά** (it helps) και τους γιατρούς να μείνουν **υγιείς** (healthy). Έτσι μπορούν να δουλεύουν.",
+     "Ο **κανόνας** (rule) **αρχίζει** (starts) **αμέσως** (immediately). **Πότε** (when) **θα τελειώσει** (will end); **Κανείς** (nobody) δεν **ξέρει** (knows) **ακόμα** (yet). Θα εξαρτηθεί από τους ιούς."
+    ],
+    "paragraphs_en": [
+     "In hospitals, the mask is coming back. The Ministry of Health says so. The instruction came on Monday, 28 December.",
+     "It's winter. Right now many people are sick. They have the flu or COVID. Viruses pass quickly from person to person.",
+     "Who wears a mask? The hospital's doctors and nurses. Visitors too. And patients, if they can. Hospitals must tell everyone.",
+     "It's the holidays now. Many people sit together indoors. The mask protects grandfathers and grandmothers. It also helps doctors stay healthy. That way they can keep working.",
+     "The rule starts immediately. When will it end? Nobody knows yet. It will depend on the viruses."
+    ],
+    "fr": {
+     "νοσοκομεία": "hôpitaux",
+     "μάσκα": "masque",
+     "γυρίζει": "revient",
+     "λέει": "dit",
+     "οδηγία": "consigne",
+     "ήρθε": "est arrivée",
+     "άνθρωποι": "gens",
+     "άρρωστοι": "malades",
+     "γρίπη": "grippe",
+     "ιοί": "virus",
+     "περνούν": "passent",
+     "γρήγορα": "vite",
+     "φοράει": "porte",
+     "γιατροί": "médecins",
+     "νοσηλευτές": "infirmiers",
+     "επισκέπτες": "visiteurs",
+     "επίσης": "aussi",
+     "ασθενείς": "patients",
+     "μπορούν": "ils peuvent",
+     "γιορτές": "fêtes",
+     "κάθονται": "sont assis",
+     "μαζί": "ensemble",
+     "μέσα": "à l'intérieur",
+     "προστατεύει": "protège",
+     "παππούδες": "grands-pères",
+     "γιαγιάδες": "grands-mères",
+     "Βοηθά": "elle aide",
+     "υγιείς": "en bonne santé",
+     "κανόνας": "règle",
+     "αρχίζει": "commence",
+     "αμέσως": "tout de suite",
+     "Πότε": "quand",
+     "θα τελειώσει": "finira",
+     "Κανείς": "personne",
+     "ξέρει": "sait",
+     "ακόμα": "encore"
+    },
+    "lemma": {
+     "γυρίζει": "γυρίζω",
+     "λέει": "λέω",
+     "φοράει": "φοράω",
+     "κάθονται": "κάθομαι",
+     "προστατεύει": "προστατεύω",
+     "Βοηθά": "βοηθάω",
+     "αρχίζει": "αρχίζω",
+     "ξέρει": "ξέρω"
+    },
+    "examples": {
+     "νοσοκομεία": [
+      [
+       "Τα νοσοκομεία έχουν πολύ κόσμο σήμερα.",
+       "The hospitals are very busy today.",
+       "Il y a beaucoup de monde dans les hôpitaux aujourd'hui."
+      ],
+      [
+       "Τα νοσοκομεία της πόλης είναι μεγάλα.",
+       "The city's hospitals are big.",
+       "Les hôpitaux de la ville sont grands."
+      ]
+     ],
+     "μάσκα": [
+      [
+       "Φόρεσε τη μάσκα σου στο λεωφορείο.",
+       "Put your mask on on the bus.",
+       "Mets ton masque dans le bus."
+      ],
+      [
+       "Η μάσκα είναι στην τσάντα μου.",
+       "The mask is in my bag.",
+       "Le masque est dans mon sac."
+      ]
+     ],
+     "γυρίζει": [
+      [
+       "Ο μπαμπάς γυρίζει από τη δουλειά.",
+       "Dad is coming back from work.",
+       "Papa rentre du travail."
+      ],
+      [
+       "Κάθε βράδυ γυρίζω σπίτι με το μετρό.",
+       "Every evening I go home by metro.",
+       "Chaque soir, je rentre à la maison en métro."
+      ]
+     ],
+     "λέει": [
+      [
+       "Η γιαγιά λέει ένα παραμύθι.",
+       "Grandma is telling a fairy tale.",
+       "Mamie raconte un conte."
+      ],
+      [
+       "Πάντα λέω καλημέρα στον γείτονα.",
+       "I always say good morning to the neighbor.",
+       "Je dis toujours bonjour au voisin."
+      ]
+     ],
+     "άνθρωποι": [
+      [
+       "Πολλοί άνθρωποι περιμένουν το λεωφορείο.",
+       "Many people are waiting for the bus.",
+       "Beaucoup de gens attendent le bus."
+      ],
+      [
+       "Οι άνθρωποι εδώ είναι φιλικοί.",
+       "The people here are friendly.",
+       "Les gens d'ici sont sympathiques."
+      ]
+     ],
+     "άρρωστοι": [
+      [
+       "Οι δύο αδελφοί είναι άρρωστοι.",
+       "The two brothers are sick.",
+       "Les deux frères sont malades."
+      ],
+      [
+       "Είμαστε άρρωστοι και μένουμε σπίτι.",
+       "We're sick and we're staying home.",
+       "Nous sommes malades et nous restons à la maison."
+      ]
+     ],
+     "γρίπη": [
+      [
+       "Ο γιος μου έχει γρίπη.",
+       "My son has the flu.",
+       "Mon fils a la grippe."
+      ],
+      [
+       "Έκανα το εμβόλιο για τη γρίπη.",
+       "I got the flu shot.",
+       "Je me suis fait vacciner contre la grippe."
+      ]
+     ],
+     "γρήγορα": [
+      [
+       "Περπατάς πολύ γρήγορα, περίμενε!",
+       "You walk very fast, wait!",
+       "Tu marches très vite, attends !"
+      ],
+      [
+       "Το καλοκαίρι περνάει γρήγορα.",
+       "Summer goes by quickly.",
+       "L'été passe vite."
+      ]
+     ],
+     "φοράει": [
+      [
+       "Η Ελένη φοράει ένα κόκκινο φόρεμα.",
+       "Eleni is wearing a red dress.",
+       "Eleni porte une robe rouge."
+      ],
+      [
+       "Σήμερα φοράω το μπλε μου παλτό.",
+       "Today I'm wearing my blue coat.",
+       "Aujourd'hui, je porte mon manteau bleu."
+      ]
+     ],
+     "γιατροί": [
+      [
+       "Οι γιατροί δουλεύουν και τα Χριστούγεννα.",
+       "Doctors work at Christmas too.",
+       "Les médecins travaillent aussi à Noël."
+      ],
+      [
+       "Οι γιατροί της γειτονιάς είναι καλοί.",
+       "The doctors in the neighborhood are good.",
+       "Les médecins du quartier sont bons."
+      ]
+     ],
+     "επισκέπτες": [
+      [
+       "Έχουμε επισκέπτες απόψε για φαγητό.",
+       "We have guests for dinner tonight.",
+       "Nous avons des invités à dîner ce soir."
+      ],
+      [
+       "Οι επισκέπτες περιμένουν στην είσοδο.",
+       "The visitors are waiting at the entrance.",
+       "Les visiteurs attendent à l'entrée."
+      ]
+     ],
+     "ασθενείς": [
+      [
+       "Οι ασθενείς περιμένουν τον γιατρό.",
+       "The patients are waiting for the doctor.",
+       "Les patients attendent le médecin."
+      ],
+      [
+       "Ο γιατρός βλέπει είκοσι ασθενείς τη μέρα.",
+       "The doctor sees twenty patients a day.",
+       "Le médecin voit vingt patients par jour."
+      ]
+     ],
+     "γιορτές": [
+      [
+       "Τις γιορτές πάμε στο χωριό.",
+       "For the holidays we go to the village.",
+       "Pendant les fêtes, nous allons au village."
+      ],
+      [
+       "Καλές γιορτές σε όλους!",
+       "Happy holidays to everyone!",
+       "Bonnes fêtes à tous !"
+      ]
+     ],
+     "κάθονται": [
+      [
+       "Οι παππούδες κάθονται στο μπαλκόνι.",
+       "The grandparents are sitting on the balcony.",
+       "Les grands-parents sont assis sur le balcon."
+      ],
+      [
+       "Στο μετρό κάθομαι πάντα δίπλα στο παράθυρο.",
+       "On the metro I always sit by the window.",
+       "Dans le métro, je m'assois toujours près de la fenêtre."
+      ]
+     ],
+     "προστατεύει": [
+      [
+       "Το κράνος προστατεύει το κεφάλι.",
+       "A helmet protects your head.",
+       "Le casque protège la tête."
+      ],
+      [
+       "Το καλοκαίρι προστατεύω το δέρμα μου.",
+       "In summer I protect my skin.",
+       "L'été, je protège ma peau."
+      ]
+     ],
+     "παππούδες": [
+      [
+       "Οι παππούδες παίζουν τάβλι στο καφενείο.",
+       "The grandpas play backgammon at the café.",
+       "Les papis jouent au tavli au café."
+      ],
+      [
+       "Οι παππούδες μου ήταν ψαράδες.",
+       "My grandfathers were fishermen.",
+       "Mes grands-pères étaient pêcheurs."
+      ]
+     ],
+     "Βοηθά": [
+      [
+       "Βοηθά τη μητέρα του στην κουζίνα.",
+       "He helps his mother in the kitchen.",
+       "Il aide sa mère à la cuisine."
+      ],
+      [
+       "Κάθε απόγευμα βοηθάω τον γιο μου στα μαθήματα.",
+       "Every afternoon I help my son with his homework.",
+       "Chaque après-midi, j'aide mon fils à faire ses devoirs."
+      ]
+     ],
+     "κανόνας": [
+      [
+       "Αυτός ο κανόνας είναι πολύ απλός.",
+       "This rule is very simple.",
+       "Cette règle est très simple."
+      ],
+      [
+       "Ο κανόνας λέει: όχι κινητά στην τάξη.",
+       "The rule says: no phones in class.",
+       "La règle dit : pas de portables en classe."
+      ]
+     ],
+     "αρχίζει": [
+      [
+       "Η ταινία αρχίζει στις εννιά.",
+       "The film starts at nine.",
+       "Le film commence à neuf heures."
+      ],
+      [
+       "Τη δουλειά αρχίζω στις οκτώ.",
+       "I start work at eight.",
+       "Je commence le travail à huit heures."
+      ]
+     ],
+     "ξέρει": [
+      [
+       "Κανείς δεν ξέρει πού είναι το κλειδί.",
+       "Nobody knows where the key is.",
+       "Personne ne sait où est la clé."
+      ],
+      [
+       "Δεν ξέρω πού είναι η στάση.",
+       "I don't know where the stop is.",
+       "Je ne sais pas où est l'arrêt."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "άρρωστοι",
+      "gr": "άρρωστοι",
+      "en": "sick",
+      "fr": "malades"
+     },
+     {
+      "word": "ασθενείς",
+      "gr": "ασθενείς",
+      "en": "patients",
+      "fr": "patients"
+     },
+     {
+      "word": "κάθονται",
+      "gr": "κάθομαι",
+      "en": "to sit",
+      "fr": "être assis"
+     },
+     {
+      "word": "προστατεύει",
+      "gr": "προστατεύω",
+      "en": "to protect",
+      "fr": "protéger"
+     },
+     {
+      "word": "γυρίζει",
+      "gr": "γυρίζω",
+      "en": "to come back",
+      "fr": "revenir"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πότε ήρθε η οδηγία;",
+      "choices": [
+       "Τη Δευτέρα",
+       "Το καλοκαίρι",
+       "Πριν από 100 χρόνια"
+      ],
+      "quote": "Η οδηγία ήρθε τη Δευτέρα, 28 Δεκεμβρίου.",
+      "quote_en": "The instruction came on Monday, 28 December."
+     },
+     {
+      "q": "Τι έχουν πολλοί άνθρωποι;",
+      "choices": [
+       "Γρίπη ή κορονοϊό",
+       "Πολλά λεφτά",
+       "Καινούργια αυτοκίνητα"
+      ],
+      "quote": "Έχουν γρίπη ή κορονοϊό.",
+      "quote_en": "They have the flu or COVID."
+     },
+     {
+      "q": "Ποιους προστατεύει η μάσκα;",
+      "choices": [
+       "Τους παππούδες και τις γιαγιάδες",
+       "Τα ψάρια",
+       "Τα αυτοκίνητα"
+      ],
+      "quote": "Η μάσκα προστατεύει τους παππούδες και τις γιαγιάδες.",
+      "quote_en": "The mask protects grandfathers and grandmothers."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Οι επισκέπτες φοράνε μάσκα;",
+      "q_en": "Do visitors wear a mask?",
+      "answer": "yes",
+      "quote": "Οι επισκέπτες επίσης.",
+      "quote_en": "Visitors too."
+     }
+    ]
+   },
+   "3": {
+    "title": "Επιστρέφει η υποχρεωτική μάσκα στα νοσοκομεία",
+    "title_fr": "Le masque obligatoire revient dans les hôpitaux",
+    "title_en": "Compulsory masks return to hospitals",
+    "paragraphs": [
+     "Το υπουργείο Υγείας **επαναφέρει** (is bringing back) τη μάσκα στους κλειστούς χώρους των νοσοκομείων. Η **επείγουσα** (urgent) **εγκύκλιος** (circular) έχει ημερομηνία Δευτέρα 28 Δεκεμβρίου. Την **υπογράφει** (signs) η γενική γραμματέας Υπηρεσιών Υγείας, Λίλιαν-Βενέτια Βιλδιρίδη, και **στάλθηκε** (was sent) στους **διοικητές** (heads) των Υγειονομικών Περιφερειών.",
+     "Η απόφαση ήρθε μετά από ένα **έγγραφο** (document) του προέδρου της επιστημονικής επιτροπής του ΕΟΔΥ. Το έγγραφο **αναφέρει** (mentions) ότι **κυκλοφορούν** (are circulating) η γρίπη, ο κορονοϊός και ο RSV.",
+     "Η μάσκα **αφορά** (concerns) όλο το **προσωπικό** (staff): γιατρούς, νοσηλευτές και άλλους εργαζόμενους. Τη φορούν επίσης οι επισκέπτες και οι **συνοδοί** (companions), καθώς και οι ασθενείς, όταν το **επιτρέπει** (allows) η **κατάστασή** (condition) τους. Οι **διοικήσεις** (managements) των νοσοκομείων, μαζί με τις **επιτροπές** (committees) λοιμώξεων, πρέπει να **ενημερώσουν** (inform) το **κοινό** (public).",
+     "Το υπουργείο εξηγεί ότι τις γιορτές ο κόσμος **συγκεντρώνεται** (gathers) σε κλειστούς χώρους, όπου οι ιοί **μεταδίδονται** (spread) πιο εύκολα. Θέλει να προστατέψει τους **ηλικιωμένους** (elderly), τους **ανοσοκατεσταλμένους** (immunocompromised) και όσους έχουν χρόνια **νοσήματα** (illnesses). Θέλει επίσης να μη **λείψουν** (be absent) γιατροί και νοσηλευτές από τη δουλειά.",
+     "Το **μέτρο** (measure) ισχύει αμέσως, χωρίς ημερομηνία **λήξης** (expiry). Η **διάρκειά** (duration) του **θα εξαρτηθεί** (will depend) από τα **επιδημιολογικά** (epidemiological) **δεδομένα** (data)."
+    ],
+    "paragraphs_en": [
+     "The Ministry of Health is bringing masks back in the indoor areas of hospitals. The urgent circular is dated Monday 28 December. It is signed by the General Secretary for Health Services, Lilian-Venetia Vildiridi, and was sent to the heads of the Regional Health Authorities.",
+     "The decision came after a document from the chair of EODY's scientific committee. The document mentions that flu, COVID and RSV are circulating.",
+     "The mask rule concerns all staff: doctors, nurses and other workers. Visitors and companions wear it too, as well as patients, when their condition allows. Hospital managements, together with the infection committees, must inform the public.",
+     "The ministry explains that during the holidays people gather in enclosed spaces, where viruses spread more easily. It wants to protect the elderly, the immunocompromised and those with chronic illnesses. It also wants to make sure doctors and nurses are not absent from work.",
+     "The measure applies immediately, with no expiry date. How long it lasts will depend on the epidemiological data."
+    ],
+    "fr": {
+     "επαναφέρει": "rétablit",
+     "επείγουσα": "urgente",
+     "εγκύκλιος": "circulaire",
+     "υπογράφει": "signe",
+     "στάλθηκε": "a été envoyée",
+     "διοικητές": "directeurs",
+     "έγγραφο": "document",
+     "αναφέρει": "mentionne",
+     "κυκλοφορούν": "circulent",
+     "αφορά": "concerne",
+     "προσωπικό": "personnel",
+     "συνοδοί": "accompagnateurs",
+     "επιτρέπει": "permet",
+     "κατάστασή": "état",
+     "διοικήσεις": "directions",
+     "επιτροπές": "comités",
+     "ενημερώσουν": "informer",
+     "κοινό": "public",
+     "συγκεντρώνεται": "se rassemble",
+     "μεταδίδονται": "se transmettent",
+     "ηλικιωμένους": "personnes âgées",
+     "ανοσοκατεσταλμένους": "immunodéprimés",
+     "νοσήματα": "maladies",
+     "λείψουν": "être absents",
+     "μέτρο": "mesure",
+     "λήξης": "expiration",
+     "διάρκειά": "durée",
+     "θα εξαρτηθεί": "dépendra",
+     "επιδημιολογικά": "épidémiologiques",
+     "δεδομένα": "données"
+    },
+    "lemma": {
+     "επαναφέρει": "επαναφέρω",
+     "υπογράφει": "υπογράφω",
+     "στάλθηκε": "στέλνομαι",
+     "αναφέρει": "αναφέρω",
+     "επιτρέπει": "επιτρέπω",
+     "ενημερώσουν": "ενημερώνω",
+     "λείψουν": "λείπω",
+     "θα εξαρτηθεί": "εξαρτώμαι",
+     "κυκλοφορούν": "κυκλοφορώ"
+    },
+    "examples": {
+     "επαναφέρει": [
+      [
+       "Το καφέ επαναφέρει το παλιό του μενού.",
+       "The café is bringing back its old menu.",
+       "Le café remet son ancien menu."
+      ],
+      [
+       "Με ένα κλικ επαναφέρω τις ρυθμίσεις.",
+       "With one click I restore the settings.",
+       "En un clic, je rétablis les réglages."
+      ]
+     ],
+     "υπογράφει": [
+      [
+       "Ο διευθυντής υπογράφει τα χαρτιά.",
+       "The director signs the papers.",
+       "Le directeur signe les papiers."
+      ],
+      [
+       "Πού ακριβώς υπογράφω, παρακαλώ;",
+       "Where exactly do I sign, please?",
+       "Où dois-je signer exactement, s'il vous plaît ?"
+      ]
+     ],
+     "στάλθηκε": [
+      [
+       "Το δέμα στάλθηκε χθες το πρωί.",
+       "The parcel was sent yesterday morning.",
+       "Le colis a été envoyé hier matin."
+      ],
+      [
+       "Συχνά στέλνομαι για δουλειά στην Πάτρα.",
+       "I'm often sent to Patras for work.",
+       "On m'envoie souvent à Patras pour le travail."
+      ]
+     ],
+     "έγγραφο": [
+      [
+       "Χρειάζομαι ένα έγγραφο από τον δήμο.",
+       "I need a document from the town hall.",
+       "J'ai besoin d'un document de la mairie."
+      ],
+      [
+       "Το έγγραφο είναι στο συρτάρι.",
+       "The document is in the drawer.",
+       "Le document est dans le tiroir."
+      ]
+     ],
+     "αναφέρει": [
+      [
+       "Η εφημερίδα αναφέρει την απεργία.",
+       "The newspaper mentions the strike.",
+       "Le journal mentionne la grève."
+      ],
+      [
+       "Στο email αναφέρω την ώρα της συνάντησης.",
+       "In the email I mention the meeting time.",
+       "Dans l'e-mail, je mentionne l'heure du rendez-vous."
+      ]
+     ],
+     "συνοδοί": [
+      [
+       "Οι συνοδοί περιμένουν στον διάδρομο.",
+       "The companions are waiting in the corridor.",
+       "Les accompagnateurs attendent dans le couloir."
+      ],
+      [
+       "Οι συνοδοί των παιδιών είναι δάσκαλοι.",
+       "The children's chaperones are teachers.",
+       "Les accompagnateurs des enfants sont des enseignants."
+      ]
+     ],
+     "προσωπικό": [
+      [
+       "Το προσωπικό του ξενοδοχείου είναι ευγενικό.",
+       "The hotel staff are polite.",
+       "Le personnel de l'hôtel est aimable."
+      ],
+      [
+       "Το προσωπικό τρώει στις δύο.",
+       "The staff eat at two.",
+       "Le personnel mange à deux heures."
+      ]
+     ],
+     "επιτρέπει": [
+      [
+       "Ο καιρός δεν επιτρέπει βόλτα σήμερα.",
+       "The weather doesn't allow a walk today.",
+       "Le temps ne permet pas de se promener aujourd'hui."
+      ],
+      [
+       "Δεν επιτρέπω κινητά στο τραπέζι.",
+       "I don't allow phones at the table.",
+       "Je n'autorise pas les portables à table."
+      ]
+     ],
+     "ενημερώσουν": [
+      [
+       "Πρέπει να ενημερώσουν τους γονείς.",
+       "They must inform the parents.",
+       "Ils doivent informer les parents."
+      ],
+      [
+       "Σε ενημερώνω αύριο για το πάρτι.",
+       "I'll let you know about the party tomorrow.",
+       "Je te tiens au courant pour la fête demain."
+      ]
+     ],
+     "κοινό": [
+      [
+       "Το κοινό χειροκρότησε τους ηθοποιούς.",
+       "The audience applauded the actors.",
+       "Le public a applaudi les acteurs."
+      ],
+      [
+       "Το μουσείο είναι ανοιχτό για το κοινό.",
+       "The museum is open to the public.",
+       "Le musée est ouvert au public."
+      ]
+     ],
+     "νοσήματα": [
+      [
+       "Τα χρόνια νοσήματα θέλουν φροντίδα.",
+       "Chronic illnesses need care.",
+       "Les maladies chroniques demandent des soins."
+      ],
+      [
+       "Ο γιατρός ξέρει πολλά για νοσήματα της καρδιάς.",
+       "The doctor knows a lot about heart diseases.",
+       "Le médecin s'y connaît en maladies du cœur."
+      ]
+     ],
+     "διοικητές": [
+      [
+       "Οι διοικητές των νοσοκομείων μίλησαν σήμερα.",
+       "The hospital directors spoke today.",
+       "Les directeurs des hôpitaux ont parlé aujourd'hui."
+      ],
+      [
+       "Οι διοικητές θέλουν περισσότερους γιατρούς.",
+       "The directors want more doctors.",
+       "Les directeurs veulent plus de médecins."
+      ]
+     ],
+     "ηλικιωμένους": [
+      [
+       "Βοηθάμε τους ηλικιωμένους της γειτονιάς.",
+       "We help the elderly in the neighborhood.",
+       "Nous aidons les personnes âgées du quartier."
+      ],
+      [
+       "Το λεωφορείο έχει θέσεις για ηλικιωμένους.",
+       "The bus has seats for the elderly.",
+       "Le bus a des places pour les personnes âgées."
+      ]
+     ],
+     "λείψουν": [
+      [
+       "Τα παιδιά δεν θα λείψουν από το σχολείο.",
+       "The children won't miss school.",
+       "Les enfants ne manqueront pas l'école."
+      ],
+      [
+       "Αύριο λείπω από το γραφείο.",
+       "Tomorrow I'm away from the office.",
+       "Demain, je suis absent du bureau."
+      ]
+     ],
+     "μέτρο": [
+      [
+       "Το νέο μέτρο ισχύει από σήμερα.",
+       "The new measure applies from today.",
+       "La nouvelle mesure s'applique dès aujourd'hui."
+      ],
+      [
+       "Η κυβέρνηση ανακοίνωσε ένα νέο μέτρο.",
+       "The government announced a new measure.",
+       "Le gouvernement a annoncé une nouvelle mesure."
+      ]
+     ],
+     "θα εξαρτηθεί": [
+      [
+       "Η εκδρομή θα εξαρτηθεί από τον καιρό.",
+       "The trip will depend on the weather.",
+       "L'excursion dépendra du temps."
+      ],
+      [
+       "Ακόμα εξαρτώμαι από τους γονείς μου.",
+       "I still depend on my parents.",
+       "Je dépends encore de mes parents."
+      ]
+     ],
+     "κυκλοφορούν": [
+      [
+       "Πολλά ταξί κυκλοφορούν τη νύχτα.",
+       "Lots of taxis are out at night.",
+       "Beaucoup de taxis circulent la nuit."
+      ],
+      [
+       "Με το ποδήλατο κυκλοφορώ στην πόλη.",
+       "I get around the city by bike.",
+       "Je circule en ville à vélo."
+      ]
+     ],
+     "επείγουσα": [
+      [
+       "Έχω μια επείγουσα δουλειά τώρα.",
+       "I have an urgent task right now.",
+       "J'ai un travail urgent en ce moment."
+      ],
+      [
+       "Η κλήση ήταν επείγουσα, συγγνώμη.",
+       "The call was urgent, sorry.",
+       "L'appel était urgent, désolé."
+      ]
+     ],
+     "δεδομένα": [
+      [
+       "Τα δεδομένα είναι στον υπολογιστή μου.",
+       "The data is on my computer.",
+       "Les données sont sur mon ordinateur."
+      ],
+      [
+       "Το κινητό μου δεν έχει δεδομένα.",
+       "My phone has no data left.",
+       "Mon portable n'a plus de données."
+      ]
+     ],
+     "επιτροπές": [
+      [
+       "Οι επιτροπές συναντιούνται κάθε Δευτέρα.",
+       "The committees meet every Monday.",
+       "Les comités se réunissent chaque lundi."
+      ],
+      [
+       "Το σχολείο έχει δύο επιτροπές γονέων.",
+       "The school has two parent committees.",
+       "L'école a deux comités de parents."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ενημερώσουν",
+      "gr": "ενημερώνω",
+      "en": "to inform",
+      "fr": "informer"
+     },
+     {
+      "word": "λείψουν",
+      "gr": "λείπω",
+      "en": "to be absent",
+      "fr": "être absent"
+     },
+     {
+      "word": "ηλικιωμένους",
+      "gr": "ηλικιωμένους",
+      "en": "the elderly",
+      "fr": "les personnes âgées"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ποιος υπογράφει την εγκύκλιο;",
+      "choices": [
+       "Η γενική γραμματέας Υπηρεσιών Υγείας",
+       "Ο πρόεδρος του ΕΟΔΥ",
+       "Ο διοικητής ενός νοσοκομείου"
+      ],
+      "quote": "Την υπογράφει η γενική γραμματέας Υπηρεσιών Υγείας, Λίλιαν-Βενέτια Βιλδιρίδη, και στάλθηκε στους διοικητές των Υγειονομικών Περιφερειών.",
+      "quote_en": "It is signed by the General Secretary for Health Services, Lilian-Venetia Vildiridi, and was sent to the heads of the Regional Health Authorities."
+     },
+     {
+      "q": "Ποιοι πρέπει να ενημερώσουν το κοινό;",
+      "choices": [
+       "Οι διοικήσεις των νοσοκομείων",
+       "Οι επισκέπτες",
+       "Οι ασθενείς"
+      ],
+      "quote": "Οι διοικήσεις των νοσοκομείων, μαζί με τις επιτροπές λοιμώξεων, πρέπει να ενημερώσουν το κοινό.",
+      "quote_en": "Hospital managements, together with the infection committees, must inform the public."
+     },
+     {
+      "q": "Από τι θα εξαρτηθεί η διάρκεια του μέτρου;",
+      "choices": [
+       "Από τα επιδημιολογικά δεδομένα",
+       "Από το τέλος των γιορτών",
+       "Από τον αριθμό των γιατρών"
+      ],
+      "quote": "Η διάρκειά του θα εξαρτηθεί από τα επιδημιολογικά δεδομένα.",
+      "quote_en": "How long it lasts will depend on the epidemiological data."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η μάσκα αφορά και τους επισκέπτες;",
+      "q_en": "Does the mask rule also concern visitors?",
+      "answer": "yes",
+      "quote": "Τη φορούν επίσης οι επισκέπτες και οι συνοδοί, καθώς και οι ασθενείς, όταν το επιτρέπει η κατάστασή τους.",
+      "quote_en": "Visitors and companions wear it too, as well as patients, when their condition allows."
+     },
+     {
+      "q": "Το μέτρο έχει ημερομηνία λήξης;",
+      "q_en": "Does the measure have an expiry date?",
+      "answer": "no",
+      "quote": "Το μέτρο ισχύει αμέσως, χωρίς ημερομηνία λήξης.",
+      "quote_en": "The measure applies immediately, with no expiry date."
+     },
+     {
+      "q": "Τις γιορτές ο κόσμος μαζεύεται σε κλειστούς χώρους;",
+      "q_en": "During the holidays, do people gather in enclosed spaces?",
+      "answer": "yes",
+      "quote": "Το υπουργείο εξηγεί ότι τις γιορτές ο κόσμος συγκεντρώνεται σε κλειστούς χώρους, όπου οι ιοί μεταδίδονται πιο εύκολα.",
+      "quote_en": "The ministry explains that during the holidays people gather in enclosed spaces, where viruses spread more easily."
+     }
+    ]
+   }
+  }
  }
 ]
