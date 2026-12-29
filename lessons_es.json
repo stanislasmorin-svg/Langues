@@ -3646,5 +3646,314 @@
    "quote": "En la ciudad de Mar del Plata, tres obras se estrenaron el 25 de diciembre.",
    "quote_en": "In the city of Mar del Plata, three plays opened on December 25."
   }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "¿Celulares en el colegio?",
+  "title_en": "Cell phones at school?",
+  "source": {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/28/celulares-en-los-colegios-de-colombia-gobierno-estudia-una-regulacion-y-escucha-a-expertos-antes-de-tomar-una-decision/"
+  },
+  "paragraphs": [
+   "En Colombia, muchos **niños** (children) **llevan** (take) su **celular** (cell phone) al **colegio** (school). Hoy no hay una **regla** (rule) para todo el país. Por eso, el **Gobierno** (government) **estudia** (is studying) una nueva regla.",
+   "La **ministra** (minister) de Educación, Ilva Myriam Hoyos, **quiere** (wants) **escuchar** (to listen) antes de **decidir** (deciding). El 11 de diciembre, **se reunió** (she met) con **médicos** (doctors), **rectores** (principals) y **familias** (families).",
+   "Una cifra **preocupa** (worries) a los **expertos** (experts). El 85,5 % de los **jóvenes** (young people) del país **pasa** (spends) demasiado **tiempo** (time) frente a las **pantallas** (screens).",
+   "En Bogotá ya hay una regla. Los **alumnos** (students) no **pueden usar** (can use) el celular durante todo el día, ni en el **recreo** (recess). Solo hay excepciones por salud o emergencias. Según el Gobierno, los alumnos **prestan más atención** (pay more attention) y **hablan** (talk) más. También hay menos **acoso** (bullying). Pero al principio, algunos **sienten** (feel) **ansiedad** (anxiety) o **aburrimiento** (boredom).",
+   "No todos **piensan** (think) igual. Un grupo de 27 colegios **prefiere** (prefers) **limitar** (to limit) el celular, no **prohibirlo** (to ban it). Además, las nuevas reglas **deben respetar** (must respect) la **libertad** (freedom) de cada colegio. Y tú, ¿qué piensas?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, many children take their cell phone to school. Today there is no rule for the whole country. That's why the government is studying a new rule.",
+   "The Minister of Education, Ilva Myriam Hoyos, wants to listen before deciding. On December 11, she met with doctors, school principals and families.",
+   "One figure worries the experts. 85.5% of the country's young people spend too much time in front of screens.",
+   "In Bogotá there is already a rule. Students can't use their cell phone during the whole school day, not even at recess. There are only exceptions for health reasons or emergencies. According to the government, students pay more attention and talk more. There is also less bullying. But at first, some feel anxiety or boredom.",
+   "Not everyone thinks the same. A group of 27 schools prefers to limit cell phones, not ban them. Also, the new rules must respect the freedom of each school. And you, what do you think?"
+  ],
+  "lemma": {
+   "llevan": "llevar",
+   "estudia": "estudiar",
+   "quiere": "querer",
+   "escuchar": "escuchar",
+   "decidir": "decidir",
+   "se reunió": "reunirse",
+   "preocupa": "preocupar",
+   "pasa": "pasar",
+   "hablan": "hablar",
+   "sienten": "sentir",
+   "prefiere": "preferir"
+  },
+  "examples": {
+   "niños": [
+    [
+     "Los niños juegan en el parque.",
+     "The children play in the park."
+    ],
+    [
+     "Mis niños comen mucha fruta.",
+     "My children eat a lot of fruit."
+    ]
+   ],
+   "llevan": [
+    [
+     "Ellos llevan agua a la playa.",
+     "They take water to the beach."
+    ],
+    [
+     "Mis amigos llevan pan a la fiesta.",
+     "My friends bring bread to the party."
+    ]
+   ],
+   "celular": [
+    [
+     "Mi celular no tiene batería.",
+     "My cell phone has no battery."
+    ],
+    [
+     "¿Dónde está mi celular?",
+     "Where is my cell phone?"
+    ]
+   ],
+   "colegio": [
+    [
+     "Mi hijo va al colegio en bus.",
+     "My son goes to school by bus."
+    ],
+    [
+     "El colegio abre a las siete.",
+     "The school opens at seven."
+    ]
+   ],
+   "regla": [
+    [
+     "En mi casa hay una regla.",
+     "In my house there is a rule."
+    ],
+    [
+     "Esa regla es muy fácil.",
+     "That rule is very easy."
+    ]
+   ],
+   "estudia": [
+    [
+     "Mi hermana estudia inglés.",
+     "My sister studies English."
+    ],
+    [
+     "Él estudia todas las noches.",
+     "He studies every night."
+    ]
+   ],
+   "quiere": [
+    [
+     "Mi papá quiere un café.",
+     "My dad wants a coffee."
+    ],
+    [
+     "Ana quiere viajar a Lima.",
+     "Ana wants to travel to Lima."
+    ]
+   ],
+   "escuchar": [
+    [
+     "Me gusta escuchar la radio.",
+     "I like listening to the radio."
+    ],
+    [
+     "Siempre escucho música en el carro.",
+     "I always listen to music in the car."
+    ]
+   ],
+   "decidir": [
+    [
+     "Es difícil decidir hoy.",
+     "It's hard to decide today."
+    ],
+    [
+     "Yo decido dónde comemos.",
+     "I decide where we eat."
+    ]
+   ],
+   "se reunió": [
+    [
+     "Ayer la familia se reunió en casa.",
+     "Yesterday the family got together at home."
+    ],
+    [
+     "Nos reunimos todos los lunes.",
+     "We meet every Monday."
+    ]
+   ],
+   "preocupa": [
+    [
+     "Me preocupa el examen de mañana.",
+     "Tomorrow's exam worries me."
+    ],
+    [
+     "La lluvia preocupa a mi abuelo.",
+     "The rain worries my grandfather."
+    ]
+   ],
+   "jóvenes": [
+    [
+     "Los jóvenes bailan en la plaza.",
+     "Young people dance in the square."
+    ],
+    [
+     "Hay muchos jóvenes en la universidad.",
+     "There are many young people at the university."
+    ]
+   ],
+   "pasa": [
+    [
+     "Mi tía pasa el día en casa.",
+     "My aunt spends the day at home."
+    ],
+    [
+     "Él pasa las tardes con su perro.",
+     "He spends his afternoons with his dog."
+    ]
+   ],
+   "tiempo": [
+    [
+     "No tengo tiempo hoy.",
+     "I don't have time today."
+    ],
+    [
+     "El tiempo pasa muy rápido.",
+     "Time goes by very fast."
+    ]
+   ],
+   "pantallas": [
+    [
+     "Las pantallas cansan los ojos.",
+     "Screens tire your eyes."
+    ],
+    [
+     "En la oficina hay dos pantallas.",
+     "There are two screens in the office."
+    ]
+   ],
+   "recreo": [
+    [
+     "En el recreo comemos fruta.",
+     "At recess we eat fruit."
+    ],
+    [
+     "El recreo dura veinte minutos.",
+     "Recess lasts twenty minutes."
+    ]
+   ],
+   "hablan": [
+    [
+     "Ellas hablan por teléfono.",
+     "They talk on the phone."
+    ],
+    [
+     "Mis vecinos hablan muy fuerte.",
+     "My neighbors talk very loudly."
+    ]
+   ],
+   "sienten": [
+    [
+     "Los niños sienten frío.",
+     "The children feel cold."
+    ],
+    [
+     "Mis padres se sienten felices hoy.",
+     "My parents feel happy today."
+    ]
+   ],
+   "prefiere": [
+    [
+     "Mi mamá prefiere el té.",
+     "My mom prefers tea."
+    ],
+    [
+     "Luis prefiere caminar al trabajo.",
+     "Luis prefers to walk to work."
+    ]
+   ],
+   "libertad": [
+    [
+     "Los pájaros vuelan en libertad.",
+     "The birds fly free."
+    ],
+    [
+     "Me gusta la libertad del verano.",
+     "I like the freedom of summer."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "celular",
+    "gr": "celular",
+    "en": "cell phone",
+    "fr": ""
+   },
+   {
+    "word": "pantallas",
+    "gr": "pantallas",
+    "en": "screens",
+    "fr": ""
+   },
+   {
+    "word": "llevan",
+    "gr": "llevar",
+    "en": "to take",
+    "fr": ""
+   },
+   {
+    "word": "se reunió",
+    "gr": "reunirse",
+    "en": "to meet",
+    "fr": ""
+   },
+   {
+    "word": "prefiere",
+    "gr": "preferir",
+    "en": "to prefer",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué quiere hacer la ministra antes de decidir?",
+    "choices": [
+     "Escuchar",
+     "Bailar tango en la Luna",
+     "Dormir cien años"
+    ],
+    "quote": "La ministra de Educación, Ilva Myriam Hoyos, quiere escuchar antes de decidir.",
+    "quote_en": "The Minister of Education, Ilva Myriam Hoyos, wants to listen before deciding."
+   },
+   {
+    "q": "¿Dónde ya hay una regla?",
+    "choices": [
+     "En Bogotá",
+     "En el fondo del mar",
+     "En Marte"
+    ],
+    "quote": "En Bogotá ya hay una regla.",
+    "quote_en": "In Bogotá there is already a rule."
+   },
+   {
+    "q": "¿Qué sienten algunos alumnos al principio?",
+    "choices": [
+     "Ansiedad o aburrimiento",
+     "Ganas de volar",
+     "Hambre de piedras"
+    ],
+    "quote": "Pero al principio, algunos sienten ansiedad o aburrimiento.",
+    "quote_en": "But at first, some feel anxiety or boredom."
+   }
+  ],
+  "bonus": {
+   "q": "¿En Bogotá los alumnos usan el celular en el recreo?",
+   "q_en": "In Bogotá, do students use their cell phone at recess?",
+   "answer": "no",
+   "quote": "Los alumnos no pueden usar el celular durante todo el día, ni en el recreo.",
+   "quote_en": "Students can't use their cell phone during the whole school day, not even at recess."
+  }
  }
 ]

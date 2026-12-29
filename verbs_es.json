@@ -67,6 +67,10 @@
   "fr": "deber",
   "en": "must, to have to"
  },
+ "decidir": {
+  "fr": "decidir",
+  "en": "to decide"
+ },
  "defender": {
   "fr": "defender",
   "en": "to defend"
@@ -95,9 +99,21 @@
   "fr": "escribir",
   "en": "to write"
  },
+ "escuchar": {
+  "fr": "escuchar",
+  "en": "to listen"
+ },
+ "estudiar": {
+  "fr": "estudiar",
+  "en": "to study"
+ },
  "firmar": {
   "fr": "firmar",
   "en": "to sign"
+ },
+ "hablar": {
+  "fr": "hablar",
+  "en": "to talk"
  },
  "hacer": {
   "fr": "hacer",
@@ -122,6 +138,10 @@
  "llegar": {
   "fr": "llegar",
   "en": "to arrive"
+ },
+ "llevar": {
+  "fr": "llevar",
+  "en": "to take"
  },
  "mezclar": {
   "fr": "mezclar",
@@ -167,6 +187,14 @@
   "fr": "poner",
   "en": "to put"
  },
+ "preferir": {
+  "fr": "preferir",
+  "en": "to prefer"
+ },
+ "preocupar": {
+  "fr": "preocupar",
+  "en": "to worry"
+ },
  "preparar": {
   "fr": "preparar",
   "en": "to prepare"
@@ -186,6 +214,10 @@
  "saber": {
   "fr": "saber",
   "en": "to know"
+ },
+ "sentir": {
+  "fr": "sentir",
+  "en": "to feel"
  },
  "subir": {
   "fr": "subir",
