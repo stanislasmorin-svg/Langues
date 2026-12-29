@@ -27,6 +27,10 @@
   "fr": "arrêter",
   "en": "to stop, to arrest"
  },
+ "attendre": {
+  "fr": "attendre",
+  "en": "to wait, to wait for"
+ },
  "augmenter": {
   "fr": "augmenter",
   "en": "to go up, to increase"
@@ -115,6 +119,10 @@
   "fr": "donner",
   "en": "to give"
  },
+ "décider": {
+  "fr": "décider",
+  "en": "to decide"
+ },
  "découvrir": {
   "fr": "découvrir",
   "en": "to discover"
@@ -126,6 +134,10 @@
  "envoyer": {
   "fr": "envoyer",
   "en": "to send"
+ },
+ "espérer": {
+  "fr": "espérer",
+  "en": "to hope"
  },
  "exister": {
   "fr": "exister",
@@ -266,6 +278,10 @@
  "publier": {
   "fr": "publier",
   "en": "to post, to publish"
+ },
+ "quitter": {
+  "fr": "quitter",
+  "en": "to leave"
  },
  "raconter": {
   "fr": "raconter",

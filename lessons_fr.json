@@ -5435,5 +5435,314 @@
    "quote": "En 54, César traverse la mer vers l'Angleterre.",
    "quote_en": "In 54, Caesar crosses the sea to England."
   }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Un président pour sept ans ?",
+  "title_en": "A president for seven years?",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
+  },
+  "paragraphs": [
+   "David Lisnard est le **maire** (mayor) de Cannes. Il **veut** (wants) **devenir** (to become) président de la France. L'élection **aura lieu** (will take place) en avril. Dans les **sondages** (polls), il est **presque** (almost) **à égalité** (level) avec Jean-Luc Mélenchon. Les deux hommes **espèrent** (hope) **aller** (to go) au **second tour** (second round).",
+   "**Aujourd'hui** (today), le président **reste** (stays) cinq **ans** (years) **au pouvoir** (in power). David Lisnard veut **changer** (to change) cette **règle** (rule). Il veut un **mandat** (term) de sept ans. On pourra **élire** (to elect) le même président **deux fois** (twice). **Selon lui** (according to him), la règle des cinq ans **a abîmé** (has damaged) le rôle du président.",
+   "S'il **gagne** (wins), il **va utiliser** (will use) des **ordonnances** (decrees) dès l'**été** (summer) 2027. Avec elles, le gouvernement **décide** (decides) **vite** (quickly), sans **attendre** (to wait for) les **députés** (MPs). Le général de Gaulle a fait la **même chose** (same thing).",
+   "Et s'il **perd** (loses) **ensuite** (then) l'élection des députés ? Alors il **pourrait** (could) **partir** (to leave). En 1969, de Gaulle a perdu un vote des Français. Le **lendemain** (next day), il **a quitté** (left) le pouvoir."
+  ],
+  "paragraphs_en": [
+   "David Lisnard is the mayor of Cannes. He wants to become president of France. The election will take place in April. In the polls, he is almost level with Jean-Luc Mélenchon. The two men hope to reach the second round.",
+   "Today, the president stays in power for five years. David Lisnard wants to change this rule. He wants a seven-year term. People will be able to elect the same president twice. According to him, the five-year rule has damaged the role of the president.",
+   "If he wins, he will use decrees from summer 2027. With them, the government decides quickly, without waiting for the MPs. General de Gaulle did the same thing.",
+   "And what if he then loses the election for MPs? Then he could leave. In 1969, de Gaulle lost a vote of the French people. The next day, he left power."
+  ],
+  "lemma": {
+   "veut": "vouloir",
+   "devenir": "devenir",
+   "espèrent": "espérer",
+   "reste": "rester",
+   "changer": "changer",
+   "gagne": "gagner",
+   "va utiliser": "utiliser",
+   "décide": "décider",
+   "attendre": "attendre",
+   "perd": "perdre",
+   "pourrait": "pouvoir",
+   "partir": "partir",
+   "a quitté": "quitter"
+  },
+  "examples": {
+   "veut": [
+    [
+     "Il veut un café.",
+     "He wants a coffee."
+    ],
+    [
+     "Je veux un croissant.",
+     "I want a croissant."
+    ]
+   ],
+   "devenir": [
+    [
+     "Elle veut devenir boulangère.",
+     "She wants to become a baker."
+    ],
+    [
+     "Le ciel devient gris.",
+     "The sky is turning grey."
+    ]
+   ],
+   "espèrent": [
+    [
+     "Ils espèrent avoir beau temps.",
+     "They hope to have good weather."
+    ],
+    [
+     "J'espère te voir demain.",
+     "I hope to see you tomorrow."
+    ]
+   ],
+   "reste": [
+    [
+     "Il reste à la maison ce soir.",
+     "He's staying home tonight."
+    ],
+    [
+     "Je reste au café avec Paul.",
+     "I'm staying at the café with Paul."
+    ]
+   ],
+   "changer": [
+    [
+     "Je veux changer de voiture.",
+     "I want to change cars."
+    ],
+    [
+     "Je change de train à Lyon.",
+     "I change trains in Lyon."
+    ]
+   ],
+   "gagne": [
+    [
+     "Mon équipe gagne le match.",
+     "My team wins the match."
+    ],
+    [
+     "Tu gagnes toujours aux cartes !",
+     "You always win at cards!"
+    ]
+   ],
+   "va utiliser": [
+    [
+     "Elle va utiliser le métro.",
+     "She will use the metro."
+    ],
+    [
+     "J'utilise mon vélo en ville.",
+     "I use my bike in town."
+    ]
+   ],
+   "décide": [
+    [
+     "Elle décide de rester à la maison.",
+     "She decides to stay home."
+    ],
+    [
+     "Nous décidons d'aller au cinéma.",
+     "We decide to go to the cinema."
+    ]
+   ],
+   "attendre": [
+    [
+     "Je dois attendre le bus.",
+     "I have to wait for the bus."
+    ],
+    [
+     "J'attends mon ami au café.",
+     "I'm waiting for my friend at the café."
+    ]
+   ],
+   "perd": [
+    [
+     "Il perd toujours ses clés.",
+     "He always loses his keys."
+    ],
+    [
+     "Je perds souvent mon parapluie.",
+     "I often lose my umbrella."
+    ]
+   ],
+   "pourrait": [
+    [
+     "Il pourrait pleuvoir demain.",
+     "It could rain tomorrow."
+    ],
+    [
+     "Tu peux fermer la porte ?",
+     "Can you close the door?"
+    ]
+   ],
+   "partir": [
+    [
+     "Il faut partir maintenant.",
+     "We have to leave now."
+    ],
+    [
+     "Je pars au travail à huit heures.",
+     "I leave for work at eight."
+    ]
+   ],
+   "a quitté": [
+    [
+     "Il a quitté la maison à huit heures.",
+     "He left the house at eight."
+    ],
+    [
+     "Je quitte le bureau à six heures.",
+     "I leave the office at six."
+    ]
+   ],
+   "Aujourd'hui": [
+    [
+     "Aujourd'hui, je travaille à la maison.",
+     "Today, I'm working from home."
+    ],
+    [
+     "Aujourd'hui, il fait beau.",
+     "Today, the weather is nice."
+    ]
+   ],
+   "règle": [
+    [
+     "C'est la règle de la maison.",
+     "That's the house rule."
+    ],
+    [
+     "Je ne connais pas cette règle.",
+     "I don't know this rule."
+    ]
+   ],
+   "été": [
+    [
+     "L'été, je vais à la mer.",
+     "In summer, I go to the seaside."
+    ],
+    [
+     "Cet été, il fait très chaud.",
+     "This summer, it's very hot."
+    ]
+   ],
+   "vite": [
+    [
+     "Le train va très vite.",
+     "The train goes very fast."
+    ],
+    [
+     "Mange vite, on part !",
+     "Eat quickly, we're leaving!"
+    ]
+   ],
+   "ensuite": [
+    [
+     "Je mange, ensuite je pars.",
+     "I eat, then I leave."
+    ],
+    [
+     "D'abord le café, ensuite le travail.",
+     "Coffee first, then work."
+    ]
+   ],
+   "lendemain": [
+    [
+     "Le lendemain, il pleut.",
+     "The next day, it rains."
+    ],
+    [
+     "Je l'ai appelé le lendemain matin.",
+     "I called him the next morning."
+    ]
+   ],
+   "presque": [
+    [
+     "Le bus est presque plein.",
+     "The bus is almost full."
+    ],
+    [
+     "Il est presque midi.",
+     "It's almost noon."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "lendemain",
+    "gr": "lendemain",
+    "en": "next day",
+    "fr": ""
+   },
+   {
+    "word": "règle",
+    "gr": "règle",
+    "en": "rule",
+    "fr": ""
+   },
+   {
+    "word": "espèrent",
+    "gr": "espérer",
+    "en": "to hope",
+    "fr": ""
+   },
+   {
+    "word": "attendre",
+    "gr": "attendre",
+    "en": "to wait for",
+    "fr": ""
+   },
+   {
+    "word": "a quitté",
+    "gr": "quitter",
+    "en": "to leave",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "De quelle ville David Lisnard est-il le maire ?",
+    "choices": [
+     "De Cannes",
+     "De la Lune",
+     "Du pôle Nord"
+    ],
+    "quote": "David Lisnard est le maire de Cannes.",
+    "quote_en": "David Lisnard is the mayor of Cannes."
+   },
+   {
+    "q": "Combien de temps le président reste-t-il au pouvoir aujourd'hui ?",
+    "choices": [
+     "Cinq ans",
+     "Cinq minutes",
+     "Trois cents ans"
+    ],
+    "quote": "Aujourd'hui, le président reste cinq ans au pouvoir.",
+    "quote_en": "Today, the president stays in power for five years."
+   },
+   {
+    "q": "Quand l'élection aura-t-elle lieu ?",
+    "choices": [
+     "En avril",
+     "En l'an 3000",
+     "Il y a mille ans"
+    ],
+    "quote": "L'élection aura lieu en avril.",
+    "quote_en": "The election will take place in April."
+   }
+  ],
+  "bonus": {
+   "q": "Avec les ordonnances, le gouvernement décide-t-il lentement ?",
+   "q_en": "With decrees, does the government decide slowly?",
+   "answer": "no",
+   "quote": "Avec elles, le gouvernement décide vite, sans attendre les députés.",
+   "quote_en": "With them, the government decides quickly, without waiting for the MPs."
+  }
  }
 ]
