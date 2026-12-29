@@ -219,8 +219,16 @@
   "base": "affare",
   "level": "A2"
  },
+ "affitti": {
+  "base": "affitto",
+  "level": "C1"
+ },
  "aggiunge": {
   "base": "aggiungere",
+  "level": "A1"
+ },
+ "aiuta": {
+  "base": "aiutare",
   "level": "A1"
  },
  "aiutano": {
@@ -783,6 +791,10 @@
   "base": "colto",
   "level": "C2+"
  },
+ "cominciano": {
+  "base": "cominciare",
+  "level": "A1"
+ },
  "cominciare": {
   "base": "cominciare",
   "level": "A1"
@@ -1021,6 +1033,10 @@
  },
  "dietro": {
   "base": "dietro",
+  "level": "A2"
+ },
+ "difende": {
+  "base": "difendere",
   "level": "A2"
  },
  "difensore": {
@@ -1762,6 +1778,10 @@
  "magazzini": {
   "base": "magazzino",
   "level": "C1"
+ },
+ "maggioranza": {
+  "base": "maggioranza",
+  "level": "A1"
  },
  "maiale": {
   "base": "maiale",
@@ -2715,6 +2735,10 @@
   "base": "saltare",
   "level": "A2"
  },
+ "sanità": {
+  "base": "sanità",
+  "level": "A2"
+ },
  "sarta": {
   "base": "sarto",
   "level": "C2+"
@@ -3050,6 +3074,10 @@
  "squadre": {
   "base": "squadra",
   "level": "A2"
+ },
+ "stabile": {
+  "base": "stabile",
+  "level": "B1"
  },
  "stadio": {
   "base": "stadio",
@@ -3502,6 +3530,10 @@
  "volte": {
   "base": "volta",
   "level": "A1"
+ },
+ "vota": {
+  "base": "votare",
+  "level": "A2"
  },
  "votano": {
   "base": "votare",
