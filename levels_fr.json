@@ -115,6 +115,10 @@
   "base": "prêter",
   "level": "A1"
  },
+ "a quitté": {
+  "base": "quitter",
+  "level": "A1"
+ },
  "a raconté": {
   "base": "raconter",
   "level": "A1"
@@ -177,6 +181,10 @@
  },
  "assez": {
   "base": "assez",
+  "level": "A1"
+ },
+ "attendre": {
+  "base": "attendre",
   "level": "A1"
  },
  "augmente": {
@@ -252,6 +260,10 @@
   "level": "B2"
  },
  "changent": {
+  "base": "changer",
+  "level": "A1"
+ },
+ "changer": {
   "base": "changer",
   "level": "A1"
  },
@@ -379,6 +391,10 @@
   "base": "descendre",
   "level": "A1"
  },
+ "devenir": {
+  "base": "devenir",
+  "level": "A1"
+ },
  "devient": {
   "base": "devenir",
   "level": "A1"
@@ -419,6 +435,10 @@
   "base": "drôle",
   "level": "A1"
  },
+ "décide": {
+  "base": "décider",
+  "level": "A1"
+ },
  "découvrent": {
   "base": "découvrir",
   "level": "A1"
@@ -439,6 +459,10 @@
   "base": "enfant",
   "level": "A1"
  },
+ "ensuite": {
+  "base": "ensuite",
+  "level": "A1"
+ },
  "entreprise": {
   "base": "entreprise",
   "level": "A1"
@@ -449,6 +473,10 @@
  },
  "environ": {
   "base": "environ",
+  "level": "A1"
+ },
+ "espèrent": {
+  "base": "espérer",
   "level": "A1"
  },
  "est mort": {
@@ -831,6 +859,10 @@
   "base": "partir",
   "level": "A1"
  },
+ "partir": {
+  "base": "partir",
+  "level": "A1"
+ },
  "partout": {
   "base": "partout",
   "level": "A1"
@@ -859,6 +891,10 @@
   "base": "peluches",
   "level": "C2+"
  },
+ "perd": {
+  "base": "perdre",
+  "level": "A1"
+ },
  "personne": {
   "base": "personne",
   "level": "A1"
@@ -883,6 +919,10 @@
   "base": "pont",
   "level": "A1"
  },
+ "pourrait": {
+  "base": "pouvoir",
+  "level": "A1"
+ },
  "poussière": {
   "base": "poussière",
   "level": "A2"
@@ -897,6 +937,10 @@
  },
  "prendre": {
   "base": "prendre",
+  "level": "A1"
+ },
+ "presque": {
+  "base": "presque",
   "level": "A1"
  },
  "preuves": {
@@ -975,6 +1019,10 @@
   "base": "ressembler",
   "level": "A1"
  },
+ "reste": {
+  "base": "rester",
+  "level": "A1"
+ },
  "restent": {
   "base": "rester",
   "level": "A1"
@@ -994,6 +1042,10 @@
  "rue": {
   "base": "rue",
   "level": "A1"
+ },
+ "règle": {
+  "base": "règle",
+  "level": "B1"
  },
  "répondent": {
   "base": "répondre",
@@ -1179,6 +1231,10 @@
   "base": "présenter",
   "level": "A1"
  },
+ "va utiliser": {
+  "base": "utiliser",
+  "level": "A1"
+ },
  "vacances": {
   "base": "vacance",
   "level": "A1"
@@ -1233,6 +1289,10 @@
  },
  "vins": {
   "base": "vin",
+  "level": "A1"
+ },
+ "vite": {
+  "base": "vite",
   "level": "A1"
  },
  "vitesse": {
@@ -1297,6 +1357,10 @@
  },
  "étoiles": {
   "base": "étoile",
+  "level": "A1"
+ },
+ "été": {
+  "base": "été",
   "level": "A1"
  }
 }
