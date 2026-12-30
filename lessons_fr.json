@@ -5744,5 +5744,312 @@
    "quote": "Avec elles, le gouvernement décide vite, sans attendre les députés.",
    "quote_en": "With them, the government decides quickly, without waiting for the MPs."
   }
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Un bain dans la mer froide",
+  "title_en": "A swim in the cold sea",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/societe/fetes/quiberon-vannes-erdeven-participant-ou-simple-curieux-ou-trouver-les-bains-du-nouvel-an-dans-le-morbihan-974379d8-037c-11f2-9efb-48a3d252f214"
+  },
+  "paragraphs": [
+   "Dans le Morbihan, en Bretagne, les gens **aiment** (love) une **drôle** (strange) de **tradition** (tradition). Pour le **Nouvel An** (New Year), ils **vont sauter** (are going to jump) dans la **mer** (sea). Pourtant, l'eau est très **froide** (cold) en **hiver** (winter) ! Il y a des **bains** (swims) dans **beaucoup** (many) de villes de la **côte** (coast).",
+   "À Quiberon, le dernier bain de l'**année** (year) est **aujourd'hui** (today), à 14 h 30. Avant, tout le monde **fait** (does) un **échauffement** (warm-up). Des **sauveteurs** (lifeguards) **surveillent** (watch over) l'eau. Après, on **offre** (offers) un **goûter** (snack).",
+   "À Vannes, les nageurs **vont porter** (are going to wear) des **chapeaux** (hats) en forme de **poissons** (fish). On peut venir **déguisé** (in costume) ou pas. À Plœmeur, le bain s'appelle le « Bain des **crevettes** (shrimps) ». Il **coûte** (costs) 2 euros, avec une **boisson chaude** (hot drink).",
+   "Le plus grand bain est à Erdeven, le 3 janvier, sur la **plage** (beach). Il y a un **concours** (contest) de déguisements. Le record est de 670 **baigneurs** (swimmers) ! Parfois, des milliers de **curieux** (onlookers) **regardent** (watch).",
+   "Mais **attention** (watch out) : une **tempête** (storm) arrive en Bretagne. Les bains **peuvent** (can) être **annulés** (cancelled) s'il fait trop **mauvais** (bad)."
+  ],
+  "paragraphs_en": [
+   "In the Morbihan, in Brittany, people love a strange tradition. For New Year, they are going to jump into the sea. And yet the water is very cold in winter! There are swims in many towns along the coast.",
+   "In Quiberon, the last swim of the year is today, at 2.30 pm. Before it, everyone does a warm-up. Lifeguards watch over the water. Afterwards, a snack is offered.",
+   "In Vannes, the swimmers are going to wear hats shaped like fish. You can come in costume or not. In Plœmeur, the swim is called the \"Shrimp Swim\". It costs 2 euros, with a hot drink.",
+   "The biggest swim is in Erdeven, on 3 January, on the beach. There is a costume contest. The record is 670 swimmers! Sometimes thousands of onlookers watch.",
+   "But watch out: a storm is coming to Brittany. The swims can be cancelled if the weather is too bad."
+  ],
+  "lemma": {
+   "aiment": "aimer",
+   "vont sauter": "sauter",
+   "fait": "faire",
+   "surveillent": "surveiller",
+   "offre": "offrir",
+   "vont porter": "porter",
+   "coûte": "coûter",
+   "regardent": "regarder",
+   "peuvent": "pouvoir"
+  },
+  "examples": {
+   "aiment": [
+    [
+     "Mes enfants aiment les crêpes.",
+     "My children love pancakes."
+    ],
+    [
+     "J'aime le café le matin.",
+     "I love coffee in the morning."
+    ]
+   ],
+   "drôle": [
+    [
+     "Il a une drôle de voiture.",
+     "He has a strange car."
+    ],
+    [
+     "C'est une drôle d'idée.",
+     "That's a strange idea."
+    ]
+   ],
+   "vont sauter": [
+    [
+     "Les enfants vont sauter dans la piscine.",
+     "The children are going to jump into the pool."
+    ],
+    [
+     "Je saute du lit à sept heures.",
+     "I jump out of bed at seven."
+    ]
+   ],
+   "froide": [
+    [
+     "Ma soupe est froide.",
+     "My soup is cold."
+    ],
+    [
+     "L'eau de la douche est froide.",
+     "The shower water is cold."
+    ]
+   ],
+   "hiver": [
+    [
+     "En hiver, je bois du thé.",
+     "In winter, I drink tea."
+    ],
+    [
+     "Cet hiver, il neige beaucoup.",
+     "This winter, it's snowing a lot."
+    ]
+   ],
+   "aujourd'hui": [
+    [
+     "Aujourd'hui, le café est fermé.",
+     "Today, the café is closed."
+    ],
+    [
+     "Il fait beau aujourd'hui.",
+     "The weather is nice today."
+    ]
+   ],
+   "fait": [
+    [
+     "Mon père fait la cuisine.",
+     "My father does the cooking."
+    ],
+    [
+     "Je fais les courses le samedi.",
+     "I do the shopping on Saturdays."
+    ]
+   ],
+   "surveillent": [
+    [
+     "Les parents surveillent les enfants au parc.",
+     "The parents watch over the children in the park."
+    ],
+    [
+     "Je surveille le gâteau dans le four.",
+     "I'm keeping an eye on the cake in the oven."
+    ]
+   ],
+   "offre": [
+    [
+     "La boulangère offre un bonbon aux enfants.",
+     "The baker offers the children a sweet."
+    ],
+    [
+     "J'offre des fleurs à ma mère.",
+     "I give my mother flowers."
+    ]
+   ],
+   "vont porter": [
+    [
+     "Ils vont porter un manteau chaud.",
+     "They are going to wear a warm coat."
+    ],
+    [
+     "Je porte une écharpe en hiver.",
+     "I wear a scarf in winter."
+    ]
+   ],
+   "chapeaux": [
+    [
+     "Les chapeaux sont sur la table.",
+     "The hats are on the table."
+    ],
+    [
+     "Elle vend des chapeaux au marché.",
+     "She sells hats at the market."
+    ]
+   ],
+   "poissons": [
+    [
+     "Il y a des poissons dans le lac.",
+     "There are fish in the lake."
+    ],
+    [
+     "Mon fils a deux poissons rouges.",
+     "My son has two goldfish."
+    ]
+   ],
+   "coûte": [
+    [
+     "Le pain coûte un euro.",
+     "The bread costs one euro."
+    ],
+    [
+     "Ce ticket de bus coûte deux euros.",
+     "This bus ticket costs two euros."
+    ]
+   ],
+   "boisson chaude": [
+    [
+     "Je voudrais une boisson chaude, s'il vous plaît.",
+     "I'd like a hot drink, please."
+    ],
+    [
+     "Une boisson chaude fait du bien en hiver.",
+     "A hot drink does you good in winter."
+    ]
+   ],
+   "plage": [
+    [
+     "On va à la plage dimanche.",
+     "We're going to the beach on Sunday."
+    ],
+    [
+     "La plage est près de la gare.",
+     "The beach is near the station."
+    ]
+   ],
+   "regardent": [
+    [
+     "Les voisins regardent la télé.",
+     "The neighbours are watching TV."
+    ],
+    [
+     "Je regarde les trains passer.",
+     "I watch the trains go by."
+    ]
+   ],
+   "attention": [
+    [
+     "Attention, le café est chaud !",
+     "Careful, the coffee is hot!"
+    ],
+    [
+     "Attention à la marche !",
+     "Mind the step!"
+    ]
+   ],
+   "tempête": [
+    [
+     "Une tempête arrive ce soir.",
+     "A storm is coming tonight."
+    ],
+    [
+     "La tempête a cassé un arbre.",
+     "The storm broke a tree."
+    ]
+   ],
+   "peuvent": [
+    [
+     "Les enfants peuvent jouer dehors.",
+     "The children can play outside."
+    ],
+    [
+     "Je peux ouvrir la fenêtre ?",
+     "Can I open the window?"
+    ]
+   ],
+   "mauvais": [
+    [
+     "Le temps est mauvais ce matin.",
+     "The weather is bad this morning."
+    ],
+    [
+     "Ce café est mauvais.",
+     "This coffee is bad."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "tempête",
+    "gr": "tempête",
+    "en": "storm",
+    "fr": ""
+   },
+   {
+    "word": "chapeaux",
+    "gr": "chapeaux",
+    "en": "hats",
+    "fr": ""
+   },
+   {
+    "word": "surveillent",
+    "gr": "surveiller",
+    "en": "to watch over",
+    "fr": ""
+   },
+   {
+    "word": "vont sauter",
+    "gr": "sauter",
+    "en": "to jump",
+    "fr": ""
+   },
+   {
+    "word": "peuvent",
+    "gr": "pouvoir",
+    "en": "can, to be able to",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "À Quiberon, quand est le dernier bain ?",
+    "choices": [
+     "Aujourd'hui",
+     "En juillet 2050",
+     "Dans mille ans"
+    ],
+    "quote": "À Quiberon, le dernier bain de l'année est aujourd'hui, à 14 h 30.",
+    "quote_en": "In Quiberon, the last swim of the year is today, at 2.30 pm."
+   },
+   {
+    "q": "À Vannes, les chapeaux ont la forme de quoi ?",
+    "choices": [
+     "De poissons",
+     "De frigos",
+     "De tracteurs"
+    ],
+    "quote": "À Vannes, les nageurs vont porter des chapeaux en forme de poissons.",
+    "quote_en": "In Vannes, the swimmers are going to wear hats shaped like fish."
+   },
+   {
+    "q": "Combien coûte le Bain des crevettes ?",
+    "choices": [
+     "2 euros",
+     "2 000 euros",
+     "Une vache"
+    ],
+    "quote": "Il coûte 2 euros, avec une boisson chaude.",
+    "quote_en": "It costs 2 euros, with a hot drink."
+   }
+  ],
+  "bonus": {
+   "q": "Est-ce qu'une tempête arrive en Bretagne ?",
+   "q_en": "Is a storm coming to Brittany?",
+   "answer": "yes",
+   "quote": "Mais attention : une tempête arrive en Bretagne.",
+   "quote_en": "But watch out: a storm is coming to Brittany."
+  }
  }
 ]

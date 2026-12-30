@@ -147,6 +147,10 @@
   "base": "aider",
   "level": "A1"
  },
+ "aiment": {
+  "base": "aimer",
+  "level": "A1"
+ },
  "amende": {
   "base": "amende",
   "level": "B2"
@@ -187,9 +191,17 @@
   "base": "attendre",
   "level": "A1"
  },
+ "attention": {
+  "base": "attention",
+  "level": "A1"
+ },
  "augmente": {
   "base": "augmenter",
   "level": "B1"
+ },
+ "aujourd'hui": {
+  "base": "aujourd'hui",
+  "level": "A1"
  },
  "aussi": {
   "base": "aussi",
@@ -226,6 +238,10 @@
  "bois": {
   "base": "bois",
   "level": "A1"
+ },
+ "boisson chaude": {
+  "base": "boisson chaude",
+  "level": "C2+"
  },
  "bouche": {
   "base": "bouche",
@@ -270,6 +286,10 @@
  "chantent": {
   "base": "chanter",
   "level": "A1"
+ },
+ "chapeaux": {
+  "base": "chapeau",
+  "level": "A2"
  },
  "chaque": {
   "base": "chaque",
@@ -499,6 +519,10 @@
   "base": "facture",
   "level": "B1"
  },
+ "fait": {
+  "base": "faire",
+  "level": "A1"
+ },
  "familles": {
   "base": "famille",
   "level": "A1"
@@ -518,6 +542,10 @@
  "foule": {
   "base": "foule",
   "level": "B1"
+ },
+ "froide": {
+  "base": "froid",
+  "level": "A1"
  },
  "fromage": {
   "base": "fromage",
@@ -581,6 +609,10 @@
  },
  "histoire": {
   "base": "histoire",
+  "level": "A1"
+ },
+ "hiver": {
+  "base": "hiver",
   "level": "A1"
  },
  "immeuble": {
@@ -699,6 +731,10 @@
   "base": "matin",
   "level": "A1"
  },
+ "mauvais": {
+  "base": "mauvais",
+  "level": "A1"
+ },
  "mer": {
   "base": "mer",
   "level": "A1"
@@ -769,6 +805,10 @@
  },
  "nouvelle": {
   "base": "nouvelle",
+  "level": "A1"
+ },
+ "offre": {
+  "base": "offrir",
   "level": "A1"
  },
  "offrent": {
@@ -907,12 +947,24 @@
   "base": "petit",
   "level": "A1"
  },
+ "peuvent": {
+  "base": "pouvoir",
+  "level": "A1"
+ },
+ "plage": {
+  "base": "plage",
+  "level": "A1"
+ },
  "pleut": {
   "base": "pleuvoir",
   "level": "A1"
  },
  "plusieurs": {
   "base": "plusieurs",
+  "level": "A1"
+ },
+ "poissons": {
+  "base": "poisson",
   "level": "A1"
  },
  "pont": {
@@ -1004,6 +1056,10 @@
   "level": "B1"
  },
  "regardait": {
+  "base": "regarder",
+  "level": "A1"
+ },
+ "regardent": {
   "base": "regarder",
   "level": "A1"
  },
@@ -1151,6 +1207,10 @@
   "base": "souvent",
   "level": "A1"
  },
+ "surveillent": {
+  "base": "surveiller",
+  "level": "A2"
+ },
  "tableau": {
   "base": "tableau",
   "level": "A1"
@@ -1158,6 +1218,10 @@
  "temps": {
   "base": "temps",
   "level": "A1"
+ },
+ "tempête": {
+  "base": "tempête",
+  "level": "B1"
  },
  "terrain": {
   "base": "terrain",
@@ -1327,6 +1391,10 @@
   "base": "payer",
   "level": "A2"
  },
+ "vont porter": {
+  "base": "porter",
+  "level": "A1"
+ },
  "vont pouvoir": {
   "base": "pouvoir",
   "level": "A1"
@@ -1334,6 +1402,10 @@
  "vont préparer": {
   "base": "préparer",
   "level": "A1"
+ },
+ "vont sauter": {
+  "base": "sauter",
+  "level": "A2"
  },
  "vont voter": {
   "base": "voter",
