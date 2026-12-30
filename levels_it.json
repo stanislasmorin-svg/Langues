@@ -3,6 +3,10 @@
   "base": "arrivare",
   "level": "A1"
  },
+ "Chiede": {
+  "base": "chiedere",
+  "level": "A1"
+ },
  "Comprano": {
   "base": "comprare",
   "level": "A2"
@@ -487,6 +491,10 @@
   "base": "bambino",
   "level": "A1"
  },
+ "bambola": {
+  "base": "bambola",
+  "level": "C2"
+ },
  "banca": {
   "base": "banca",
   "level": "A2"
@@ -783,6 +791,10 @@
   "base": "colorato",
   "level": "B2"
  },
+ "colori": {
+  "base": "coloro",
+  "level": "A1"
+ },
  "colpisce": {
   "base": "colpire",
   "level": "A1"
@@ -854,6 +866,10 @@
  "confine": {
   "base": "confine",
   "level": "A2"
+ },
+ "confondere": {
+  "base": "confondere",
+  "level": "B1"
  },
  "conosce": {
   "base": "conoscere",
@@ -1022,6 +1038,10 @@
  "dentista": {
   "base": "dentista",
   "level": "C2"
+ },
+ "deve": {
+  "base": "dovere",
+  "level": "A1"
  },
  "devono": {
   "base": "dovere",
@@ -1210,6 +1230,10 @@
  "famiglie": {
   "base": "famiglia",
   "level": "A1"
+ },
+ "famosa": {
+  "base": "famoso",
+  "level": "A2"
  },
  "famoso": {
   "base": "famoso",
@@ -2763,6 +2787,10 @@
   "base": "scarpa",
   "level": "B2"
  },
+ "scatole": {
+  "base": "scatola",
+  "level": "C1"
+ },
  "scavavano": {
   "base": "scavare",
   "level": "C1"
@@ -2946,6 +2974,10 @@
  "silenzio": {
   "base": "silenzio",
   "level": "A2"
+ },
+ "simile": {
+  "base": "simile",
+  "level": "A1"
  },
  "sindacati": {
   "base": "sindacato",
