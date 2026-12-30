@@ -3955,5 +3955,310 @@
    "quote": "Los alumnos no pueden usar el celular durante todo el día, ni en el recreo.",
    "quote_en": "Students can't use their cell phone during the whole school day, not even at recess."
   }
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Chile recibe el 2027 con fuegos",
+  "title_en": "Chile welcomes 2027 with fireworks",
+  "source": {
+   "name": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/no-solo-stgo-y-valparaiso-comunas-que-tambien-celebraran-el-ano-nuevo-2027-con-fuegos-artificiales.shtml"
+  },
+  "paragraphs": [
+   "En Chile, muchas **ciudades** (cities) **van a celebrar** (are going to celebrate) el Año Nuevo con **fuegos artificiales** (fireworks). La **fiesta** (party) es el **jueves** (Thursday) 31 de diciembre, por la **noche** (night).",
+   "En Arica, en el **norte** (north), el show es para tres **países** (countries): Chile, Perú y Bolivia. Los fuegos **suben** (go up) al **cielo** (sky) tres **veces** (times): a las doce, a la una y a las dos. Cada **hora** (hour), una **banda** (band) **toca** (plays) **música** (music) en la **playa** (beach).",
+   "En la **costa** (coast), Valparaíso y Viña del Mar **preparan** (are preparing) **grandes** (big) **espectáculos** (shows). En Viña del Mar, el show **dura** (lasts) veinte **minutos** (minutes). Los fuegos **salen** (go off) de siete **lugares** (places) diferentes.",
+   "En Santiago, la **capital** (capital), la fiesta es en la Torre Entel. Allí hay fuegos y también **drones** (drones). Varios **artistas** (artists) **van a actuar** (are going to perform).",
+   "En el **sur** (south), Villarrica y Pucón también **tienen** (have) fuegos. En Villarrica, la **gente** (people) **puede mirar** (can watch) el show desde la **costanera** (waterfront), un paseo junto al agua. Antes del show, dos **conciertos** (concerts) **empiezan** (start) a las nueve de la noche. Y tú, ¿dónde **vas a recibir** (are you going to welcome) el 2027?"
+  ],
+  "paragraphs_en": [
+   "In Chile, many cities are going to celebrate the New Year with fireworks. The party is on Thursday, December 31, at night.",
+   "In Arica, in the north, the show is for three countries: Chile, Peru and Bolivia. The fireworks go up into the sky three times: at twelve, at one and at two. Every hour, a band plays music on the beach.",
+   "On the coast, Valparaíso and Viña del Mar are preparing big shows. In Viña del Mar, the show lasts twenty minutes. The fireworks go off from seven different places.",
+   "In Santiago, the capital, the party is at the Torre Entel. There are fireworks there and also drones. Several artists are going to perform.",
+   "In the south, Villarrica and Pucón also have fireworks. In Villarrica, people can watch the show from the costanera, a walkway by the water. Before the show, two concerts start at nine at night. And you, where are you going to welcome 2027?"
+  ],
+  "lemma": {
+   "van a celebrar": "celebrar",
+   "suben": "subir",
+   "toca": "tocar",
+   "preparan": "preparar",
+   "dura": "durar",
+   "tienen": "tener",
+   "empiezan": "empezar"
+  },
+  "examples": {
+   "ciudades": [
+    [
+     "Las ciudades grandes tienen mucho tráfico.",
+     "Big cities have a lot of traffic."
+    ],
+    [
+     "Me gustan las ciudades con parques.",
+     "I like cities with parks."
+    ]
+   ],
+   "van a celebrar": [
+    [
+     "Mis padres van a celebrar su aniversario.",
+     "My parents are going to celebrate their anniversary."
+    ],
+    [
+     "Ellos celebran la Navidad en casa.",
+     "They celebrate Christmas at home."
+    ]
+   ],
+   "fiesta": [
+    [
+     "La fiesta empieza a las ocho.",
+     "The party starts at eight."
+    ],
+    [
+     "Vamos a una fiesta el sábado.",
+     "We're going to a party on Saturday."
+    ]
+   ],
+   "noche": [
+    [
+     "Esta noche vamos al cine.",
+     "Tonight we're going to the movies."
+    ],
+    [
+     "Leo un libro cada noche.",
+     "I read a book every night."
+    ]
+   ],
+   "países": [
+    [
+     "Quiero visitar muchos países.",
+     "I want to visit many countries."
+    ],
+    [
+     "Estos dos países son vecinos.",
+     "These two countries are neighbors."
+    ]
+   ],
+   "suben": [
+    [
+     "Los niños suben al bus.",
+     "The children get on the bus."
+    ],
+    [
+     "Yo subo las escaleras despacio.",
+     "I go up the stairs slowly."
+    ]
+   ],
+   "cielo": [
+    [
+     "El cielo está muy azul hoy.",
+     "The sky is very blue today."
+    ],
+    [
+     "Hay muchas estrellas en el cielo.",
+     "There are many stars in the sky."
+    ]
+   ],
+   "veces": [
+    [
+     "Como fruta tres veces al día.",
+     "I eat fruit three times a day."
+    ],
+    [
+     "Muchas veces camino al trabajo.",
+     "I often walk to work."
+    ]
+   ],
+   "banda": [
+    [
+     "Mi banda favorita toca rock.",
+     "My favorite band plays rock."
+    ],
+    [
+     "La banda del colegio practica hoy.",
+     "The school band practices today."
+    ]
+   ],
+   "toca": [
+    [
+     "Mi hermano toca la guitarra.",
+     "My brother plays the guitar."
+    ],
+    [
+     "Yo toco el piano los domingos.",
+     "I play the piano on Sundays."
+    ]
+   ],
+   "música": [
+    [
+     "Me gusta escuchar música en el carro.",
+     "I like listening to music in the car."
+    ],
+    [
+     "La música está muy fuerte.",
+     "The music is very loud."
+    ]
+   ],
+   "playa": [
+    [
+     "Los domingos vamos a la playa.",
+     "On Sundays we go to the beach."
+    ],
+    [
+     "La playa está llena de gente.",
+     "The beach is full of people."
+    ]
+   ],
+   "costa": [
+    [
+     "Vivimos cerca de la costa.",
+     "We live near the coast."
+    ],
+    [
+     "La costa tiene playas bonitas.",
+     "The coast has beautiful beaches."
+    ]
+   ],
+   "preparan": [
+    [
+     "Mis abuelos preparan una sopa rica.",
+     "My grandparents make a delicious soup."
+    ],
+    [
+     "Yo preparo el desayuno temprano.",
+     "I make breakfast early."
+    ]
+   ],
+   "dura": [
+    [
+     "La película dura dos horas.",
+     "The movie lasts two hours."
+    ],
+    [
+     "El viaje en bus dura poco.",
+     "The bus trip is short."
+    ]
+   ],
+   "lugares": [
+    [
+     "Hay lugares bonitos en mi ciudad.",
+     "There are beautiful places in my city."
+    ],
+    [
+     "Busco lugares tranquilos para leer.",
+     "I look for quiet places to read."
+    ]
+   ],
+   "artistas": [
+    [
+     "Los artistas pintan en la plaza.",
+     "The artists paint in the square."
+    ],
+    [
+     "Conozco a dos artistas famosos.",
+     "I know two famous artists."
+    ]
+   ],
+   "tienen": [
+    [
+     "Ellos tienen un perro negro.",
+     "They have a black dog."
+    ],
+    [
+     "Tengo dos hermanas mayores.",
+     "I have two older sisters."
+    ]
+   ],
+   "gente": [
+    [
+     "Hay mucha gente en el mercado.",
+     "There are a lot of people at the market."
+    ],
+    [
+     "La gente de aquí es amable.",
+     "The people here are friendly."
+    ]
+   ],
+   "empiezan": [
+    [
+     "Las clases empiezan en marzo.",
+     "Classes start in March."
+    ],
+    [
+     "Mi trabajo empieza a las nueve.",
+     "My work starts at nine."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "playa",
+    "gr": "playa",
+    "en": "beach",
+    "fr": ""
+   },
+   {
+    "word": "cielo",
+    "gr": "cielo",
+    "en": "sky",
+    "fr": ""
+   },
+   {
+    "word": "suben",
+    "gr": "subir",
+    "en": "to go up",
+    "fr": ""
+   },
+   {
+    "word": "toca",
+    "gr": "tocar",
+    "en": "to play (music)",
+    "fr": ""
+   },
+   {
+    "word": "preparan",
+    "gr": "preparar",
+    "en": "to prepare",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Para cuántos países es el show de Arica?",
+    "choices": [
+     "Para tres países",
+     "Para cien planetas",
+     "Para dos pingüinos"
+    ],
+    "quote": "En Arica, en el norte, el show es para tres países: Chile, Perú y Bolivia.",
+    "quote_en": "In Arica, in the north, the show is for three countries: Chile, Peru and Bolivia."
+   },
+   {
+    "q": "¿Cuánto dura el show en Viña del Mar?",
+    "choices": [
+     "Veinte minutos",
+     "Tres años",
+     "Medio segundo"
+    ],
+    "quote": "En Viña del Mar, el show dura veinte minutos.",
+    "quote_en": "In Viña del Mar, the show lasts twenty minutes."
+   },
+   {
+    "q": "¿Qué hay en la Torre Entel, además de fuegos?",
+    "choices": [
+     "Drones",
+     "Elefantes que bailan",
+     "Una montaña de helado"
+    ],
+    "quote": "Allí hay fuegos y también drones.",
+    "quote_en": "There are fireworks there and also drones."
+   }
+  ],
+  "bonus": {
+   "q": "¿Hay fuegos artificiales en el sur de Chile?",
+   "q_en": "Are there fireworks in the south of Chile?",
+   "answer": "yes",
+   "quote": "En el sur, Villarrica y Pucón también tienen fuegos.",
+   "quote_en": "In the south, Villarrica and Pucón also have fireworks."
+  }
  }
 ]
