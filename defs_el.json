@@ -94,6 +94,16 @@
   "def": "Άρρωστος άνθρωπος που τον φροντίζει γιατρός.",
   "en": "A sick person who is looked after by a doctor."
  },
+ "βάζω": {
+  "t": "v",
+  "def": "Αφήνω κάτι μέσα ή πάνω σε ένα μέρος.",
+  "en": "I leave something in or on a place."
+ },
+ "βασιλόπιτα": {
+  "t": "n",
+  "def": "Γλυκό της Πρωτοχρονιάς με ένα νόμισμα μέσα.",
+  "en": "A New Year's sweet with a coin inside."
+ },
  "βιβλίο": {
   "t": "n",
   "def": "Πολλές σελίδες με μια ιστορία, για διάβασμα.",
@@ -299,6 +309,11 @@
   "def": "Λέω σε κάποιον ότι θέλω κάτι από αυτόν.",
   "en": "I tell someone that I want something from them."
  },
+ "ζυγίζω": {
+  "t": "v",
+  "def": "Βρίσκω πόσα κιλά είναι κάτι.",
+  "en": "I find out how many kilos something is."
+ },
  "ζω": {
   "t": "v",
   "def": "Η καρδιά μου χτυπάει και αναπνέω.",
@@ -308,6 +323,11 @@
   "t": "n",
   "def": "Ο χρόνος από τη γέννηση μέχρι τον θάνατο.",
   "en": "The time from birth until death."
+ },
+ "ζωγράφος": {
+  "t": "n",
+  "def": "Καλλιτέχνης που κάνει εικόνες με πινέλο και χρώματα.",
+  "en": "An artist who makes pictures with a brush and paints."
  },
  "θάλασσα": {
   "t": "n",
@@ -389,10 +409,20 @@
   "def": "Έχω κάτι στα χέρια μου ή το φυλάω για μένα.",
   "en": "I have something in my hands or keep it for myself."
  },
+ "κρύβω": {
+  "t": "v",
+  "def": "Κάνω κάτι να μην το βλέπουν οι άλλοι.",
+  "en": "I make something so that others can't see it."
+ },
  "κυβέρνηση": {
   "t": "n",
   "def": "Ο πρωθυπουργός και οι υπουργοί που διοικούν τη χώρα.",
   "en": "The prime minister and the ministers who run the country."
+ },
+ "κόβω": {
+  "t": "v",
+  "def": "Χωρίζω κάτι σε κομμάτια με μαχαίρι.",
+  "en": "I split something into pieces with a knife."
  },
  "κόμμα": {
   "t": "n",
@@ -569,6 +599,11 @@
   "def": "Είναι πάνω από τα κεφάλια μας, μπλε ή γκρι.",
   "en": "It is above our heads, blue or grey."
  },
+ "πίνακας": {
+  "t": "n",
+  "def": "Ζωγραφιά με χρώματα που κρεμάμε στον τοίχο.",
+  "en": "A colourful picture that we hang on the wall."
+ },
  "παίρνω": {
   "t": "v",
   "def": "Πιάνω κάτι με το χέρι και το κρατάω για μένα.",
@@ -593,6 +628,11 @@
   "t": "n",
   "def": "Εκεί σπουδάζουν οι νέοι μετά το σχολείο.",
   "en": "Where young people study after school."
+ },
+ "παραγγέλνω": {
+  "t": "v",
+  "def": "Ζητάω από ένα μαγαζί να μου ετοιμάσει κάτι.",
+  "en": "I ask a shop to prepare something for me."
  },
  "πελάτης": {
   "t": "n",
@@ -789,6 +829,11 @@
   "def": "Πηγαίνω μακριά από ένα μέρος.",
   "en": "I go away from a place."
  },
+ "φλουρί": {
+  "t": "n",
+  "def": "Το νόμισμα που κρύβουμε στο γλυκό της Πρωτοχρονιάς.",
+  "en": "The coin we hide in the New Year's sweet."
+ },
  "φοβάμαι": {
   "t": "v",
   "def": "Νιώθω ότι κάτι κακό μπορεί να γίνει.",
@@ -838,6 +883,11 @@
   "t": "n",
   "def": "Καίει, κάνει φως και ζέστη.",
   "en": "It burns, and makes light and heat."
+ },
+ "χέρι": {
+  "t": "n",
+  "def": "Το μέρος του σώματος με τα πέντε δάχτυλα.",
+  "en": "The part of the body with the five fingers."
  },
  "χρήμα": {
   "t": "n",

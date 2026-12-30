@@ -63,6 +63,10 @@
   "fr": "goûter",
   "en": "to taste"
  },
+ "assomigliare": {
+  "fr": "ressembler",
+  "en": "to resemble, to look like"
+ },
  "avere": {
   "fr": "avoir",
   "en": "to have"
@@ -135,6 +139,10 @@
   "fr": "confirmer",
   "en": "to confirm"
  },
+ "confondere": {
+  "fr": "confondre",
+  "en": "to confuse, to mix up"
+ },
  "conoscere": {
   "fr": "connaître",
   "en": "to know"
@@ -142,6 +150,10 @@
  "consigliare": {
   "fr": "conseiller",
   "en": "to recommend, to advise"
+ },
+ "continuare": {
+  "fr": "continuer",
+  "en": "to continue"
  },
  "controllare": {
   "fr": "vérifier, contrôler",
@@ -222,6 +234,10 @@
  "entrare": {
   "fr": "entrer",
   "en": "to go in"
+ },
+ "esaminare": {
+  "fr": "examiner",
+  "en": "to examine"
  },
  "fare": {
   "fr": "faire",
@@ -359,6 +375,10 @@
   "fr": "neiger",
   "en": "to snow"
  },
+ "notare": {
+  "fr": "remarquer",
+  "en": "to notice"
+ },
  "nuotare": {
   "fr": "nager",
   "en": "to swim"
@@ -446,6 +466,10 @@
  "presentare": {
   "fr": "présenter",
   "en": "to present"
+ },
+ "produrre": {
+  "fr": "produire",
+  "en": "to produce"
  },
  "proporre": {
   "fr": "proposer",
@@ -635,6 +659,10 @@
   "fr": "soutenir",
   "en": "to support"
  },
+ "sparire": {
+  "fr": "disparaître",
+  "en": "to disappear"
+ },
  "spendere": {
   "fr": "dépenser",
   "en": "to spend"
@@ -734,6 +762,10 @@
  "viaggiare": {
   "fr": "voyager",
   "en": "to travel"
+ },
+ "vietare": {
+  "fr": "interdire",
+  "en": "to ban, to forbid"
  },
  "vincere": {
   "fr": "gagner",

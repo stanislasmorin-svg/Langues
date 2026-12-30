@@ -23848,5 +23848,1164 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Cicciobello vince contro Bimbobello",
+  "title_fr": "Cicciobello gagne contre Bimbobello",
+  "title_en": "Cicciobello wins against Bimbobello",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/28/cicciobello-bimbobello-tribunale-brescia-ritiro-commercio/"
+  },
+  "paragraphs": [
+   "Cicciobello è una **bambola** (doll) molto **famosa** (famous) in Italia. **Esiste** (has existed) dal 1962. La **fa** (makes) l'**azienda** (company) Giochi Preziosi. Ora Cicciobello **vince** (wins) una **battaglia** (battle) in **tribunale** (court).",
+   "Un'altra azienda di Brescia, Migliorati, **vende** (sells) una bambola **simile** (similar). Si **chiama** (is called) Bimbobello. Giochi Preziosi non è contenta. **Chiede** (it asks for) aiuto al **giudice** (judge).",
+   "Il tribunale di Brescia **guarda** (looks at) bene le due **scatole** (boxes). Hanno gli stessi **colori** (colours). Hanno lo stesso **sfondo** (background) con **piccoli** (small) **disegni** (drawings). Anche le **lettere** (letters) delle **scritte** (words on the box) si **somigliano** (look alike). Pure il **nome** (name) e lo slogan sono simili.",
+   "Per la giudice Alessia Busato, la **gente** (people) può **confondere** (confuse) le due bambole. Chi **compra** (buys) Bimbobello forse **pensa** (thinks) a Cicciobello.",
+   "Così Bimbobello **deve** (must) **lasciare** (leave) i **negozi** (shops). Migliorati non può più **produrre** (produce) né vendere la bambola. Ma la **storia** (story) non è **finita** (over): Migliorati **può** (can) **ancora** (still) fare **ricorso** (appeal)."
+  ],
+  "paragraphs_en": [
+   "Cicciobello is a very famous doll in Italy. It has existed since 1962. The company Giochi Preziosi makes it. Now Cicciobello wins a battle in court.",
+   "Another company from Brescia, Migliorati, sells a similar doll. It is called Bimbobello. Giochi Preziosi is not happy. It asks the judge for help.",
+   "The court in Brescia looks closely at the two boxes. They have the same colours. They have the same background with small drawings. Even the letters of the words on the box look alike. The name and the slogan are similar too.",
+   "For judge Alessia Busato, people can confuse the two dolls. Whoever buys Bimbobello may be thinking of Cicciobello.",
+   "So Bimbobello must leave the shops. Migliorati can no longer produce or sell the doll. But the story is not over: Migliorati can still appeal."
+  ],
+  "fr": {
+   "bambola": "la poupée",
+   "famosa": "célèbre",
+   "Esiste": "existe",
+   "fa": "fabrique",
+   "azienda": "l'entreprise",
+   "vince": "gagne",
+   "battaglia": "la bataille",
+   "tribunale": "le tribunal",
+   "vende": "vend",
+   "simile": "semblable",
+   "chiama": "s'appelle (chiamarsi)",
+   "Chiede": "demande",
+   "giudice": "le juge, la juge",
+   "guarda": "regarde",
+   "scatole": "les boîtes",
+   "colori": "les couleurs",
+   "sfondo": "le fond",
+   "piccoli": "petits",
+   "disegni": "les dessins",
+   "lettere": "les lettres",
+   "scritte": "les inscriptions",
+   "somigliano": "se ressemblent",
+   "nome": "le nom",
+   "gente": "les gens",
+   "confondere": "confondre",
+   "compra": "achète",
+   "pensa": "pense",
+   "deve": "doit",
+   "lasciare": "quitter",
+   "negozi": "les magasins",
+   "produrre": "produire",
+   "storia": "l'histoire",
+   "finita": "finie",
+   "può": "peut",
+   "ancora": "encore",
+   "ricorso": "le recours, l'appel"
+  },
+  "lemma": {
+   "vince": "vincere",
+   "vende": "vendere",
+   "Chiede": "chiedere",
+   "guarda": "guardare",
+   "confondere": "confondere",
+   "compra": "comprare",
+   "pensa": "pensare",
+   "deve": "dovere",
+   "lasciare": "lasciare",
+   "può": "potere"
+  },
+  "examples": {
+   "bambola": [
+    [
+     "Mia figlia dorme con la sua bambola.",
+     "My daughter sleeps with her doll.",
+     "Ma fille dort avec sa poupée."
+    ],
+    [
+     "La bambola è sul letto.",
+     "The doll is on the bed.",
+     "La poupée est sur le lit."
+    ]
+   ],
+   "famosa": [
+    [
+     "Questa pizzeria è famosa in città.",
+     "This pizzeria is famous in town.",
+     "Cette pizzeria est célèbre en ville."
+    ],
+    [
+     "Via Toledo è una strada famosa.",
+     "Via Toledo is a famous street.",
+     "La via Toledo est une rue célèbre."
+    ]
+   ],
+   "vince": [
+    [
+     "La mia squadra vince sempre in casa.",
+     "My team always wins at home.",
+     "Mon équipe gagne toujours à domicile."
+    ],
+    [
+     "Io non vinco mai a carte.",
+     "I never win at cards.",
+     "Je ne gagne jamais aux cartes."
+    ]
+   ],
+   "azienda": [
+    [
+     "Lavoro in un'azienda di Milano.",
+     "I work for a company in Milan.",
+     "Je travaille dans une entreprise de Milan."
+    ],
+    [
+     "L'azienda chiude per le feste.",
+     "The company closes for the holidays.",
+     "L'entreprise ferme pour les fêtes."
+    ]
+   ],
+   "vende": [
+    [
+     "Il bar vende anche i giornali.",
+     "The bar also sells newspapers.",
+     "Le bar vend aussi les journaux."
+    ],
+    [
+     "Al mercato vendo frutta e verdura.",
+     "At the market I sell fruit and vegetables.",
+     "Au marché, je vends des fruits et légumes."
+    ]
+   ],
+   "simile": [
+    [
+     "Ho una giacca simile alla tua.",
+     "I have a jacket similar to yours.",
+     "J'ai une veste semblable à la tienne."
+    ],
+    [
+     "Questo colore è simile al blu.",
+     "This colour is similar to blue.",
+     "Cette couleur ressemble au bleu."
+    ]
+   ],
+   "Chiede": [
+    [
+     "Chiede sempre la strada ai passanti.",
+     "He always asks passers-by for directions.",
+     "Il demande toujours son chemin aux passants."
+    ],
+    [
+     "Io chiedo il conto al cameriere.",
+     "I ask the waiter for the bill.",
+     "Je demande l'addition au serveur."
+    ]
+   ],
+   "giudice": [
+    [
+     "Il giudice entra nella sala.",
+     "The judge enters the room.",
+     "Le juge entre dans la salle."
+    ],
+    [
+     "Mio zio fa il giudice a Roma.",
+     "My uncle is a judge in Rome.",
+     "Mon oncle est juge à Rome."
+    ]
+   ],
+   "guarda": [
+    [
+     "Il gatto guarda fuori dalla finestra.",
+     "The cat looks out of the window.",
+     "Le chat regarde par la fenêtre."
+    ],
+    [
+     "Guardo le foto delle vacanze.",
+     "I look at the holiday photos.",
+     "Je regarde les photos des vacances."
+    ]
+   ],
+   "scatole": [
+    [
+     "Metti le scatole in cantina.",
+     "Put the boxes in the cellar.",
+     "Mets les cartons à la cave."
+    ],
+    [
+     "Le scatole sono piene di libri.",
+     "The boxes are full of books.",
+     "Les cartons sont pleins de livres."
+    ]
+   ],
+   "colori": [
+    [
+     "Mi piacciono i colori di questa stanza.",
+     "I like the colours of this room.",
+     "J'aime les couleurs de cette pièce."
+    ],
+    [
+     "Il mercato è pieno di colori.",
+     "The market is full of colours.",
+     "Le marché est plein de couleurs."
+    ]
+   ],
+   "disegni": [
+    [
+     "Mio figlio fa disegni bellissimi.",
+     "My son makes beautiful drawings.",
+     "Mon fils fait de très beaux dessins."
+    ],
+    [
+     "Sul frigo ci sono i suoi disegni.",
+     "His drawings are on the fridge.",
+     "Ses dessins sont sur le frigo."
+    ]
+   ],
+   "confondere": [
+    [
+     "Non voglio confondere i nomi.",
+     "I don't want to mix up the names.",
+     "Je ne veux pas confondre les noms."
+    ],
+    [
+     "Confondo sempre destra e sinistra.",
+     "I always mix up right and left.",
+     "Je confonds toujours la droite et la gauche."
+    ]
+   ],
+   "compra": [
+    [
+     "Chi compra il pane oggi?",
+     "Who's buying the bread today?",
+     "Qui achète le pain aujourd'hui ?"
+    ],
+    [
+     "Io compro la frutta al mercato.",
+     "I buy fruit at the market.",
+     "J'achète les fruits au marché."
+    ]
+   ],
+   "pensa": [
+    [
+     "Mia madre pensa sempre a tutti.",
+     "My mother always thinks of everyone.",
+     "Ma mère pense toujours à tout le monde."
+    ],
+    [
+     "Penso spesso alle vacanze al mare.",
+     "I often think about holidays by the sea.",
+     "Je pense souvent aux vacances à la mer."
+    ]
+   ],
+   "deve": [
+    [
+     "Luca deve partire alle otto.",
+     "Luca has to leave at eight.",
+     "Luca doit partir à huit heures."
+    ],
+    [
+     "Domani devo alzarmi presto.",
+     "Tomorrow I have to get up early.",
+     "Demain, je dois me lever tôt."
+    ]
+   ],
+   "lasciare": [
+    [
+     "Devo lasciare l'albergo alle dieci.",
+     "I have to leave the hotel at ten.",
+     "Je dois quitter l'hôtel à dix heures."
+    ],
+    [
+     "Lascio l'ufficio alle sei.",
+     "I leave the office at six.",
+     "Je quitte le bureau à six heures."
+    ]
+   ],
+   "negozi": [
+    [
+     "I negozi aprono alle nove.",
+     "The shops open at nine.",
+     "Les magasins ouvrent à neuf heures."
+    ],
+    [
+     "In centro ci sono tanti negozi.",
+     "There are lots of shops in the centre.",
+     "Il y a beaucoup de magasins dans le centre."
+    ]
+   ],
+   "storia": [
+    [
+     "Raccontami una storia, nonno!",
+     "Tell me a story, Grandpa!",
+     "Raconte-moi une histoire, papi !"
+    ],
+    [
+     "Questa storia è davvero incredibile.",
+     "This story is really incredible.",
+     "Cette histoire est vraiment incroyable."
+    ]
+   ],
+   "può": [
+    [
+     "Mia sorella può venire domani.",
+     "My sister can come tomorrow.",
+     "Ma sœur peut venir demain."
+    ],
+    [
+     "Io posso portare il dolce.",
+     "I can bring dessert.",
+     "Je peux apporter le dessert."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "confondere",
+    "gr": "confondere",
+    "en": "to confuse, to mix up",
+    "fr": "confondre"
+   },
+   {
+    "word": "lasciare",
+    "gr": "lasciare",
+    "en": "to leave",
+    "fr": "quitter"
+   },
+   {
+    "word": "bambola",
+    "gr": "bambola",
+    "en": "doll",
+    "fr": "la poupée"
+   },
+   {
+    "word": "Chiede",
+    "gr": "chiedere",
+    "en": "to ask",
+    "fr": "demander"
+   },
+   {
+    "word": "scatole",
+    "gr": "scatole",
+    "en": "boxes",
+    "fr": "les boîtes"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Da quale anno esiste Cicciobello?",
+    "choices": [
+     "Dal 1962",
+     "Dal 1492",
+     "Da ieri"
+    ],
+    "quote": "Esiste dal 1962.",
+    "quote_en": "It has existed since 1962."
+   },
+   {
+    "q": "Di quale città è l'azienda Migliorati?",
+    "choices": [
+     "Di Brescia",
+     "Di Parigi",
+     "Di Tokyo"
+    ],
+    "quote": "Un'altra azienda di Brescia, Migliorati, vende una bambola simile.",
+    "quote_en": "Another company from Brescia, Migliorati, sells a similar doll."
+   },
+   {
+    "q": "Chi dice che la gente può confondere le bambole?",
+    "choices": [
+     "La giudice",
+     "Un cuoco",
+     "Babbo Natale"
+    ],
+    "quote": "Per la giudice Alessia Busato, la gente può confondere le due bambole.",
+    "quote_en": "For judge Alessia Busato, people can confuse the two dolls."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Le due scatole hanno gli stessi colori?",
+    "q_en": "Do the two boxes have the same colours?",
+    "answer": "yes",
+    "quote": "Hanno gli stessi colori.",
+    "quote_en": "They have the same colours."
+   },
+   {
+    "q": "Bimbobello resta nei negozi?",
+    "q_en": "Does Bimbobello stay in the shops?",
+    "answer": "no",
+    "quote": "Così Bimbobello deve lasciare i negozi.",
+    "quote_en": "So Bimbobello must leave the shops."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Due bambole troppo simili",
+    "title_fr": "Deux poupées trop semblables",
+    "title_en": "Two dolls that are too similar",
+    "paragraphs": [
+     "Cicciobello è una **bambola** (doll) **italiana** (Italian). È molto **famosa** (famous). **Esiste** (has existed) dal 1962. La **fa** (makes) una **ditta** (company), Giochi Preziosi.",
+     "Un'altra ditta di Brescia **vende** (sells) Bimbobello. Anche Bimbobello è una bambola. Ma le due bambole si **assomigliano** (look alike) **troppo** (too much)!",
+     "Le **scatole** (boxes) hanno gli **stessi** (same) **colori** (colours). Hanno **piccoli** (small) **disegni** (drawings) sullo **sfondo** (background). Anche le **lettere** (letters) e i **nomi** (names) sono **simili** (similar).",
+     "Giochi Preziosi non è **contenta** (happy). **Va** (it goes) dal **giudice** (judge). La giudice guarda le scatole. Poi **dice** (says) che la **gente** (people) **può** (can) **sbagliare** (make a mistake). Chi **compra** (buys) Bimbobello forse **pensa** (thinks) a Cicciobello.",
+     "**Adesso** (now) Bimbobello **deve** (must) **uscire** (leave) dai **negozi** (shops). La ditta non **potrà** (will be able) più **fare** (make) la bambola. Ma la **storia** (story) non è **ancora** (yet) **finita** (over)."
+    ],
+    "paragraphs_en": [
+     "Cicciobello is an Italian doll. It is very famous. It has existed since 1962. A company, Giochi Preziosi, makes it.",
+     "Another company from Brescia sells Bimbobello. Bimbobello is a doll too. But the two dolls look too much alike!",
+     "The boxes have the same colours. They have small drawings in the background. The letters and the names are similar too.",
+     "Giochi Preziosi is not happy. It goes to the judge. The judge looks at the boxes. Then she says that people can make a mistake. Whoever buys Bimbobello may be thinking of Cicciobello.",
+     "Now Bimbobello must leave the shops. The company will no longer be able to make the doll. But the story is not over yet."
+    ],
+    "fr": {
+     "bambola": "la poupée",
+     "italiana": "italienne",
+     "famosa": "célèbre",
+     "Esiste": "existe",
+     "fa": "fabrique",
+     "ditta": "l'entreprise",
+     "vende": "vend",
+     "assomigliano": "se ressemblent",
+     "troppo": "trop",
+     "scatole": "les boîtes",
+     "stessi": "mêmes",
+     "colori": "les couleurs",
+     "piccoli": "petits",
+     "disegni": "les dessins",
+     "sfondo": "le fond",
+     "lettere": "les lettres",
+     "nomi": "les noms",
+     "simili": "semblables",
+     "contenta": "contente",
+     "Va": "va",
+     "giudice": "le juge, la juge",
+     "dice": "dit",
+     "gente": "les gens",
+     "può": "peut",
+     "sbagliare": "se tromper",
+     "compra": "achète",
+     "pensa": "pense",
+     "Adesso": "maintenant",
+     "deve": "doit",
+     "uscire": "sortir",
+     "negozi": "les magasins",
+     "potrà": "pourra",
+     "fare": "faire, fabriquer",
+     "storia": "l'histoire",
+     "ancora": "encore",
+     "finita": "finie"
+    },
+    "lemma": {
+     "vende": "vendere",
+     "dice": "dire",
+     "compra": "comprare",
+     "pensa": "pensare",
+     "deve": "dovere",
+     "uscire": "uscire",
+     "può": "potere"
+    },
+    "examples": {
+     "bambola": [
+      [
+       "Mia figlia dorme con la sua bambola.",
+       "My daughter sleeps with her doll.",
+       "Ma fille dort avec sa poupée."
+      ],
+      [
+       "La bambola è sul letto.",
+       "The doll is on the bed.",
+       "La poupée est sur le lit."
+      ]
+     ],
+     "famosa": [
+      [
+       "Questa pizzeria è famosa in città.",
+       "This pizzeria is famous in town.",
+       "Cette pizzeria est célèbre en ville."
+      ],
+      [
+       "Via Toledo è una strada famosa.",
+       "Via Toledo is a famous street.",
+       "La via Toledo est une rue célèbre."
+      ]
+     ],
+     "vende": [
+      [
+       "Il bar vende anche i giornali.",
+       "The bar also sells newspapers.",
+       "Le bar vend aussi les journaux."
+      ],
+      [
+       "Al mercato vendo frutta e verdura.",
+       "At the market I sell fruit and vegetables.",
+       "Au marché, je vends des fruits et légumes."
+      ]
+     ],
+     "scatole": [
+      [
+       "Metti le scatole in cantina.",
+       "Put the boxes in the cellar.",
+       "Mets les cartons à la cave."
+      ],
+      [
+       "Le scatole sono piene di libri.",
+       "The boxes are full of books.",
+       "Les cartons sont pleins de livres."
+      ]
+     ],
+     "colori": [
+      [
+       "Mi piacciono i colori di questa stanza.",
+       "I like the colours of this room.",
+       "J'aime les couleurs de cette pièce."
+      ],
+      [
+       "Il mercato è pieno di colori.",
+       "The market is full of colours.",
+       "Le marché est plein de couleurs."
+      ]
+     ],
+     "disegni": [
+      [
+       "Mio figlio fa disegni bellissimi.",
+       "My son makes beautiful drawings.",
+       "Mon fils fait de très beaux dessins."
+      ],
+      [
+       "Sul frigo ci sono i suoi disegni.",
+       "His drawings are on the fridge.",
+       "Ses dessins sont sur le frigo."
+      ]
+     ],
+     "giudice": [
+      [
+       "Il giudice entra nella sala.",
+       "The judge enters the room.",
+       "Le juge entre dans la salle."
+      ],
+      [
+       "Mio zio fa il giudice a Roma.",
+       "My uncle is a judge in Rome.",
+       "Mon oncle est juge à Rome."
+      ]
+     ],
+     "compra": [
+      [
+       "Chi compra il pane oggi?",
+       "Who's buying the bread today?",
+       "Qui achète le pain aujourd'hui ?"
+      ],
+      [
+       "Io compro la frutta al mercato.",
+       "I buy fruit at the market.",
+       "J'achète les fruits au marché."
+      ]
+     ],
+     "pensa": [
+      [
+       "Mia madre pensa sempre a tutti.",
+       "My mother always thinks of everyone.",
+       "Ma mère pense toujours à tout le monde."
+      ],
+      [
+       "Penso spesso alle vacanze al mare.",
+       "I often think about holidays by the sea.",
+       "Je pense souvent aux vacances à la mer."
+      ]
+     ],
+     "deve": [
+      [
+       "Luca deve partire alle otto.",
+       "Luca has to leave at eight.",
+       "Luca doit partir à huit heures."
+      ],
+      [
+       "Domani devo alzarmi presto.",
+       "Tomorrow I have to get up early.",
+       "Demain, je dois me lever tôt."
+      ]
+     ],
+     "negozi": [
+      [
+       "I negozi aprono alle nove.",
+       "The shops open at nine.",
+       "Les magasins ouvrent à neuf heures."
+      ],
+      [
+       "In centro ci sono tanti negozi.",
+       "There are lots of shops in the centre.",
+       "Il y a beaucoup de magasins dans le centre."
+      ]
+     ],
+     "storia": [
+      [
+       "Raccontami una storia, nonno!",
+       "Tell me a story, Grandpa!",
+       "Raconte-moi une histoire, papi !"
+      ],
+      [
+       "Questa storia è davvero incredibile.",
+       "This story is really incredible.",
+       "Cette histoire est vraiment incroyable."
+      ]
+     ],
+     "può": [
+      [
+       "Mia sorella può venire domani.",
+       "My sister can come tomorrow.",
+       "Ma sœur peut venir demain."
+      ],
+      [
+       "Io posso portare il dolce.",
+       "I can bring dessert.",
+       "Je peux apporter le dessert."
+      ]
+     ],
+     "ditta": [
+      [
+       "Mio padre ha una piccola ditta.",
+       "My father has a small company.",
+       "Mon père a une petite entreprise."
+      ],
+      [
+       "La ditta chiude ad agosto.",
+       "The company closes in August.",
+       "L'entreprise ferme en août."
+      ]
+     ],
+     "piccoli": [
+      [
+       "I piccoli giocano nel parco.",
+       "The little ones play in the park.",
+       "Les petits jouent dans le parc."
+      ],
+      [
+       "Abbiamo due piccoli cani.",
+       "We have two small dogs.",
+       "Nous avons deux petits chiens."
+      ]
+     ],
+     "nomi": [
+      [
+       "Scrivi i nomi sulla lista.",
+       "Write the names on the list.",
+       "Écris les noms sur la liste."
+      ],
+      [
+       "Non ricordo mai i nomi.",
+       "I never remember names.",
+       "Je ne me souviens jamais des noms."
+      ]
+     ],
+     "simili": [
+      [
+       "Le due sorelle sono molto simili.",
+       "The two sisters look very alike.",
+       "Les deux sœurs se ressemblent beaucoup."
+      ],
+      [
+       "Abbiamo gusti simili in cucina.",
+       "We have similar tastes in food.",
+       "Nous avons des goûts semblables en cuisine."
+      ]
+     ],
+     "dice": [
+      [
+       "Il meteo dice che domani piove.",
+       "The forecast says it will rain tomorrow.",
+       "La météo dit qu'il pleuvra demain."
+      ],
+      [
+       "Io dico sempre la verità.",
+       "I always tell the truth.",
+       "Je dis toujours la vérité."
+      ]
+     ],
+     "gente": [
+      [
+       "C'è tanta gente in piazza.",
+       "There are lots of people in the square.",
+       "Il y a beaucoup de monde sur la place."
+      ],
+      [
+       "La gente aspetta l'autobus.",
+       "People are waiting for the bus.",
+       "Les gens attendent le bus."
+      ]
+     ],
+     "uscire": [
+      [
+       "Devo uscire di casa alle otto.",
+       "I have to leave home at eight.",
+       "Je dois sortir de chez moi à huit heures."
+      ],
+      [
+       "Esco dal lavoro alle cinque.",
+       "I leave work at five.",
+       "Je sors du travail à cinq heures."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "uscire",
+      "gr": "uscire",
+      "en": "to go out, to leave",
+      "fr": "sortir"
+     },
+     {
+      "word": "ditta",
+      "gr": "ditta",
+      "en": "company",
+      "fr": "l'entreprise"
+     },
+     {
+      "word": "vende",
+      "gr": "vendere",
+      "en": "to sell",
+      "fr": "vendre"
+     },
+     {
+      "word": "dice",
+      "gr": "dire",
+      "en": "to say",
+      "fr": "dire"
+     },
+     {
+      "word": "scatole",
+      "gr": "scatole",
+      "en": "boxes",
+      "fr": "les boîtes"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Di quale città è l'altra ditta?",
+      "choices": [
+       "Di Brescia",
+       "Della Luna",
+       "Del Polo Nord"
+      ],
+      "quote": "Un'altra ditta di Brescia vende Bimbobello.",
+      "quote_en": "Another company from Brescia sells Bimbobello."
+     },
+     {
+      "q": "Da dove deve uscire Bimbobello?",
+      "choices": [
+       "Dai negozi",
+       "Dal mare",
+       "Da un aereo"
+      ],
+      "quote": "Adesso Bimbobello deve uscire dai negozi.",
+      "quote_en": "Now Bimbobello must leave the shops."
+     },
+     {
+      "q": "Da quale anno esiste Cicciobello?",
+      "choices": [
+       "Dal 1962",
+       "Dal 3000",
+       "Da ieri"
+      ],
+      "quote": "Esiste dal 1962.",
+      "quote_en": "It has existed since 1962."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Le scatole hanno gli stessi colori?",
+      "q_en": "Do the boxes have the same colours?",
+      "answer": "yes",
+      "quote": "Le scatole hanno gli stessi colori.",
+      "quote_en": "The boxes have the same colours."
+     }
+    ]
+   },
+   "3": {
+    "title": "Cicciobello contro Bimbobello: il tribunale ritira la bambola",
+    "title_fr": "Cicciobello contre Bimbobello : le tribunal retire la poupée",
+    "title_en": "Cicciobello vs Bimbobello: the court pulls the doll",
+    "paragraphs": [
+     "Il Tribunale di Brescia ha dato **ragione** (right) a Giochi Preziosi, l'azienda che **produce** (produces) Cicciobello. La **celebre** (famous) bambola è sul **mercato** (market) dal 1962. Secondo la giudice Alessia Busato, Bimbobello, della ditta bresciana Migliorati, le **assomiglia** (resembles) troppo.",
+     "La giudice ha **esaminato** (examined) **soprattutto** (above all) la **confezione** (packaging) di «Bimbobello ha la bua». Ha **notato** (noticed) lo stesso sfondo con piccoli disegni, gli stessi colori e **caratteri** (fonts) molto **vicini** (close). Da soli, questi **elementi** (elements) non sarebbero protetti dalla legge. **Insieme** (together), però, possono **ingannare** (mislead) il **consumatore** (consumer), che **rischia** (risks) di confondere i due **prodotti** (products).",
+     "Secondo il tribunale, anche il nome e lo slogan creano **confusione** (confusion). Per questo la giudice ha parlato di **concorrenza sleale** (unfair competition).",
+     "Il tribunale ha quindi **vietato** (banned) a Migliorati di **fabbricare** (make), importare, esportare, **pubblicizzare** (advertise) e vendere la bambola. In pratica, Bimbobello deve **sparire** (disappear) dai negozi. Il **quotidiano** (daily newspaper) Corriere della Sera ha **raccontato** (reported) la notizia.",
+     "Però si tratta solo della prima **fase** (stage). Migliorati può ancora **presentare** (file) **ricorso** (an appeal), quindi la **sfida** (clash) tra le due bambole potrebbe **continuare** (continue)."
+    ],
+    "paragraphs_en": [
+     "The Court of Brescia has ruled in favour of Giochi Preziosi, the company that produces Cicciobello. The famous doll has been on the market since 1962. According to judge Alessia Busato, Bimbobello, made by the Brescia company Migliorati, resembles it too much.",
+     "The judge examined above all the packaging of \"Bimbobello ha la bua\". She noticed the same background with small drawings, the same colours and very close fonts. On their own, these elements would not be protected by law. Together, however, they can mislead the consumer, who risks confusing the two products.",
+     "According to the court, the name and the slogan also create confusion. That is why the judge spoke of unfair competition.",
+     "The court therefore banned Migliorati from making, importing, exporting, advertising and selling the doll. In practice, Bimbobello must disappear from the shops. The daily newspaper Corriere della Sera reported the news.",
+     "However, this is only the first stage. Migliorati can still file an appeal, so the clash between the two dolls could continue."
+    ],
+    "fr": {
+     "ragione": "raison (donner raison)",
+     "produce": "produit",
+     "celebre": "célèbre",
+     "mercato": "le marché",
+     "assomiglia": "ressemble",
+     "esaminato": "examiné",
+     "soprattutto": "surtout",
+     "confezione": "l'emballage",
+     "notato": "remarqué",
+     "caratteri": "les caractères (police)",
+     "vicini": "proches",
+     "elementi": "les éléments",
+     "Insieme": "ensemble",
+     "ingannare": "tromper",
+     "consumatore": "le consommateur",
+     "rischia": "risque",
+     "prodotti": "les produits",
+     "confusione": "la confusion",
+     "concorrenza sleale": "la concurrence déloyale",
+     "vietato": "interdit",
+     "fabbricare": "fabriquer",
+     "pubblicizzare": "faire de la publicité pour",
+     "sparire": "disparaître",
+     "quotidiano": "le quotidien",
+     "raccontato": "raconté",
+     "fase": "la phase",
+     "presentare": "présenter, déposer",
+     "ricorso": "un recours, un appel",
+     "sfida": "l'affrontement",
+     "continuare": "continuer"
+    },
+    "lemma": {
+     "produce": "produrre",
+     "assomiglia": "assomigliare",
+     "esaminato": "esaminare",
+     "notato": "notare",
+     "ingannare": "ingannare",
+     "rischia": "rischiare",
+     "vietato": "vietare",
+     "sparire": "sparire",
+     "raccontato": "raccontare",
+     "continuare": "continuare"
+    },
+    "examples": {
+     "ragione": [
+      [
+       "Hai ragione, è già tardi.",
+       "You're right, it's already late.",
+       "Tu as raison, il est déjà tard."
+      ],
+      [
+       "Mia moglie ha sempre ragione.",
+       "My wife is always right.",
+       "Ma femme a toujours raison."
+      ]
+     ],
+     "produce": [
+      [
+       "Questa fattoria produce un ottimo formaggio.",
+       "This farm produces excellent cheese.",
+       "Cette ferme produit un excellent fromage."
+      ],
+      [
+       "La Sicilia produce arance e limoni.",
+       "Sicily produces oranges and lemons.",
+       "La Sicile produit des oranges et des citrons."
+      ]
+     ],
+     "celebre": [
+      [
+       "Questo è un celebre ristorante di Napoli.",
+       "This is a famous restaurant in Naples.",
+       "C'est un restaurant célèbre de Naples."
+      ],
+      [
+       "Abita in un celebre palazzo.",
+       "He lives in a famous building.",
+       "Il habite dans un immeuble célèbre."
+      ]
+     ],
+     "mercato": [
+      [
+       "Questo telefono è nuovo sul mercato.",
+       "This phone is new on the market.",
+       "Ce téléphone est nouveau sur le marché."
+      ],
+      [
+       "Il mercato delle auto elettriche cresce.",
+       "The electric car market is growing.",
+       "Le marché des voitures électriques progresse."
+      ]
+     ],
+     "assomiglia": [
+      [
+       "Tuo figlio ti assomiglia tanto.",
+       "Your son looks a lot like you.",
+       "Ton fils te ressemble beaucoup."
+      ],
+      [
+       "Io assomiglio a mia nonna.",
+       "I look like my grandmother.",
+       "Je ressemble à ma grand-mère."
+      ]
+     ],
+     "esaminato": [
+      [
+       "Il medico ha esaminato la mia gamba.",
+       "The doctor examined my leg.",
+       "Le médecin a examiné ma jambe."
+      ],
+      [
+       "Il meccanico esamina il motore.",
+       "The mechanic examines the engine.",
+       "Le mécanicien examine le moteur."
+      ]
+     ],
+     "confezione": [
+      [
+       "La confezione ha sei bottiglie.",
+       "The pack has six bottles.",
+       "Le pack contient six bouteilles."
+      ],
+      [
+       "Apri la confezione con le forbici.",
+       "Open the packet with scissors.",
+       "Ouvre l'emballage avec des ciseaux."
+      ]
+     ],
+     "notato": [
+      [
+       "Hai notato il nuovo bar?",
+       "Have you noticed the new bar?",
+       "Tu as remarqué le nouveau bar ?"
+      ],
+      [
+       "Noto subito quando cambi pettinatura.",
+       "I notice straight away when you change your hair.",
+       "Je remarque tout de suite quand tu changes de coiffure."
+      ]
+     ],
+     "caratteri": [
+      [
+       "Scrivi in caratteri più grandi, per favore.",
+       "Write in bigger letters, please.",
+       "Écris en plus gros caractères, s'il te plaît."
+      ],
+      [
+       "Questi caratteri sono troppo piccoli.",
+       "This print is too small.",
+       "Ces caractères sont trop petits."
+      ]
+     ],
+     "vicini": [
+      [
+       "I due negozi sono molto vicini.",
+       "The two shops are very close.",
+       "Les deux magasins sont très proches."
+      ],
+      [
+       "Siamo vicini alla stazione.",
+       "We're close to the station.",
+       "Nous sommes près de la gare."
+      ]
+     ],
+     "ingannare": [
+      [
+       "Non farti ingannare dal prezzo basso.",
+       "Don't be fooled by the low price.",
+       "Ne te laisse pas tromper par le prix bas."
+      ],
+      [
+       "Quel venditore inganna i turisti.",
+       "That seller cheats tourists.",
+       "Ce vendeur trompe les touristes."
+      ]
+     ],
+     "consumatore": [
+      [
+       "Il consumatore legge bene l'etichetta.",
+       "The consumer reads the label carefully.",
+       "Le consommateur lit bien l'étiquette."
+      ],
+      [
+       "Ogni consumatore ha i suoi diritti.",
+       "Every consumer has rights.",
+       "Chaque consommateur a des droits."
+      ]
+     ],
+     "rischia": [
+      [
+       "Chi parcheggia qui rischia la multa.",
+       "Anyone who parks here risks a fine.",
+       "Qui se gare ici risque une amende."
+      ],
+      [
+       "Rischio di perdere il treno.",
+       "I might miss the train.",
+       "Je risque de rater le train."
+      ]
+     ],
+     "prodotti": [
+      [
+       "Compro prodotti freschi al mercato.",
+       "I buy fresh produce at the market.",
+       "J'achète des produits frais au marché."
+      ],
+      [
+       "Questi prodotti vengono dalla Puglia.",
+       "These products come from Puglia.",
+       "Ces produits viennent des Pouilles."
+      ]
+     ],
+     "vietato": [
+      [
+       "Qui è vietato fumare.",
+       "Smoking is not allowed here.",
+       "Il est interdit de fumer ici."
+      ],
+      [
+       "Il comune vieta le auto in centro.",
+       "The council bans cars in the centre.",
+       "La mairie interdit les voitures dans le centre."
+      ]
+     ],
+     "sparire": [
+      [
+       "Il sole sta per sparire.",
+       "The sun is about to disappear.",
+       "Le soleil va bientôt disparaître."
+      ],
+      [
+       "I biscotti spariscono sempre in fretta.",
+       "The biscuits always disappear fast.",
+       "Les biscuits disparaissent toujours vite."
+      ]
+     ],
+     "raccontato": [
+      [
+       "Mi ha raccontato tutto ieri.",
+       "She told me everything yesterday.",
+       "Elle m'a tout raconté hier."
+      ],
+      [
+       "Ogni sera racconto una favola.",
+       "Every evening I tell a fairy tale.",
+       "Chaque soir, je raconte un conte."
+      ]
+     ],
+     "ricorso": [
+      [
+       "Il vicino ha fatto ricorso contro la multa.",
+       "The neighbour appealed against the fine.",
+       "Le voisin a contesté l'amende."
+      ],
+      [
+       "Il ricorso costa poco.",
+       "The appeal doesn't cost much.",
+       "Le recours coûte peu."
+      ]
+     ],
+     "sfida": [
+      [
+       "La sfida tra le due squadre è domenica.",
+       "The clash between the two teams is on Sunday.",
+       "L'affrontement entre les deux équipes a lieu dimanche."
+      ],
+      [
+       "La sfida finisce in pareggio.",
+       "The clash ends in a draw.",
+       "L'affrontement se termine par un match nul."
+      ]
+     ],
+     "continuare": [
+      [
+       "Possiamo continuare la riunione domani?",
+       "Can we continue the meeting tomorrow?",
+       "On peut continuer la réunion demain ?"
+      ],
+      [
+       "Continuo a studiare dopo cena.",
+       "I keep studying after dinner.",
+       "Je continue à étudier après le dîner."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ingannare",
+      "gr": "ingannare",
+      "en": "to mislead, to deceive",
+      "fr": "tromper"
+     },
+     {
+      "word": "vietato",
+      "gr": "vietare",
+      "en": "to ban",
+      "fr": "interdire"
+     },
+     {
+      "word": "confezione",
+      "gr": "confezione",
+      "en": "packaging",
+      "fr": "l'emballage"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Che cosa ha esaminato soprattutto la giudice?",
+      "choices": [
+       "La confezione",
+       "Il vestito della bambola",
+       "Il prezzo"
+      ],
+      "quote": "La giudice ha esaminato soprattutto la confezione di «Bimbobello ha la bua».",
+      "quote_en": "The judge examined above all the packaging of \"Bimbobello ha la bua\"."
+     },
+     {
+      "q": "Quale giornale ha raccontato la notizia?",
+      "choices": [
+       "Il Corriere della Sera",
+       "La Gazzetta dello Sport",
+       "La Repubblica"
+      ],
+      "quote": "Il quotidiano Corriere della Sera ha raccontato la notizia.",
+      "quote_en": "The daily newspaper Corriere della Sera reported the news."
+     },
+     {
+      "q": "Che cosa può ancora fare Migliorati?",
+      "choices": [
+       "Presentare ricorso",
+       "Vendere la bambola online",
+       "Cambiare solo il nome"
+      ],
+      "quote": "Migliorati può ancora presentare ricorso, quindi la sfida tra le due bambole potrebbe continuare.",
+      "quote_en": "Migliorati can still file an appeal, so the clash between the two dolls could continue."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Cicciobello esiste da pochi anni?",
+      "q_en": "Has Cicciobello existed for only a few years?",
+      "answer": "no",
+      "quote": "La celebre bambola è sul mercato dal 1962.",
+      "quote_en": "The famous doll has been on the market since 1962."
+     },
+     {
+      "q": "Anche il nome crea confusione?",
+      "q_en": "Does the name also create confusion?",
+      "answer": "yes",
+      "quote": "Secondo il tribunale, anche il nome e lo slogan creano confusione.",
+      "quote_en": "According to the court, the name and the slogan also create confusion."
+     },
+     {
+      "q": "Questa è la decisione finale?",
+      "q_en": "Is this the final decision?",
+      "answer": "no",
+      "quote": "Però si tratta solo della prima fase.",
+      "quote_en": "However, this is only the first stage."
+     }
+    ]
+   }
+  }
  }
 ]

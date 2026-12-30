@@ -543,6 +543,10 @@
   "fr": "commencer, partir",
   "en": "to start, to set off"
  },
+ "ξεπερνώ": {
+  "fr": "dépasser",
+  "en": "to exceed, to go beyond"
+ },
  "ξεχνάω": {
   "fr": "oublier",
   "en": "to forget"
@@ -570,6 +574,10 @@
  "παίρνω": {
   "fr": "prendre, recevoir",
   "en": "to take, to get"
+ },
+ "παραγγέλνω": {
+  "fr": "commander",
+  "en": "to order"
  },
  "παρατηρώ": {
   "fr": "remarquer, observer",
@@ -671,6 +679,10 @@
   "fr": "effacer, éteindre",
   "en": "to erase, to switch off"
  },
+ "σερβίρω": {
+  "fr": "servir",
+  "en": "to serve"
+ },
  "σκάβω": {
   "fr": "creuser",
   "en": "to dig"
@@ -743,6 +755,10 @@
   "fr": "combiner, associer",
   "en": "to combine"
  },
+ "συνεργάζομαι": {
+  "fr": "collaborer",
+  "en": "to work together"
+ },
  "συνεχίζω": {
   "fr": "continuer",
   "en": "to continue"
@@ -774,6 +790,10 @@
  "τηλεφωνώ": {
   "fr": "téléphoner, appeler",
   "en": "to phone, to call"
+ },
+ "τοποθετώ": {
+  "fr": "placer, poser",
+  "en": "to place"
  },
  "τρέχω": {
   "fr": "courir",

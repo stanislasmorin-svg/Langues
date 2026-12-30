@@ -38740,5 +38740,1166 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Βασιλόπιτες με ξεχωριστό φλουρί",
+  "title_fr": "Des gâteaux du Nouvel An avec une pièce spéciale",
+  "title_en": "New Year cakes with a special coin",
+  "source": {
+   "name": "LiFO",
+   "url": "https://www.lifo.gr/tropos-zois/gefsi/poios-perimenei-floyri-otan-yparhoyn-tetoies-basilopites"
+  },
+  "paragraphs": [
+   "Σε λίγες μέρες **έρχεται** (is coming) η **Πρωτοχρονιά** (New Year's Day). Στην Ελλάδα **κόβουμε** (we cut) τότε τη **βασιλόπιτα** (New Year's cake). Μέσα **κρύβεται** (is hidden) ένα **φλουρί** (lucky coin). Φέτος οι **φούρνοι** (bakeries) της Αθήνας έχουν πολλές **νέες** (new) ιδέες. Η **ιστοσελίδα** (website) LiFO **γράφει** (writes) για αυτές.",
+   "Η KORA έχει δύο μαγαζιά, στο Κολωνάκι και στη Φιλοθέη. **Φτιάχνει** (it makes) μια **αφράτη** (fluffy) βασιλόπιτα με **μπαχαρικά** (spices) και ξηρούς καρπούς. Από πάνω έχει γλάσο από **κάστανο** (chestnut). Η πίτα **ζυγίζει** (weighs) ένα **κιλό** (kilo). Το φλουρί **δείχνει** (shows) τον Άγιο Γεώργιο.",
+   "Στο Σύνταγμα, ένας φούρνος **συνεργάζεται** (works together) με το **Μουσείο** (Museum) Αλέκου Φασιανού. Το φλουρί του είναι **χάλκινο** (bronze). Έχει **σχέδιο** (design) από έναν **πίνακα** (painting) του **ζωγράφου** (painter), τον «Νικητή». Αυτή τη βασιλόπιτα την **παραγγέλνεις** (you order) μόνο από πριν.",
+   "Στο Χαλάνδρι, το BREAD B.C. δεν βάζει φλουρί. Βάζει μια **μικρή** (small) **καρδιά** (heart) από **κεραμικό** (ceramic), **φτιαγμένη** (made) στο **χέρι** (hand). Στο Παγκράτι, ένα **μαγαζί** (shop) σου **δίνει** (gives) το φλουρί **χωριστά** (separately). Το **βάζεις** (you put) μόνος σου μέσα!",
+   "Το Armando **κρύβει** (hides) το φλουρί μέσα σε ένα **τιραμισού** (tiramisu)! Εσύ ποια βασιλόπιτα **θα διαλέξεις** (will you choose);"
+  ],
+  "paragraphs_en": [
+   "In a few days it will be New Year's Day. In Greece we cut the New Year's cake then. A lucky coin is hidden inside. This year the bakeries of Athens have lots of new ideas. The website LiFO writes about them.",
+   "KORA has two shops, in Kolonaki and in Filothei. It makes a fluffy New Year's cake with spices and nuts. On top it has a chestnut glaze. The cake weighs one kilo. The coin shows Saint George.",
+   "In Syntagma, a bakery works together with the Alekos Fasianos Museum. Its coin is bronze. It has a design from one of the painter's paintings, \"The Winner\". You can only order this cake in advance.",
+   "In Chalandri, BREAD B.C. doesn't put in a coin. It puts in a small ceramic heart, made by hand. In Pangrati, a shop gives you the coin separately. You put it inside yourself!",
+   "Armando hides the coin inside a tiramisu! Which New Year's cake will you choose?"
+  ],
+  "fr": {
+   "έρχεται": "arrive",
+   "Πρωτοχρονιά": "le jour de l'An",
+   "κόβουμε": "nous coupons",
+   "βασιλόπιτα": "le gâteau du Nouvel An (vassilopita)",
+   "κρύβεται": "est caché",
+   "φλουρί": "la pièce porte-bonheur",
+   "φούρνοι": "les boulangeries",
+   "νέες": "nouvelles",
+   "ιστοσελίδα": "le site internet",
+   "γράφει": "écrit",
+   "Φτιάχνει": "elle fait",
+   "αφράτη": "moelleuse",
+   "μπαχαρικά": "épices",
+   "κάστανο": "la châtaigne",
+   "ζυγίζει": "pèse",
+   "κιλό": "kilo",
+   "δείχνει": "montre",
+   "συνεργάζεται": "travaille avec, collabore",
+   "Μουσείο": "le musée",
+   "χάλκινο": "en bronze",
+   "σχέδιο": "le dessin, le motif",
+   "πίνακα": "le tableau",
+   "ζωγράφου": "du peintre",
+   "παραγγέλνεις": "tu commandes",
+   "μικρή": "petite",
+   "καρδιά": "le cœur",
+   "κεραμικό": "céramique",
+   "φτιαγμένη": "faite",
+   "χέρι": "la main",
+   "μαγαζί": "le magasin",
+   "δίνει": "donne",
+   "χωριστά": "séparément",
+   "βάζεις": "tu mets",
+   "κρύβει": "cache",
+   "τιραμισού": "le tiramisu",
+   "θα διαλέξεις": "tu choisiras"
+  },
+  "lemma": {
+   "έρχεται": "έρχομαι",
+   "κόβουμε": "κόβω",
+   "Φτιάχνει": "φτιάχνω",
+   "ζυγίζει": "ζυγίζω",
+   "δείχνει": "δείχνω",
+   "παραγγέλνεις": "παραγγέλνω",
+   "δίνει": "δίνω",
+   "βάζεις": "βάζω",
+   "κρύβει": "κρύβω",
+   "θα διαλέξεις": "διαλέγω"
+  },
+  "examples": {
+   "έρχεται": [
+    [
+     "Το λεωφορείο έρχεται σε πέντε λεπτά.",
+     "The bus is coming in five minutes.",
+     "Le bus arrive dans cinq minutes."
+    ],
+    [
+     "Αύριο έρχομαι στο σπίτι σου.",
+     "I'm coming to your house tomorrow.",
+     "Demain, je viens chez toi."
+    ]
+   ],
+   "κόβουμε": [
+    [
+     "Πρώτα κόβουμε το ψωμί.",
+     "First we cut the bread.",
+     "D'abord, on coupe le pain."
+    ],
+    [
+     "Εγώ κόβω τις ντομάτες για τη σαλάτα.",
+     "I cut the tomatoes for the salad.",
+     "Je coupe les tomates pour la salade."
+    ]
+   ],
+   "βασιλόπιτα": [
+    [
+     "Η γιαγιά φτιάχνει βασιλόπιτα κάθε χρόνο.",
+     "Grandma makes a New Year's cake every year.",
+     "Mamie fait un gâteau du Nouvel An chaque année."
+    ],
+    [
+     "Κόψαμε τη βασιλόπιτα με τους φίλους.",
+     "We cut the New Year's cake with our friends.",
+     "Nous avons coupé le gâteau du Nouvel An avec nos amis."
+    ]
+   ],
+   "φλουρί": [
+    [
+     "Ποιος βρήκε το φλουρί φέτος;",
+     "Who found the lucky coin this year?",
+     "Qui a trouvé la pièce porte-bonheur cette année ?"
+    ],
+    [
+     "Το φλουρί ήταν στο δικό μου κομμάτι!",
+     "The lucky coin was in my slice!",
+     "La pièce porte-bonheur était dans ma part !"
+    ]
+   ],
+   "φούρνοι": [
+    [
+     "Οι φούρνοι ανοίγουν πολύ νωρίς.",
+     "Bakeries open very early.",
+     "Les boulangeries ouvrent très tôt."
+    ],
+    [
+     "Στη γειτονιά μας υπάρχουν δύο φούρνοι.",
+     "There are two bakeries in our neighbourhood.",
+     "Il y a deux boulangeries dans notre quartier."
+    ]
+   ],
+   "νέες": [
+    [
+     "Έχω νέες φωτογραφίες στο κινητό.",
+     "I have new photos on my phone.",
+     "J'ai de nouvelles photos sur mon téléphone."
+    ],
+    [
+     "Αγόρασα νέες καρέκλες για την κουζίνα.",
+     "I bought new chairs for the kitchen.",
+     "J'ai acheté de nouvelles chaises pour la cuisine."
+    ]
+   ],
+   "Φτιάχνει": [
+    [
+     "Φτιάχνει καφέ για όλους μας.",
+     "He makes coffee for all of us.",
+     "Il fait du café pour nous tous."
+    ],
+    [
+     "Κάθε Κυριακή φτιάχνω πίτα.",
+     "Every Sunday I make a pie.",
+     "Chaque dimanche, je fais une tourte."
+    ]
+   ],
+   "ζυγίζει": [
+    [
+     "Η βαλίτσα ζυγίζει είκοσι κιλά.",
+     "The suitcase weighs twenty kilos.",
+     "La valise pèse vingt kilos."
+    ],
+    [
+     "Στο σούπερ μάρκετ ζυγίζω τις ντομάτες.",
+     "At the supermarket I weigh the tomatoes.",
+     "Au supermarché, je pèse les tomates."
+    ]
+   ],
+   "δείχνει": [
+    [
+     "Το ρολόι δείχνει δέκα η ώρα.",
+     "The clock shows ten o'clock.",
+     "L'horloge indique dix heures."
+    ],
+    [
+     "Σου δείχνω τον δρόμο για το μετρό.",
+     "I'll show you the way to the metro.",
+     "Je te montre le chemin du métro."
+    ]
+   ],
+   "πίνακα": [
+    [
+     "Κρεμάσαμε τον πίνακα στο σαλόνι.",
+     "We hung the painting in the living room.",
+     "Nous avons accroché le tableau dans le salon."
+    ],
+    [
+     "Είδα έναν ωραίο πίνακα στο μουσείο.",
+     "I saw a beautiful painting at the museum.",
+     "J'ai vu un beau tableau au musée."
+    ]
+   ],
+   "ζωγράφου": [
+    [
+     "Αυτό είναι το σπίτι του ζωγράφου.",
+     "This is the painter's house.",
+     "C'est la maison du peintre."
+    ],
+    [
+     "Τα χρώματα του ζωγράφου είναι ζωηρά.",
+     "The painter's colours are bright.",
+     "Les couleurs du peintre sont vives."
+    ]
+   ],
+   "παραγγέλνεις": [
+    [
+     "Τι παραγγέλνεις για φαγητό απόψε;",
+     "What are you ordering for dinner tonight?",
+     "Qu'est-ce que tu commandes à manger ce soir ?"
+    ],
+    [
+     "Συνήθως παραγγέλνω πίτσα την Παρασκευή.",
+     "I usually order pizza on Fridays.",
+     "D'habitude, je commande une pizza le vendredi."
+    ]
+   ],
+   "καρδιά": [
+    [
+     "Ζωγράφισε μια καρδιά στο χαρτί.",
+     "She drew a heart on the paper.",
+     "Elle a dessiné un cœur sur le papier."
+    ],
+    [
+     "Η καρδιά μου χτυπάει δυνατά.",
+     "My heart is beating hard.",
+     "Mon cœur bat fort."
+    ]
+   ],
+   "χέρι": [
+    [
+     "Γράφω το γράμμα με το χέρι.",
+     "I'm writing the letter by hand.",
+     "J'écris la lettre à la main."
+    ],
+    [
+     "Δώσε μου το χέρι σου.",
+     "Give me your hand.",
+     "Donne-moi la main."
+    ]
+   ],
+   "μαγαζί": [
+    [
+     "Το μαγαζί κλείνει στις εννιά.",
+     "The shop closes at nine.",
+     "Le magasin ferme à neuf heures."
+    ],
+    [
+     "Άνοιξε ένα νέο μαγαζί στη γωνία.",
+     "A new shop has opened on the corner.",
+     "Un nouveau magasin a ouvert au coin de la rue."
+    ]
+   ],
+   "δίνει": [
+    [
+     "Η μαμά δίνει φαγητό στη γάτα.",
+     "Mum gives the cat some food.",
+     "Maman donne à manger au chat."
+    ],
+    [
+     "Σου δίνω το κλειδί του σπιτιού.",
+     "I'm giving you the house key.",
+     "Je te donne la clé de la maison."
+    ]
+   ],
+   "χωριστά": [
+    [
+     "Θα πληρώσουμε χωριστά, παρακαλώ.",
+     "We'll pay separately, please.",
+     "On va payer séparément, s'il vous plaît."
+    ],
+    [
+     "Πλένω τα άσπρα ρούχα χωριστά.",
+     "I wash the white clothes separately.",
+     "Je lave le linge blanc à part."
+    ]
+   ],
+   "βάζεις": [
+    [
+     "Πόση ζάχαρη βάζεις στον καφέ;",
+     "How much sugar do you put in your coffee?",
+     "Combien de sucre mets-tu dans ton café ?"
+    ],
+    [
+     "Πάντα βάζω τα κλειδιά στην τσάντα.",
+     "I always put the keys in my bag.",
+     "Je mets toujours les clés dans mon sac."
+    ]
+   ],
+   "κρύβει": [
+    [
+     "Ο σκύλος κρύβει το κόκαλο στον κήπο.",
+     "The dog hides the bone in the garden.",
+     "Le chien cache l'os dans le jardin."
+    ],
+    [
+     "Τα δώρα τα κρύβω στην ντουλάπα.",
+     "I hide the presents in the wardrobe.",
+     "Je cache les cadeaux dans l'armoire."
+    ]
+   ],
+   "θα διαλέξεις": [
+    [
+     "Ποιο φόρεμα θα διαλέξεις για το πάρτι;",
+     "Which dress will you choose for the party?",
+     "Quelle robe vas-tu choisir pour la fête ?"
+    ],
+    [
+     "Πάντα διαλέγω το τραπέζι δίπλα στο παράθυρο.",
+     "I always choose the table by the window.",
+     "Je choisis toujours la table près de la fenêtre."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "παραγγέλνεις",
+    "gr": "παραγγέλνω",
+    "en": "to order",
+    "fr": "commander"
+   },
+   {
+    "word": "κρύβει",
+    "gr": "κρύβω",
+    "en": "to hide",
+    "fr": "cacher"
+   },
+   {
+    "word": "φούρνοι",
+    "gr": "φούρνοι",
+    "en": "bakeries",
+    "fr": "les boulangeries"
+   },
+   {
+    "word": "ζυγίζει",
+    "gr": "ζυγίζω",
+    "en": "to weigh",
+    "fr": "peser"
+   },
+   {
+    "word": "καρδιά",
+    "gr": "καρδιά",
+    "en": "heart",
+    "fr": "le cœur"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Πόσο ζυγίζει η βασιλόπιτα της KORA;",
+    "choices": [
+     "Ένα κιλό",
+     "Έναν τόνο",
+     "Ένα γραμμάριο"
+    ],
+    "quote": "Η πίτα ζυγίζει ένα κιλό.",
+    "quote_en": "The cake weighs one kilo."
+   },
+   {
+    "q": "Από τι είναι η καρδιά στο Χαλάνδρι;",
+    "choices": [
+     "Από κεραμικό",
+     "Από τυρί",
+     "Από χαρτόνι"
+    ],
+    "quote": "Βάζει μια μικρή καρδιά από κεραμικό, φτιαγμένη στο χέρι.",
+    "quote_en": "It puts in a small ceramic heart, made by hand."
+   },
+   {
+    "q": "Πού κρύβει το φλουρί το Armando;",
+    "choices": [
+     "Σε ένα τιραμισού",
+     "Σε ένα παπούτσι",
+     "Σε μια σούπα"
+    ],
+    "quote": "Το Armando κρύβει το φλουρί μέσα σε ένα τιραμισού!",
+    "quote_en": "Armando hides the coin inside a tiramisu!"
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Το φλουρί της KORA δείχνει τον Άγιο Γεώργιο;",
+    "q_en": "Does KORA's coin show Saint George?",
+    "answer": "yes",
+    "quote": "Το φλουρί δείχνει τον Άγιο Γεώργιο.",
+    "quote_en": "The coin shows Saint George."
+   },
+   {
+    "q": "Το φλουρί του μουσείου είναι χρυσό;",
+    "q_en": "Is the museum's coin made of gold?",
+    "answer": "no",
+    "quote": "Το φλουρί του είναι χάλκινο.",
+    "quote_en": "Its coin is bronze."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Βασιλόπιτες με έκπληξη",
+    "title_fr": "Des gâteaux du Nouvel An pleins de surprises",
+    "title_en": "New Year cakes with a surprise",
+    "paragraphs": [
+     "Η **Πρωτοχρονιά** (New Year's Day) **έρχεται** (is coming). Τότε **τρώμε** (we eat) **βασιλόπιτα** (New Year's cake). **Μέσα** (inside) έχει ένα **φλουρί** (lucky coin). Όλοι ψάχνουν το φλουρί. Φέτος οι **φούρνοι** (bakeries) στην Αθήνα έχουν **ωραίες** (nice) **ιδέες** (ideas).",
+     "Ένας φούρνος στο Κολωνάκι **κάνει** (makes) μια **μεγάλη** (big) **πίτα** (cake). **Ζυγίζει** (it weighs) ένα **κιλό** (kilo). Από πάνω έχει κάστανο. Το φλουρί έχει έναν **άγιο** (saint), τον Άγιο Γεώργιο.",
+     "Ένας άλλος φούρνος **δουλεύει** (works) με ένα **μουσείο** (museum). Το φλουρί του έχει ένα **σχέδιο** (design) από έναν **ζωγράφο** (painter). Αυτή την πίτα την **παραγγέλνεις** (you order) **νωρίς** (early).",
+     "Σε ένα **άλλο** (other) **μαγαζί** (shop) δεν **υπάρχει** (there is) φλουρί. Μέσα **βρίσκεις** (you find) μια **μικρή** (small) **καρδιά** (heart). Σε ένα **τρίτο** (third) μαγαζί, **παίρνεις** (you get) το φλουρί **χωριστά** (separately). Το **βάζεις** (you put) **μόνος** (alone) σου στην πίτα.",
+     "Ένα μαγαζί **βάζει** (puts) το φλουρί σε **τιραμισού** (tiramisu)! **Ποια** (which) πίτα **θα πάρεις** (will you get) εσύ;"
+    ],
+    "paragraphs_en": [
+     "New Year's Day is coming. Then we eat the New Year's cake. Inside there is a lucky coin. Everyone looks for the coin. This year the bakeries in Athens have nice ideas.",
+     "A bakery in Kolonaki makes a big cake. It weighs one kilo. On top it has chestnut. The coin has a saint on it, Saint George.",
+     "Another bakery works with a museum. Its coin has a design by a painter. You order this cake early.",
+     "In another shop there is no coin. Inside you find a small heart. In a third shop, you get the coin separately. You put it in the cake yourself.",
+     "One shop puts the coin in a tiramisu! Which cake will you get?"
+    ],
+    "fr": {
+     "Πρωτοχρονιά": "le jour de l'An",
+     "έρχεται": "arrive",
+     "τρώμε": "nous mangeons",
+     "βασιλόπιτα": "le gâteau du Nouvel An (vassilopita)",
+     "Μέσα": "dedans",
+     "φλουρί": "la pièce porte-bonheur",
+     "φούρνοι": "les boulangeries",
+     "ωραίες": "belles",
+     "ιδέες": "les idées",
+     "κάνει": "fait",
+     "μεγάλη": "grande",
+     "πίτα": "le gâteau",
+     "Ζυγίζει": "elle pèse",
+     "κιλό": "kilo",
+     "άγιο": "un saint",
+     "δουλεύει": "travaille",
+     "μουσείο": "le musée",
+     "σχέδιο": "le dessin, le motif",
+     "ζωγράφο": "le peintre",
+     "παραγγέλνεις": "tu commandes",
+     "νωρίς": "tôt",
+     "άλλο": "autre",
+     "μαγαζί": "le magasin",
+     "υπάρχει": "il y a",
+     "βρίσκεις": "tu trouves",
+     "μικρή": "petite",
+     "καρδιά": "le cœur",
+     "τρίτο": "troisième",
+     "παίρνεις": "tu reçois",
+     "χωριστά": "séparément",
+     "βάζεις": "tu mets",
+     "μόνος": "seul",
+     "βάζει": "met",
+     "τιραμισού": "le tiramisu",
+     "Ποια": "quelle",
+     "θα πάρεις": "tu prendras"
+    },
+    "lemma": {
+     "έρχεται": "έρχομαι",
+     "τρώμε": "τρώω",
+     "κάνει": "κάνω",
+     "Ζυγίζει": "ζυγίζω",
+     "δουλεύει": "δουλεύω",
+     "παραγγέλνεις": "παραγγέλνω",
+     "βρίσκεις": "βρίσκω",
+     "βάζεις": "βάζω",
+     "θα πάρεις": "παίρνω"
+    },
+    "examples": {
+     "έρχεται": [
+      [
+       "Το λεωφορείο έρχεται σε πέντε λεπτά.",
+       "The bus is coming in five minutes.",
+       "Le bus arrive dans cinq minutes."
+      ],
+      [
+       "Αύριο έρχομαι στο σπίτι σου.",
+       "I'm coming to your house tomorrow.",
+       "Demain, je viens chez toi."
+      ]
+     ],
+     "βασιλόπιτα": [
+      [
+       "Η γιαγιά φτιάχνει βασιλόπιτα κάθε χρόνο.",
+       "Grandma makes a New Year's cake every year.",
+       "Mamie fait un gâteau du Nouvel An chaque année."
+      ],
+      [
+       "Κόψαμε τη βασιλόπιτα με τους φίλους.",
+       "We cut the New Year's cake with our friends.",
+       "Nous avons coupé le gâteau du Nouvel An avec nos amis."
+      ]
+     ],
+     "φλουρί": [
+      [
+       "Ποιος βρήκε το φλουρί φέτος;",
+       "Who found the lucky coin this year?",
+       "Qui a trouvé la pièce porte-bonheur cette année ?"
+      ],
+      [
+       "Το φλουρί ήταν στο δικό μου κομμάτι!",
+       "The lucky coin was in my slice!",
+       "La pièce porte-bonheur était dans ma part !"
+      ]
+     ],
+     "φούρνοι": [
+      [
+       "Οι φούρνοι ανοίγουν πολύ νωρίς.",
+       "Bakeries open very early.",
+       "Les boulangeries ouvrent très tôt."
+      ],
+      [
+       "Στη γειτονιά μας υπάρχουν δύο φούρνοι.",
+       "There are two bakeries in our neighbourhood.",
+       "Il y a deux boulangeries dans notre quartier."
+      ]
+     ],
+     "παραγγέλνεις": [
+      [
+       "Τι παραγγέλνεις για φαγητό απόψε;",
+       "What are you ordering for dinner tonight?",
+       "Qu'est-ce que tu commandes à manger ce soir ?"
+      ],
+      [
+       "Συνήθως παραγγέλνω πίτσα την Παρασκευή.",
+       "I usually order pizza on Fridays.",
+       "D'habitude, je commande une pizza le vendredi."
+      ]
+     ],
+     "καρδιά": [
+      [
+       "Ζωγράφισε μια καρδιά στο χαρτί.",
+       "She drew a heart on the paper.",
+       "Elle a dessiné un cœur sur le papier."
+      ],
+      [
+       "Η καρδιά μου χτυπάει δυνατά.",
+       "My heart is beating hard.",
+       "Mon cœur bat fort."
+      ]
+     ],
+     "χωριστά": [
+      [
+       "Θα πληρώσουμε χωριστά, παρακαλώ.",
+       "We'll pay separately, please.",
+       "On va payer séparément, s'il vous plaît."
+      ],
+      [
+       "Πλένω τα άσπρα ρούχα χωριστά.",
+       "I wash the white clothes separately.",
+       "Je lave le linge blanc à part."
+      ]
+     ],
+     "βάζεις": [
+      [
+       "Πόση ζάχαρη βάζεις στον καφέ;",
+       "How much sugar do you put in your coffee?",
+       "Combien de sucre mets-tu dans ton café ?"
+      ],
+      [
+       "Πάντα βάζω τα κλειδιά στην τσάντα.",
+       "I always put the keys in my bag.",
+       "Je mets toujours les clés dans mon sac."
+      ]
+     ],
+     "μαγαζί": [
+      [
+       "Το μαγαζί κλείνει στις εννιά.",
+       "The shop closes at nine.",
+       "Le magasin ferme à neuf heures."
+      ],
+      [
+       "Άνοιξε ένα νέο μαγαζί στη γωνία.",
+       "A new shop has opened on the corner.",
+       "Un nouveau magasin a ouvert au coin de la rue."
+      ]
+     ],
+     "τρώμε": [
+      [
+       "Απόψε τρώμε στο σπίτι της γιαγιάς.",
+       "Tonight we're eating at Grandma's.",
+       "Ce soir, on mange chez Mamie."
+      ],
+      [
+       "Το πρωί τρώω ψωμί με μέλι.",
+       "In the morning I eat bread with honey.",
+       "Le matin, je mange du pain avec du miel."
+      ]
+     ],
+     "ιδέες": [
+      [
+       "Έχεις ιδέες για το Σαββατοκύριακο;",
+       "Do you have any ideas for the weekend?",
+       "Tu as des idées pour le week-end ?"
+      ],
+      [
+       "Οι ιδέες σου είναι πάντα καλές.",
+       "Your ideas are always good.",
+       "Tes idées sont toujours bonnes."
+      ]
+     ],
+     "κάνει": [
+      [
+       "Η μαμά κάνει ένα κέικ σοκολάτας.",
+       "Mum is making a chocolate cake.",
+       "Maman fait un gâteau au chocolat."
+      ],
+      [
+       "Το Σάββατο κάνω πίτσα στο σπίτι.",
+       "On Saturdays I make pizza at home.",
+       "Le samedi, je fais une pizza à la maison."
+      ]
+     ],
+     "μεγάλη": [
+      [
+       "Η κουζίνα μας είναι μεγάλη.",
+       "Our kitchen is big.",
+       "Notre cuisine est grande."
+      ],
+      [
+       "Θέλω μια μεγάλη πορτοκαλάδα, παρακαλώ.",
+       "I'd like a large orange juice, please.",
+       "Je voudrais un grand jus d'orange, s'il vous plaît."
+      ]
+     ],
+     "Ζυγίζει": [
+      [
+       "Ζυγίζει πολύ αυτή η βαλίτσα.",
+       "This suitcase weighs a lot.",
+       "Cette valise pèse lourd."
+      ],
+      [
+       "Στο σούπερ μάρκετ ζυγίζω τις ντομάτες.",
+       "At the supermarket I weigh the tomatoes.",
+       "Au supermarché, je pèse les tomates."
+      ]
+     ],
+     "δουλεύει": [
+      [
+       "Η αδερφή μου δουλεύει σε ένα καφέ.",
+       "My sister works in a café.",
+       "Ma sœur travaille dans un café."
+      ],
+      [
+       "Σήμερα δουλεύω από το σπίτι.",
+       "Today I'm working from home.",
+       "Aujourd'hui, je travaille de chez moi."
+      ]
+     ],
+     "ζωγράφο": [
+      [
+       "Γνωρίσαμε έναν ζωγράφο στην πλατεία.",
+       "We met a painter in the square.",
+       "Nous avons rencontré un peintre sur la place."
+      ],
+      [
+       "Ρωτήσαμε τον ζωγράφο για τα χρώματα.",
+       "We asked the painter about the colours.",
+       "Nous avons interrogé le peintre sur les couleurs."
+      ]
+     ],
+     "νωρίς": [
+      [
+       "Αύριο πρέπει να ξυπνήσω νωρίς.",
+       "Tomorrow I have to wake up early.",
+       "Demain, je dois me réveiller tôt."
+      ],
+      [
+       "Το μαγαζί κλείνει νωρίς σήμερα.",
+       "The shop closes early today.",
+       "Le magasin ferme tôt aujourd'hui."
+      ]
+     ],
+     "βρίσκεις": [
+      [
+       "Πού βρίσκεις τόσο φρέσκα φρούτα;",
+       "Where do you find such fresh fruit?",
+       "Où trouves-tu des fruits aussi frais ?"
+      ],
+      [
+       "Δεν βρίσκω τα γυαλιά μου.",
+       "I can't find my glasses.",
+       "Je ne trouve pas mes lunettes."
+      ]
+     ],
+     "μικρή": [
+      [
+       "Έχουμε μια μικρή αυλή.",
+       "We have a small yard.",
+       "Nous avons une petite cour."
+      ],
+      [
+       "Η κουζίνα είναι μικρή αλλά ωραία.",
+       "The kitchen is small but nice.",
+       "La cuisine est petite mais jolie."
+      ]
+     ],
+     "θα πάρεις": [
+      [
+       "Τι θα πάρεις, καφέ ή τσάι;",
+       "What will you have, coffee or tea?",
+       "Tu prendras quoi, café ou thé ?"
+      ],
+      [
+       "Κάθε πρωί παίρνω το μετρό.",
+       "Every morning I take the metro.",
+       "Chaque matin, je prends le métro."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "βρίσκεις",
+      "gr": "βρίσκω",
+      "en": "to find",
+      "fr": "trouver"
+     },
+     {
+      "word": "παραγγέλνεις",
+      "gr": "παραγγέλνω",
+      "en": "to order",
+      "fr": "commander"
+     },
+     {
+      "word": "φούρνοι",
+      "gr": "φούρνοι",
+      "en": "bakeries",
+      "fr": "les boulangeries"
+     },
+     {
+      "word": "Ζυγίζει",
+      "gr": "ζυγίζω",
+      "en": "to weigh",
+      "fr": "peser"
+     },
+     {
+      "word": "καρδιά",
+      "gr": "καρδιά",
+      "en": "heart",
+      "fr": "le cœur"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Πόσο ζυγίζει η μεγάλη πίτα;",
+      "choices": [
+       "Ένα κιλό",
+       "Εκατό κιλά",
+       "Ένα γραμμάριο"
+      ],
+      "quote": "Ζυγίζει ένα κιλό.",
+      "quote_en": "It weighs one kilo."
+     },
+     {
+      "q": "Τι βρίσκεις σε μια πίτα χωρίς φλουρί;",
+      "choices": [
+       "Μια μικρή καρδιά",
+       "Ένα κινητό",
+       "Ένα παπούτσι"
+      ],
+      "quote": "Μέσα βρίσκεις μια μικρή καρδιά.",
+      "quote_en": "Inside you find a small heart."
+     },
+     {
+      "q": "Πού βάζει ένα μαγαζί το φλουρί;",
+      "choices": [
+       "Σε τιραμισού",
+       "Σε μια σούπα",
+       "Στο ψυγείο"
+      ],
+      "quote": "Ένα μαγαζί βάζει το φλουρί σε τιραμισού!",
+      "quote_en": "One shop puts the coin in a tiramisu!"
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Ένας φούρνος δουλεύει με ένα μουσείο;",
+      "q_en": "Does a bakery work with a museum?",
+      "answer": "yes",
+      "quote": "Ένας άλλος φούρνος δουλεύει με ένα μουσείο.",
+      "quote_en": "Another bakery works with a museum."
+     }
+    ]
+   },
+   "3": {
+    "title": "Οι βασιλόπιτες της Αθήνας ξεπερνούν το φλουρί",
+    "title_fr": "Les gâteaux du Nouvel An d'Athènes vont plus loin que la pièce",
+    "title_en": "Athens' New Year cakes go beyond the coin",
+    "paragraphs": [
+     "Όπως κάθε χρόνο, την Πρωτοχρονιά οι Έλληνες **θα κόψουν** (will cut) τη βασιλόπιτα. Φέτος όμως οι **ζαχαροπλάστες** (pastry chefs) της Αθήνας **ξεπερνούν** (go beyond) το απλό φλουρί. Σε ένα **αφιέρωμα** (feature) της LiFO **διαβάζουμε** (we read) για πάνω από είκοσι **διευθύνσεις** (addresses).",
+     "Στη Νέα Ιωνία, τα «Γιούλια» **ακολουθούν** (follow) τη **συνταγή** (recipe) ενός **παππού** (grandfather), που την **έφερε** (brought) από την Κωνσταντινούπολη. Η KORA, στο Κολωνάκι και στη Φιλοθέη, **πουλάει** (sells) από τις 28 Δεκεμβρίου μια πίτα ενός κιλού με **μπαχαρικά** (spices) και **γλάσο** (glaze) από κάστανο. Το φλουρί της **απεικονίζει** (depicts) τον Άγιο Γεώργιο.",
+     "Το 72H, κοντά στο Σύνταγμα, **συνεργάστηκε** (worked together) με το Μουσείο Αλέκου Φασιανού. Το **χάλκινο** (bronze) φλουρί είναι **συλλεκτικό** (collectible) και **εμπνέεται** (is inspired) από τον πίνακα «Νικητής». Η πίτα **διατίθεται** (is available) μόνο με **προπαραγγελία** (pre-order).",
+     "Άλλοι **αλλάζουν** (change) τελείως το **έθιμο** (custom). Το BREAD B.C. στο Χαλάνδρι βάζει, όπως και **πέρσι** (last year), μια **χειροποίητη** (handmade) **κεραμική** (ceramic) καρδιά. Το Lido στο Παγκράτι **σερβίρει** (serves) το φλουρί χωριστά, για να το **τοποθετήσεις** (place) μόνος σου.",
+     "Το Holy Llama **ετοίμασε** (prepared) μια vegan γαλλική πίτα, που θα βρίσκεται στα μαγαζιά από τις 30 Δεκεμβρίου. Και το Armando κρύβει το φλουρί σε ένα **τιραμισού** (tiramisu), που το φτιάχνει μόνο κατά **παραγγελία** (order)."
+    ],
+    "paragraphs_en": [
+     "As every year, on New Year's Day Greeks will cut the New Year's cake. This year, though, Athens' pastry chefs go beyond the simple coin. In a LiFO feature we read about more than twenty addresses.",
+     "In Nea Ionia, \"Ta Gioulia\" follow the recipe of a grandfather who brought it from Constantinople. KORA, in Kolonaki and Filothei, has been selling a one-kilo spiced cake with a chestnut glaze since 28 December. Its coin depicts Saint George.",
+     "72H, near Syntagma, worked together with the Alekos Fasianos Museum. The bronze coin is a collector's item and is inspired by the painting \"The Winner\". The cake is available only by pre-order.",
+     "Others change the custom completely. BREAD B.C. in Chalandri puts in, as it did last year, a handmade ceramic heart. Lido in Pangrati serves the coin separately, so that you can place it yourself.",
+     "Holy Llama has prepared a vegan French cake, which will be in the shops from 30 December. And Armando hides the coin in a tiramisu, which it only makes to order."
+    ],
+    "fr": {
+     "θα κόψουν": "ils couperont",
+     "ζαχαροπλάστες": "les pâtissiers",
+     "ξεπερνούν": "dépassent, vont au-delà de",
+     "αφιέρωμα": "le dossier spécial",
+     "διαβάζουμε": "nous lisons",
+     "διευθύνσεις": "les adresses",
+     "ακολουθούν": "suivent",
+     "συνταγή": "la recette",
+     "παππού": "d'un grand-père",
+     "έφερε": "a apporté",
+     "πουλάει": "vend",
+     "μπαχαρικά": "épices",
+     "γλάσο": "le glaçage",
+     "απεικονίζει": "représente",
+     "συνεργάστηκε": "a collaboré",
+     "χάλκινο": "en bronze",
+     "συλλεκτικό": "de collection",
+     "εμπνέεται": "s'inspire",
+     "διατίθεται": "est disponible",
+     "προπαραγγελία": "la précommande",
+     "αλλάζουν": "changent",
+     "έθιμο": "la coutume",
+     "πέρσι": "l'an dernier",
+     "χειροποίητη": "faite main",
+     "κεραμική": "en céramique",
+     "σερβίρει": "sert",
+     "τοποθετήσεις": "placer",
+     "ετοίμασε": "a préparé",
+     "τιραμισού": "le tiramisu",
+     "παραγγελία": "la commande"
+    },
+    "lemma": {
+     "θα κόψουν": "κόβω",
+     "ξεπερνούν": "ξεπερνώ",
+     "διαβάζουμε": "διαβάζω",
+     "ακολουθούν": "ακολουθώ",
+     "έφερε": "φέρνω",
+     "πουλάει": "πουλάω",
+     "συνεργάστηκε": "συνεργάζομαι",
+     "αλλάζουν": "αλλάζω",
+     "σερβίρει": "σερβίρω",
+     "τοποθετήσεις": "τοποθετώ"
+    },
+    "examples": {
+     "θα κόψουν": [
+      [
+       "Πότε θα κόψουν την τούρτα;",
+       "When will they cut the cake?",
+       "Quand vont-ils couper le gâteau ?"
+      ],
+      [
+       "Εγώ κόβω τις ντομάτες για τη σαλάτα.",
+       "I cut the tomatoes for the salad.",
+       "Je coupe les tomates pour la salade."
+      ]
+     ],
+     "ζαχαροπλάστες": [
+      [
+       "Οι ζαχαροπλάστες δουλεύουν πολύ τα Χριστούγεννα.",
+       "Pastry chefs work a lot at Christmas.",
+       "Les pâtissiers travaillent beaucoup à Noël."
+      ],
+      [
+       "Στη γειτονιά έχουμε δύο καλούς ζαχαροπλάστες.",
+       "We have two good pastry chefs in the neighbourhood.",
+       "Nous avons deux bons pâtissiers dans le quartier."
+      ]
+     ],
+     "ξεπερνούν": [
+      [
+       "Οι επισκέπτες ξεπερνούν τους χίλιους.",
+       "There are more than a thousand visitors.",
+       "Les visiteurs dépassent le millier."
+      ],
+      [
+       "Στον δρόμο δεν ξεπερνώ τα πενήντα.",
+       "On the road I don't go over fifty.",
+       "Sur la route, je ne dépasse pas cinquante."
+      ]
+     ],
+     "διαβάζουμε": [
+      [
+       "Το βράδυ διαβάζουμε στα παιδιά.",
+       "In the evening we read to the children.",
+       "Le soir, nous faisons la lecture aux enfants."
+      ],
+      [
+       "Στο μετρό διαβάζω ένα βιβλίο.",
+       "On the metro I read a book.",
+       "Dans le métro, je lis un livre."
+      ]
+     ],
+     "διευθύνσεις": [
+      [
+       "Στείλε μου τις διευθύνσεις με μήνυμα.",
+       "Text me the addresses.",
+       "Envoie-moi les adresses par message."
+      ],
+      [
+       "Οι διευθύνσεις είναι στον χάρτη.",
+       "The addresses are on the map.",
+       "Les adresses sont sur la carte."
+      ]
+     ],
+     "ακολουθούν": [
+      [
+       "Τα παιδιά ακολουθούν τη δασκάλα.",
+       "The children follow the teacher.",
+       "Les enfants suivent la maîtresse."
+      ],
+      [
+       "Στην κουζίνα ακολουθώ πάντα τη συνταγή.",
+       "In the kitchen I always follow the recipe.",
+       "En cuisine, je suis toujours la recette."
+      ]
+     ],
+     "συνταγή": [
+      [
+       "Μου δίνεις τη συνταγή για τον μουσακά;",
+       "Can you give me the recipe for moussaka?",
+       "Tu me donnes la recette de la moussaka ?"
+      ],
+      [
+       "Η συνταγή είναι της μαμάς μου.",
+       "The recipe is my mum's.",
+       "C'est la recette de ma mère."
+      ]
+     ],
+     "παππού": [
+      [
+       "Πάμε στο σπίτι του παππού.",
+       "Let's go to Grandpa's house.",
+       "Allons chez Papi."
+      ],
+      [
+       "Το χωριό του παππού είναι στην Κρήτη.",
+       "Grandpa's village is in Crete.",
+       "Le village de Papi est en Crète."
+      ]
+     ],
+     "έφερε": [
+      [
+       "Η Ελένη έφερε γλυκά στο γραφείο.",
+       "Eleni brought sweets to the office.",
+       "Eleni a apporté des gâteaux au bureau."
+      ],
+      [
+       "Κάθε μέρα φέρνω φαγητό από το σπίτι.",
+       "Every day I bring food from home.",
+       "Chaque jour, j'apporte à manger de chez moi."
+      ]
+     ],
+     "πουλάει": [
+      [
+       "Ο φούρνος πουλάει και καφέ.",
+       "The bakery also sells coffee.",
+       "La boulangerie vend aussi du café."
+      ],
+      [
+       "Στη λαϊκή πουλάω φρούτα και λαχανικά.",
+       "At the street market I sell fruit and vegetables.",
+       "Au marché, je vends des fruits et légumes."
+      ]
+     ],
+     "μπαχαρικά": [
+      [
+       "Βάζω μπαχαρικά στο κοτόπουλο.",
+       "I put spices on the chicken.",
+       "Je mets des épices sur le poulet."
+      ],
+      [
+       "Τα μπαχαρικά είναι στο πάνω ράφι.",
+       "The spices are on the top shelf.",
+       "Les épices sont sur l'étagère du haut."
+      ]
+     ],
+     "συνεργάστηκε": [
+      [
+       "Η εταιρεία συνεργάστηκε με έναν σεφ.",
+       "The company worked with a chef.",
+       "L'entreprise a collaboré avec un chef."
+      ],
+      [
+       "Στη δουλειά συνεργάζομαι με καλούς ανθρώπους.",
+       "At work I collaborate with nice people.",
+       "Au travail, je collabore avec des gens sympas."
+      ]
+     ],
+     "χάλκινο": [
+      [
+       "Πήρε χάλκινο μετάλλιο στους αγώνες.",
+       "She won a bronze medal at the games.",
+       "Elle a gagné une médaille de bronze aux jeux."
+      ],
+      [
+       "Στο τραπέζι υπάρχει ένα χάλκινο άγαλμα.",
+       "There's a bronze statuette on the table.",
+       "Il y a une statuette en bronze sur la table."
+      ]
+     ],
+     "συλλεκτικό": [
+      [
+       "Αυτό το γραμματόσημο είναι συλλεκτικό.",
+       "This stamp is a collector's item.",
+       "Ce timbre est un objet de collection."
+      ],
+      [
+       "Αγόρασα έναν συλλεκτικό δίσκο.",
+       "I bought a collector's record.",
+       "J'ai acheté un disque de collection."
+      ]
+     ],
+     "αλλάζουν": [
+      [
+       "Τα δρομολόγια αλλάζουν από τη Δευτέρα.",
+       "The timetables change from Monday.",
+       "Les horaires changent à partir de lundi."
+      ],
+      [
+       "Σήμερα αλλάζω τα σεντόνια.",
+       "Today I'm changing the sheets.",
+       "Aujourd'hui, je change les draps."
+      ]
+     ],
+     "έθιμο": [
+      [
+       "Αυτό είναι ένα παλιό έθιμο.",
+       "This is an old custom.",
+       "C'est une vieille coutume."
+      ],
+      [
+       "Στο χωριό μας κρατάμε το έθιμο.",
+       "In our village we keep the custom alive.",
+       "Dans notre village, on garde la coutume."
+      ]
+     ],
+     "πέρσι": [
+      [
+       "Πήγαμε στη Νάξο πέρσι το καλοκαίρι.",
+       "We went to Naxos last summer.",
+       "Nous sommes allés à Naxos l'été dernier."
+      ],
+      [
+       "Το σπίτι το αγοράσαμε πέρσι.",
+       "We bought the house last year.",
+       "Nous avons acheté la maison l'an dernier."
+      ]
+     ],
+     "χειροποίητη": [
+      [
+       "Η τσάντα της είναι χειροποίητη.",
+       "Her bag is handmade.",
+       "Son sac est fait main."
+      ],
+      [
+       "Αγόρασα μια χειροποίητη κούπα για καφέ.",
+       "I bought a handmade coffee mug.",
+       "J'ai acheté une tasse à café faite main."
+      ]
+     ],
+     "σερβίρει": [
+      [
+       "Το καφέ σερβίρει πρωινό ως τις δώδεκα.",
+       "The café serves breakfast until twelve.",
+       "Le café sert le petit-déjeuner jusqu'à midi."
+      ],
+      [
+       "Απόψε σερβίρω σούπα στους φίλους.",
+       "Tonight I'm serving soup to friends.",
+       "Ce soir, je sers de la soupe à des amis."
+      ]
+     ],
+     "τοποθετήσεις": [
+      [
+       "Πού θέλεις να τοποθετήσεις τον καναπέ;",
+       "Where do you want to put the sofa?",
+       "Où veux-tu mettre le canapé ?"
+      ],
+      [
+       "Τα πιάτα τα τοποθετώ στο ντουλάπι.",
+       "I put the plates in the cupboard.",
+       "Je range les assiettes dans le placard."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "ακολουθούν",
+      "gr": "ακολουθώ",
+      "en": "to follow",
+      "fr": "suivre"
+     },
+     {
+      "word": "ξεπερνούν",
+      "gr": "ξεπερνώ",
+      "en": "to go beyond, to exceed",
+      "fr": "dépasser"
+     },
+     {
+      "word": "έθιμο",
+      "gr": "έθιμο",
+      "en": "custom",
+      "fr": "la coutume"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Από πού έφερε ο παππούς τη συνταγή;",
+      "choices": [
+       "Από την Κωνσταντινούπολη",
+       "Από τη Σμύρνη",
+       "Από την Κρήτη"
+      ],
+      "quote": "Στη Νέα Ιωνία, τα «Γιούλια» ακολουθούν τη συνταγή ενός παππού, που την έφερε από την Κωνσταντινούπολη.",
+      "quote_en": "In Nea Ionia, \"Ta Gioulia\" follow the recipe of a grandfather who brought it from Constantinople."
+     },
+     {
+      "q": "Από ποιον πίνακα εμπνέεται το χάλκινο φλουρί;",
+      "choices": [
+       "Τον «Νικητή»",
+       "Τον «Ήλιο»",
+       "Τη «Θάλασσα»"
+      ],
+      "quote": "Το χάλκινο φλουρί είναι συλλεκτικό και εμπνέεται από τον πίνακα «Νικητής».",
+      "quote_en": "The bronze coin is a collector's item and is inspired by the painting \"The Winner\"."
+     },
+     {
+      "q": "Από πότε θα βρίσκεται στα μαγαζιά η vegan πίτα;",
+      "choices": [
+       "Από τις 30 Δεκεμβρίου",
+       "Από τις 6 Ιανουαρίου",
+       "Από τις 25 Δεκεμβρίου"
+      ],
+      "quote": "Το Holy Llama ετοίμασε μια vegan γαλλική πίτα, που θα βρίσκεται στα μαγαζιά από τις 30 Δεκεμβρίου.",
+      "quote_en": "Holy Llama has prepared a vegan French cake, which will be in the shops from 30 December."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Στο Χαλάνδρι βάζουν μια καρδιά από σοκολάτα;",
+      "q_en": "In Chalandri, do they put in a chocolate heart?",
+      "answer": "no",
+      "quote": "Το BREAD B.C. στο Χαλάνδρι βάζει, όπως και πέρσι, μια χειροποίητη κεραμική καρδιά.",
+      "quote_en": "BREAD B.C. in Chalandri puts in, as it did last year, a handmade ceramic heart."
+     },
+     {
+      "q": "Η πίτα με τον Άγιο Γεώργιο ζυγίζει ένα κιλό;",
+      "q_en": "Does the cake with Saint George weigh one kilo?",
+      "answer": "yes",
+      "quote": "Η KORA, στο Κολωνάκι και στη Φιλοθέη, πουλάει από τις 28 Δεκεμβρίου μια πίτα ενός κιλού με μπαχαρικά και γλάσο από κάστανο.",
+      "quote_en": "KORA, in Kolonaki and Filothei, has been selling a one-kilo spiced cake with a chestnut glaze since 28 December."
+     },
+     {
+      "q": "Το τιραμισού το βρίσκεις πάντα έτοιμο;",
+      "q_en": "Can you always find the tiramisu ready?",
+      "answer": "no",
+      "quote": "Και το Armando κρύβει το φλουρί σε ένα τιραμισού, που το φτιάχνει μόνο κατά παραγγελία.",
+      "quote_en": "And Armando hides the coin in a tiramisu, which it only makes to order."
+     }
+    ]
+   }
+  }
  }
 ]
