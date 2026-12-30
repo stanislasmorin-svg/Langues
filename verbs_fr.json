@@ -7,6 +7,10 @@
   "fr": "aider",
   "en": "to help"
  },
+ "aimer": {
+  "fr": "aimer",
+  "en": "to love, to like"
+ },
  "aller": {
   "fr": "aller",
   "en": "to go"
@@ -251,6 +255,10 @@
   "fr": "pleuvoir",
   "en": "to rain"
  },
+ "porter": {
+  "fr": "porter",
+  "en": "to wear, to carry"
+ },
  "pouvoir": {
   "fr": "pouvoir",
   "en": "to be able to, can"
@@ -343,6 +351,10 @@
   "fr": "s'occuper",
   "en": "to look after, to take care of"
  },
+ "sauter": {
+  "fr": "sauter",
+  "en": "to jump"
+ },
  "se disputer": {
   "fr": "se disputer",
   "en": "to argue"
@@ -374,6 +386,10 @@
  "sourire": {
   "fr": "sourire",
   "en": "to smile"
+ },
+ "surveiller": {
+  "fr": "surveiller",
+  "en": "to watch over"
  },
  "tomber": {
   "fr": "tomber",
