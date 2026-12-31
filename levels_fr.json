@@ -123,6 +123,10 @@
   "base": "raconter",
   "level": "A1"
  },
+ "a regardé": {
+  "base": "regarder",
+  "level": "A1"
+ },
  "a réparé": {
   "base": "réparer",
   "level": "B1"
@@ -165,6 +169,14 @@
  },
  "ancienne": {
   "base": "ancien",
+  "level": "A1"
+ },
+ "annulent": {
+  "base": "annuler",
+  "level": "B2"
+ },
+ "année": {
+  "base": "année",
   "level": "A1"
  },
  "apportent": {
@@ -387,6 +399,10 @@
   "base": "croire",
   "level": "A1"
  },
+ "célèbre": {
+  "base": "célèbre",
+  "level": "A1"
+ },
  "d'accord": {
   "base": "d'accord",
   "level": "A1"
@@ -396,6 +412,10 @@
   "level": "B1"
  },
  "demande": {
+  "base": "demander",
+  "level": "A1"
+ },
+ "demander": {
   "base": "demander",
   "level": "A1"
  },
@@ -703,6 +723,10 @@
   "base": "mairie",
   "level": "A1"
  },
+ "maison": {
+  "base": "maison",
+  "level": "A1"
+ },
  "maisons": {
   "base": "maison",
   "level": "A1"
@@ -827,6 +851,10 @@
   "base": "aider",
   "level": "A1"
  },
+ "ont dit": {
+  "base": "dire",
+  "level": "A1"
+ },
  "ont fait": {
   "base": "faire",
   "level": "A1"
@@ -849,6 +877,10 @@
  },
  "ont perdu": {
   "base": "perdre",
+  "level": "A1"
+ },
+ "ont refusé": {
+  "base": "refuser",
   "level": "A1"
  },
  "ont répété": {
@@ -945,6 +977,10 @@
  },
  "petits": {
   "base": "petit",
+  "level": "A1"
+ },
+ "peut": {
+  "base": "pouvoir",
   "level": "A1"
  },
  "peuvent": {
@@ -1067,6 +1103,10 @@
   "base": "regarder",
   "level": "A1"
  },
+ "rendez-vous": {
+  "base": "rendez-vous",
+  "level": "A1"
+ },
  "rentre": {
   "base": "rentrer",
   "level": "A1"
@@ -1085,6 +1125,10 @@
  },
  "revient": {
   "base": "revenir",
+  "level": "A1"
+ },
+ "reçoit": {
+  "base": "recevoir",
   "level": "A1"
  },
  "rire": {
@@ -1122,6 +1166,10 @@
  "s'occupe": {
   "base": "s'occuper",
   "level": "C2+"
+ },
+ "sait": {
+  "base": "savoir",
+  "level": "A1"
  },
  "salaires": {
   "base": "salaire",
@@ -1215,6 +1263,10 @@
   "base": "tableau",
   "level": "A1"
  },
+ "tard": {
+  "base": "tard",
+  "level": "A1"
+ },
  "temps": {
   "base": "temps",
   "level": "A1"
@@ -1271,6 +1323,10 @@
   "base": "trouver",
   "level": "A1"
  },
+ "trouvent": {
+  "base": "trouver",
+  "level": "A1"
+ },
  "très vite": {
   "base": "très vite",
   "level": "C2+"
@@ -1278,6 +1334,10 @@
  "tête": {
   "base": "tête",
   "level": "A1"
+ },
+ "utile": {
+  "base": "utile",
+  "level": "A2"
  },
  "utilisaient": {
   "base": "utiliser",
@@ -1403,6 +1463,10 @@
   "base": "préparer",
   "level": "A1"
  },
+ "vont rester": {
+  "base": "rester",
+  "level": "A1"
+ },
  "vont sauter": {
   "base": "sauter",
   "level": "A2"
@@ -1414,6 +1478,10 @@
  "vrai": {
   "base": "vrai",
   "level": "A1"
+ },
+ "vérifie": {
+  "base": "vérifier",
+  "level": "A2"
  },
  "écoles": {
   "base": "école",
