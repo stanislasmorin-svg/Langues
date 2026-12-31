@@ -39901,5 +39901,1156 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Οι υπουργοί δεν θα μιλήσουν στη δίκη",
+  "title_fr": "Les ministres ne témoigneront pas au procès",
+  "title_en": "The ministers will not speak at the trial",
+  "source": {
+   "name": "Ta Nea",
+   "url": "https://www.tanea.gr/2026/12/30/politics/o-mitsotakis-apagoreyei-stous-ypourgous-tou-na-katathesoun-sti-diki-gia-tis-ypoklopes/"
+  },
+  "paragraphs": [
+   "Στην Αθήνα **γίνεται** (is taking place) μια μεγάλη **δίκη** (trial). Είναι η δίκη για τις **υποκλοπές** (wiretaps). Δηλαδή κάποιοι **άκουγαν** (were listening to) **κρυφά** (secretly) τα **τηλέφωνα** (phones) άλλων ανθρώπων. Το **δικαστήριο** (court) **κάλεσε** (called) πολλούς **υπουργούς** (ministers) ως **μάρτυρες** (witnesses). Οι μάρτυρες **λένε** (tell) στους **δικαστές** (judges) τι ξέρουν.",
+   "Την Τετάρτη ο **πρωθυπουργός** (prime minister) Κυριάκος Μητσοτάκης **πήρε** (took) μια **απόφαση** (decision). Κανένας υπουργός δεν **θα πάει** (will go) να **μιλήσει** (to speak) στη δίκη. Όλοι οι υπουργοί **συμφώνησαν** (agreed) μαζί του.",
+   "Γιατί; Η **κυβέρνηση** (government) λέει ότι είναι θέμα **ασφάλειας** (security) για τη **χώρα** (country). Στη δίκη **ακούγονται** (are heard) **μυστικά** (secrets) για την ΕΥΠ. Η ΕΥΠ είναι η **μυστική υπηρεσία** (secret service) της Ελλάδας. Επίσης, κάποια **χαρτιά** (papers) της δίκης **έφτασαν** (reached) σε **ξένους** (foreign) **δημοσιογράφους** (journalists).",
+   "Ένας **νόμος** (law) **δίνει** (gives) αυτό το **δικαίωμα** (right) στον πρωθυπουργό. Ένας τέτοιος νόμος **υπάρχει** (exists) εδώ και περίπου πενήντα χρόνια. Η **αντιπολίτευση** (opposition) όμως **διαφωνεί** (disagrees). Λέει ότι η απόφαση είναι **επικίνδυνη** (dangerous) για τη δημοκρατία. Ο πρωθυπουργός **απαντά** (replies) ότι η αντιπολίτευση κάνει πολιτική με τη δίκη."
+  ],
+  "paragraphs_en": [
+   "A big trial is taking place in Athens. It is the trial about the wiretaps. That means some people were secretly listening to other people's phones. The court called many ministers as witnesses. Witnesses tell the judges what they know.",
+   "On Wednesday, Prime Minister Kyriakos Mitsotakis made a decision. No minister will go to speak at the trial. All the ministers agreed with him.",
+   "Why? The government says it is a matter of security for the country. At the trial, secrets about EYP can be heard. EYP is Greece's secret service. Also, some papers from the trial reached foreign journalists.",
+   "A law gives the prime minister this right. A law like this has existed for about fifty years. But the opposition disagrees. It says the decision is dangerous for democracy. The prime minister replies that the opposition is playing politics with the trial."
+  ],
+  "fr": {
+   "γίνεται": "a lieu",
+   "δίκη": "procès",
+   "υποκλοπές": "écoutes (illégales)",
+   "άκουγαν": "écoutaient",
+   "κρυφά": "en cachette",
+   "τηλέφωνα": "téléphones",
+   "δικαστήριο": "tribunal",
+   "κάλεσε": "a convoqué",
+   "υπουργούς": "ministres",
+   "μάρτυρες": "témoins",
+   "λένε": "disent",
+   "δικαστές": "juges",
+   "πρωθυπουργός": "Premier ministre",
+   "πήρε": "a pris",
+   "απόφαση": "décision",
+   "θα πάει": "ira",
+   "μιλήσει": "parler",
+   "συμφώνησαν": "ont été d'accord",
+   "κυβέρνηση": "gouvernement",
+   "ασφάλειας": "sécurité",
+   "χώρα": "pays",
+   "ακούγονται": "s'entendent, sont entendus",
+   "μυστικά": "secrets",
+   "μυστική υπηρεσία": "service secret",
+   "χαρτιά": "papiers",
+   "έφτασαν": "sont arrivés",
+   "ξένους": "étrangers",
+   "δημοσιογράφους": "journalistes",
+   "νόμος": "loi",
+   "δίνει": "donne",
+   "δικαίωμα": "droit",
+   "υπάρχει": "existe",
+   "αντιπολίτευση": "opposition",
+   "διαφωνεί": "n'est pas d'accord",
+   "επικίνδυνη": "dangereuse",
+   "απαντά": "répond"
+  },
+  "lemma": {
+   "κάλεσε": "καλώ",
+   "λένε": "λέω",
+   "πήρε": "παίρνω",
+   "μιλήσει": "μιλάω",
+   "συμφώνησαν": "συμφωνώ",
+   "έφτασαν": "φτάνω",
+   "δίνει": "δίνω",
+   "διαφωνεί": "διαφωνώ"
+  },
+  "examples": {
+   "δίκη": [
+    [
+     "Η δίκη αρχίζει αύριο το πρωί.",
+     "The trial starts tomorrow morning.",
+     "Le procès commence demain matin."
+    ],
+    [
+     "Είδα τη δίκη στις ειδήσεις.",
+     "I saw the trial on the news.",
+     "J'ai vu le procès aux infos."
+    ]
+   ],
+   "κρυφά": [
+    [
+     "Το παιδί τρώει κρυφά σοκολάτα.",
+     "The child eats chocolate secretly.",
+     "L'enfant mange du chocolat en cachette."
+    ],
+    [
+     "Έφυγε κρυφά από το πάρτι.",
+     "He secretly left the party.",
+     "Il est parti de la fête en douce."
+    ]
+   ],
+   "τηλέφωνα": [
+    [
+     "Τα τηλέφωνα δεν έχουν σήμα εδώ.",
+     "The phones have no signal here.",
+     "Les téléphones n'ont pas de réseau ici."
+    ],
+    [
+     "Κλείστε τα τηλέφωνα στην τάξη.",
+     "Turn off your phones in class.",
+     "Éteignez vos téléphones en classe."
+    ]
+   ],
+   "δικαστήριο": [
+    [
+     "Το δικαστήριο είναι κοντά στο μετρό.",
+     "The court is near the metro.",
+     "Le tribunal est près du métro."
+    ],
+    [
+     "Πήγε στο δικαστήριο με τον δικηγόρο του.",
+     "He went to court with his lawyer.",
+     "Il est allé au tribunal avec son avocat."
+    ]
+   ],
+   "κάλεσε": [
+    [
+     "Ο γιατρός κάλεσε τον επόμενο ασθενή.",
+     "The doctor called the next patient.",
+     "Le médecin a appelé le patient suivant."
+    ],
+    [
+     "Συνήθως καλώ ταξί από την εφαρμογή.",
+     "I usually call a taxi from the app.",
+     "D'habitude, j'appelle un taxi depuis l'application."
+    ]
+   ],
+   "μάρτυρες": [
+    [
+     "Η αστυνομία ψάχνει μάρτυρες.",
+     "The police are looking for witnesses.",
+     "La police cherche des témoins."
+    ],
+    [
+     "Στον πολιτικό γάμο χρειάζονται δύο μάρτυρες.",
+     "A civil wedding needs two witnesses.",
+     "Pour un mariage civil, il faut deux témoins."
+    ]
+   ],
+   "λένε": [
+    [
+     "Οι φίλοι μου λένε ότι έρχονται.",
+     "My friends say they're coming.",
+     "Mes amis disent qu'ils viennent."
+    ],
+    [
+     "Πάντα λέω την αλήθεια.",
+     "I always tell the truth.",
+     "Je dis toujours la vérité."
+    ]
+   ],
+   "πήρε": [
+    [
+     "Η Άννα πήρε το λεωφορείο στις οχτώ.",
+     "Anna took the bus at eight.",
+     "Anna a pris le bus à huit heures."
+    ],
+    [
+     "Κάθε πρωί παίρνω το μετρό.",
+     "I take the metro every morning.",
+     "Je prends le métro tous les matins."
+    ]
+   ],
+   "απόφαση": [
+    [
+     "Αυτή είναι μια δύσκολη απόφαση.",
+     "This is a difficult decision.",
+     "C'est une décision difficile."
+    ],
+    [
+     "Πήραμε την απόφαση να μετακομίσουμε.",
+     "We made the decision to move.",
+     "Nous avons pris la décision de déménager."
+    ]
+   ],
+   "μιλήσει": [
+    [
+     "Θέλει να μιλήσει με τον διευθυντή.",
+     "He wants to speak with the manager.",
+     "Il veut parler au directeur."
+    ],
+    [
+     "Στο σπίτι μιλάω γαλλικά.",
+     "At home I speak French.",
+     "À la maison, je parle français."
+    ]
+   ],
+   "συμφώνησαν": [
+    [
+     "Όλοι συμφώνησαν να φάμε πίτσα.",
+     "Everyone agreed to have pizza.",
+     "Tout le monde était d'accord pour manger une pizza."
+    ],
+    [
+     "Εγώ συμφωνώ μαζί σου.",
+     "I agree with you.",
+     "Je suis d'accord avec toi."
+    ]
+   ],
+   "κυβέρνηση": [
+    [
+     "Η κυβέρνηση ανακοίνωσε νέα μέτρα.",
+     "The government announced new measures.",
+     "Le gouvernement a annoncé de nouvelles mesures."
+    ],
+    [
+     "Η νέα κυβέρνηση ορκίζεται αύριο.",
+     "The new government is sworn in tomorrow.",
+     "Le nouveau gouvernement prête serment demain."
+    ]
+   ],
+   "χώρα": [
+    [
+     "Η Ελλάδα είναι μια όμορφη χώρα.",
+     "Greece is a beautiful country.",
+     "La Grèce est un beau pays."
+    ],
+    [
+     "Σε ποια χώρα γεννήθηκες;",
+     "Which country were you born in?",
+     "Dans quel pays es-tu né ?"
+    ]
+   ],
+   "μυστικά": [
+    [
+     "Δεν έχω μυστικά από σένα.",
+     "I have no secrets from you.",
+     "Je n'ai pas de secrets pour toi."
+    ],
+    [
+     "Τα παιδιά λένε μυστικά στο διάλειμμα.",
+     "The kids tell each other secrets at break.",
+     "Les enfants se racontent des secrets à la récré."
+    ]
+   ],
+   "χαρτιά": [
+    [
+     "Φέρε τα χαρτιά σου στην τράπεζα.",
+     "Bring your papers to the bank.",
+     "Apporte tes papiers à la banque."
+    ],
+    [
+     "Τα χαρτιά είναι πάνω στο γραφείο.",
+     "The papers are on the desk.",
+     "Les papiers sont sur le bureau."
+    ]
+   ],
+   "έφτασαν": [
+    [
+     "Οι φίλοι μας έφτασαν στις εννιά.",
+     "Our friends arrived at nine.",
+     "Nos amis sont arrivés à neuf heures."
+    ],
+    [
+     "Συνήθως φτάνω στη δουλειά στις οχτώ.",
+     "I usually get to work at eight.",
+     "D'habitude, j'arrive au travail à huit heures."
+    ]
+   ],
+   "νόμος": [
+    [
+     "Ο νόμος ισχύει από αύριο.",
+     "The law applies from tomorrow.",
+     "La loi s'applique à partir de demain."
+    ],
+    [
+     "Αυτός ο νόμος είναι πολύ παλιός.",
+     "This law is very old.",
+     "Cette loi est très ancienne."
+    ]
+   ],
+   "δίνει": [
+    [
+     "Η γιαγιά δίνει γλυκά στα παιδιά.",
+     "Grandma gives sweets to the children.",
+     "Mamie donne des bonbons aux enfants."
+    ],
+    [
+     "Σου δίνω το κλειδί μου.",
+     "I'm giving you my key.",
+     "Je te donne ma clé."
+    ]
+   ],
+   "διαφωνεί": [
+    [
+     "Η Ελένη διαφωνεί με τον αδερφό της.",
+     "Eleni disagrees with her brother.",
+     "Eleni n'est pas d'accord avec son frère."
+    ],
+    [
+     "Συγγνώμη, αλλά διαφωνώ μαζί σου.",
+     "Sorry, but I disagree with you.",
+     "Désolé, mais je ne suis pas d'accord avec toi."
+    ]
+   ],
+   "επικίνδυνη": [
+    [
+     "Αυτή η διάβαση είναι επικίνδυνη.",
+     "This crossing is dangerous.",
+     "Ce passage piéton est dangereux."
+    ],
+    [
+     "Η θάλασσα σήμερα είναι επικίνδυνη.",
+     "The sea is dangerous today.",
+     "La mer est dangereuse aujourd'hui."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "συμφώνησαν",
+    "gr": "συμφωνώ",
+    "en": "to agree",
+    "fr": "être d'accord"
+   },
+   {
+    "word": "διαφωνεί",
+    "gr": "διαφωνώ",
+    "en": "to disagree",
+    "fr": "ne pas être d'accord"
+   },
+   {
+    "word": "απόφαση",
+    "gr": "απόφαση",
+    "en": "decision",
+    "fr": "décision"
+   },
+   {
+    "word": "έφτασαν",
+    "gr": "φτάνω",
+    "en": "to arrive",
+    "fr": "arriver"
+   },
+   {
+    "word": "μάρτυρες",
+    "gr": "μάρτυρες",
+    "en": "witnesses",
+    "fr": "témoins"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ποιους κάλεσε το δικαστήριο ως μάρτυρες;",
+    "choices": [
+     "Πολλούς υπουργούς",
+     "Τους μάγειρες",
+     "Τους τουρίστες"
+    ],
+    "quote": "Το δικαστήριο κάλεσε πολλούς υπουργούς ως μάρτυρες.",
+    "quote_en": "The court called many ministers as witnesses."
+   },
+   {
+    "q": "Πότε πήρε την απόφαση ο πρωθυπουργός;",
+    "choices": [
+     "Την Τετάρτη",
+     "Πριν από εκατό χρόνια",
+     "Τον Αύγουστο"
+    ],
+    "quote": "Την Τετάρτη ο πρωθυπουργός Κυριάκος Μητσοτάκης πήρε μια απόφαση.",
+    "quote_en": "On Wednesday, Prime Minister Kyriakos Mitsotakis made a decision."
+   },
+   {
+    "q": "Πόσα χρόνια υπάρχει ένας τέτοιος νόμος;",
+    "choices": [
+     "Περίπου πενήντα",
+     "Δύο μέρες",
+     "Χίλια χρόνια"
+    ],
+    "quote": "Ένας τέτοιος νόμος υπάρχει εδώ και περίπου πενήντα χρόνια.",
+    "quote_en": "A law like this has existed for about fifty years."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Όλοι οι υπουργοί συμφώνησαν με τον πρωθυπουργό;",
+    "q_en": "Did all the ministers agree with the prime minister?",
+    "answer": "yes",
+    "quote": "Όλοι οι υπουργοί συμφώνησαν μαζί του.",
+    "quote_en": "All the ministers agreed with him."
+   },
+   {
+    "q": "Η αντιπολίτευση συμφωνεί με την απόφαση;",
+    "q_en": "Does the opposition agree with the decision?",
+    "answer": "no",
+    "quote": "Η αντιπολίτευση όμως διαφωνεί.",
+    "quote_en": "But the opposition disagrees."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Οι υπουργοί δεν θα πάνε στη δίκη",
+    "title_fr": "Les ministres n'iront pas au procès",
+    "title_en": "The ministers will not go to the trial",
+    "paragraphs": [
+     "Στην Αθήνα έχουμε μια **μεγάλη** (big) **δίκη** (trial). Κάποιοι **άκουγαν** (were listening to) **κρυφά** (secretly) **τηλέφωνα** (phones). Αυτό **λέγεται** (is called) «υποκλοπές». Το **δικαστήριο** (court) **θέλει** (wants) να **ακούσει** (to hear) πολλούς **υπουργούς** (ministers).",
+     "Την **Τετάρτη** (Wednesday) ο **πρωθυπουργός** (prime minister) **λέει** (says) «όχι». Οι υπουργοί δεν **θα πάνε** (will go) στη δίκη. Όλοι **συμφωνούν** (agree) μαζί του.",
+     "**Γιατί** (why); Η **κυβέρνηση** (government) **μιλάει** (talks) για την **ασφάλεια** (safety) της **χώρας** (country). Στη δίκη **ακούμε** (we hear) **μυστικά** (secrets) για την ΕΥΠ. Η ΕΥΠ είναι η μυστική υπηρεσία της Ελλάδας. Και κάποια **χαρτιά** (papers) **πήγαν** (went) σε **ξένους** (foreign) **δημοσιογράφους** (journalists).",
+     "Ένας **παλιός** (old) **νόμος** (law) **επιτρέπει** (allows) αυτή την **απόφαση** (decision). Ο νόμος υπάρχει περίπου πενήντα χρόνια. Η **αντιπολίτευση** (opposition) δεν είναι **χαρούμενη** (happy). Λέει ότι η απόφαση είναι **κακή** (bad). Ο πρωθυπουργός **απαντά** (answers) ότι **κάνουν** (they are doing) **πολιτική** (politics) με τη δίκη. Η δίκη θα συνεχιστεί χωρίς τους υπουργούς."
+    ],
+    "paragraphs_en": [
+     "In Athens we have a big trial. Some people were secretly listening to phones. This is called “wiretapping”. The court wants to hear many ministers.",
+     "On Wednesday, the prime minister says “no”. The ministers will not go to the trial. Everyone agrees with him.",
+     "Why? The government talks about the country's safety. At the trial we hear secrets about EYP. EYP is Greece's secret service. And some papers went to foreign journalists.",
+     "An old law allows this decision. The law has existed for about fifty years. The opposition is not happy. It says the decision is bad. The prime minister answers that they are playing politics with the trial. The trial will go on without the ministers."
+    ],
+    "fr": {
+     "μεγάλη": "grand",
+     "δίκη": "procès",
+     "άκουγαν": "écoutaient",
+     "κρυφά": "en cachette",
+     "τηλέφωνα": "téléphones",
+     "λέγεται": "s'appelle",
+     "δικαστήριο": "tribunal",
+     "θέλει": "veut",
+     "ακούσει": "entendre",
+     "υπουργούς": "ministres",
+     "Τετάρτη": "mercredi",
+     "πρωθυπουργός": "Premier ministre",
+     "λέει": "dit",
+     "θα πάνε": "iront",
+     "συμφωνούν": "sont d'accord",
+     "Γιατί": "pourquoi",
+     "κυβέρνηση": "gouvernement",
+     "μιλάει": "parle",
+     "ασφάλεια": "sécurité",
+     "χώρας": "du pays",
+     "ακούμε": "nous entendons",
+     "μυστικά": "secrets",
+     "χαρτιά": "papiers",
+     "πήγαν": "sont allés",
+     "ξένους": "étrangers",
+     "δημοσιογράφους": "journalistes",
+     "παλιός": "vieux",
+     "νόμος": "loi",
+     "επιτρέπει": "permet",
+     "απόφαση": "décision",
+     "αντιπολίτευση": "opposition",
+     "χαρούμενη": "contente",
+     "κακή": "mauvaise",
+     "απαντά": "répond",
+     "κάνουν": "font",
+     "πολιτική": "politique"
+    },
+    "lemma": {
+     "θέλει": "θέλω",
+     "ακούσει": "ακούω",
+     "λέει": "λέω",
+     "συμφωνούν": "συμφωνώ",
+     "πήγαν": "πηγαίνω",
+     "απαντά": "απαντάω"
+    },
+    "examples": {
+     "δίκη": [
+      [
+       "Η δίκη αρχίζει αύριο το πρωί.",
+       "The trial starts tomorrow morning.",
+       "Le procès commence demain matin."
+      ],
+      [
+       "Είδα τη δίκη στις ειδήσεις.",
+       "I saw the trial on the news.",
+       "J'ai vu le procès aux infos."
+      ]
+     ],
+     "κρυφά": [
+      [
+       "Το παιδί τρώει κρυφά σοκολάτα.",
+       "The child eats chocolate secretly.",
+       "L'enfant mange du chocolat en cachette."
+      ],
+      [
+       "Έφυγε κρυφά από το πάρτι.",
+       "He secretly left the party.",
+       "Il est parti de la fête en douce."
+      ]
+     ],
+     "τηλέφωνα": [
+      [
+       "Τα τηλέφωνα δεν έχουν σήμα εδώ.",
+       "The phones have no signal here.",
+       "Les téléphones n'ont pas de réseau ici."
+      ],
+      [
+       "Κλείστε τα τηλέφωνα στην τάξη.",
+       "Turn off your phones in class.",
+       "Éteignez vos téléphones en classe."
+      ]
+     ],
+     "δικαστήριο": [
+      [
+       "Το δικαστήριο είναι κοντά στο μετρό.",
+       "The court is near the metro.",
+       "Le tribunal est près du métro."
+      ],
+      [
+       "Πήγε στο δικαστήριο με τον δικηγόρο του.",
+       "He went to court with his lawyer.",
+       "Il est allé au tribunal avec son avocat."
+      ]
+     ],
+     "θέλει": [
+      [
+       "Η Άννα θέλει έναν καφέ.",
+       "Anna wants a coffee.",
+       "Anna veut un café."
+      ],
+      [
+       "Εγώ θέλω ένα νερό, παρακαλώ.",
+       "I'd like a water, please.",
+       "Je voudrais une eau, s'il vous plaît."
+      ]
+     ],
+     "ακούσει": [
+      [
+       "Δεν μπορεί να ακούσει τη μουσική.",
+       "He can't hear the music.",
+       "Il n'arrive pas à entendre la musique."
+      ],
+      [
+       "Στο αυτοκίνητο ακούω ραδιόφωνο.",
+       "I listen to the radio in the car.",
+       "J'écoute la radio dans la voiture."
+      ]
+     ],
+     "λέει": [
+      [
+       "Η μαμά λέει ότι βρέχει.",
+       "Mum says it's raining.",
+       "Maman dit qu'il pleut."
+      ],
+      [
+       "Πάντα λέω την αλήθεια.",
+       "I always tell the truth.",
+       "Je dis toujours la vérité."
+      ]
+     ],
+     "συμφωνούν": [
+      [
+       "Οι γονείς μου συμφωνούν μαζί μου.",
+       "My parents agree with me.",
+       "Mes parents sont d'accord avec moi."
+      ],
+      [
+       "Εγώ συμφωνώ μαζί σου.",
+       "I agree with you.",
+       "Je suis d'accord avec toi."
+      ]
+     ],
+     "κυβέρνηση": [
+      [
+       "Η κυβέρνηση ανακοίνωσε νέα μέτρα.",
+       "The government announced new measures.",
+       "Le gouvernement a annoncé de nouvelles mesures."
+      ],
+      [
+       "Η νέα κυβέρνηση ορκίζεται αύριο.",
+       "The new government is sworn in tomorrow.",
+       "Le nouveau gouvernement prête serment demain."
+      ]
+     ],
+     "χώρας": [
+      [
+       "Η πρωτεύουσα της χώρας είναι η Αθήνα.",
+       "The country's capital is Athens.",
+       "La capitale du pays est Athènes."
+      ],
+      [
+       "Ζει στα βόρεια της χώρας.",
+       "He lives in the north of the country.",
+       "Il vit dans le nord du pays."
+      ]
+     ],
+     "μυστικά": [
+      [
+       "Δεν έχω μυστικά από σένα.",
+       "I have no secrets from you.",
+       "Je n'ai pas de secrets pour toi."
+      ],
+      [
+       "Τα παιδιά λένε μυστικά στο διάλειμμα.",
+       "The kids tell each other secrets at break.",
+       "Les enfants se racontent des secrets à la récré."
+      ]
+     ],
+     "χαρτιά": [
+      [
+       "Φέρε τα χαρτιά σου στην τράπεζα.",
+       "Bring your papers to the bank.",
+       "Apporte tes papiers à la banque."
+      ],
+      [
+       "Τα χαρτιά είναι πάνω στο γραφείο.",
+       "The papers are on the desk.",
+       "Les papiers sont sur le bureau."
+      ]
+     ],
+     "πήγαν": [
+      [
+       "Τα παιδιά πήγαν στο σχολείο.",
+       "The children went to school.",
+       "Les enfants sont allés à l'école."
+      ],
+      [
+       "Κάθε μέρα πηγαίνω στη δουλειά με τα πόδια.",
+       "Every day I walk to work.",
+       "Tous les jours, je vais au travail à pied."
+      ]
+     ],
+     "ξένους": [
+      [
+       "Η Πλάκα έχει πολλούς ξένους τουρίστες.",
+       "Plaka has lots of foreign tourists.",
+       "La Plaka a beaucoup de touristes étrangers."
+      ],
+      [
+       "Μιλάμε αγγλικά με τους ξένους φίλους μας.",
+       "We speak English with our foreign friends.",
+       "On parle anglais avec nos amis étrangers."
+      ]
+     ],
+     "νόμος": [
+      [
+       "Ο νόμος ισχύει από αύριο.",
+       "The law applies from tomorrow.",
+       "La loi s'applique à partir de demain."
+      ],
+      [
+       "Αυτός ο νόμος είναι πολύ παλιός.",
+       "This law is very old.",
+       "Cette loi est très ancienne."
+      ]
+     ],
+     "απόφαση": [
+      [
+       "Αυτή είναι μια δύσκολη απόφαση.",
+       "This is a difficult decision.",
+       "C'est une décision difficile."
+      ],
+      [
+       "Πήραμε την απόφαση να μετακομίσουμε.",
+       "We made the decision to move.",
+       "Nous avons pris la décision de déménager."
+      ]
+     ],
+     "χαρούμενη": [
+      [
+       "Η Σοφία είναι πολύ χαρούμενη σήμερα.",
+       "Sofia is very happy today.",
+       "Sofia est très contente aujourd'hui."
+      ],
+      [
+       "Η γάτα μου είναι χαρούμενη στον ήλιο.",
+       "My cat is happy in the sun.",
+       "Ma chatte est contente au soleil."
+      ]
+     ],
+     "κακή": [
+      [
+       "Είχα μια κακή μέρα στη δουλειά.",
+       "I had a bad day at work.",
+       "J'ai eu une mauvaise journée au travail."
+      ],
+      [
+       "Αυτή η ταινία είναι κακή.",
+       "This film is bad.",
+       "Ce film est mauvais."
+      ]
+     ],
+     "απαντά": [
+      [
+       "Ο Γιώργος δεν απαντά στο τηλέφωνο.",
+       "Giorgos isn't answering the phone.",
+       "Giorgos ne répond pas au téléphone."
+      ],
+      [
+       "Το βράδυ απαντάω στα μηνύματα.",
+       "In the evening I answer messages.",
+       "Je réponds aux messages le soir."
+      ]
+     ],
+     "παλιός": [
+      [
+       "Αυτός είναι ένας παλιός φίλος μου.",
+       "He is an old friend of mine.",
+       "C'est un vieil ami à moi."
+      ],
+      [
+       "Ο παλιός μου υπολογιστής είναι αργός.",
+       "My old computer is slow.",
+       "Mon vieil ordinateur est lent."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "θέλει",
+      "gr": "θέλω",
+      "en": "to want",
+      "fr": "vouloir"
+     },
+     {
+      "word": "απαντά",
+      "gr": "απαντάω",
+      "en": "to answer",
+      "fr": "répondre"
+     },
+     {
+      "word": "πήγαν",
+      "gr": "πηγαίνω",
+      "en": "to go",
+      "fr": "aller"
+     },
+     {
+      "word": "χαρούμενη",
+      "gr": "χαρούμενη",
+      "en": "happy",
+      "fr": "contente"
+     },
+     {
+      "word": "απόφαση",
+      "gr": "απόφαση",
+      "en": "decision",
+      "fr": "décision"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι άκουγαν κρυφά κάποιοι;",
+      "choices": [
+       "Τηλέφωνα",
+       "Τραγούδια στη θάλασσα",
+       "Τα πουλιά"
+      ],
+      "quote": "Κάποιοι άκουγαν κρυφά τηλέφωνα.",
+      "quote_en": "Some people were secretly listening to phones."
+     },
+     {
+      "q": "Πότε λέει «όχι» ο πρωθυπουργός;",
+      "choices": [
+       "Την Τετάρτη",
+       "Το 1821",
+       "Στις διακοπές του καλοκαιριού"
+      ],
+      "quote": "Την Τετάρτη ο πρωθυπουργός λέει «όχι».",
+      "quote_en": "On Wednesday, the prime minister says “no”."
+     },
+     {
+      "q": "Πού πήγαν κάποια χαρτιά;",
+      "choices": [
+       "Σε ξένους δημοσιογράφους",
+       "Στο φεγγάρι",
+       "Σε έναν φούρνο"
+      ],
+      "quote": "Και κάποια χαρτιά πήγαν σε ξένους δημοσιογράφους.",
+      "quote_en": "And some papers went to foreign journalists."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Οι υπουργοί θα πάνε στη δίκη;",
+      "q_en": "Will the ministers go to the trial?",
+      "answer": "no",
+      "quote": "Οι υπουργοί δεν θα πάνε στη δίκη.",
+      "quote_en": "The ministers will not go to the trial."
+     }
+    ]
+   },
+   "3": {
+    "title": "Υποκλοπές: «όχι» στις καταθέσεις των υπουργών",
+    "title_fr": "Écoutes : « non » aux témoignages des ministres",
+    "title_en": "Wiretapping: a “no” to ministers' testimony",
+    "paragraphs": [
+     "Η δίκη για τις υποκλοπές **συνεχίζεται** (continues) σε δεύτερο **βαθμό** (instance) στην Αθήνα. Οι **κατηγορίες** (charges) αφορούν το **απόρρητο** (privacy) των τηλεφώνων και τα προσωπικά **δεδομένα** (data). Πολλά **μέλη** (members) της κυβέρνησης είχαν **κληθεί** (been summoned) ως **μάρτυρες** (witnesses).",
+     "Στις 30 Δεκεμβρίου ο πρωθυπουργός **ανακοίνωσε** (announced) μια **σημαντική** (important) απόφαση. Κανένας υπουργός δεν θα πάρει **άδεια** (permission) να **καταθέσει** (to testify). Το υπουργικό συμβούλιο τη **στήριξε** (supported) **ομόφωνα** (unanimously).",
+     "Η κυβέρνηση λέει ότι η δίκη **αγγίζει** (touches on) την **εθνική ασφάλεια** (national security). Στις καταθέσεις **ακούγονται** (are heard) πράγματα για τη **λειτουργία** (functioning) της ΕΥΠ. **Επιπλέον** (moreover), μέρος της **δικογραφίας** (case file) έφτασε, όπως αναφέρεται, σε **ξένα** (foreign) μέσα ενημέρωσης.",
+     "Ήδη από το 1976 ο νόμος έχει έναν **κανόνα** (rule). Ένας υπουργός που **καλείται** (is called) ως μάρτυρας για την ασφάλεια **ζητά** (asks for) άδεια. Αν δεν την πάρει, δεν είναι **υποχρεωμένος** (obliged) να καταθέσει. Σήμερα **ισχύει** (is in force) ένας νόμος του 2019.",
+     "Το ΠΑΣΟΚ μιλά για **θεσμική εκτροπή** (institutional deviation). Ο Αντώνης Σαμαράς βλέπει μια επικίνδυνη **ρήξη** (break) με τους **θεσμούς** (institutions). Ο Μητσοτάκης **κατηγορεί** (accuses) την αντιπολίτευση ότι **πολιτικοποιεί** (politicizes) τη **δικαιοσύνη** (justice). Η δίκη θα συνεχιστεί χωρίς τις καταθέσεις των υπουργών."
+    ],
+    "paragraphs_en": [
+     "The wiretapping trial is continuing at second instance in Athens. The charges concern the privacy of phone calls and personal data. Many members of the government had been summoned as witnesses.",
+     "On 30 December, the prime minister announced an important decision. No minister will get permission to testify. The cabinet supported it unanimously.",
+     "The government says the trial touches on national security. In the testimony, things are heard about how EYP works. Moreover, part of the case file reportedly reached foreign media.",
+     "Since 1976, the law has had a rule. A minister who is called as a witness on security matters asks for permission. If he does not get it, he is not obliged to testify. Today a 2019 law is in force.",
+     "PASOK speaks of an institutional deviation. Antonis Samaras sees a dangerous break with the institutions. Mitsotakis accuses the opposition of politicizing justice. The trial will continue without the ministers' testimony."
+    ],
+    "fr": {
+     "συνεχίζεται": "continue",
+     "βαθμό": "instance (degré)",
+     "κατηγορίες": "accusations, chefs d'accusation",
+     "απόρρητο": "secret, confidentialité",
+     "δεδομένα": "données",
+     "μέλη": "membres",
+     "κληθεί": "été convoqués",
+     "μάρτυρες": "témoins",
+     "ανακοίνωσε": "a annoncé",
+     "σημαντική": "importante",
+     "άδεια": "autorisation",
+     "καταθέσει": "témoigner",
+     "στήριξε": "a soutenu",
+     "ομόφωνα": "à l'unanimité",
+     "αγγίζει": "touche à",
+     "εθνική ασφάλεια": "sécurité nationale",
+     "ακούγονται": "s'entendent, sont entendues",
+     "λειτουργία": "fonctionnement",
+     "Επιπλέον": "de plus",
+     "δικογραφίας": "du dossier judiciaire",
+     "ξένα": "étrangers",
+     "κανόνα": "règle",
+     "καλείται": "est appelé",
+     "ζητά": "demande",
+     "υποχρεωμένος": "obligé",
+     "ισχύει": "est en vigueur",
+     "θεσμική εκτροπή": "dérive institutionnelle",
+     "ρήξη": "rupture",
+     "θεσμούς": "institutions",
+     "κατηγορεί": "accuse",
+     "πολιτικοποιεί": "politise",
+     "δικαιοσύνη": "justice"
+    },
+    "lemma": {
+     "ανακοίνωσε": "ανακοινώνω",
+     "καταθέσει": "καταθέτω",
+     "στήριξε": "στηρίζω",
+     "αγγίζει": "αγγίζω",
+     "ζητά": "ζητάω",
+     "ακούγονται": "ακούγομαι",
+     "κατηγορεί": "κατηγορώ"
+    },
+    "examples": {
+     "κατηγορίες": [
+      [
+       "Ο δικηγόρος λέει ότι οι κατηγορίες είναι ψεύτικες.",
+       "The lawyer says the charges are false.",
+       "L'avocat dit que les accusations sont fausses."
+      ],
+      [
+       "Ο πολιτικός αρνείται όλες τις κατηγορίες.",
+       "The politician denies all the charges.",
+       "Le politicien nie toutes les accusations."
+      ]
+     ],
+     "δεδομένα": [
+      [
+       "Το κινητό μου δεν έχει δεδομένα.",
+       "My phone has no data left.",
+       "Mon portable n'a plus de données."
+      ],
+      [
+       "Προστατέψτε τα προσωπικά σας δεδομένα.",
+       "Protect your personal data.",
+       "Protégez vos données personnelles."
+      ]
+     ],
+     "μέλη": [
+      [
+       "Η οικογένειά μας έχει πέντε μέλη.",
+       "Our family has five members.",
+       "Notre famille compte cinq membres."
+      ],
+      [
+       "Τα μέλη του συλλόγου μαζεύονται κάθε Πέμπτη.",
+       "The club members meet every Thursday.",
+       "Les membres de l'association se réunissent chaque jeudi."
+      ]
+     ],
+     "μάρτυρες": [
+      [
+       "Η αστυνομία ψάχνει μάρτυρες.",
+       "The police are looking for witnesses.",
+       "La police cherche des témoins."
+      ],
+      [
+       "Στον πολιτικό γάμο χρειάζονται δύο μάρτυρες.",
+       "A civil wedding needs two witnesses.",
+       "Pour un mariage civil, il faut deux témoins."
+      ]
+     ],
+     "ανακοίνωσε": [
+      [
+       "Η εταιρεία ανακοίνωσε νέες τιμές.",
+       "The company announced new prices.",
+       "L'entreprise a annoncé de nouveaux prix."
+      ],
+      [
+       "Με χαρά ανακοινώνω τον γάμο μου!",
+       "I'm happy to announce my wedding!",
+       "J'ai le plaisir d'annoncer mon mariage !"
+      ]
+     ],
+     "σημαντική": [
+      [
+       "Αύριο έχω μια σημαντική συνάντηση.",
+       "Tomorrow I have an important meeting.",
+       "Demain, j'ai une réunion importante."
+      ],
+      [
+       "Η υγεία είναι πολύ σημαντική.",
+       "Health is very important.",
+       "La santé est très importante."
+      ]
+     ],
+     "άδεια": [
+      [
+       "Ζήτησα άδεια από τον διευθυντή.",
+       "I asked the manager for permission.",
+       "J'ai demandé la permission au directeur."
+      ],
+      [
+       "Χρειάζεσαι άδεια για να παρκάρεις εδώ.",
+       "You need a permit to park here.",
+       "Il te faut une autorisation pour te garer ici."
+      ]
+     ],
+     "καταθέσει": [
+      [
+       "Ο μάρτυρας θα καταθέσει αύριο.",
+       "The witness will testify tomorrow.",
+       "Le témoin témoignera demain."
+      ],
+      [
+       "Ως μάρτυρας, καταθέτω ό,τι είδα.",
+       "As a witness, I testify to what I saw.",
+       "En tant que témoin, je raconte ce que j'ai vu."
+      ]
+     ],
+     "στήριξε": [
+      [
+       "Η οικογένεια με στήριξε πολύ.",
+       "My family supported me a lot.",
+       "Ma famille m'a beaucoup soutenu."
+      ],
+      [
+       "Πάντα στηρίζω τους φίλους μου.",
+       "I always support my friends.",
+       "Je soutiens toujours mes amis."
+      ]
+     ],
+     "αγγίζει": [
+      [
+       "Το μωρό αγγίζει τα πάντα.",
+       "The baby touches everything.",
+       "Le bébé touche à tout."
+      ],
+      [
+       "Δεν αγγίζω ποτέ τα ζώα στον δρόμο.",
+       "I never touch animals in the street.",
+       "Je ne touche jamais les animaux dans la rue."
+      ]
+     ],
+     "Επιπλέον": [
+      [
+       "Επιπλέον, το ξενοδοχείο έχει πισίνα.",
+       "Moreover, the hotel has a pool.",
+       "De plus, l'hôtel a une piscine."
+      ],
+      [
+       "Επιπλέον, το εισιτήριο είναι φτηνό.",
+       "Moreover, the ticket is cheap.",
+       "De plus, le billet n'est pas cher."
+      ]
+     ],
+     "λειτουργία": [
+      [
+       "Το μετρό ξεκινά τη λειτουργία του στις πέντε.",
+       "The metro starts running at five.",
+       "Le métro commence à circuler à cinq heures."
+      ],
+      [
+       "Η λειτουργία της πισίνας σταματά τον χειμώνα.",
+       "The pool closes for the winter.",
+       "La piscine ferme pendant l'hiver."
+      ]
+     ],
+     "κανόνα": [
+      [
+       "Το σχολείο έχει έναν νέο κανόνα.",
+       "The school has a new rule.",
+       "L'école a une nouvelle règle."
+      ],
+      [
+       "Πρέπει να σεβόμαστε κάθε κανόνα.",
+       "We must respect every rule.",
+       "Nous devons respecter chaque règle."
+      ]
+     ],
+     "ζητά": [
+      [
+       "Ο πελάτης ζητά τον λογαριασμό.",
+       "The customer asks for the bill.",
+       "Le client demande l'addition."
+      ],
+      [
+       "Πάντα ζητάω καφέ χωρίς ζάχαρη.",
+       "I always ask for coffee without sugar.",
+       "Je demande toujours un café sans sucre."
+      ]
+     ],
+     "υποχρεωμένος": [
+      [
+       "Δεν είσαι υποχρεωμένος να έρθεις.",
+       "You don't have to come.",
+       "Tu n'es pas obligé de venir."
+      ],
+      [
+       "Είμαι υποχρεωμένος να δουλέψω το Σάββατο.",
+       "I have to work on Saturday.",
+       "Je suis obligé de travailler samedi."
+      ]
+     ],
+     "ακούγονται": [
+      [
+       "Από εδώ ακούγονται τα κύματα.",
+       "From here you can hear the waves.",
+       "D'ici, on entend les vagues."
+      ],
+      [
+       "Δεν ξέρω αν ακούγομαι καλά.",
+       "I don't know if you can hear me well.",
+       "Je ne sais pas si on m'entend bien."
+      ]
+     ],
+     "κατηγορεί": [
+      [
+       "Η μητέρα κατηγορεί τον γάτο για τη φασαρία.",
+       "Mum blames the cat for the noise.",
+       "Maman accuse le chat pour le bruit."
+      ],
+      [
+       "Δεν κατηγορώ κανέναν για το λάθος.",
+       "I don't blame anyone for the mistake.",
+       "Je n'accuse personne pour l'erreur."
+      ]
+     ],
+     "δικαιοσύνη": [
+      [
+       "Οι πολίτες θέλουν δικαιοσύνη.",
+       "Citizens want justice.",
+       "Les citoyens veulent la justice."
+      ],
+      [
+       "Η δικαιοσύνη πρέπει να είναι ανεξάρτητη.",
+       "Justice must be independent.",
+       "La justice doit être indépendante."
+      ]
+     ],
+     "ομόφωνα": [
+      [
+       "Η τάξη ψήφισε ομόφωνα για την εκδρομή.",
+       "The class voted unanimously for the trip.",
+       "La classe a voté à l'unanimité pour la sortie."
+      ],
+      [
+       "Οι γείτονες αποφάσισαν ομόφωνα να βάψουν την είσοδο.",
+       "The neighbours unanimously decided to paint the entrance.",
+       "Les voisins ont décidé à l'unanimité de repeindre l'entrée."
+      ]
+     ],
+     "ξένα": [
+      [
+       "Στο περίπτερο πουλάνε ξένα περιοδικά.",
+       "The kiosk sells foreign magazines.",
+       "Le kiosque vend des magazines étrangers."
+      ],
+      [
+       "Μου αρέσουν τα ξένα φαγητά.",
+       "I like foreign food.",
+       "J'aime la cuisine étrangère."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "καταθέσει",
+      "gr": "καταθέτω",
+      "en": "to testify",
+      "fr": "témoigner"
+     },
+     {
+      "word": "στήριξε",
+      "gr": "στηρίζω",
+      "en": "to support",
+      "fr": "soutenir"
+     },
+     {
+      "word": "υποχρεωμένος",
+      "gr": "υποχρεωμένος",
+      "en": "obliged",
+      "fr": "obligé"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Τι αφορούν οι κατηγορίες;",
+      "choices": [
+       "Το απόρρητο και τα δεδομένα",
+       "Τα χρήματα της ΕΥΠ",
+       "Τις εκλογές του 2019"
+      ],
+      "quote": "Οι κατηγορίες αφορούν το απόρρητο των τηλεφώνων και τα προσωπικά δεδομένα.",
+      "quote_en": "The charges concern the privacy of phone calls and personal data."
+     },
+     {
+      "q": "Πώς στήριξε το υπουργικό συμβούλιο την απόφαση;",
+      "choices": [
+       "Ομόφωνα",
+       "Με μικρή πλειοψηφία",
+       "Με μυστική ψηφοφορία"
+      ],
+      "quote": "Το υπουργικό συμβούλιο τη στήριξε ομόφωνα.",
+      "quote_en": "The cabinet supported it unanimously."
+     },
+     {
+      "q": "Από πότε υπάρχει αυτός ο κανόνας;",
+      "choices": [
+       "Από το 1976",
+       "Από το 2019",
+       "Από το 2005"
+      ],
+      "quote": "Ήδη από το 1976 ο νόμος έχει έναν κανόνα.",
+      "quote_en": "Since 1976, the law has had a rule."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Η δίκη γίνεται στην Αθήνα;",
+      "q_en": "Is the trial taking place in Athens?",
+      "answer": "yes",
+      "quote": "Η δίκη για τις υποκλοπές συνεχίζεται σε δεύτερο βαθμό στην Αθήνα.",
+      "quote_en": "The wiretapping trial is continuing at second instance in Athens."
+     },
+     {
+      "q": "Ισχύει σήμερα ο νόμος του 1976;",
+      "q_en": "Is the 1976 law in force today?",
+      "answer": "no",
+      "quote": "Σήμερα ισχύει ένας νόμος του 2019.",
+      "quote_en": "Today a 2019 law is in force."
+     },
+     {
+      "q": "Το ΠΑΣΟΚ μιλά για θεσμική εκτροπή;",
+      "q_en": "Does PASOK speak of an institutional deviation?",
+      "answer": "yes",
+      "quote": "Το ΠΑΣΟΚ μιλά για θεσμική εκτροπή.",
+      "quote_en": "PASOK speaks of an institutional deviation."
+     }
+    ]
+   }
+  }
  }
 ]

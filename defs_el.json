@@ -79,6 +79,11 @@
   "def": "Κάτι που δεν είναι κλειστό· μπορούμε να μπούμε.",
   "en": "Something that is not closed; we can go in."
  },
+ "απόφαση": {
+  "t": "n",
+  "def": "Αυτό που διαλέγεις να κάνεις μετά από σκέψη.",
+  "en": "What you choose to do after thinking."
+ },
  "αρρωσταίνω": {
   "t": "v",
   "def": "Αρχίζω να μην είμαι καλά στην υγεία μου.",
@@ -179,6 +184,11 @@
   "def": "Το σημείο όπου συναντιούνται δύο δρόμοι ή δύο τοίχοι.",
   "en": "The point where two streets or two walls meet."
  },
+ "δίκη": {
+  "t": "n",
+  "def": "Η διαδικασία όπου κρίνουν αν κάποιος είναι ένοχος.",
+  "en": "The process in which they decide whether someone is guilty."
+ },
  "δίνω": {
   "t": "v",
   "def": "Βάζω κάτι στα χέρια ενός άλλου ανθρώπου.",
@@ -214,10 +224,20 @@
   "def": "Κάτι που δεν είναι ίδιο με κάτι άλλο.",
   "en": "Something that is not the same as something else."
  },
+ "διαφωνώ": {
+  "t": "v",
+  "def": "Έχω άλλη γνώμη από κάποιον άλλο.",
+  "en": "I have a different opinion from someone else."
+ },
  "διδάσκω": {
   "t": "v",
   "def": "Δείχνω σε άλλους, συνήθως σε μαθητές, πώς γίνεται κάτι.",
   "en": "I show others, usually pupils, how something is done."
+ },
+ "δικαστήριο": {
+  "t": "n",
+  "def": "Το κτίριο όπου κρίνονται οι υποθέσεις με βάση τον νόμο.",
+  "en": "The building where cases are judged according to the law."
  },
  "δοκιμάζω": {
   "t": "v",
@@ -273,6 +293,11 @@
   "t": "n",
   "def": "Η μέρα που οι πολίτες ψηφίζουν για τη Βουλή ή τον δήμο.",
   "en": "The day when citizens vote for parliament or the town council."
+ },
+ "επικίνδυνος": {
+  "t": "a",
+  "def": "Κάτι που μπορεί να σου κάνει κακό.",
+  "en": "Something that can harm you."
  },
  "επισκέπτης": {
   "t": "n",
@@ -439,6 +464,11 @@
   "def": "Μέρος στη θάλασσα όπου σταματούν τα πλοία.",
   "en": "A place by the sea where ships stop."
  },
+ "μάρτυρας": {
+  "t": "n",
+  "def": "Άνθρωπος που είδε κάτι και το λέει στο δικαστήριο.",
+  "en": "A person who saw something and tells it in court."
+ },
  "μάσκα": {
   "t": "n",
   "def": "Κάλυμμα για τη μύτη και το στόμα.",
@@ -543,6 +573,11 @@
   "t": "v",
   "def": "Το κάνω με τη μύτη μου.",
   "en": "I do it with my nose."
+ },
+ "μυστικό": {
+  "t": "n",
+  "def": "Κάτι που ξέρεις και δεν το λες σε άλλους.",
+  "en": "Something you know and don't tell others."
  },
  "νέος": {
   "t": "a",
@@ -888,6 +923,11 @@
   "t": "n",
   "def": "Το μέρος του σώματος με τα πέντε δάχτυλα.",
   "en": "The part of the body with the five fingers."
+ },
+ "χαρτί": {
+  "t": "n",
+  "def": "Λεπτό λευκό φύλλο όπου γράφουμε ή τυπώνουμε.",
+  "en": "A thin white sheet we write or print on."
  },
  "χρήμα": {
   "t": "n",

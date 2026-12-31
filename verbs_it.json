@@ -59,6 +59,10 @@
   "fr": "arriver",
   "en": "to arrive"
  },
+ "ascoltare": {
+  "fr": "écouter",
+  "en": "to listen"
+ },
  "assaggiare": {
   "fr": "goûter",
   "en": "to taste"
@@ -134,6 +138,10 @@
  "comprare": {
   "fr": "acheter",
   "en": "to buy"
+ },
+ "condannare": {
+  "fr": "condamner",
+  "en": "to condemn"
  },
  "confermare": {
   "fr": "confirmer",
@@ -242,6 +250,10 @@
  "fare": {
   "fr": "faire",
   "en": "to do, to make"
+ },
+ "fermare": {
+  "fr": "arrêter",
+  "en": "to stop"
  },
  "fermarsi": {
   "fr": "s'arrêter",
@@ -499,6 +511,10 @@
   "fr": "raconter",
   "en": "to tell"
  },
+ "registrare": {
+  "fr": "enregistrer",
+  "en": "to record"
+ },
  "respirare": {
   "fr": "respirer",
   "en": "to breathe"
@@ -611,6 +627,10 @@
   "fr": "s'asseoir",
   "en": "to sit down"
  },
+ "segnalare": {
+  "fr": "signaler",
+  "en": "to report"
+ },
  "segnare": {
   "fr": "marquer",
   "en": "to score"
@@ -654,6 +674,10 @@
  "soffrire": {
   "fr": "souffrir",
   "en": "to suffer"
+ },
+ "sospendere": {
+  "fr": "suspendre",
+  "en": "to suspend"
  },
  "sostenere": {
   "fr": "soutenir",
@@ -770,6 +794,10 @@
  "vincere": {
   "fr": "gagner",
   "en": "to win"
+ },
+ "violare": {
+  "fr": "enfreindre",
+  "en": "to break, to violate"
  },
  "visitare": {
   "fr": "visiter",

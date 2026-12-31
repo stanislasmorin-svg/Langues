@@ -25007,5 +25007,1159 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "La studentessa torna in classe",
+  "title_fr": "L'élève retourne en classe",
+  "title_en": "The student goes back to class",
+  "source": {
+   "name": "Open",
+   "url": "https://www.open.online/2026/12/30/san-severo-stop-sospensione-studentessa-registrazione-prof-vs-governo-meloni/"
+  },
+  "paragraphs": [
+   "A San Severo, in Puglia, c'è un **liceo** (high school). Lì **studia** (studies) una **ragazza** (girl) di 15 anni. A novembre una **supplente** (substitute teacher) **ha criticato** (criticized) il **governo** (government) di Giorgia Meloni in **classe** (class). La ragazza **ha registrato** (recorded) la **lezione** (lesson) con il **telefono** (phone), di **nascosto** (secretly). A dicembre l'audio **è arrivato** (arrived) sui **social** (social media).",
+   "La scuola ha **punito** (punished) la ragazza. Per le **regole** (rules) della scuola, in classe non si **usa** (one uses) il telefono. La **punizione** (punishment): cinque **giorni** (days) di **sospensione** (suspension), cioè cinque giorni senza scuola.",
+   "I **genitori** (parents) hanno fatto **ricorso** (appeal). Ora la **preside** (headteacher) **ha fermato** (stopped) la punizione, ma solo **per ora** (for now). La ragazza può **tornare** (go back) in classe. Dopo le **vacanze** (holidays) di Natale, la scuola **deciderà** (will decide).",
+   "Il caso fa **discutere** (debate) tutta l'Italia. Matteo Salvini e Fratelli d'Italia **difendono** (defend) la ragazza. Il **ministro** (minister) Giuseppe Valditara **dice** (says) che il telefono in classe resta **vietato** (forbidden). Ma secondo lui gli studenti hanno il **diritto** (right) di **segnalare** (to report) i professori che fanno politica. I **sindacati** (unions) della scuola invece **criticano** (criticize) il comportamento della ragazza."
+  ],
+  "paragraphs_en": [
+   "In San Severo, in Puglia, there is a high school. A 15-year-old girl studies there. In November, a substitute teacher criticized Giorgia Meloni's government in class. The girl recorded the lesson on her phone, secretly. In December, the audio reached social media.",
+   "The school punished the girl. Under the school rules, phones are not used in class. The punishment: five days of suspension, that is, five days without school.",
+   "Her parents appealed. Now the headteacher has stopped the punishment, but only for now. The girl can go back to class. After the Christmas holidays, the school will decide.",
+   "The case is being debated all over Italy. Matteo Salvini and Brothers of Italy defend the girl. Education Minister Giuseppe Valditara says phones remain forbidden in class. But according to him, students have the right to report teachers who do politics. The school unions, on the other hand, criticize the girl's behaviour."
+  ],
+  "fr": {
+   "liceo": "lycée",
+   "studia": "étudie",
+   "ragazza": "fille, jeune fille",
+   "supplente": "remplaçante",
+   "ha criticato": "a critiqué",
+   "governo": "gouvernement",
+   "classe": "classe",
+   "ha registrato": "a enregistré",
+   "lezione": "cours, leçon",
+   "telefono": "téléphone",
+   "nascosto": "caché (di nascosto : en cachette)",
+   "è arrivato": "est arrivé",
+   "social": "réseaux sociaux",
+   "punito": "puni",
+   "regole": "règles",
+   "usa": "utilise (on utilise)",
+   "punizione": "punition",
+   "giorni": "jours",
+   "sospensione": "exclusion temporaire",
+   "genitori": "parents",
+   "ricorso": "recours",
+   "preside": "proviseure",
+   "ha fermato": "a arrêté",
+   "per ora": "pour l'instant",
+   "tornare": "retourner",
+   "vacanze": "vacances",
+   "deciderà": "décidera",
+   "discutere": "discuter, débattre",
+   "difendono": "défendent",
+   "ministro": "ministre",
+   "dice": "dit",
+   "vietato": "interdit",
+   "diritto": "droit",
+   "segnalare": "signaler",
+   "sindacati": "syndicats",
+   "criticano": "critiquent"
+  },
+  "lemma": {
+   "studia": "studiare",
+   "ha criticato": "criticare",
+   "è arrivato": "arrivare",
+   "usa": "usare",
+   "ha fermato": "fermare",
+   "tornare": "tornare",
+   "deciderà": "decidere",
+   "dice": "dire",
+   "segnalare": "segnalare",
+   "difendono": "difendere"
+  },
+  "examples": {
+   "ragazza": [
+    [
+     "Quella ragazza è mia cugina.",
+     "That girl is my cousin.",
+     "Cette fille est ma cousine."
+    ],
+    [
+     "La ragazza al bar è gentilissima.",
+     "The girl at the café is very kind.",
+     "La fille du café est très gentille."
+    ]
+   ],
+   "studia": [
+    [
+     "Mio fratello studia medicina a Bologna.",
+     "My brother studies medicine in Bologna.",
+     "Mon frère étudie la médecine à Bologne."
+    ],
+    [
+     "Io studio italiano ogni sera.",
+     "I study Italian every evening.",
+     "J'étudie l'italien tous les soirs."
+    ]
+   ],
+   "ha criticato": [
+    [
+     "Il giornale ha criticato il nuovo film.",
+     "The newspaper criticized the new film.",
+     "Le journal a critiqué le nouveau film."
+    ],
+    [
+     "Io non critico mai nessuno.",
+     "I never criticize anyone.",
+     "Je ne critique jamais personne."
+    ]
+   ],
+   "lezione": [
+    [
+     "La lezione comincia alle nove.",
+     "The lesson starts at nine.",
+     "Le cours commence à neuf heures."
+    ],
+    [
+     "Oggi la lezione di yoga è annullata.",
+     "Today's yoga class is cancelled.",
+     "Aujourd'hui, le cours de yoga est annulé."
+    ]
+   ],
+   "telefono": [
+    [
+     "Ho lasciato il telefono a casa.",
+     "I left my phone at home.",
+     "J'ai laissé mon téléphone à la maison."
+    ],
+    [
+     "Il mio telefono è scarico.",
+     "My phone is dead.",
+     "Mon téléphone n'a plus de batterie."
+    ]
+   ],
+   "è arrivato": [
+    [
+     "Il treno è arrivato in ritardo.",
+     "The train arrived late.",
+     "Le train est arrivé en retard."
+    ],
+    [
+     "Arrivo a casa alle sette.",
+     "I get home at seven.",
+     "J'arrive à la maison à sept heures."
+    ]
+   ],
+   "regole": [
+    [
+     "In piscina ci sono regole precise.",
+     "There are strict rules at the pool.",
+     "À la piscine, il y a des règles précises."
+    ],
+    [
+     "Queste sono le regole del gioco.",
+     "These are the rules of the game.",
+     "Voici les règles du jeu."
+    ]
+   ],
+   "usa": [
+    [
+     "Mia nonna usa lo smartphone benissimo.",
+     "My grandma uses her smartphone really well.",
+     "Ma grand-mère utilise très bien son smartphone."
+    ],
+    [
+     "Uso la bici per andare al lavoro.",
+     "I use my bike to get to work.",
+     "J'utilise le vélo pour aller au travail."
+    ]
+   ],
+   "punizione": [
+    [
+     "Niente televisione: è la tua punizione.",
+     "No TV: that's your punishment.",
+     "Pas de télé : c'est ta punition."
+    ],
+    [
+     "La punizione è durata una settimana.",
+     "The punishment lasted a week.",
+     "La punition a duré une semaine."
+    ]
+   ],
+   "giorni": [
+    [
+     "Resto a Roma tre giorni.",
+     "I'm staying in Rome for three days.",
+     "Je reste trois jours à Rome."
+    ],
+    [
+     "Mancano due giorni a Capodanno.",
+     "New Year's is two days away.",
+     "Plus que deux jours avant le Nouvel An."
+    ]
+   ],
+   "genitori": [
+    [
+     "I miei genitori vivono a Napoli.",
+     "My parents live in Naples.",
+     "Mes parents vivent à Naples."
+    ],
+    [
+     "Domenica pranziamo dai miei genitori.",
+     "On Sunday we have lunch at my parents'.",
+     "Dimanche, on déjeune chez mes parents."
+    ]
+   ],
+   "ha fermato": [
+    [
+     "Il vigile ha fermato la macchina.",
+     "The traffic officer stopped the car.",
+     "L'agent a arrêté la voiture."
+    ],
+    [
+     "Fermo un taxi davanti alla stazione.",
+     "I stop a taxi in front of the station.",
+     "J'arrête un taxi devant la gare."
+    ]
+   ],
+   "tornare": [
+    [
+     "Devo tornare a casa presto.",
+     "I have to go home early.",
+     "Je dois rentrer tôt à la maison."
+    ],
+    [
+     "Torno subito, aspettami qui.",
+     "I'll be right back, wait for me here.",
+     "Je reviens tout de suite, attends-moi ici."
+    ]
+   ],
+   "vacanze": [
+    [
+     "Le vacanze finiscono domenica.",
+     "The holidays end on Sunday.",
+     "Les vacances finissent dimanche."
+    ],
+    [
+     "Ho proprio bisogno di vacanze.",
+     "I really need a holiday.",
+     "J'ai vraiment besoin de vacances."
+    ]
+   ],
+   "deciderà": [
+    [
+     "Domani il medico deciderà cosa fare.",
+     "Tomorrow the doctor will decide what to do.",
+     "Demain, le médecin décidera quoi faire."
+    ],
+    [
+     "Oggi decido io il ristorante.",
+     "Today I choose the restaurant.",
+     "Aujourd'hui, c'est moi qui choisis le restaurant."
+    ]
+   ],
+   "dice": [
+    [
+     "Marco dice che piove.",
+     "Marco says it's raining.",
+     "Marco dit qu'il pleut."
+    ],
+    [
+     "Dico sempre la verità.",
+     "I always tell the truth.",
+     "Je dis toujours la vérité."
+    ]
+   ],
+   "vietato": [
+    [
+     "Qui è vietato fumare.",
+     "Smoking is forbidden here.",
+     "Ici, il est interdit de fumer."
+    ],
+    [
+     "Il parcheggio è vietato davanti al portone.",
+     "Parking is forbidden in front of the gate.",
+     "Le stationnement est interdit devant le portail."
+    ]
+   ],
+   "diritto": [
+    [
+     "Ogni bambino ha diritto alla scuola.",
+     "Every child has the right to school.",
+     "Chaque enfant a droit à l'école."
+    ],
+    [
+     "Hai il diritto di dire no.",
+     "You have the right to say no.",
+     "Tu as le droit de dire non."
+    ]
+   ],
+   "segnalare": [
+    [
+     "Vorrei segnalare un problema con la doccia.",
+     "I'd like to report a problem with the shower.",
+     "Je voudrais signaler un problème avec la douche."
+    ],
+    [
+     "Segnalo sempre le buche al comune.",
+     "I always report potholes to the town hall.",
+     "Je signale toujours les nids-de-poule à la mairie."
+    ]
+   ],
+   "difendono": [
+    [
+     "I genitori difendono sempre i figli.",
+     "Parents always defend their children.",
+     "Les parents défendent toujours leurs enfants."
+    ],
+    [
+     "Difendo sempre il mio fratellino.",
+     "I always defend my little brother.",
+     "Je défends toujours mon petit frère."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "segnalare",
+    "gr": "segnalare",
+    "en": "to report",
+    "fr": "signaler"
+   },
+   {
+    "word": "ha fermato",
+    "gr": "fermare",
+    "en": "to stop",
+    "fr": "arrêter"
+   },
+   {
+    "word": "punizione",
+    "gr": "punizione",
+    "en": "punishment",
+    "fr": "punition"
+   },
+   {
+    "word": "difendono",
+    "gr": "difendere",
+    "en": "to defend",
+    "fr": "défendre"
+   },
+   {
+    "word": "vietato",
+    "gr": "vietato",
+    "en": "forbidden",
+    "fr": "interdit"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Quanti anni ha la ragazza?",
+    "choices": [
+     "15 anni",
+     "70 anni",
+     "3 anni"
+    ],
+    "quote": "Lì studia una ragazza di 15 anni.",
+    "quote_en": "A 15-year-old girl studies there."
+   },
+   {
+    "q": "Con che cosa ha registrato la lezione?",
+    "choices": [
+     "Con il telefono",
+     "Con una chitarra",
+     "Con il forno"
+    ],
+    "quote": "La ragazza ha registrato la lezione con il telefono, di nascosto.",
+    "quote_en": "The girl recorded the lesson on her phone, secretly."
+   },
+   {
+    "q": "Quando deciderà la scuola?",
+    "choices": [
+     "Dopo le vacanze di Natale",
+     "Tra dieci anni",
+     "Ieri mattina"
+    ],
+    "quote": "Dopo le vacanze di Natale, la scuola deciderà.",
+    "quote_en": "After the Christmas holidays, the school will decide."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "La punizione è di cinque giorni?",
+    "q_en": "Is the punishment five days long?",
+    "answer": "yes",
+    "quote": "La punizione: cinque giorni di sospensione, cioè cinque giorni senza scuola.",
+    "quote_en": "The punishment: five days of suspension, that is, five days without school."
+   },
+   {
+    "q": "Il ministro dice che il telefono in classe è permesso?",
+    "q_en": "Does the minister say phones are allowed in class?",
+    "answer": "no",
+    "quote": "Il ministro Giuseppe Valditara dice che il telefono in classe resta vietato.",
+    "quote_en": "Minister Giuseppe Valditara says phones remain forbidden in class."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Una ragazza, un telefono e una prof",
+    "title_fr": "Une fille, un téléphone et une prof",
+    "title_en": "A girl, a phone and a teacher",
+    "paragraphs": [
+     "In Puglia c'è una **piccola** (small) **città** (town): San Severo. Lì una **ragazza** (girl) **va** (goes) al **liceo** (high school). Ha 15 **anni** (years). Un **giorno** (day) una **professoressa** (teacher) **parla** (talks) di **politica** (politics) in classe. **Critica** (she criticizes) il governo di Giorgia Meloni.",
+     "La ragazza **prende** (takes) il **telefono** (phone). **Registra** (she records) la **lezione** (lesson). Ma non lo **dice** (says) a **nessuno** (anyone). Poi l'audio arriva sui social. **Tutti** (everyone) **ascoltano** (listen to) l'audio.",
+     "La scuola non è **contenta** (happy). In classe il telefono è **vietato** (forbidden). La ragazza **deve** (must) **restare** (stay) a **casa** (home) cinque giorni.",
+     "I **genitori** (parents) **dicono** (say) «no». Ora la **preside** (headteacher) **aspetta** (waits). La ragazza **torna** (goes back) a scuola, ma solo per ora. Dopo le **feste** (holidays) la scuola **decide** (decides).",
+     "Alcuni **politici** (politicians) **difendono** (defend) la ragazza. I **sindacati** (unions) della scuola **pensano** (think) il **contrario** (opposite)."
+    ],
+    "paragraphs_en": [
+     "In Puglia there is a small town: San Severo. There, a girl goes to high school. She is 15. One day a teacher talks about politics in class. She criticizes Giorgia Meloni's government.",
+     "The girl takes her phone. She records the lesson. But she doesn't tell anyone. Then the audio reaches social media. Everyone listens to the audio.",
+     "The school is not happy. Phones are forbidden in class. The girl must stay at home for five days.",
+     "Her parents say “no”. Now the headteacher is waiting. The girl goes back to school, but only for now. After the holidays, the school decides.",
+     "Some politicians defend the girl. The school unions think the opposite."
+    ],
+    "fr": {
+     "piccola": "petite",
+     "città": "ville",
+     "ragazza": "fille, jeune fille",
+     "va": "va",
+     "liceo": "lycée",
+     "anni": "ans",
+     "giorno": "jour",
+     "professoressa": "professeure",
+     "parla": "parle",
+     "politica": "politique",
+     "Critica": "elle critique",
+     "prende": "prend",
+     "telefono": "téléphone",
+     "Registra": "elle enregistre",
+     "lezione": "cours, leçon",
+     "dice": "dit",
+     "nessuno": "personne",
+     "Tutti": "tout le monde",
+     "ascoltano": "écoutent",
+     "contenta": "contente",
+     "vietato": "interdit",
+     "deve": "doit",
+     "restare": "rester",
+     "casa": "maison",
+     "genitori": "parents",
+     "dicono": "disent",
+     "preside": "proviseure",
+     "aspetta": "attend",
+     "torna": "retourne",
+     "feste": "fêtes",
+     "decide": "décide",
+     "politici": "hommes et femmes politiques",
+     "difendono": "défendent",
+     "sindacati": "syndicats",
+     "pensano": "pensent",
+     "contrario": "contraire"
+    },
+    "lemma": {
+     "va": "andare",
+     "parla": "parlare",
+     "prende": "prendere",
+     "dice": "dire",
+     "ascoltano": "ascoltare",
+     "deve": "dovere",
+     "restare": "restare",
+     "torna": "tornare",
+     "decide": "decidere"
+    },
+    "examples": {
+     "città": [
+      [
+       "Bologna è una città bellissima.",
+       "Bologna is a beautiful city.",
+       "Bologne est une très belle ville."
+      ],
+      [
+       "La mia città è piccola.",
+       "My town is small.",
+       "Ma ville est petite."
+      ]
+     ],
+     "ragazza": [
+      [
+       "Quella ragazza è mia cugina.",
+       "That girl is my cousin.",
+       "Cette fille est ma cousine."
+      ],
+      [
+       "La ragazza al bar è gentilissima.",
+       "The girl at the café is very kind.",
+       "La fille du café est très gentille."
+      ]
+     ],
+     "va": [
+      [
+       "Luca va al lavoro in bici.",
+       "Luca goes to work by bike.",
+       "Luca va au travail à vélo."
+      ],
+      [
+       "Vado al mercato il sabato.",
+       "I go to the market on Saturdays.",
+       "Je vais au marché le samedi."
+      ]
+     ],
+     "anni": [
+      [
+       "Mia figlia ha sei anni.",
+       "My daughter is six.",
+       "Ma fille a six ans."
+      ],
+      [
+       "Vivo qui da dieci anni.",
+       "I've lived here for ten years.",
+       "J'habite ici depuis dix ans."
+      ]
+     ],
+     "giorno": [
+      [
+       "Che giorno è oggi?",
+       "What day is it today?",
+       "Quel jour sommes-nous ?"
+      ],
+      [
+       "Un giorno voglio vedere Venezia.",
+       "One day I want to see Venice.",
+       "Un jour, je veux voir Venise."
+      ]
+     ],
+     "parla": [
+      [
+       "Anna parla tre lingue.",
+       "Anna speaks three languages.",
+       "Anna parle trois langues."
+      ],
+      [
+       "Parlo piano, il bambino dorme.",
+       "I speak softly, the baby is sleeping.",
+       "Je parle doucement, le bébé dort."
+      ]
+     ],
+     "prende": [
+      [
+       "Paolo prende un caffè al bar.",
+       "Paolo has a coffee at the café.",
+       "Paolo prend un café au bar."
+      ],
+      [
+       "Prendo l'autobus alle otto.",
+       "I take the bus at eight.",
+       "Je prends le bus à huit heures."
+      ]
+     ],
+     "telefono": [
+      [
+       "Ho lasciato il telefono a casa.",
+       "I left my phone at home.",
+       "J'ai laissé mon téléphone à la maison."
+      ],
+      [
+       "Il mio telefono è scarico.",
+       "My phone is dead.",
+       "Mon téléphone n'a plus de batterie."
+      ]
+     ],
+     "lezione": [
+      [
+       "La lezione comincia alle nove.",
+       "The lesson starts at nine.",
+       "Le cours commence à neuf heures."
+      ],
+      [
+       "Oggi la lezione di yoga è annullata.",
+       "Today's yoga class is cancelled.",
+       "Aujourd'hui, le cours de yoga est annulé."
+      ]
+     ],
+     "dice": [
+      [
+       "Marco dice che piove.",
+       "Marco says it's raining.",
+       "Marco dit qu'il pleut."
+      ],
+      [
+       "Dico sempre la verità.",
+       "I always tell the truth.",
+       "Je dis toujours la vérité."
+      ]
+     ],
+     "nessuno": [
+      [
+       "Al telefono non risponde nessuno.",
+       "Nobody answers the phone.",
+       "Personne ne répond au téléphone."
+      ],
+      [
+       "Non c'è nessuno in casa.",
+       "There's nobody at home.",
+       "Il n'y a personne à la maison."
+      ]
+     ],
+     "ascoltano": [
+      [
+       "I ragazzi ascoltano musica in macchina.",
+       "The kids listen to music in the car.",
+       "Les jeunes écoutent de la musique en voiture."
+      ],
+      [
+       "Ascolto la radio ogni mattina.",
+       "I listen to the radio every morning.",
+       "J'écoute la radio tous les matins."
+      ]
+     ],
+     "contenta": [
+      [
+       "Mia madre è contenta del regalo.",
+       "My mother is happy with the present.",
+       "Ma mère est contente du cadeau."
+      ],
+      [
+       "Sono contenta di vederti!",
+       "I'm happy to see you!",
+       "Je suis contente de te voir !"
+      ]
+     ],
+     "vietato": [
+      [
+       "Qui è vietato fumare.",
+       "Smoking is forbidden here.",
+       "Ici, il est interdit de fumer."
+      ],
+      [
+       "Il parcheggio è vietato davanti al portone.",
+       "Parking is forbidden in front of the gate.",
+       "Le stationnement est interdit devant le portail."
+      ]
+     ],
+     "deve": [
+      [
+       "Marta deve lavorare domani.",
+       "Marta has to work tomorrow.",
+       "Marta doit travailler demain."
+      ],
+      [
+       "Devo comprare il pane.",
+       "I have to buy bread.",
+       "Je dois acheter du pain."
+      ]
+     ],
+     "restare": [
+      [
+       "Stasera voglio restare a casa.",
+       "Tonight I want to stay home.",
+       "Ce soir, je veux rester à la maison."
+      ],
+      [
+       "Resto qui ancora un po'.",
+       "I'm staying here a bit longer.",
+       "Je reste encore un peu ici."
+      ]
+     ],
+     "casa": [
+      [
+       "La mia casa è vicino al mare.",
+       "My house is near the sea.",
+       "Ma maison est près de la mer."
+      ],
+      [
+       "Torno a casa alle sei.",
+       "I get home at six.",
+       "Je rentre à la maison à six heures."
+      ]
+     ],
+     "genitori": [
+      [
+       "I miei genitori vivono a Napoli.",
+       "My parents live in Naples.",
+       "Mes parents vivent à Naples."
+      ],
+      [
+       "Domenica pranziamo dai miei genitori.",
+       "On Sunday we have lunch at my parents'.",
+       "Dimanche, on déjeune chez mes parents."
+      ]
+     ],
+     "torna": [
+      [
+       "Il papà torna dal lavoro alle sette.",
+       "Dad comes back from work at seven.",
+       "Papa rentre du travail à sept heures."
+      ],
+      [
+       "Torno subito, aspettami qui.",
+       "I'll be right back, wait for me here.",
+       "Je reviens tout de suite, attends-moi ici."
+      ]
+     ],
+     "decide": [
+      [
+       "Chi decide dove mangiamo stasera?",
+       "Who decides where we eat tonight?",
+       "Qui décide où on mange ce soir ?"
+      ],
+      [
+       "Oggi decido io il ristorante.",
+       "Today I choose the restaurant.",
+       "Aujourd'hui, c'est moi qui choisis le restaurant."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "restare",
+      "gr": "restare",
+      "en": "to stay",
+      "fr": "rester"
+     },
+     {
+      "word": "deve",
+      "gr": "dovere",
+      "en": "to have to",
+      "fr": "devoir"
+     },
+     {
+      "word": "ascoltano",
+      "gr": "ascoltare",
+      "en": "to listen",
+      "fr": "écouter"
+     },
+     {
+      "word": "contenta",
+      "gr": "contenta",
+      "en": "happy",
+      "fr": "contente"
+     },
+     {
+      "word": "nessuno",
+      "gr": "nessuno",
+      "en": "nobody",
+      "fr": "personne"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dove si trova San Severo?",
+      "choices": [
+       "In Puglia",
+       "Sulla luna",
+       "In Australia"
+      ],
+      "quote": "In Puglia c'è una piccola città: San Severo.",
+      "quote_en": "In Puglia there is a small town: San Severo."
+     },
+     {
+      "q": "Che cosa prende la ragazza?",
+      "choices": [
+       "Il telefono",
+       "Una pizza",
+       "Il treno"
+      ],
+      "quote": "La ragazza prende il telefono.",
+      "quote_en": "The girl takes her phone."
+     },
+     {
+      "q": "Quanti giorni deve restare a casa?",
+      "choices": [
+       "Cinque giorni",
+       "Cento anni",
+       "Un minuto"
+      ],
+      "quote": "La ragazza deve restare a casa cinque giorni.",
+      "quote_en": "The girl must stay at home for five days."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "La scuola è contenta?",
+      "q_en": "Is the school happy?",
+      "answer": "no",
+      "quote": "La scuola non è contenta.",
+      "quote_en": "The school is not happy."
+     }
+    ]
+   },
+   "3": {
+    "title": "San Severo: sospesa la sospensione della studentessa",
+    "title_fr": "San Severo : la suspension de l'élève est suspendue",
+    "title_en": "San Severo: the student's suspension is put on hold",
+    "paragraphs": [
+     "Una **studentessa** (student) di 15 anni può tornare al liceo Pestalozzi di San Severo. La scuola l'aveva **sospesa** (suspended) per cinque giorni. Il **motivo** (reason): aveva **registrato** (recorded) di nascosto una **supplente** (substitute teacher). Durante una **lezione** (lesson), la **docente** (teacher) aveva **criticato** (criticized) il governo Meloni.",
+     "L'audio di fine novembre è **circolato** (circulated) sui social all'inizio di dicembre. Il centrodestra ha parlato di un **comizio** (political rally) contro il governo. La **preside** (headteacher) ha **avviato** (launched) un'**indagine** (inquiry) interna. Per la scuola, però, la studentessa aveva **violato** (broken) le regole sul telefono.",
+     "I genitori hanno presentato un **ricorso** (appeal) con un **avvocato** (lawyer). Così la preside ha **sospeso** (suspended) la punizione, per **prudenza** (caution). L'organo di **garanzia** (guarantee) della scuola deciderà dopo le vacanze di Natale.",
+     "La **vicenda** (affair) è diventata un caso **nazionale** (national). Matteo Salvini ha espresso **solidarietà** (solidarity) alla ragazza e alla famiglia. Il ministro Valditara **ricorda** (points out) che il telefono in classe resta **vietato** (forbidden). Però, secondo lui, gli studenti possono **segnalare** (report) le **violazioni** (violations). I **sindacati** (unions) della scuola **condannano** (condemn) il **comportamento** (behaviour) della studentessa. Ma criticano anche la **gogna** (pillory) mediatica contro di lei."
+    ],
+    "paragraphs_en": [
+     "A 15-year-old student can go back to the Pestalozzi high school in San Severo. The school had suspended her for five days. The reason: she had secretly recorded a substitute teacher. During a lesson, the teacher had criticized the Meloni government.",
+     "The audio from late November circulated on social media in early December. The centre-right spoke of a political rally against the government. The headteacher launched an internal inquiry. For the school, however, the student had broken the rules on phones.",
+     "Her parents filed an appeal with a lawyer. So the headteacher suspended the punishment, out of caution. The school's guarantee board will decide after the Christmas holidays.",
+     "The affair has become a national case. Matteo Salvini expressed solidarity with the girl and her family. Minister Valditara points out that phones remain forbidden in class. However, according to him, students can report violations. The school unions condemn the student's behaviour. But they also criticize the media pillory against her."
+    ],
+    "fr": {
+     "studentessa": "élève, étudiante",
+     "sospesa": "suspendue (exclue)",
+     "motivo": "raison",
+     "registrato": "enregistré",
+     "supplente": "remplaçante",
+     "lezione": "cours, leçon",
+     "docente": "enseignante",
+     "criticato": "critiqué",
+     "circolato": "circulé",
+     "comizio": "meeting politique",
+     "preside": "proviseure",
+     "avviato": "lancé",
+     "indagine": "enquête",
+     "violato": "enfreint",
+     "ricorso": "recours",
+     "avvocato": "avocat",
+     "sospeso": "suspendu",
+     "prudenza": "prudence",
+     "garanzia": "garantie",
+     "vicenda": "affaire",
+     "nazionale": "national",
+     "solidarietà": "solidarité",
+     "ricorda": "rappelle",
+     "vietato": "interdit",
+     "segnalare": "signaler",
+     "violazioni": "infractions",
+     "sindacati": "syndicats",
+     "condannano": "condamnent",
+     "comportamento": "comportement",
+     "gogna": "pilori"
+    },
+    "lemma": {
+     "registrato": "registrare",
+     "criticato": "criticare",
+     "violato": "violare",
+     "sospeso": "sospendere",
+     "segnalare": "segnalare",
+     "ricorda": "ricordare",
+     "condannano": "condannare"
+    },
+    "examples": {
+     "studentessa": [
+      [
+       "La studentessa chiede una pausa.",
+       "The student asks for a break.",
+       "L'élève demande une pause."
+      ],
+      [
+       "Mia sorella è una studentessa Erasmus.",
+       "My sister is an Erasmus student.",
+       "Ma sœur est étudiante Erasmus."
+      ]
+     ],
+     "motivo": [
+      [
+       "Per quale motivo sei in ritardo?",
+       "Why are you late?",
+       "Pour quelle raison es-tu en retard ?"
+      ],
+      [
+       "Non c'è motivo di preoccuparsi.",
+       "There's no reason to worry.",
+       "Il n'y a pas de raison de s'inquiéter."
+      ]
+     ],
+     "registrato": [
+      [
+       "Ho registrato un messaggio vocale per te.",
+       "I recorded a voice message for you.",
+       "J'ai enregistré un message vocal pour toi."
+      ],
+      [
+       "Registro sempre le riunioni di lavoro.",
+       "I always record work meetings.",
+       "J'enregistre toujours les réunions de travail."
+      ]
+     ],
+     "supplente": [
+      [
+       "Oggi in classe c'è una supplente.",
+       "Today there's a substitute teacher in class.",
+       "Aujourd'hui, il y a une remplaçante en classe."
+      ],
+      [
+       "La supplente di matematica è molto brava.",
+       "The maths substitute teacher is very good.",
+       "La remplaçante de maths est très bonne."
+      ]
+     ],
+     "lezione": [
+      [
+       "La lezione comincia alle nove.",
+       "The lesson starts at nine.",
+       "Le cours commence à neuf heures."
+      ],
+      [
+       "Oggi la lezione di yoga è annullata.",
+       "Today's yoga class is cancelled.",
+       "Aujourd'hui, le cours de yoga est annulé."
+      ]
+     ],
+     "criticato": [
+      [
+       "Il giornale ha criticato il nuovo film.",
+       "The newspaper criticized the new film.",
+       "Le journal a critiqué le nouveau film."
+      ],
+      [
+       "Io non critico mai nessuno.",
+       "I never criticize anyone.",
+       "Je ne critique jamais personne."
+      ]
+     ],
+     "preside": [
+      [
+       "La preside saluta gli studenti all'ingresso.",
+       "The headteacher greets the students at the entrance.",
+       "La proviseure salue les élèves à l'entrée."
+      ],
+      [
+       "Domani parlo con la preside.",
+       "Tomorrow I'll talk to the headteacher.",
+       "Demain, je parle à la proviseure."
+      ]
+     ],
+     "indagine": [
+      [
+       "La polizia ha aperto un'indagine.",
+       "The police have opened an inquiry.",
+       "La police a ouvert une enquête."
+      ],
+      [
+       "L'indagine durerà alcuni mesi.",
+       "The inquiry will last a few months.",
+       "L'enquête durera quelques mois."
+      ]
+     ],
+     "violato": [
+      [
+       "Hai violato il divieto di sosta.",
+       "You broke the no-parking rule.",
+       "Tu as enfreint l'interdiction de stationner."
+      ],
+      [
+       "Se passo col rosso, violo la legge.",
+       "If I run a red light, I break the law.",
+       "Si je passe au rouge, j'enfreins la loi."
+      ]
+     ],
+     "ricorso": [
+      [
+       "Abbiamo fatto ricorso contro la multa.",
+       "We appealed against the fine.",
+       "Nous avons fait un recours contre l'amende."
+      ],
+      [
+       "Il ricorso costa poco.",
+       "The appeal doesn't cost much.",
+       "Le recours ne coûte pas cher."
+      ]
+     ],
+     "avvocato": [
+      [
+       "Mio zio fa l'avvocato a Milano.",
+       "My uncle is a lawyer in Milan.",
+       "Mon oncle est avocat à Milan."
+      ],
+      [
+       "Ho bisogno di un buon avvocato.",
+       "I need a good lawyer.",
+       "J'ai besoin d'un bon avocat."
+      ]
+     ],
+     "sospeso": [
+      [
+       "Il comune ha sospeso il mercato di domenica.",
+       "The town has suspended the Sunday market.",
+       "La mairie a suspendu le marché du dimanche."
+      ],
+      [
+       "Sospendo l'abbonamento in palestra per l'estate.",
+       "I'm suspending my gym membership for the summer.",
+       "Je suspends mon abonnement à la salle de sport pour l'été."
+      ]
+     ],
+     "vicenda": [
+      [
+       "Tutti parlano di questa vicenda.",
+       "Everyone is talking about this affair.",
+       "Tout le monde parle de cette affaire."
+      ],
+      [
+       "La vicenda è finita bene.",
+       "The affair ended well.",
+       "L'affaire s'est bien terminée."
+      ]
+     ],
+     "solidarietà": [
+      [
+       "Grazie per la vostra solidarietà.",
+       "Thank you for your solidarity.",
+       "Merci pour votre solidarité."
+      ],
+      [
+       "Il quartiere mostra solidarietà agli anziani.",
+       "The neighbourhood shows solidarity with the elderly.",
+       "Le quartier montre sa solidarité envers les personnes âgées."
+      ]
+     ],
+     "vietato": [
+      [
+       "Qui è vietato fumare.",
+       "Smoking is forbidden here.",
+       "Ici, il est interdit de fumer."
+      ],
+      [
+       "Il parcheggio è vietato davanti al portone.",
+       "Parking is forbidden in front of the gate.",
+       "Le stationnement est interdit devant le portail."
+      ]
+     ],
+     "segnalare": [
+      [
+       "Vorrei segnalare un problema con la doccia.",
+       "I'd like to report a problem with the shower.",
+       "Je voudrais signaler un problème avec la douche."
+      ],
+      [
+       "Segnalo sempre le buche al comune.",
+       "I always report potholes to the town hall.",
+       "Je signale toujours les nids-de-poule à la mairie."
+      ]
+     ],
+     "comportamento": [
+      [
+       "Il comportamento del cane è strano.",
+       "The dog's behaviour is strange.",
+       "Le comportement du chien est bizarre."
+      ],
+      [
+       "Il tuo comportamento non mi piace.",
+       "I don't like your behaviour.",
+       "Ton comportement ne me plaît pas."
+      ]
+     ],
+     "ricorda": [
+      [
+       "Il cartello ricorda di chiudere la porta.",
+       "The sign reminds you to close the door.",
+       "Le panneau rappelle de fermer la porte."
+      ],
+      [
+       "Ti ricordo la cena di stasera.",
+       "Just a reminder about dinner tonight.",
+       "Je te rappelle le dîner de ce soir."
+      ]
+     ],
+     "condannano": [
+      [
+       "Tutti condannano la violenza negli stadi.",
+       "Everyone condemns violence in stadiums.",
+       "Tout le monde condamne la violence dans les stades."
+      ],
+      [
+       "Condanno ogni forma di razzismo.",
+       "I condemn every form of racism.",
+       "Je condamne toute forme de racisme."
+      ]
+     ],
+     "docente": [
+      [
+       "Il docente spiega la lezione.",
+       "The teacher explains the lesson.",
+       "L'enseignant explique la leçon."
+      ],
+      [
+       "Quella docente è molto paziente.",
+       "That teacher is very patient.",
+       "Cette enseignante est très patiente."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "violato",
+      "gr": "violare",
+      "en": "to break (a rule)",
+      "fr": "enfreindre"
+     },
+     {
+      "word": "sospeso",
+      "gr": "sospendere",
+      "en": "to suspend",
+      "fr": "suspendre"
+     },
+     {
+      "word": "comportamento",
+      "gr": "comportamento",
+      "en": "behaviour",
+      "fr": "comportement"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Per quanti giorni la scuola aveva sospeso la studentessa?",
+      "choices": [
+       "Per cinque giorni",
+       "Per dieci giorni",
+       "Per un mese"
+      ],
+      "quote": "La scuola l'aveva sospesa per cinque giorni.",
+      "quote_en": "The school had suspended her for five days."
+     },
+     {
+      "q": "Che cosa ha avviato la preside?",
+      "choices": [
+       "Un'indagine interna",
+       "Una raccolta di firme",
+       "Un incontro con il ministro"
+      ],
+      "quote": "La preside ha avviato un'indagine interna.",
+      "quote_en": "The headteacher launched an internal inquiry."
+     },
+     {
+      "q": "Quando deciderà l'organo di garanzia?",
+      "choices": [
+       "Dopo le vacanze di Natale",
+       "Prima di Natale",
+       "A fine novembre"
+      ],
+      "quote": "L'organo di garanzia della scuola deciderà dopo le vacanze di Natale.",
+      "quote_en": "The school's guarantee board will decide after the Christmas holidays."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Salvini ha espresso solidarietà alla ragazza?",
+      "q_en": "Did Salvini express solidarity with the girl?",
+      "answer": "yes",
+      "quote": "Matteo Salvini ha espresso solidarietà alla ragazza e alla famiglia.",
+      "quote_en": "Matteo Salvini expressed solidarity with the girl and her family."
+     },
+     {
+      "q": "Secondo il ministro, il telefono in classe è permesso?",
+      "q_en": "According to the minister, are phones allowed in class?",
+      "answer": "no",
+      "quote": "Il ministro Valditara ricorda che il telefono in classe resta vietato.",
+      "quote_en": "Minister Valditara points out that phones remain forbidden in class."
+     },
+     {
+      "q": "I genitori hanno presentato un ricorso?",
+      "q_en": "Did the parents file an appeal?",
+      "answer": "yes",
+      "quote": "I genitori hanno presentato un ricorso con un avvocato.",
+      "quote_en": "Her parents filed an appeal with a lawyer."
+     }
+    ]
+   }
+  }
  }
 ]

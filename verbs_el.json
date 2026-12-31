@@ -11,6 +11,10 @@
   "fr": "aimer",
   "en": "to love"
  },
+ "αγγίζω": {
+  "fr": "toucher",
+  "en": "to touch"
+ },
  "αγοράζω": {
   "fr": "acheter",
   "en": "to buy"
@@ -26,6 +30,10 @@
  "ακουμπάω": {
   "fr": "poser, toucher",
   "en": "to rest, to touch"
+ },
+ "ακούγομαι": {
+  "fr": "s'entendre, sembler",
+  "en": "to be heard, to sound"
  },
  "ακούω": {
   "fr": "écouter, entendre",
@@ -90,6 +98,10 @@
  "ανταλλάσσω": {
   "fr": "échanger",
   "en": "to exchange"
+ },
+ "απαντάω": {
+  "fr": "répondre",
+  "en": "to answer"
  },
  "απεργώ": {
   "fr": "faire grève",
@@ -222,6 +234,10 @@
  "διατάζω": {
   "fr": "ordonner",
   "en": "to order"
+ },
+ "διαφωνώ": {
+  "fr": "ne pas être d'accord",
+  "en": "to disagree"
  },
  "διδάσκω": {
   "fr": "enseigner",
@@ -371,6 +387,10 @@
   "fr": "être originaire de",
   "en": "to come from"
  },
+ "καταθέτω": {
+  "fr": "témoigner, déposer",
+  "en": "to testify, to deposit"
+ },
  "καταλαβαίνω": {
   "fr": "comprendre",
   "en": "to understand"
@@ -382,6 +402,10 @@
  "κατεβαίνω": {
   "fr": "descendre",
   "en": "to go down"
+ },
+ "κατηγορώ": {
+  "fr": "accuser",
+  "en": "to accuse"
  },
  "κερδίζω": {
   "fr": "gagner",
@@ -722,6 +746,10 @@
  "σταματάω": {
   "fr": "arrêter, s'arrêter",
   "en": "to stop"
+ },
+ "στηρίζω": {
+  "fr": "soutenir",
+  "en": "to support"
  },
  "στολίζω": {
   "fr": "décorer",
