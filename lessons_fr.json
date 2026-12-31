@@ -6051,5 +6051,313 @@
    "quote": "Mais attention : une tempête arrive en Bretagne.",
    "quote_en": "But watch out: a storm is coming to Brittany."
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Pas de « taxe lapin » chez le médecin",
+  "title_en": "No \"rabbit tax\" at the doctor's",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-secu-en-censurant-plusieurs-mesures-dont-la-taxe-lapin-18be48c4-0433-11f2-a857-f1736a6d7287"
+  },
+  "paragraphs": [
+   "Le Conseil constitutionnel est un **groupe** (group) de **sages** (wise people) à Paris. Il **vérifie** (checks) les **nouvelles** (new) **lois** (laws). Mercredi, il **a regardé** (looked at) le budget de la France pour 2027. Le budget, c'est l'**argent** (money) du **pays** (country) pour une **année** (year). Les sages **ont dit** (said) oui à **presque** (almost) tout. Mais ils **ont refusé** (refused) plusieurs **idées** (ideas).",
+   "Une idée **célèbre** (famous) s'appelle la « taxe lapin ». Le **nom** (name) est **drôle** (funny). Un « lapin », c'est un **rendez-vous** (appointment) **manqué** (missed). Avec cette taxe, le **médecin** (doctor) **peut** (can) **demander** (ask for) cinq euros au patient. C'est pour les patients qui ne **viennent** (come) pas. C'est aussi pour ceux qui **annulent** (cancel) trop **tard** (late).",
+   "Des **députés** (MPs) de gauche ne sont pas **d'accord** (in agreement). Pour eux, certains **malades** (sick people) **vont rester** (will stay) à la **maison** (home). Les sages **trouvent** (find) l'idée **utile** (useful). Mais la loi n'est pas assez **claire** (clear). Qui **reçoit** (receives) l'argent ? Quand faut-il annuler ? Personne ne **sait** (knows).",
+   "C'est la deuxième **fois** (time) : en 2025, les sages ont **déjà** (already) dit non à cette taxe."
+  ],
+  "paragraphs_en": [
+   "The Constitutional Council is a group of wise people in Paris. It checks new laws. On Wednesday, it looked at France's budget for 2027. The budget is the country's money for one year. The wise people said yes to almost everything. But they refused several ideas.",
+   "One famous idea is called the \"rabbit tax\". The name is funny. A \"rabbit\" is a missed appointment. With this tax, the doctor can ask the patient for five euros. It is for patients who don't come. It is also for those who cancel too late.",
+   "Some left-wing MPs don't agree. For them, some sick people will stay at home. The wise people find the idea useful. But the law is not clear enough. Who receives the money? When do you have to cancel? Nobody knows.",
+   "It is the second time: in 2025, the wise people already said no to this tax."
+  ],
+  "lemma": {
+   "vérifie": "vérifier",
+   "a regardé": "regarder",
+   "ont dit": "dire",
+   "ont refusé": "refuser",
+   "peut": "pouvoir",
+   "demander": "demander",
+   "viennent": "venir",
+   "annulent": "annuler",
+   "vont rester": "rester",
+   "trouvent": "trouver",
+   "reçoit": "recevoir",
+   "sait": "savoir"
+  },
+  "examples": {
+   "vérifie": [
+    [
+     "Il vérifie l'heure sur son téléphone.",
+     "He checks the time on his phone."
+    ],
+    [
+     "Je vérifie mes billets avant de partir.",
+     "I check my tickets before leaving."
+    ]
+   ],
+   "a regardé": [
+    [
+     "Elle a regardé le film hier.",
+     "She watched the film yesterday."
+    ],
+    [
+     "Je regarde la télé le soir.",
+     "I watch TV in the evening."
+    ]
+   ],
+   "argent": [
+    [
+     "Je n'ai plus d'argent sur moi.",
+     "I have no more money on me."
+    ],
+    [
+     "L'argent est dans mon sac.",
+     "The money is in my bag."
+    ]
+   ],
+   "année": [
+    [
+     "Bonne année à toute la famille !",
+     "Happy New Year to the whole family!"
+    ],
+    [
+     "Cette année, je vais à Rome.",
+     "This year, I'm going to Rome."
+    ]
+   ],
+   "ont dit": [
+    [
+     "Ils ont dit bonjour au voisin.",
+     "They said hello to the neighbour."
+    ],
+    [
+     "Je dis merci au serveur.",
+     "I say thank you to the waiter."
+    ]
+   ],
+   "ont refusé": [
+    [
+     "Ils ont refusé le dessert.",
+     "They refused dessert."
+    ],
+    [
+     "Je refuse de sortir sous la pluie.",
+     "I refuse to go out in the rain."
+    ]
+   ],
+   "célèbre": [
+    [
+     "Ce café est très célèbre.",
+     "This café is very famous."
+    ],
+    [
+     "Elle habite une rue célèbre.",
+     "She lives on a famous street."
+    ]
+   ],
+   "rendez-vous": [
+    [
+     "J'ai un rendez-vous à midi.",
+     "I have an appointment at noon."
+    ],
+    [
+     "Mon rendez-vous chez le dentiste est lundi.",
+     "My dentist appointment is on Monday."
+    ]
+   ],
+   "médecin": [
+    [
+     "Le médecin arrive à neuf heures.",
+     "The doctor arrives at nine o'clock."
+    ],
+    [
+     "Mon médecin est très gentil.",
+     "My doctor is very kind."
+    ]
+   ],
+   "peut": [
+    [
+     "Il peut venir ce soir.",
+     "He can come tonight."
+    ],
+    [
+     "Je peux ouvrir la fenêtre ?",
+     "Can I open the window?"
+    ]
+   ],
+   "demander": [
+    [
+     "Je vais demander l'addition.",
+     "I'm going to ask for the bill."
+    ],
+    [
+     "Je demande mon chemin à un passant.",
+     "I ask a passer-by for directions."
+    ]
+   ],
+   "viennent": [
+    [
+     "Mes amis viennent dîner samedi.",
+     "My friends are coming to dinner on Saturday."
+    ],
+    [
+     "Tu viens au café avec moi ?",
+     "Are you coming to the café with me?"
+    ]
+   ],
+   "annulent": [
+    [
+     "Ils annulent le dîner ce soir.",
+     "They're cancelling dinner tonight."
+    ],
+    [
+     "J'annule mon billet de train.",
+     "I'm cancelling my train ticket."
+    ]
+   ],
+   "tard": [
+    [
+     "Il est déjà tard, on rentre.",
+     "It's already late, let's go home."
+    ],
+    [
+     "Le bus arrive tard le dimanche.",
+     "The bus comes late on Sundays."
+    ]
+   ],
+   "vont rester": [
+    [
+     "Ils vont rester chez nous ce soir.",
+     "They're going to stay at our place tonight."
+    ],
+    [
+     "Je reste à la maison aujourd'hui.",
+     "I'm staying at home today."
+    ]
+   ],
+   "maison": [
+    [
+     "Ma maison est près de la gare.",
+     "My house is near the station."
+    ],
+    [
+     "On mange à la maison ce soir.",
+     "We're eating at home tonight."
+    ]
+   ],
+   "trouvent": [
+    [
+     "Ils trouvent ce café très bon.",
+     "They find this coffee very good."
+    ],
+    [
+     "Je trouve mes clés dans la cuisine.",
+     "I find my keys in the kitchen."
+    ]
+   ],
+   "utile": [
+    [
+     "Ce sac est très utile.",
+     "This bag is very useful."
+    ],
+    [
+     "Un vélo, c'est utile en ville.",
+     "A bike is useful in town."
+    ]
+   ],
+   "reçoit": [
+    [
+     "Elle reçoit une lettre ce matin.",
+     "She is getting a letter this morning."
+    ],
+    [
+     "Je reçois beaucoup de messages.",
+     "I receive a lot of messages."
+    ]
+   ],
+   "sait": [
+    [
+     "Il sait où est la boulangerie.",
+     "He knows where the bakery is."
+    ],
+    [
+     "Je sais faire un bon café.",
+     "I know how to make good coffee."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "argent",
+    "gr": "argent",
+    "en": "money",
+    "fr": ""
+   },
+   {
+    "word": "tard",
+    "gr": "tard",
+    "en": "late",
+    "fr": ""
+   },
+   {
+    "word": "annulent",
+    "gr": "annuler",
+    "en": "to cancel",
+    "fr": ""
+   },
+   {
+    "word": "trouvent",
+    "gr": "trouver",
+    "en": "to find",
+    "fr": ""
+   },
+   {
+    "word": "sait",
+    "gr": "savoir",
+    "en": "to know",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Combien d'argent le médecin peut-il demander ?",
+    "choices": [
+     "Cinq euros",
+     "Cinq cents lapins",
+     "Mille baguettes"
+    ],
+    "quote": "Avec cette taxe, le médecin peut demander cinq euros au patient.",
+    "quote_en": "With this tax, the doctor can ask the patient for five euros."
+   },
+   {
+    "q": "Qu'est-ce qu'un « lapin », ici ?",
+    "choices": [
+     "Un rendez-vous manqué",
+     "Un gâteau au chocolat",
+     "Un train pour Lyon"
+    ],
+    "quote": "Un « lapin », c'est un rendez-vous manqué.",
+    "quote_en": "A \"rabbit\" is a missed appointment."
+   },
+   {
+    "q": "Où est le Conseil constitutionnel ?",
+    "choices": [
+     "À Paris",
+     "Sur la Lune",
+     "Au fond de la mer"
+    ],
+    "quote": "Le Conseil constitutionnel est un groupe de sages à Paris.",
+    "quote_en": "The Constitutional Council is a group of wise people in Paris."
+   }
+  ],
+  "bonus": {
+   "q": "Est-ce que les sages ont dit non à tout ?",
+   "q_en": "Did the wise people say no to everything?",
+   "answer": "no",
+   "quote": "Les sages ont dit oui à presque tout.",
+   "quote_en": "The wise people said yes to almost everything."
+  }
  }
 ]

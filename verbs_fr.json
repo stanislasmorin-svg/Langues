@@ -15,6 +15,10 @@
   "fr": "aller",
   "en": "to go"
  },
+ "annuler": {
+  "fr": "annuler",
+  "en": "to cancel"
+ },
  "apporter": {
   "fr": "apporter",
   "en": "to bring"
@@ -114,6 +118,10 @@
  "devoir": {
   "fr": "devoir",
   "en": "to have to, must"
+ },
+ "dire": {
+  "fr": "dire",
+  "en": "to say"
  },
  "diriger": {
   "fr": "diriger",
@@ -299,6 +307,14 @@
   "fr": "ramasser",
   "en": "to pick up"
  },
+ "recevoir": {
+  "fr": "recevoir",
+  "en": "to receive"
+ },
+ "refuser": {
+  "fr": "refuser",
+  "en": "to refuse"
+ },
  "regarder": {
   "fr": "regarder",
   "en": "to watch, to look at"
@@ -354,6 +370,10 @@
  "sauter": {
   "fr": "sauter",
   "en": "to jump"
+ },
+ "savoir": {
+  "fr": "savoir",
+  "en": "to know"
  },
  "se disputer": {
   "fr": "se disputer",
@@ -434,5 +454,9 @@
  "vouloir": {
   "fr": "vouloir",
   "en": "to want"
+ },
+ "vérifier": {
+  "fr": "vérifier",
+  "en": "to check"
  }
 }
