@@ -4260,5 +4260,309 @@
    "quote": "En el sur, Villarrica y Pucón también tienen fuegos.",
    "quote_en": "In the south, Villarrica and Pucón also have fireworks."
   }
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Perú ahorra luz en el verano",
+  "title_en": "Peru saves electricity in the summer",
+  "source": {
+   "name": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/30/desde-que-fecha-rige-la-emergencia-electrica-en-peru-hasta-cuando-y-que-electrodomesticos-conviene-evitar-entre-las-1100-y-las-1700/"
+  },
+  "paragraphs": [
+   "En Perú, el **verano** (summer) va a ser muy **caluroso** (hot). Hace mucho **calor** (heat) por el fenómeno de El Niño. Por eso, el **gobierno** (government) **declaró** (declared) una **emergencia** (emergency) eléctrica.",
+   "La emergencia **empieza** (starts) el 1 de enero de 2027. **Termina** (it ends) el 31 de mayo. Con el calor, la **gente** (people) **usa** (uses) más **electricidad** (electricity). El gobierno **quiere evitar** (wants to avoid) **cortes de luz** (power cuts). Un **ministro** (minister) habla del riesgo. Sin esta medida, algunas **zonas** (areas) pueden quedar sin luz. Los cortes **pueden durar** (can last) de cinco a diez días.",
+   "Las **horas** (hours) más difíciles son de las once de la **mañana** (morning) a las cinco de la **tarde** (afternoon). En esas horas, es mejor no usar la **lavadora** (washing machine), la **plancha** (iron) ni el **horno** (oven) eléctrico.",
+   "El gobierno también da **consejos** (tips). El **aire acondicionado** (air conditioning) **debe estar** (should be) a 25 **grados** (degrees). Un **ventilador** (fan) **gasta** (uses) mucho menos **energía** (energy). Hay que **apagar** (turn off) las **luces** (lights) en los **cuartos** (rooms) vacíos. Y es bueno **desconectar** (to unplug) el **cargador** (charger) del celular.",
+   "Para el gobierno, la medida es **preventiva** (preventive). Y tú, ¿**ahorras** (do you save) energía en casa?"
+  ],
+  "paragraphs_en": [
+   "In Peru, the summer is going to be very hot. It is very hot because of the El Niño phenomenon. That's why the government declared an electricity emergency.",
+   "The emergency starts on January 1, 2027. It ends on May 31. With the heat, people use more electricity. The government wants to avoid power cuts. A minister talks about the risk. Without this measure, some areas could be left without power. The cuts could last from five to ten days.",
+   "The hardest hours are from eleven in the morning to five in the afternoon. During those hours, it's better not to use the washing machine, the iron or the electric oven.",
+   "The government also gives tips. The air conditioning should be set to 25 degrees. A fan uses much less energy. You have to turn off the lights in empty rooms. And it's a good idea to unplug your phone charger.",
+   "For the government, the measure is preventive. And you, do you save energy at home?"
+  ],
+  "lemma": {
+   "empieza": "empezar",
+   "termina": "terminar",
+   "usa": "usar",
+   "gasta": "gastar",
+   "apagar": "apagar",
+   "ahorras": "ahorrar"
+  },
+  "examples": {
+   "verano": [
+    [
+     "En verano vamos a la playa.",
+     "In summer we go to the beach."
+    ],
+    [
+     "El verano aquí es muy largo.",
+     "Summer here is very long."
+    ]
+   ],
+   "calor": [
+    [
+     "Hoy hace mucho calor.",
+     "It's very hot today."
+    ],
+    [
+     "No me gusta el calor.",
+     "I don't like the heat."
+    ]
+   ],
+   "gobierno": [
+    [
+     "El gobierno anuncia una nueva ley.",
+     "The government announces a new law."
+    ],
+    [
+     "El gobierno abre más escuelas.",
+     "The government opens more schools."
+    ]
+   ],
+   "empieza": [
+    [
+     "La clase empieza a las ocho.",
+     "Class starts at eight."
+    ],
+    [
+     "La película empieza muy tarde.",
+     "The movie starts very late."
+    ]
+   ],
+   "termina": [
+    [
+     "El partido termina a las diez.",
+     "The game ends at ten."
+    ],
+    [
+     "Mi trabajo termina a las cinco.",
+     "My work ends at five."
+    ]
+   ],
+   "gente": [
+    [
+     "Hay mucha gente en el parque.",
+     "There are a lot of people in the park."
+    ],
+    [
+     "La gente de aquí es amable.",
+     "The people here are friendly."
+    ]
+   ],
+   "usa": [
+    [
+     "Mi abuela usa lentes para leer.",
+     "My grandma uses glasses to read."
+    ],
+    [
+     "Él usa la computadora todo el día.",
+     "He uses the computer all day."
+    ]
+   ],
+   "electricidad": [
+    [
+     "La electricidad volvió a las tres.",
+     "The electricity came back at three."
+    ],
+    [
+     "Este carro funciona con electricidad.",
+     "This car runs on electricity."
+    ]
+   ],
+   "zonas": [
+    [
+     "Hay zonas verdes en la ciudad.",
+     "There are green areas in the city."
+    ],
+    [
+     "Estas zonas tienen mucho tráfico.",
+     "These areas have a lot of traffic."
+    ]
+   ],
+   "horas": [
+    [
+     "Duermo ocho horas cada noche.",
+     "I sleep eight hours every night."
+    ],
+    [
+     "El viaje dura tres horas.",
+     "The trip takes three hours."
+    ]
+   ],
+   "mañana": [
+    [
+     "Tomo café por la mañana.",
+     "I drink coffee in the morning."
+    ],
+    [
+     "La mañana está muy fría.",
+     "The morning is very cold."
+    ]
+   ],
+   "tarde": [
+    [
+     "Juego fútbol por la tarde.",
+     "I play soccer in the afternoon."
+    ],
+    [
+     "Esta tarde voy al mercado.",
+     "This afternoon I'm going to the market."
+    ]
+   ],
+   "lavadora": [
+    [
+     "La lavadora hace mucho ruido.",
+     "The washing machine makes a lot of noise."
+    ],
+    [
+     "Pongo la ropa en la lavadora.",
+     "I put the clothes in the washing machine."
+    ]
+   ],
+   "consejos": [
+    [
+     "Mi mamá siempre me da consejos.",
+     "My mom always gives me advice."
+    ],
+    [
+     "Gracias por tus buenos consejos.",
+     "Thanks for your good advice."
+    ]
+   ],
+   "ventilador": [
+    [
+     "El ventilador está en mi cuarto.",
+     "The fan is in my room."
+    ],
+    [
+     "Prendo el ventilador por la noche.",
+     "I turn on the fan at night."
+    ]
+   ],
+   "gasta": [
+    [
+     "Mi hermano gasta mucho en ropa.",
+     "My brother spends a lot on clothes."
+    ],
+    [
+     "Este carro gasta poca gasolina.",
+     "This car uses little gas."
+    ]
+   ],
+   "apagar": [
+    [
+     "Voy a apagar la televisión.",
+     "I'm going to turn off the TV."
+    ],
+    [
+     "Siempre apago la luz al salir.",
+     "I always turn off the light when I leave."
+    ]
+   ],
+   "luces": [
+    [
+     "Las luces de la calle son amarillas.",
+     "The street lights are yellow."
+    ],
+    [
+     "Prende las luces, por favor.",
+     "Turn on the lights, please."
+    ]
+   ],
+   "cuartos": [
+    [
+     "La casa tiene tres cuartos.",
+     "The house has three bedrooms."
+    ],
+    [
+     "Los cuartos del hotel son grandes.",
+     "The hotel rooms are big."
+    ]
+   ],
+   "ahorras": [
+    [
+     "¿Ahorras dinero cada mes?",
+     "Do you save money every month?"
+    ],
+    [
+     "Yo ahorro para un viaje.",
+     "I'm saving for a trip."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ventilador",
+    "gr": "ventilador",
+    "en": "fan",
+    "fr": ""
+   },
+   {
+    "word": "lavadora",
+    "gr": "lavadora",
+    "en": "washing machine",
+    "fr": ""
+   },
+   {
+    "word": "apagar",
+    "gr": "apagar",
+    "en": "to turn off",
+    "fr": ""
+   },
+   {
+    "word": "gasta",
+    "gr": "gastar",
+    "en": "to use (up), to spend",
+    "fr": ""
+   },
+   {
+    "word": "ahorras",
+    "gr": "ahorrar",
+    "en": "to save",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Cuándo termina la emergencia?",
+    "choices": [
+     "El 31 de mayo",
+     "En el año 3000",
+     "Cuando canta un pollo"
+    ],
+    "quote": "Termina el 31 de mayo.",
+    "quote_en": "It ends on May 31."
+   },
+   {
+    "q": "¿A cuántos grados debe estar el aire acondicionado?",
+    "choices": [
+     "A 25 grados",
+     "A 900 grados",
+     "A menos 100 grados"
+    ],
+    "quote": "El aire acondicionado debe estar a 25 grados.",
+    "quote_en": "The air conditioning should be set to 25 degrees."
+   },
+   {
+    "q": "¿Qué gasta mucho menos energía?",
+    "choices": [
+     "Un ventilador",
+     "Un volcán",
+     "Una fábrica de nieve"
+    ],
+    "quote": "Un ventilador gasta mucho menos energía.",
+    "quote_en": "A fan uses much less energy."
+   }
+  ],
+  "bonus": {
+   "q": "¿La emergencia empieza en marzo?",
+   "q_en": "Does the emergency start in March?",
+   "answer": "no",
+   "quote": "La emergencia empieza el 1 de enero de 2027.",
+   "quote_en": "The emergency starts on January 1, 2027."
+  }
  }
 ]

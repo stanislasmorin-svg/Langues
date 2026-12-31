@@ -3,6 +3,14 @@
   "fr": "abrir",
   "en": "to open"
  },
+ "ahorrar": {
+  "fr": "ahorrar",
+  "en": "to save"
+ },
+ "apagar": {
+  "fr": "apagar",
+  "en": "to turn off"
+ },
  "aplaudir": {
   "fr": "aplaudir",
   "en": "to applaud"
@@ -110,6 +118,10 @@
  "firmar": {
   "fr": "firmar",
   "en": "to sign"
+ },
+ "gastar": {
+  "fr": "gastar",
+  "en": "to spend, to use"
  },
  "hablar": {
   "fr": "hablar",
