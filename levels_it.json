@@ -1059,6 +1059,10 @@
   "base": "difendere",
   "level": "A2"
  },
+ "difendono": {
+  "base": "difendere",
+  "level": "A2"
+ },
  "difensore": {
   "base": "difensore",
   "level": "B2"
@@ -1082,6 +1086,10 @@
  "dirigeranno": {
   "base": "dirigere",
   "level": "A2"
+ },
+ "diritto": {
+  "base": "diritto",
+  "level": "A1"
  },
  "disco": {
   "base": "disco",
@@ -1569,6 +1577,14 @@
  },
  "ha chiamato": {
   "base": "chiamare",
+  "level": "A1"
+ },
+ "ha criticato": {
+  "base": "criticare",
+  "level": "B2"
+ },
+ "ha fermato": {
+  "base": "fermare",
   "level": "A1"
  },
  "ha giocato": {
@@ -2531,6 +2547,10 @@
   "base": "pubblicità",
   "level": "A2"
  },
+ "punizione": {
+  "base": "punizione",
+  "level": "C2"
+ },
  "punti": {
   "base": "punto",
   "level": "A1"
@@ -2574,6 +2594,10 @@
  "raccontare": {
   "base": "raccontare",
   "level": "A1"
+ },
+ "ragazza": {
+  "base": "ragazza",
+  "level": "A2"
  },
  "ragazzi": {
   "base": "ragazzo",
@@ -2886,6 +2910,10 @@
  "segna": {
   "base": "segnare",
   "level": "A2"
+ },
+ "segnalare": {
+  "base": "segnalare",
+  "level": "A1"
  },
  "segreti": {
   "base": "segreto",
@@ -3227,6 +3255,10 @@
   "base": "tedesco",
   "level": "A2"
  },
+ "telefono": {
+  "base": "telefono",
+  "level": "A2"
+ },
  "temperatura": {
   "base": "temperatura",
   "level": "B1"
@@ -3288,6 +3320,10 @@
   "level": "C2"
  },
  "torna": {
+  "base": "tornare",
+  "level": "A1"
+ },
+ "tornare": {
   "base": "tornare",
   "level": "A1"
  },
@@ -3379,6 +3415,10 @@
   "base": "unico",
   "level": "A1"
  },
+ "usa": {
+  "base": "usare",
+  "level": "A1"
+ },
  "usare": {
   "base": "usare",
   "level": "A1"
@@ -3386,6 +3426,10 @@
  "usavano": {
   "base": "usare",
   "level": "A1"
+ },
+ "vacanze": {
+  "base": "vacanza",
+  "level": "A2"
  },
  "vale": {
   "base": "valere",
@@ -3491,6 +3535,10 @@
   "base": "venire",
   "level": "A1"
  },
+ "vietato": {
+  "base": "vietato",
+  "level": "B1"
+ },
  "vince": {
   "base": "vincere",
   "level": "A1"
@@ -3586,6 +3634,10 @@
  "zie": {
   "base": "zia",
   "level": "C2+"
+ },
+ "è arrivato": {
+  "base": "arrivare",
+  "level": "A1"
  },
  "è nata": {
   "base": "nascere",
