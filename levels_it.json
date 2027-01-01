@@ -451,6 +451,10 @@
   "base": "attivo",
   "level": "A1"
  },
+ "attore": {
+  "base": "attore",
+  "level": "A2"
+ },
  "aula": {
   "base": "aula",
   "level": "A2"
@@ -466,6 +470,10 @@
  "aziende": {
   "base": "azienda",
   "level": "A1"
+ },
+ "bagagli": {
+  "base": "bagaglio",
+  "level": "C1"
  },
  "bagnato": {
   "base": "bagnato",
@@ -810,6 +818,10 @@
  "cominciare": {
   "base": "cominciare",
   "level": "A1"
+ },
+ "commedia": {
+  "base": "commedia",
+  "level": "B2"
  },
  "compie": {
   "base": "compiere",
@@ -1655,6 +1667,10 @@
   "base": "insieme",
   "level": "A1"
  },
+ "inventano": {
+  "base": "inventare",
+  "level": "B1"
+ },
  "invenzione": {
   "base": "invenzione",
   "level": "B2"
@@ -2166,6 +2182,10 @@
  "palazzo": {
   "base": "palazzo",
   "level": "A2"
+ },
+ "palco": {
+  "base": "palco",
+  "level": "B2"
  },
  "palestra": {
   "base": "palestra",
@@ -2807,6 +2827,10 @@
   "base": "scala",
   "level": "A2"
  },
+ "scambia": {
+  "base": "scambiare",
+  "level": "B1"
+ },
  "scarpe": {
   "base": "scarpa",
   "level": "B2"
@@ -2871,6 +2895,10 @@
   "base": "scoprire",
   "level": "A1"
  },
+ "scoprono": {
+  "base": "scoprire",
+  "level": "A1"
+ },
  "scorta": {
   "base": "scorta",
   "level": "B2"
@@ -2882,6 +2910,10 @@
  "scrittore": {
   "base": "scrittore",
   "level": "B1"
+ },
+ "scrive": {
+  "base": "scrivere",
+  "level": "A1"
  },
  "scuola": {
   "base": "scuola",
@@ -3289,6 +3321,10 @@
  },
  "terrà": {
   "base": "tenere",
+  "level": "A1"
+ },
+ "testo": {
+  "base": "testo",
   "level": "A1"
  },
  "tetto": {
