@@ -263,6 +263,10 @@
   "base": "bouger",
   "level": "B1"
  },
+ "boulangerie": {
+  "base": "boulangerie",
+  "level": "A2"
+ },
  "boutique": {
   "base": "boutique",
   "level": "A1"
@@ -475,6 +479,10 @@
   "base": "drôle",
   "level": "A1"
  },
+ "dure": {
+  "base": "durer",
+  "level": "A1"
+ },
  "décide": {
   "base": "décider",
   "level": "A1"
@@ -558,6 +566,10 @@
  "fière": {
   "base": "fièr",
   "level": "B1"
+ },
+ "forme": {
+  "base": "forme",
+  "level": "A1"
  },
  "foule": {
   "base": "foule",
@@ -645,6 +657,10 @@
  },
  "jette": {
   "base": "jeter",
+  "level": "A1"
+ },
+ "jeu": {
+  "base": "jeu",
   "level": "A1"
  },
  "jeune": {
@@ -895,6 +911,10 @@
   "base": "voir",
   "level": "A1"
  },
+ "or": {
+  "base": "or",
+  "level": "A2"
+ },
  "ouverte": {
   "base": "ouvert",
   "level": "B1"
@@ -1086,6 +1106,10 @@
  "ramasse": {
   "base": "ramasser",
   "level": "A2"
+ },
+ "rapporte": {
+  "base": "rapporter",
+  "level": "B1"
  },
  "rayon": {
   "base": "rayon",
@@ -1299,6 +1323,10 @@
   "base": "travailler",
   "level": "A1"
  },
+ "travaille": {
+  "base": "travailler",
+  "level": "A1"
+ },
  "travailler": {
   "base": "travailler",
   "level": "A1"
@@ -1343,8 +1371,16 @@
   "base": "utiliser",
   "level": "A1"
  },
+ "va chercher": {
+  "base": "chercher",
+  "level": "A1"
+ },
  "va coûter": {
   "base": "coûter",
+  "level": "A1"
+ },
+ "va donner": {
+  "base": "donner",
   "level": "A1"
  },
  "va gagner": {
@@ -1359,9 +1395,17 @@
   "base": "utiliser",
   "level": "A1"
  },
+ "va vendre": {
+  "base": "vendre",
+  "level": "A1"
+ },
  "vacances": {
   "base": "vacance",
   "level": "A1"
+ },
+ "vaut": {
+  "base": "valoir",
+  "level": "B1"
  },
  "venaient": {
   "base": "venir",
@@ -1406,6 +1450,10 @@
  "vignes": {
   "base": "vigne",
   "level": "B1"
+ },
+ "ville": {
+  "base": "ville",
+  "level": "A1"
  },
  "villes": {
   "base": "ville",
