@@ -6359,5 +6359,315 @@
    "quote": "Les sages ont dit oui à presque tout.",
    "quote_en": "The wise people said yes to almost everything."
   }
+ },
+ {
+  "date": "2027-01-01",
+  "title": "De l'or dans la galette",
+  "title_en": "Gold in the king cake",
+  "source": {
+   "name": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/commerce/ici-on-aime-bien-les-defis-en-bretagne-ce-boulanger-patissier-va-fourrer-trois-de-ses-galettes-des-rois-de-petits-lingots-dor-a81f1e34-0434-11f2-9efb-48a3d252f214"
+  },
+  "paragraphs": [
+   "À Lannion, en Bretagne, il y a une **boulangerie** (bakery) un peu spéciale. Elle **s'appelle** (is called) Terroir et Tradition. Le **boulanger** (baker), Ludovic Truquet, **travaille** (works) avec sa **compagne** (partner) et 27 **salariés** (employees).",
+   "En janvier, les Français **mangent** (eat) la galette des rois. **Dedans** (inside), il y a une petite **fève** (charm). La boulangerie **va vendre** (will sell) ses galettes à partir du **samedi** (Saturday) 2 janvier. La **vente** (sale) **dure** (lasts) un **mois** (month).",
+   "Les fèves ont **presque** (almost) toutes la **forme** (shape) d'un **phare** (lighthouse). Mais trois fèves sont **différentes** (different). Avec elles, on **gagne** (wins) un petit **lingot** (bar) d'**or** (gold). Il **vaut** (is worth) 300, 600 ou 1 200 euros !",
+   "Le **gagnant** (winner) **rapporte** (brings back) sa fève à la boulangerie. Ensuite, il **va chercher** (is going to get) son or dans une autre **ville** (town), à Saint-Brieuc.",
+   "L'an dernier, le boulanger a fait le **même** (same) **jeu** (game). Il **a vendu** (sold) 3 400 galettes. L'**ancien** (old) record ? 2 600 galettes.",
+   "Cette année, il y a une **nouvelle** (new) galette au chocolat et à la **noisette** (hazelnut). Sur les **réseaux sociaux** (social media), le boulanger **va donner** (will give) des **indices** (clues). **Bonne chance** (good luck) !"
+  ],
+  "paragraphs_en": [
+   "In Lannion, in Brittany, there is a rather special bakery. It is called Terroir et Tradition. The baker, Ludovic Truquet, works with his partner and 27 employees.",
+   "In January, French people eat the king cake. Inside, there is a small charm. The bakery will sell its king cakes from Saturday 2 January. The sale lasts one month.",
+   "Almost all the charms are shaped like a lighthouse. But three charms are different. With them, you win a small gold bar. It is worth 300, 600 or 1,200 euros!",
+   "The winner brings the charm back to the bakery. Then he goes to collect his gold in another town, Saint-Brieuc.",
+   "Last year, the baker ran the same game. He sold 3,400 king cakes. The old record? 2,600 king cakes.",
+   "This year, there is a new king cake with chocolate and hazelnut. On social media, the baker will give clues. Good luck!"
+  ],
+  "lemma": {
+   "s'appelle": "s'appeler",
+   "travaille": "travailler",
+   "mangent": "manger",
+   "va vendre": "vendre",
+   "dure": "durer",
+   "gagne": "gagner",
+   "vaut": "valoir",
+   "rapporte": "rapporter",
+   "va chercher": "chercher",
+   "va donner": "donner"
+  },
+  "examples": {
+   "boulangerie": [
+    [
+     "La boulangerie ouvre à sept heures.",
+     "The bakery opens at seven."
+    ],
+    [
+     "Je passe à la boulangerie ce soir.",
+     "I'm stopping by the bakery tonight."
+    ]
+   ],
+   "s'appelle": [
+    [
+     "Mon chat s'appelle Filou.",
+     "My cat is called Filou."
+    ],
+    [
+     "Ma voisine s'appelle Claire.",
+     "My neighbour is called Claire."
+    ]
+   ],
+   "travaille": [
+    [
+     "Mon frère travaille dans un café.",
+     "My brother works in a café."
+    ],
+    [
+     "Je travaille à la maison aujourd'hui.",
+     "I'm working from home today."
+    ]
+   ],
+   "mangent": [
+    [
+     "Les enfants mangent à midi.",
+     "The children eat at noon."
+    ],
+    [
+     "Je mange une pomme.",
+     "I'm eating an apple."
+    ]
+   ],
+   "va vendre": [
+    [
+     "Paul va vendre sa voiture.",
+     "Paul is going to sell his car."
+    ],
+    [
+     "Je vends mon vieux vélo.",
+     "I'm selling my old bike."
+    ]
+   ],
+   "samedi": [
+    [
+     "On va au marché samedi.",
+     "We're going to the market on Saturday."
+    ],
+    [
+     "Le musée est fermé samedi.",
+     "The museum is closed on Saturday."
+    ]
+   ],
+   "dure": [
+    [
+     "Le film dure deux heures.",
+     "The film lasts two hours."
+    ],
+    [
+     "Le trajet dure dix minutes.",
+     "The journey takes ten minutes."
+    ]
+   ],
+   "mois": [
+    [
+     "Le loyer est payé chaque mois.",
+     "The rent is paid every month."
+    ],
+    [
+     "Je pars en vacances le mois prochain.",
+     "I'm going on holiday next month."
+    ]
+   ],
+   "forme": [
+    [
+     "Ce gâteau a la forme d'un cœur.",
+     "This cake is shaped like a heart."
+    ],
+    [
+     "J'aime la forme de cette lampe.",
+     "I like the shape of this lamp."
+    ]
+   ],
+   "gagne": [
+    [
+     "Mon équipe gagne toujours le dimanche.",
+     "My team always wins on Sundays."
+    ],
+    [
+     "Je gagne souvent aux cartes.",
+     "I often win at cards."
+    ]
+   ],
+   "or": [
+    [
+     "Elle porte une bague en or.",
+     "She's wearing a gold ring."
+    ],
+    [
+     "Cette montre est en or.",
+     "This watch is made of gold."
+    ]
+   ],
+   "vaut": [
+    [
+     "Ce tableau vaut très cher.",
+     "This painting is worth a lot."
+    ],
+    [
+     "Ce billet vaut cinq euros.",
+     "This note is worth five euros."
+    ]
+   ],
+   "rapporte": [
+    [
+     "Elle rapporte les livres à la bibliothèque.",
+     "She takes the books back to the library."
+    ],
+    [
+     "Je rapporte du pain pour le dîner.",
+     "I'm bringing back some bread for dinner."
+    ]
+   ],
+   "va chercher": [
+    [
+     "Papa va chercher les enfants à l'école.",
+     "Dad is going to pick the children up from school."
+    ],
+    [
+     "Je vais chercher du pain.",
+     "I'm going to get some bread."
+    ]
+   ],
+   "ville": [
+    [
+     "Ma ville a un beau marché.",
+     "My town has a nice market."
+    ],
+    [
+     "On habite dans une petite ville.",
+     "We live in a small town."
+    ]
+   ],
+   "même": [
+    [
+     "On a le même manteau !",
+     "We have the same coat!"
+    ],
+    [
+     "Je prends toujours le même bus.",
+     "I always take the same bus."
+    ]
+   ],
+   "jeu": [
+    [
+     "Ce jeu est très amusant.",
+     "This game is really fun."
+    ],
+    [
+     "Les enfants adorent ce jeu.",
+     "The children love this game."
+    ]
+   ],
+   "nouvelle": [
+    [
+     "J'ai une nouvelle voiture.",
+     "I have a new car."
+    ],
+    [
+     "Il y a une nouvelle boulangerie ici.",
+     "There's a new bakery here."
+    ]
+   ],
+   "va donner": [
+    [
+     "Marie va donner ses vieux jouets.",
+     "Marie is going to give away her old toys."
+    ],
+    [
+     "Je donne du pain aux canards.",
+     "I'm giving bread to the ducks."
+    ]
+   ],
+   "presque": [
+    [
+     "Le bus est presque vide.",
+     "The bus is almost empty."
+    ],
+    [
+     "Il est presque midi.",
+     "It's almost noon."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "ville",
+    "gr": "ville",
+    "en": "town",
+    "fr": ""
+   },
+   {
+    "word": "jeu",
+    "gr": "jeu",
+    "en": "game",
+    "fr": ""
+   },
+   {
+    "word": "rapporte",
+    "gr": "rapporter",
+    "en": "to bring back",
+    "fr": ""
+   },
+   {
+    "word": "vaut",
+    "gr": "valoir",
+    "en": "to be worth",
+    "fr": ""
+   },
+   {
+    "word": "dure",
+    "gr": "durer",
+    "en": "to last",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Comment s'appelle la boulangerie ?",
+    "choices": [
+     "Terroir et Tradition",
+     "Pizza et Volcan",
+     "Chez les Pingouins"
+    ],
+    "quote": "Elle s'appelle Terroir et Tradition.",
+    "quote_en": "It is called Terroir et Tradition."
+   },
+   {
+    "q": "Combien de temps dure la vente ?",
+    "choices": [
+     "Un mois",
+     "Cent ans",
+     "Deux secondes"
+    ],
+    "quote": "La vente dure un mois.",
+    "quote_en": "The sale lasts one month."
+   },
+   {
+    "q": "Quelle forme ont presque toutes les fèves ?",
+    "choices": [
+     "Un phare",
+     "Une baleine volante",
+     "Une chaussette"
+    ],
+    "quote": "Les fèves ont presque toutes la forme d'un phare.",
+    "quote_en": "Almost all the charms are shaped like a lighthouse."
+   }
+  ],
+  "bonus": {
+   "q": "Est-ce qu'il y a une nouvelle galette au chocolat ?",
+   "q_en": "Is there a new chocolate king cake?",
+   "answer": "yes",
+   "quote": "Cette année, il y a une nouvelle galette au chocolat et à la noisette.",
+   "quote_en": "This year, there is a new king cake with chocolate and hazelnut."
+  }
  }
 ]
