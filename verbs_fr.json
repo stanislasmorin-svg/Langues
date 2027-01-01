@@ -59,6 +59,10 @@
   "fr": "chanter",
   "en": "to sing"
  },
+ "chercher": {
+  "fr": "chercher",
+  "en": "to look for, to fetch"
+ },
  "choisir": {
   "fr": "choisir",
   "en": "to choose"
@@ -130,6 +134,10 @@
  "donner": {
   "fr": "donner",
   "en": "to give"
+ },
+ "durer": {
+  "fr": "durer",
+  "en": "to last"
  },
  "décider": {
   "fr": "décider",
@@ -307,6 +315,10 @@
   "fr": "ramasser",
   "en": "to pick up"
  },
+ "rapporter": {
+  "fr": "rapporter",
+  "en": "to bring back"
+ },
  "recevoir": {
   "fr": "recevoir",
   "en": "to receive"
@@ -430,6 +442,10 @@
  "utiliser": {
   "fr": "utiliser",
   "en": "to use"
+ },
+ "valoir": {
+  "fr": "valoir",
+  "en": "to be worth"
  },
  "vendre": {
   "fr": "vendre",
