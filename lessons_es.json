@@ -4564,5 +4564,308 @@
    "quote": "La emergencia empieza el 1 de enero de 2027.",
    "quote_en": "The emergency starts on January 1, 2027."
   }
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Ropa amarilla para el Año Nuevo",
+  "title_en": "Yellow clothes for the New Year",
+  "source": {
+   "name": "Andina (Perú)",
+   "url": "https://andina.pe/agencia/noticia-limenos-van-a-gamarra-para-comprar-sus-prendas-amarillas-y-recibir-ano-nuevo-2027-1105759.aspx"
+  },
+  "paragraphs": [
+   "En Perú, mucha gente **recibe** (welcomes) el Año Nuevo con **ropa** (clothes) **amarilla** (yellow). Es una **tradición** (tradition) muy popular. El 31 de diciembre, miles de **personas** (people) **fueron** (went) a Gamarra. Gamarra es un **lugar** (place) con muchas **tiendas** (stores) de ropa en Lima.",
+   "Silvia Espinoza **dirige** (leads) la asociación de **empresarios** (business owners) de Gamarra. Ella **esperaba** (was expecting) casi 500 000 **visitantes** (visitors). «La gente **está llegando** (is arriving) desde **temprano** (early)», **dijo** (she said). Las **ventas** (sales) **van bien** (are going well). Desde hace tres **semanas** (weeks), llegan más **compradores** (shoppers).",
+   "El **color** (color) favorito es el amarillo. **Después** (after that) **vienen** (come) el blanco y el **verde** (green) pino. Para muchos, el verde **trae** (brings) **dinero** (money). La **ropa interior** (underwear) amarilla **da** (gives) **suerte** (luck). La roja es para el **amor** (love).",
+   "En Perú, un «polo» es una **camiseta** (T-shirt). En Gamarra, un polo **cuesta** (costs) desde seis soles. El sol es la **moneda** (currency) de Perú. Este año, las **rayas** (stripes) y los **puntos** (dots) **están de moda** (are in fashion).",
+   "Y tú, ¿**te pones** (do you wear) ropa amarilla en Año Nuevo?"
+  ],
+  "paragraphs_en": [
+   "In Peru, many people welcome the New Year wearing yellow clothes. It's a very popular tradition. On December 31, thousands of people went to Gamarra. Gamarra is a place in Lima with lots of clothing stores.",
+   "Silvia Espinoza leads Gamarra's business owners' association. She was expecting almost 500,000 visitors. \"People are arriving from early on,\" she said. Sales are going well. For three weeks now, more and more shoppers have been coming.",
+   "The favorite color is yellow. After that come white and pine green. For many people, green brings money. Yellow underwear brings luck. Red is for love.",
+   "In Peru, a \"polo\" is a T-shirt. In Gamarra, a polo costs from six soles. The sol is Peru's currency. This year, stripes and polka dots are in fashion.",
+   "And you, do you wear yellow clothes on New Year's?"
+  ],
+  "lemma": {
+   "recibe": "recibir",
+   "fueron": "ir",
+   "esperaba": "esperar",
+   "trae": "traer",
+   "cuesta": "costar"
+  },
+  "examples": {
+   "ropa": [
+    [
+     "Mi ropa está en la maleta.",
+     "My clothes are in the suitcase."
+    ],
+    [
+     "Compro ropa nueva para la fiesta.",
+     "I'm buying new clothes for the party."
+    ]
+   ],
+   "amarilla": [
+    [
+     "Tengo una camisa amarilla.",
+     "I have a yellow shirt."
+    ],
+    [
+     "La casa de mi abuela es amarilla.",
+     "My grandma's house is yellow."
+    ]
+   ],
+   "tradición": [
+    [
+     "Es una tradición de mi familia.",
+     "It's a tradition in my family."
+    ],
+    [
+     "Esta tradición es muy antigua.",
+     "This tradition is very old."
+    ]
+   ],
+   "personas": [
+    [
+     "Hay cinco personas en la fila.",
+     "There are five people in line."
+    ],
+    [
+     "Muchas personas viajan en enero.",
+     "Many people travel in January."
+    ]
+   ],
+   "tiendas": [
+    [
+     "Las tiendas abren a las nueve.",
+     "The stores open at nine."
+    ],
+    [
+     "Hay dos tiendas en mi calle.",
+     "There are two stores on my street."
+    ]
+   ],
+   "recibe": [
+    [
+     "Mi mamá recibe a los invitados.",
+     "My mom welcomes the guests."
+    ],
+    [
+     "Ella recibe muchas cartas.",
+     "She gets a lot of letters."
+    ]
+   ],
+   "fueron": [
+    [
+     "Mis amigos fueron a la playa.",
+     "My friends went to the beach."
+    ],
+    [
+     "Ellos van al cine los sábados.",
+     "They go to the movies on Saturdays."
+    ]
+   ],
+   "esperaba": [
+    [
+     "Te esperaba en la puerta.",
+     "I was waiting for you at the door."
+    ],
+    [
+     "Espero el bus en la esquina.",
+     "I'm waiting for the bus at the corner."
+    ]
+   ],
+   "visitantes": [
+    [
+     "El museo recibe muchos visitantes.",
+     "The museum gets many visitors."
+    ],
+    [
+     "Los visitantes sacan muchas fotos.",
+     "The visitors take lots of photos."
+    ]
+   ],
+   "temprano": [
+    [
+     "Me levanto temprano los lunes.",
+     "I get up early on Mondays."
+    ],
+    [
+     "Hoy llegamos temprano al trabajo.",
+     "Today we got to work early."
+    ]
+   ],
+   "ventas": [
+    [
+     "Las ventas suben en diciembre.",
+     "Sales go up in December."
+    ],
+    [
+     "Mi tío trabaja en ventas.",
+     "My uncle works in sales."
+    ]
+   ],
+   "semanas": [
+    [
+     "Mis vacaciones duran dos semanas.",
+     "My vacation lasts two weeks."
+    ],
+    [
+     "Nos vemos en tres semanas.",
+     "See you in three weeks."
+    ]
+   ],
+   "compradores": [
+    [
+     "Los compradores hacen una fila larga.",
+     "The shoppers form a long line."
+    ],
+    [
+     "Hay pocos compradores los martes.",
+     "There are few shoppers on Tuesdays."
+    ]
+   ],
+   "color": [
+    [
+     "¿De qué color es tu carro?",
+     "What color is your car?"
+    ],
+    [
+     "Mi color favorito es el azul.",
+     "My favorite color is blue."
+    ]
+   ],
+   "trae": [
+    [
+     "Mi hermano trae el pan.",
+     "My brother brings the bread."
+    ],
+    [
+     "La lluvia trae aire fresco.",
+     "The rain brings fresh air."
+    ]
+   ],
+   "dinero": [
+    [
+     "No tengo dinero en el bolsillo.",
+     "I don't have money in my pocket."
+    ],
+    [
+     "Guardo mi dinero en el banco.",
+     "I keep my money in the bank."
+    ]
+   ],
+   "suerte": [
+    [
+     "¡Buena suerte en tu examen!",
+     "Good luck on your exam!"
+    ],
+    [
+     "Hoy tengo mucha suerte.",
+     "I'm very lucky today."
+    ]
+   ],
+   "amor": [
+    [
+     "Es una canción de amor.",
+     "It's a love song."
+    ],
+    [
+     "Mi abuela cocina con amor.",
+     "My grandma cooks with love."
+    ]
+   ],
+   "cuesta": [
+    [
+     "¿Cuánto cuesta este jugo?",
+     "How much does this juice cost?"
+    ],
+    [
+     "El pan cuesta poco aquí.",
+     "Bread costs little here."
+    ]
+   ],
+   "moneda": [
+    [
+     "¿Cuál es la moneda de Brasil?",
+     "What is the currency of Brazil?"
+    ],
+    [
+     "El peso es la moneda de Chile.",
+     "The peso is Chile's currency."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "suerte",
+    "gr": "suerte",
+    "en": "luck",
+    "fr": ""
+   },
+   {
+    "word": "amarilla",
+    "gr": "amarilla",
+    "en": "yellow",
+    "fr": ""
+   },
+   {
+    "word": "recibe",
+    "gr": "recibir",
+    "en": "to welcome, to receive",
+    "fr": ""
+   },
+   {
+    "word": "trae",
+    "gr": "traer",
+    "en": "to bring",
+    "fr": ""
+   },
+   {
+    "word": "cuesta",
+    "gr": "costar",
+    "en": "to cost",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué venden muchas tiendas de Gamarra?",
+    "choices": [
+     "Ropa",
+     "Pingüinos",
+     "Cohetes para la luna"
+    ],
+    "quote": "Gamarra es un lugar con muchas tiendas de ropa en Lima.",
+    "quote_en": "Gamarra is a place in Lima with lots of clothing stores."
+   },
+   {
+    "q": "Para muchos, ¿qué trae el verde?",
+    "choices": [
+     "Dinero",
+     "Lluvia de chocolate",
+     "Dinosaurios"
+    ],
+    "quote": "Para muchos, el verde trae dinero.",
+    "quote_en": "For many people, green brings money."
+   },
+   {
+    "q": "¿Qué es un «polo» en Perú?",
+    "choices": [
+     "Una camiseta",
+     "Un helado de nieve",
+     "Un avión pequeño"
+    ],
+    "quote": "En Perú, un «polo» es una camiseta.",
+    "quote_en": "In Peru, a \"polo\" is a T-shirt."
+   }
+  ],
+  "bonus": {
+   "q": "¿La ropa interior amarilla da suerte?",
+   "q_en": "Does yellow underwear bring luck?",
+   "answer": "yes",
+   "quote": "La ropa interior amarilla da suerte.",
+   "quote_en": "Yellow underwear brings luck."
+  }
  }
 ]

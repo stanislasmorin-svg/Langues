@@ -111,6 +111,10 @@
   "fr": "escuchar",
   "en": "to listen"
  },
+ "esperar": {
+  "fr": "esperar",
+  "en": "to wait, to expect"
+ },
  "estudiar": {
   "fr": "estudiar",
   "en": "to study"
@@ -215,6 +219,10 @@
   "fr": "querer",
   "en": "to want"
  },
+ "recibir": {
+  "fr": "recibir",
+  "en": "to receive, to welcome"
+ },
  "recordar": {
   "fr": "recordar",
   "en": "to remember"
@@ -254,6 +262,10 @@
  "trabajar": {
   "fr": "trabajar",
   "en": "to work"
+ },
+ "traer": {
+  "fr": "traer",
+  "en": "to bring"
  },
  "usar": {
   "fr": "usar",
