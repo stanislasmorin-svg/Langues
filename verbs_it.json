@@ -147,6 +147,10 @@
   "fr": "confirmer",
   "en": "to confirm"
  },
+ "confessare": {
+  "fr": "avouer",
+  "en": "to confess"
+ },
  "confondere": {
   "fr": "confondre",
   "en": "to confuse, to mix up"
@@ -339,6 +343,10 @@
   "fr": "enseigner",
   "en": "to teach"
  },
+ "inventare": {
+  "fr": "inventer",
+  "en": "to invent, to make up"
+ },
  "lasciare": {
   "fr": "laisser",
   "en": "to leave"
@@ -511,6 +519,10 @@
   "fr": "raconter",
   "en": "to tell"
  },
+ "recitare": {
+  "fr": "jouer (un rôle), réciter",
+  "en": "to act, to recite"
+ },
  "registrare": {
   "fr": "enregistrer",
   "en": "to record"
@@ -591,6 +603,10 @@
   "fr": "sauter, être annulé",
   "en": "to jump, to be called off"
  },
+ "sapere": {
+  "fr": "savoir",
+  "en": "to know"
+ },
  "sbagliare": {
   "fr": "se tromper, rater",
   "en": "to make a mistake, to miss"
@@ -598,6 +614,10 @@
  "scaldare": {
   "fr": "chauffer, réchauffer",
   "en": "to heat, to warm"
+ },
+ "scambiare": {
+  "fr": "échanger, confondre",
+  "en": "to swap, to mix up"
  },
  "scavare": {
   "fr": "creuser",
@@ -722,6 +742,10 @@
  "suonare": {
   "fr": "jouer (de la musique)",
   "en": "to play (music)"
+ },
+ "superare": {
+  "fr": "dépasser, réussir",
+  "en": "to overtake, to pass"
  },
  "tagliare": {
   "fr": "couper",

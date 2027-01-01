@@ -9,6 +9,11 @@
   "def": "Κάτι που δεν έχει τίποτα μέσα.",
   "en": "Something that has nothing inside."
  },
+ "άλογο": {
+  "t": "n",
+  "def": "Μεγάλο ζώο με τέσσερα πόδια που το καβαλάμε.",
+  "en": "A big animal with four legs that we ride."
+ },
  "άνθρωπος": {
   "t": "n",
   "def": "Κάθε άντρας, κάθε γυναίκα ή κάθε παιδί.",
@@ -94,15 +99,30 @@
   "def": "Κάνω το πρώτο βήμα σε κάτι καινούργιο.",
   "en": "I take the first step in something new."
  },
+ "αρχηγός": {
+  "t": "n",
+  "def": "Ο άνθρωπος που λέει στην ομάδα τι να κάνει.",
+  "en": "The person who tells the group what to do."
+ },
  "ασθενής": {
   "t": "n",
   "def": "Άρρωστος άνθρωπος που τον φροντίζει γιατρός.",
   "en": "A sick person who is looked after by a doctor."
  },
+ "αυστηρός": {
+  "t": "a",
+  "def": "Αυτός που δεν αφήνει τους άλλους να κάνουν ό,τι θέλουν.",
+  "en": "Someone who doesn't let others do whatever they want."
+ },
  "βάζω": {
   "t": "v",
   "def": "Αφήνω κάτι μέσα ή πάνω σε ένα μέρος.",
   "en": "I leave something in or on a place."
+ },
+ "βασιλιάς": {
+  "t": "n",
+  "def": "Ο άντρας που κυβερνά μια χώρα και φοράει στέμμα.",
+  "en": "The man who rules a country and wears a crown."
  },
  "βασιλόπιτα": {
   "t": "n",
@@ -138,6 +158,11 @@
   "t": "v",
   "def": "Ανακαλύπτω κάτι που έψαχνα.",
   "en": "I discover something I was looking for."
+ },
+ "γίνομαι": {
+  "t": "v",
+  "def": "Αλλάζω και είμαι πια κάτι άλλο.",
+  "en": "I change and am now something else."
  },
  "γενιά": {
   "t": "n",
@@ -319,6 +344,11 @@
   "def": "Επιχείρηση με υπαλλήλους, που θέλει να βγάλει χρήματα.",
   "en": "A business with employees that wants to make money."
  },
+ "ετοιμάζω": {
+  "t": "v",
+  "def": "Φτιάχνω κάτι από πριν, για να το έχω όταν το χρειαστώ.",
+  "en": "I make something in advance so I have it when I need it."
+ },
  "εφημερίδα": {
   "t": "n",
   "def": "Φύλλα χαρτιού με τα νέα της μέρας.",
@@ -353,6 +383,11 @@
   "t": "n",
   "def": "Καλλιτέχνης που κάνει εικόνες με πινέλο και χρώματα.",
   "en": "An artist who makes pictures with a brush and paints."
+ },
+ "θάβω": {
+  "t": "v",
+  "def": "Βάζω κάτι μέσα στο χώμα και το σκεπάζω.",
+  "en": "I put something in the ground and cover it."
  },
  "θάλασσα": {
   "t": "n",
@@ -463,6 +498,11 @@
   "t": "n",
   "def": "Μέρος στη θάλασσα όπου σταματούν τα πλοία.",
   "en": "A place by the sea where ships stop."
+ },
+ "λιοντάρι": {
+  "t": "n",
+  "def": "Μεγάλο άγριο ζώο της Αφρικής με μεγάλη χαίτη.",
+  "en": "A big wild African animal with a large mane."
  },
  "μάρτυρας": {
   "t": "n",
@@ -594,6 +634,11 @@
   "def": "Κομμάτι γης με θάλασσα γύρω γύρω.",
   "en": "A piece of land with sea all around."
  },
+ "νικάω": {
+  "t": "v",
+  "def": "Είμαι πρώτος σε έναν αγώνα ή ένα παιχνίδι.",
+  "en": "I come first in a race or a game."
+ },
  "νοσοκομείο": {
   "t": "n",
   "def": "Μεγάλο κτίριο όπου οι γιατροί φροντίζουν τους αρρώστους.",
@@ -618,6 +663,11 @@
   "t": "v",
   "def": "Δεν θυμάμαι κάτι που ήξερα.",
   "en": "I don't remember something I knew."
+ },
+ "οδηγώ": {
+  "t": "v",
+  "def": "Πηγαίνω μπροστά και οι άλλοι έρχονται μαζί μου.",
+  "en": "I go in front and the others come with me."
  },
  "οικογένεια": {
   "t": "n",
@@ -669,6 +719,11 @@
   "def": "Ζητάω από ένα μαγαζί να μου ετοιμάσει κάτι.",
   "en": "I ask a shop to prepare something for me."
  },
+ "πατέρας": {
+  "t": "n",
+  "def": "Ο άντρας που έχει παιδιά.",
+  "en": "The man who has children."
+ },
  "πελάτης": {
   "t": "n",
   "def": "Αυτός που αγοράζει κάτι από ένα μαγαζί.",
@@ -703,6 +758,11 @@
   "t": "a",
   "def": "Αυτός που έχει πολλά χρήματα.",
   "en": "Someone who has a lot of money."
+ },
+ "πολεμάω": {
+  "t": "v",
+  "def": "Παίρνω όπλα και πηγαίνω σε μάχη με εχθρούς.",
+  "en": "I take up arms and go into battle against enemies."
  },
  "προστατεύω": {
   "t": "v",
@@ -744,6 +804,11 @@
   "def": "Το σκοτεινό σημείο που κάνει ένα δέντρο στον ήλιο.",
   "en": "The dark spot a tree makes in the sun."
  },
+ "σκοτώνω": {
+  "t": "v",
+  "def": "Κάνω έναν άνθρωπο ή ένα ζώο να πεθάνει.",
+  "en": "I make a person or an animal die."
+ },
  "σπίτι": {
   "t": "n",
   "def": "Το κτίριο όπου μένει μια οικογένεια.",
@@ -763,6 +828,16 @@
   "t": "n",
   "def": "Εδώ σταματάνε τα τρένα ή το μετρό.",
   "en": "Trains or the metro stop here."
+ },
+ "στρατιώτης": {
+  "t": "n",
+  "def": "Άντρας ή γυναίκα που φοράει στολή και κρατάει όπλο για τη χώρα.",
+  "en": "A man or woman who wears a uniform and carries a weapon for the country."
+ },
+ "στρατός": {
+  "t": "n",
+  "def": "Οι άντρες και οι γυναίκες με όπλα που προστατεύουν τη χώρα.",
+  "en": "The men and women with weapons who protect the country."
  },
  "συγγραφέας": {
   "t": "n",
@@ -819,6 +894,11 @@
   "def": "Πόσα χρήματα κοστίζει κάτι.",
   "en": "How much money something costs."
  },
+ "τιμωρώ": {
+  "t": "v",
+  "def": "Κάνω κάτι δυσάρεστο σε κάποιον επειδή έκανε κάτι κακό.",
+  "en": "I do something unpleasant to someone because they did something bad."
+ },
  "τρέχω": {
   "t": "v",
   "def": "Πηγαίνω με τα πόδια πολύ γρήγορα.",
@@ -848,6 +928,11 @@
   "t": "n",
   "def": "Μηχάνημα με οθόνη και πληκτρολόγιο, για δουλειά ή ίντερνετ.",
   "en": "A machine with a screen and a keyboard, for work or the internet."
+ },
+ "φέρνω": {
+  "t": "v",
+  "def": "Κρατάω κάτι και έρχομαι μαζί του εδώ.",
+  "en": "I hold something and come here with it."
  },
  "φίλος": {
   "t": "n",

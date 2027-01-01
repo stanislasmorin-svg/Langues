@@ -247,6 +247,10 @@
   "fr": "diriger",
   "en": "to run, to manage"
  },
+ "διοικώ": {
+  "fr": "commander, diriger",
+  "en": "to command, to run"
+ },
  "δοκιμάζω": {
   "fr": "goûter, essayer",
   "en": "to taste, to try"
@@ -283,6 +287,10 @@
   "fr": "expliquer",
   "en": "to explain"
  },
+ "επαναστατώ": {
+  "fr": "se révolter",
+  "en": "to rebel"
+ },
  "επαναφέρω": {
   "fr": "rétablir, ramener",
   "en": "to bring back, to restore"
@@ -290,6 +298,10 @@
  "επιστρέφω": {
   "fr": "revenir",
   "en": "to come back"
+ },
+ "επιτίθεμαι": {
+  "fr": "attaquer",
+  "en": "to attack"
  },
  "επιτρέπω": {
   "fr": "permettre",
@@ -334,6 +346,10 @@
  "ηρεμώ": {
   "fr": "se calmer",
   "en": "to calm down"
+ },
+ "θάβω": {
+  "fr": "enterrer",
+  "en": "to bury"
  },
  "θέλω": {
   "fr": "vouloir",
@@ -579,6 +595,10 @@
   "fr": "dépenser",
   "en": "to spend"
  },
+ "οδηγώ": {
+  "fr": "conduire, mener",
+  "en": "to drive, to lead"
+ },
  "οργανώνω": {
   "fr": "organiser",
   "en": "to organize"
@@ -659,6 +679,10 @@
   "fr": "payer",
   "en": "to pay"
  },
+ "πολεμάω": {
+  "fr": "se battre, faire la guerre",
+  "en": "to fight"
+ },
  "πουλάω": {
   "fr": "vendre",
   "en": "to sell"
@@ -722,6 +746,10 @@
  "σκαρφαλώνω": {
   "fr": "grimper",
   "en": "to climb"
+ },
+ "σκοτώνω": {
+  "fr": "tuer",
+  "en": "to kill"
  },
  "σπουδάζω": {
   "fr": "étudier",
@@ -819,6 +847,10 @@
   "fr": "téléphoner, appeler",
   "en": "to phone, to call"
  },
+ "τιμωρώ": {
+  "fr": "punir",
+  "en": "to punish"
+ },
  "τοποθετώ": {
   "fr": "placer, poser",
   "en": "to place"
@@ -859,6 +891,10 @@
   "fr": "soutenir",
   "en": "to support"
  },
+ "υποχωρώ": {
+  "fr": "reculer, céder",
+  "en": "to retreat, to back down"
+ },
  "υπόσχομαι": {
   "fr": "promettre",
   "en": "to promise"
@@ -866,6 +902,10 @@
  "φέρνω": {
   "fr": "apporter, amener",
   "en": "to bring"
+ },
+ "φέρομαι": {
+  "fr": "se comporter",
+  "en": "to behave"
  },
  "φαίνομαι": {
   "fr": "sembler, avoir l'air",
@@ -942,6 +982,10 @@
  "χτίζω": {
   "fr": "construire",
   "en": "to build"
+ },
+ "χτυπάω": {
+  "fr": "frapper",
+  "en": "to hit, to strike"
  },
  "χωράω": {
   "fr": "tenir (dans), contenir",

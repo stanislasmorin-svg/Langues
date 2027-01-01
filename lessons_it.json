@@ -26161,5 +26161,1154 @@
     ]
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Arlecchino, servitore di due padroni (2/2)",
+  "title_fr": "Arlequin, serviteur de deux maîtres (2/2)",
+  "title_en": "Harlequin, servant of two masters (2/2)",
+  "source": {
+   "name": "Wikipedia (it), « Il servitore di due padroni »",
+   "url": "https://it.wikipedia.org/wiki/Il_servitore_di_due_padroni"
+  },
+  "paragraphs": [
+   "Nel 1745 Carlo Goldoni **scrive** (writes) una **commedia** (comedy) per un **attore** (actor) **famoso** (famous), Antonio Sacco. Goldoni è un **autore** (author) di Venezia. All'**inizio** (beginning) la commedia non ha un **testo** (text) completo. C'è solo una **traccia** (outline), e gli attori **inventano** (make up) le **parole** (words) sul **palco** (stage). Il testo completo **arriva** (arrives) qualche anno dopo.",
+   "La **storia** (story) si svolge a Venezia. Il **servo** (servant) si **chiama** (is called) Truffaldino ed è sempre **affamato** (hungry). Vuole solo **mangiare** (to eat), così **trova** (he finds) due **padroni** (masters)! Il primo è Beatrice, una **ragazza** (girl) **vestita** (dressed) da uomo. Il secondo è Florindo, il suo **innamorato** (sweetheart). Truffaldino **corre** (runs) da un padrone all'altro e **scambia** (mixes up) i loro **bagagli** (luggage). Poi **inventa** (invents) un altro servo, Pasquale, che non **esiste** (exists).",
+   "Alla **fine** (end) tutti **scoprono** (discover) la **verità** (truth). Gli innamorati si ritrovano e Truffaldino **sposa** (marries) Smeraldina.",
+   "Nel 1947 il **regista** (director) Giorgio Strehler porta la commedia al Piccolo Teatro di Milano. Il titolo **diventa** (becomes) «Arlecchino servitore di due padroni». Lo **spettacolo** (show) **viaggia** (travels) in tutto il mondo, fino alla Cina. Ha più di duemila **repliche** (performances)!"
+  ],
+  "paragraphs_en": [
+   "In 1745 Carlo Goldoni writes a comedy for a famous actor, Antonio Sacco. Goldoni is an author from Venice. At the beginning the comedy does not have a complete text. There is only an outline, and the actors make up the words on stage. The complete text arrives a few years later.",
+   "The story takes place in Venice. The servant is called Truffaldino and he is always hungry. He only wants to eat, so he finds two masters! The first is Beatrice, a girl dressed as a man. The second is Florindo, her sweetheart. Truffaldino runs from one master to the other and mixes up their luggage. Then he invents another servant, Pasquale, who does not exist.",
+   "In the end everyone discovers the truth. The lovers find each other again and Truffaldino marries Smeraldina.",
+   "In 1947 the director Giorgio Strehler brings the comedy to the Piccolo Teatro in Milan. The title becomes \"Harlequin, Servant of Two Masters\". The show travels all over the world, as far as China. It has more than two thousand performances!"
+  ],
+  "fr": {
+   "scrive": "écrit",
+   "commedia": "comédie",
+   "attore": "acteur",
+   "famoso": "célèbre",
+   "autore": "auteur",
+   "inizio": "début",
+   "testo": "texte",
+   "traccia": "canevas, trame",
+   "inventano": "inventent",
+   "parole": "mots, paroles",
+   "palco": "scène",
+   "arriva": "arrive",
+   "storia": "histoire",
+   "servo": "serviteur",
+   "chiama": "s'appelle",
+   "affamato": "affamé",
+   "mangiare": "manger",
+   "trova": "trouve",
+   "padroni": "maîtres",
+   "ragazza": "jeune fille",
+   "vestita": "habillée",
+   "innamorato": "amoureux",
+   "corre": "court",
+   "scambia": "confond, échange",
+   "bagagli": "bagages",
+   "inventa": "invente",
+   "esiste": "existe",
+   "fine": "fin",
+   "scoprono": "découvrent",
+   "verità": "vérité",
+   "sposa": "épouse",
+   "regista": "metteur en scène",
+   "diventa": "devient",
+   "spettacolo": "spectacle",
+   "viaggia": "voyage",
+   "repliche": "représentations"
+  },
+  "lemma": {
+   "scrive": "scrivere",
+   "inventano": "inventare",
+   "arriva": "arrivare",
+   "mangiare": "mangiare",
+   "trova": "trovare",
+   "corre": "correre",
+   "scambia": "scambiare",
+   "scoprono": "scoprire",
+   "sposa": "sposare",
+   "viaggia": "viaggiare"
+  },
+  "examples": {
+   "scrive": [
+    [
+     "Mia sorella scrive un messaggio alla nonna.",
+     "My sister is writing a message to Grandma.",
+     "Ma sœur écrit un message à mamie."
+    ],
+    [
+     "Scrivo la lista della spesa.",
+     "I'm writing the shopping list.",
+     "J'écris la liste de courses."
+    ]
+   ],
+   "commedia": [
+    [
+     "Stasera guardiamo una commedia al cinema.",
+     "Tonight we're watching a comedy at the cinema.",
+     "Ce soir, on regarde une comédie au cinéma."
+    ],
+    [
+     "Questa commedia fa ridere tutti.",
+     "This comedy makes everyone laugh.",
+     "Cette comédie fait rire tout le monde."
+    ]
+   ],
+   "attore": [
+    [
+     "Quell'attore abita nel mio palazzo.",
+     "That actor lives in my building.",
+     "Cet acteur habite dans mon immeuble."
+    ],
+    [
+     "Mio cugino vuole fare l'attore.",
+     "My cousin wants to be an actor.",
+     "Mon cousin veut devenir acteur."
+    ]
+   ],
+   "famoso": [
+    [
+     "Questo bar è famoso per il cornetto.",
+     "This café is famous for its croissants.",
+     "Ce bar est célèbre pour ses croissants."
+    ],
+    [
+     "Il ristorante è famoso in tutta Roma.",
+     "The restaurant is famous all over Rome.",
+     "Le restaurant est célèbre dans tout Rome."
+    ]
+   ],
+   "testo": [
+    [
+     "Leggi il testo ad alta voce.",
+     "Read the text out loud.",
+     "Lis le texte à voix haute."
+    ],
+    [
+     "Il testo della canzone è bellissimo.",
+     "The lyrics of the song are beautiful.",
+     "Le texte de la chanson est magnifique."
+    ]
+   ],
+   "inventano": [
+    [
+     "I bambini inventano sempre giochi nuovi.",
+     "Children are always making up new games.",
+     "Les enfants inventent toujours de nouveaux jeux."
+    ],
+    [
+     "Invento una scusa per il ritardo.",
+     "I make up an excuse for being late.",
+     "J'invente une excuse pour mon retard."
+    ]
+   ],
+   "palco": [
+    [
+     "Il cantante sale sul palco.",
+     "The singer goes up on stage.",
+     "Le chanteur monte sur scène."
+    ],
+    [
+     "Sul palco c'è un pianoforte.",
+     "There is a piano on the stage.",
+     "Il y a un piano sur la scène."
+    ]
+   ],
+   "arriva": [
+    [
+     "Il treno arriva alle otto.",
+     "The train arrives at eight.",
+     "Le train arrive à huit heures."
+    ],
+    [
+     "Arrivo a casa verso le sette.",
+     "I get home around seven.",
+     "J'arrive à la maison vers sept heures."
+    ]
+   ],
+   "servo": [
+    [
+     "Nel film, il servo apre la porta.",
+     "In the film, the servant opens the door.",
+     "Dans le film, le serviteur ouvre la porte."
+    ],
+    [
+     "Il servo porta il caffè al padrone.",
+     "The servant brings the coffee to his master.",
+     "Le serviteur apporte le café à son maître."
+    ]
+   ],
+   "affamato": [
+    [
+     "Dopo la palestra sono sempre affamato.",
+     "After the gym I'm always starving.",
+     "Après la salle de sport, je suis toujours affamé."
+    ],
+    [
+     "Il gatto è affamato ogni mattina.",
+     "The cat is hungry every morning.",
+     "Le chat est affamé tous les matins."
+    ]
+   ],
+   "mangiare": [
+    [
+     "Andiamo a mangiare una pizza stasera?",
+     "Shall we go out for pizza tonight?",
+     "On va manger une pizza ce soir ?"
+    ],
+    [
+     "Mangio sempre la pasta a pranzo.",
+     "I always eat pasta for lunch.",
+     "Je mange toujours des pâtes à midi."
+    ]
+   ],
+   "trova": [
+    [
+     "Marco trova sempre parcheggio sotto casa.",
+     "Marco always finds parking outside his house.",
+     "Marco trouve toujours une place en bas de chez lui."
+    ],
+    [
+     "Non trovo più le chiavi!",
+     "I can't find my keys anymore!",
+     "Je ne trouve plus mes clés !"
+    ]
+   ],
+   "ragazza": [
+    [
+     "Quella ragazza lavora in farmacia.",
+     "That girl works at the pharmacy.",
+     "Cette jeune fille travaille à la pharmacie."
+    ],
+    [
+     "La ragazza del bar è simpatica.",
+     "The girl at the café is nice.",
+     "La fille du bar est sympa."
+    ]
+   ],
+   "corre": [
+    [
+     "Il cane corre nel parco.",
+     "The dog runs in the park.",
+     "Le chien court dans le parc."
+    ],
+    [
+     "Ogni mattina corro per mezz'ora.",
+     "Every morning I run for half an hour.",
+     "Chaque matin, je cours une demi-heure."
+    ]
+   ],
+   "scambia": [
+    [
+     "Luca scambia sempre le nostre tazze.",
+     "Luca always mixes up our mugs.",
+     "Luca confond toujours nos tasses."
+    ],
+    [
+     "Scambio spesso il sale con lo zucchero.",
+     "I often mix up the salt and the sugar.",
+     "Je confonds souvent le sel et le sucre."
+    ]
+   ],
+   "bagagli": [
+    [
+     "I nostri bagagli sono ancora in aereo.",
+     "Our luggage is still on the plane.",
+     "Nos bagages sont encore dans l'avion."
+    ],
+    [
+     "Metti i bagagli nel bagagliaio.",
+     "Put the luggage in the boot.",
+     "Mets les bagages dans le coffre."
+    ]
+   ],
+   "scoprono": [
+    [
+     "I turisti scoprono un piccolo ristorante.",
+     "The tourists discover a little restaurant.",
+     "Les touristes découvrent un petit restaurant."
+    ],
+    [
+     "Ogni giorno scopro una strada nuova.",
+     "Every day I discover a new street.",
+     "Chaque jour, je découvre une nouvelle rue."
+    ]
+   ],
+   "sposa": [
+    [
+     "Mia cugina sposa un ragazzo di Napoli.",
+     "My cousin is marrying a guy from Naples.",
+     "Ma cousine épouse un garçon de Naples."
+    ],
+    [
+     "Sposo Giulia a giugno.",
+     "I'm marrying Giulia in June.",
+     "J'épouse Giulia en juin."
+    ]
+   ],
+   "regista": [
+    [
+     "Il regista parla con gli attori.",
+     "The director talks to the actors.",
+     "Le metteur en scène parle avec les acteurs."
+    ],
+    [
+     "Il mio regista preferito è italiano.",
+     "My favourite director is Italian.",
+     "Mon réalisateur préféré est italien."
+    ]
+   ],
+   "viaggia": [
+    [
+     "Mia madre viaggia sempre in treno.",
+     "My mother always travels by train.",
+     "Ma mère voyage toujours en train."
+    ],
+    [
+     "Viaggio spesso per lavoro.",
+     "I often travel for work.",
+     "Je voyage souvent pour le travail."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "scambia",
+    "gr": "scambiare",
+    "en": "to mix up, to swap",
+    "fr": "confondre, échanger"
+   },
+   {
+    "word": "affamato",
+    "gr": "affamato",
+    "en": "hungry",
+    "fr": "affamé"
+   },
+   {
+    "word": "scoprono",
+    "gr": "scoprire",
+    "en": "to discover",
+    "fr": "découvrir"
+   },
+   {
+    "word": "palco",
+    "gr": "palco",
+    "en": "stage",
+    "fr": "scène"
+   },
+   {
+    "word": "sposa",
+    "gr": "sposare",
+    "en": "to marry",
+    "fr": "épouser"
+   }
+  ],
+  "questions": [
+   {
+    "q": "In che anno Goldoni scrive la commedia?",
+    "choices": [
+     "Nel 1745",
+     "Nel 2024",
+     "Ieri sera"
+    ],
+    "quote": "Nel 1745 Carlo Goldoni scrive una commedia per un attore famoso, Antonio Sacco.",
+    "quote_en": "In 1745 Carlo Goldoni writes a comedy for a famous actor, Antonio Sacco."
+   },
+   {
+    "q": "Chi è Beatrice?",
+    "choices": [
+     "Una ragazza vestita da uomo",
+     "Una nave",
+     "Una torta"
+    ],
+    "quote": "Il primo è Beatrice, una ragazza vestita da uomo.",
+    "quote_en": "The first is Beatrice, a girl dressed as a man."
+   },
+   {
+    "q": "Fin dove viaggia lo spettacolo di Strehler?",
+    "choices": [
+     "Fino alla Cina",
+     "Fino alla Luna",
+     "Fino al supermercato"
+    ],
+    "quote": "Lo spettacolo viaggia in tutto il mondo, fino alla Cina.",
+    "quote_en": "The show travels all over the world, as far as China."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Truffaldino ha sempre fame?",
+    "q_en": "Is Truffaldino always hungry?",
+    "answer": "yes",
+    "quote": "Il servo si chiama Truffaldino ed è sempre affamato.",
+    "quote_en": "The servant is called Truffaldino and he is always hungry."
+   },
+   {
+    "q": "Pasquale è un servo vero?",
+    "q_en": "Is Pasquale a real servant?",
+    "answer": "no",
+    "quote": "Poi inventa un altro servo, Pasquale, che non esiste.",
+    "quote_en": "Then he invents another servant, Pasquale, who does not exist."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Un servo con due padroni (2/2)",
+    "title_fr": "Un serviteur avec deux maîtres (2/2)",
+    "title_en": "A servant with two masters (2/2)",
+    "paragraphs": [
+     "Carlo Goldoni è di Venezia. **Scrive** (He writes) **commedie** (comedies) per il **teatro** (theatre). Nel 1745 scrive una commedia **molto** (very) **divertente** (funny). È per un **attore** (actor) **bravo** (good), Antonio Sacco. Gli attori **inventano** (make up) le **parole** (words) sul **palco** (stage).",
+     "Il **servo** (servant) si **chiama** (is called) Truffaldino. Ha **sempre** (always) **fame** (hunger). Così **trova** (he finds) due **padroni** (masters)! Una è Beatrice. È una **ragazza** (girl), ma porta **vestiti** (clothes) da **uomo** (man). L'altro è Florindo, il suo **fidanzato** (boyfriend). Truffaldino **corre** (runs) da uno all'altro. **Confonde** (He mixes up) le **valigie** (suitcases) e **dice** (says) tante **bugie** (lies).",
+     "Alla **fine** (end) tutti **capiscono** (understand). Truffaldino **sposa** (marries) Smeraldina.",
+     "Nel 1947 il **regista** (director) Giorgio Strehler **porta** (takes) la commedia a Milano. Il **nuovo** (new) **titolo** (title) è «Arlecchino servitore di due padroni». Lo **spettacolo** (show) **va** (goes) in tutto il **mondo** (world). Ha più di duemila **repliche** (performances)!"
+    ],
+    "paragraphs_en": [
+     "Carlo Goldoni is from Venice. He writes comedies for the theatre. In 1745 he writes a very funny comedy. It is for a good actor, Antonio Sacco. The actors make up the words on stage.",
+     "The servant is called Truffaldino. He is always hungry. So he finds two masters! One is Beatrice. She is a girl, but she wears men's clothes. The other is Florindo, her boyfriend. Truffaldino runs from one to the other. He mixes up the suitcases and tells lots of lies.",
+     "In the end everyone understands. Truffaldino marries Smeraldina.",
+     "In 1947 the director Giorgio Strehler takes the comedy to Milan. The new title is \"Harlequin, Servant of Two Masters\". The show goes all over the world. It has more than two thousand performances!"
+    ],
+    "fr": {
+     "Scrive": "il écrit",
+     "commedie": "comédies",
+     "teatro": "théâtre",
+     "molto": "très",
+     "divertente": "drôle",
+     "attore": "acteur",
+     "bravo": "doué, bon",
+     "inventano": "inventent",
+     "parole": "mots, paroles",
+     "palco": "scène",
+     "servo": "serviteur",
+     "chiama": "s'appelle",
+     "sempre": "toujours",
+     "fame": "faim",
+     "trova": "trouve",
+     "padroni": "maîtres",
+     "ragazza": "jeune fille",
+     "vestiti": "vêtements",
+     "uomo": "homme",
+     "fidanzato": "fiancé, copain",
+     "corre": "court",
+     "Confonde": "il confond",
+     "valigie": "valises",
+     "dice": "dit",
+     "bugie": "mensonges",
+     "fine": "fin",
+     "capiscono": "comprennent",
+     "sposa": "épouse",
+     "regista": "metteur en scène",
+     "porta": "emmène, apporte",
+     "nuovo": "nouveau",
+     "titolo": "titre",
+     "spettacolo": "spectacle",
+     "va": "va",
+     "mondo": "monde",
+     "repliche": "représentations"
+    },
+    "lemma": {
+     "Scrive": "scrivere",
+     "inventano": "inventare",
+     "trova": "trovare",
+     "corre": "correre",
+     "Confonde": "confondere",
+     "capiscono": "capire",
+     "sposa": "sposare"
+    },
+    "examples": {
+     "Scrive": [
+      [
+       "Scrive sempre con la penna blu.",
+       "He always writes with a blue pen.",
+       "Il écrit toujours avec un stylo bleu."
+      ],
+      [
+       "Scrivo un'e-mail al mio capo.",
+       "I'm writing an email to my boss.",
+       "J'écris un e-mail à mon chef."
+      ]
+     ],
+     "commedie": [
+      [
+       "Mi piacciono le commedie italiane.",
+       "I like Italian comedies.",
+       "J'aime les comédies italiennes."
+      ],
+      [
+       "Guardiamo due commedie questo weekend.",
+       "We're watching two comedies this weekend.",
+       "On regarde deux comédies ce week-end."
+      ]
+     ],
+     "divertente": [
+      [
+       "Il tuo amico è molto divertente.",
+       "Your friend is very funny.",
+       "Ton ami est très drôle."
+      ],
+      [
+       "È un gioco divertente per bambini.",
+       "It's a fun game for children.",
+       "C'est un jeu amusant pour les enfants."
+      ]
+     ],
+     "attore": [
+      [
+       "Quell'attore abita nel mio palazzo.",
+       "That actor lives in my building.",
+       "Cet acteur habite dans mon immeuble."
+      ],
+      [
+       "Mio cugino vuole fare l'attore.",
+       "My cousin wants to be an actor.",
+       "Mon cousin veut devenir acteur."
+      ]
+     ],
+     "bravo": [
+      [
+       "Il mio dentista è molto bravo.",
+       "My dentist is very good.",
+       "Mon dentiste est très bon."
+      ],
+      [
+       "Sei bravo a cucinare la pasta!",
+       "You're good at cooking pasta!",
+       "Tu es doué pour cuisiner les pâtes !"
+      ]
+     ],
+     "inventano": [
+      [
+       "I bambini inventano sempre giochi nuovi.",
+       "Children are always making up new games.",
+       "Les enfants inventent toujours de nouveaux jeux."
+      ],
+      [
+       "Invento una scusa per il ritardo.",
+       "I make up an excuse for being late.",
+       "J'invente une excuse pour mon retard."
+      ]
+     ],
+     "palco": [
+      [
+       "Il cantante sale sul palco.",
+       "The singer goes up on stage.",
+       "Le chanteur monte sur scène."
+      ],
+      [
+       "Sul palco c'è un pianoforte.",
+       "There is a piano on the stage.",
+       "Il y a un piano sur la scène."
+      ]
+     ],
+     "servo": [
+      [
+       "Nel film, il servo apre la porta.",
+       "In the film, the servant opens the door.",
+       "Dans le film, le serviteur ouvre la porte."
+      ],
+      [
+       "Il servo porta il caffè al padrone.",
+       "The servant brings the coffee to his master.",
+       "Le serviteur apporte le café à son maître."
+      ]
+     ],
+     "fame": [
+      [
+       "Ho fame, andiamo a mangiare?",
+       "I'm hungry, shall we go and eat?",
+       "J'ai faim, on va manger ?"
+      ],
+      [
+       "I bambini hanno fame dopo scuola.",
+       "The children are hungry after school.",
+       "Les enfants ont faim après l'école."
+      ]
+     ],
+     "trova": [
+      [
+       "Marco trova sempre parcheggio sotto casa.",
+       "Marco always finds parking outside his house.",
+       "Marco trouve toujours une place en bas de chez lui."
+      ],
+      [
+       "Non trovo più le chiavi!",
+       "I can't find my keys anymore!",
+       "Je ne trouve plus mes clés !"
+      ]
+     ],
+     "ragazza": [
+      [
+       "Quella ragazza lavora in farmacia.",
+       "That girl works at the pharmacy.",
+       "Cette jeune fille travaille à la pharmacie."
+      ],
+      [
+       "La ragazza del bar è simpatica.",
+       "The girl at the café is nice.",
+       "La fille du bar est sympa."
+      ]
+     ],
+     "vestiti": [
+      [
+       "Metto i vestiti in valigia.",
+       "I'm putting the clothes in the suitcase.",
+       "Je mets les vêtements dans la valise."
+      ],
+      [
+       "Compro vestiti nuovi per l'estate.",
+       "I'm buying new clothes for the summer.",
+       "J'achète de nouveaux vêtements pour l'été."
+      ]
+     ],
+     "fidanzato": [
+      [
+       "Il mio fidanzato cucina benissimo.",
+       "My boyfriend cooks really well.",
+       "Mon copain cuisine très bien."
+      ],
+      [
+       "Lei presenta il fidanzato ai genitori.",
+       "She introduces her boyfriend to her parents.",
+       "Elle présente son copain à ses parents."
+      ]
+     ],
+     "corre": [
+      [
+       "Il cane corre nel parco.",
+       "The dog runs in the park.",
+       "Le chien court dans le parc."
+      ],
+      [
+       "Ogni mattina corro per mezz'ora.",
+       "Every morning I run for half an hour.",
+       "Chaque matin, je cours une demi-heure."
+      ]
+     ],
+     "Confonde": [
+      [
+       "Confonde sempre i nomi dei vicini.",
+       "He always mixes up the neighbours' names.",
+       "Il confond toujours les noms des voisins."
+      ],
+      [
+       "Confondo sempre destra e sinistra.",
+       "I always mix up left and right.",
+       "Je confonds toujours la droite et la gauche."
+      ]
+     ],
+     "valigie": [
+      [
+       "Le valigie sono pronte in corridoio.",
+       "The suitcases are ready in the hallway.",
+       "Les valises sont prêtes dans le couloir."
+      ],
+      [
+       "Prepariamo le valigie stasera.",
+       "Let's pack the suitcases tonight.",
+       "Faisons les valises ce soir."
+      ]
+     ],
+     "bugie": [
+      [
+       "Non dire bugie alla mamma!",
+       "Don't tell Mum lies!",
+       "Ne dis pas de mensonges à maman !"
+      ],
+      [
+       "Le bugie hanno le gambe corte.",
+       "Lies have short legs.",
+       "Les mensonges ont les jambes courtes."
+      ]
+     ],
+     "capiscono": [
+      [
+       "I turisti non capiscono il menù.",
+       "The tourists don't understand the menu.",
+       "Les touristes ne comprennent pas le menu."
+      ],
+      [
+       "Non capisco il dialetto napoletano.",
+       "I don't understand the Neapolitan dialect.",
+       "Je ne comprends pas le dialecte napolitain."
+      ]
+     ],
+     "sposa": [
+      [
+       "Mia cugina sposa un ragazzo di Napoli.",
+       "My cousin is marrying a guy from Naples.",
+       "Ma cousine épouse un garçon de Naples."
+      ],
+      [
+       "Sposo Giulia a giugno.",
+       "I'm marrying Giulia in June.",
+       "J'épouse Giulia en juin."
+      ]
+     ],
+     "regista": [
+      [
+       "Il regista parla con gli attori.",
+       "The director talks to the actors.",
+       "Le metteur en scène parle avec les acteurs."
+      ],
+      [
+       "Il mio regista preferito è italiano.",
+       "My favourite director is Italian.",
+       "Mon réalisateur préféré est italien."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "Confonde",
+      "gr": "confondere",
+      "en": "to mix up",
+      "fr": "confondre"
+     },
+     {
+      "word": "capiscono",
+      "gr": "capire",
+      "en": "to understand",
+      "fr": "comprendre"
+     },
+     {
+      "word": "trova",
+      "gr": "trovare",
+      "en": "to find",
+      "fr": "trouver"
+     },
+     {
+      "word": "valigie",
+      "gr": "valigie",
+      "en": "suitcases",
+      "fr": "valises"
+     },
+     {
+      "word": "bugie",
+      "gr": "bugie",
+      "en": "lies",
+      "fr": "mensonges"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Di dov'è Carlo Goldoni?",
+      "choices": [
+       "Di Venezia",
+       "Della Luna",
+       "Del Polo Nord"
+      ],
+      "quote": "Carlo Goldoni è di Venezia.",
+      "quote_en": "Carlo Goldoni is from Venice."
+     },
+     {
+      "q": "Chi è Florindo?",
+      "choices": [
+       "Il fidanzato di Beatrice",
+       "Un gatto",
+       "Un treno"
+      ],
+      "quote": "L'altro è Florindo, il suo fidanzato.",
+      "quote_en": "The other is Florindo, her boyfriend."
+     },
+     {
+      "q": "Quante repliche ha lo spettacolo?",
+      "choices": [
+       "Più di duemila",
+       "Due",
+       "Nessuna"
+      ],
+      "quote": "Ha più di duemila repliche!",
+      "quote_en": "It has more than two thousand performances!"
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Truffaldino ha due padroni?",
+      "q_en": "Does Truffaldino have two masters?",
+      "answer": "yes",
+      "quote": "Così trova due padroni!",
+      "quote_en": "So he finds two masters!"
+     }
+    ]
+   },
+   "3": {
+    "title": "Goldoni, Strehler e il servitore di due padroni (2/2)",
+    "title_fr": "Goldoni, Strehler et le serviteur de deux maîtres (2/2)",
+    "title_en": "Goldoni, Strehler and the servant of two masters (2/2)",
+    "paragraphs": [
+     "Nel 1745 il **veneziano** (Venetian) Carlo Goldoni **prepara** (prepares) una commedia per Antonio Sacco, un attore che **recita** (acts) **improvvisando** (improvising), come nella commedia dell'arte. All'inizio Goldoni scrive solo un **canovaccio** (scenario), cioè una **traccia** (outline) della storia. La commedia diventa un testo **scritto** (written), con tutte le **battute** (lines), solo nel 1753.",
+     "Il **protagonista** (main character) è Truffaldino, un servo che pensa **soprattutto** (above all) a **riempirsi** (filling) la **pancia** (belly). Perché ha sempre fame, si mette al **servizio** (service) di due padroni **contemporaneamente** (at the same time): Beatrice, **travestita** (disguised) da uomo, e Florindo, il suo innamorato. I due padroni non **sanno** (know) di avere lo stesso servo. Per **nascondere** (to hide) l'**inganno** (trick), Truffaldino inventa un servo **immaginario** (imaginary) e **confonde** (mixes up) i bagagli dei due padroni.",
+     "Alla fine **confessa** (he confesses) tutto: le **coppie** (couples) si ritrovano e lui può sposare Smeraldina.",
+     "Nel 1947 Giorgio Strehler **mette in scena** (stages) la commedia al Piccolo Teatro di Milano. Per la **tournée** (tour) all'**estero** (abroad), **cambia** (he changes) il titolo in «Arlecchino servitore di due padroni», perché il nome di Arlecchino è più **conosciuto** (well known). Il primo Arlecchino è Marcello Moretti; dopo la sua morte, il **ruolo** (role) passa a Ferruccio Soleri. Lo spettacolo ha **superato** (passed) le duemila repliche."
+    ],
+    "paragraphs_en": [
+     "In 1745 the Venetian Carlo Goldoni prepares a comedy for Antonio Sacco, an actor who performs by improvising, as in the commedia dell'arte. At first Goldoni writes only a scenario, that is, an outline of the story. The comedy becomes a written text, with all the lines, only in 1753.",
+     "The main character is Truffaldino, a servant who thinks above all about filling his belly. Because he is always hungry, he goes into the service of two masters at the same time: Beatrice, disguised as a man, and Florindo, her sweetheart. The two masters do not know they have the same servant. To hide the trick, Truffaldino invents an imaginary servant and mixes up the luggage of the two masters.",
+     "In the end he confesses everything: the couples find each other again and he can marry Smeraldina.",
+     "In 1947 Giorgio Strehler stages the comedy at the Piccolo Teatro in Milan. For the tour abroad, he changes the title to \"Harlequin, Servant of Two Masters\", because the name Harlequin is better known. The first Harlequin is Marcello Moretti; after his death, the role passes to Ferruccio Soleri. The show has passed two thousand performances."
+    ],
+    "fr": {
+     "veneziano": "vénitien",
+     "prepara": "prépare",
+     "recita": "joue",
+     "improvvisando": "en improvisant",
+     "canovaccio": "canevas",
+     "traccia": "trame, canevas",
+     "scritto": "écrit",
+     "battute": "répliques",
+     "protagonista": "personnage principal",
+     "soprattutto": "surtout",
+     "pancia": "ventre",
+     "servizio": "service",
+     "contemporaneamente": "en même temps",
+     "travestita": "déguisée",
+     "sanno": "savent",
+     "nascondere": "cacher",
+     "inganno": "tromperie, ruse",
+     "immaginario": "imaginaire",
+     "confonde": "confond",
+     "confessa": "il avoue",
+     "coppie": "couples",
+     "mette in scena": "met en scène",
+     "riempirsi": "se remplir",
+     "cambia": "change",
+     "tournée": "tournée",
+     "estero": "étranger",
+     "conosciuto": "connu",
+     "ruolo": "rôle",
+     "superato": "dépassé"
+    },
+    "lemma": {
+     "prepara": "preparare",
+     "recita": "recitare",
+     "sanno": "sapere",
+     "nascondere": "nascondere",
+     "confonde": "confondere",
+     "confessa": "confessare",
+     "superato": "superare"
+    },
+    "examples": {
+     "prepara": [
+      [
+       "La nonna prepara il ragù la domenica.",
+       "Grandma makes ragù on Sundays.",
+       "Mamie prépare le ragù le dimanche."
+      ],
+      [
+       "Preparo il caffè per tutti.",
+       "I'm making coffee for everyone.",
+       "Je prépare le café pour tout le monde."
+      ]
+     ],
+     "recita": [
+      [
+       "Mia figlia recita in uno spettacolo.",
+       "My daughter is acting in a show.",
+       "Ma fille joue dans un spectacle."
+      ],
+      [
+       "Recito una poesia alla festa.",
+       "I recite a poem at the party.",
+       "Je récite un poème à la fête."
+      ]
+     ],
+     "traccia": [
+      [
+       "Ti mando una traccia del discorso.",
+       "I'll send you an outline of the speech.",
+       "Je t'envoie une trame du discours."
+      ],
+      [
+       "Questa è solo una traccia, non il testo.",
+       "This is just an outline, not the text.",
+       "Ce n'est qu'une trame, pas le texte."
+      ]
+     ],
+     "scritto": [
+      [
+       "Il menù è scritto solo in italiano.",
+       "The menu is written only in Italian.",
+       "Le menu est écrit seulement en italien."
+      ],
+      [
+       "Il cartello è scritto a mano.",
+       "The sign is handwritten.",
+       "La pancarte est écrite à la main."
+      ]
+     ],
+     "battute": [
+      [
+       "L'attore ripete le battute a casa.",
+       "The actor rehearses his lines at home.",
+       "L'acteur répète ses répliques à la maison."
+      ],
+      [
+       "Non ricordo le mie battute!",
+       "I can't remember my lines!",
+       "Je ne me souviens pas de mes répliques !"
+      ]
+     ],
+     "soprattutto": [
+      [
+       "Mi piace la frutta, soprattutto le fragole.",
+       "I like fruit, especially strawberries.",
+       "J'aime les fruits, surtout les fraises."
+      ],
+      [
+       "Esco poco, soprattutto d'inverno.",
+       "I don't go out much, especially in winter.",
+       "Je sors peu, surtout l'hiver."
+      ]
+     ],
+     "pancia": [
+      [
+       "Dopo il pranzo ho la pancia piena.",
+       "After lunch my belly is full.",
+       "Après le déjeuner, j'ai le ventre plein."
+      ],
+      [
+       "Mi fa male la pancia.",
+       "My stomach hurts.",
+       "J'ai mal au ventre."
+      ]
+     ],
+     "servizio": [
+      [
+       "Il servizio in questo bar è veloce.",
+       "The service in this café is fast.",
+       "Le service dans ce bar est rapide."
+      ],
+      [
+       "Il servizio è compreso nel prezzo?",
+       "Is service included in the price?",
+       "Le service est-il compris dans le prix ?"
+      ]
+     ],
+     "travestita": [
+      [
+       "A Carnevale Giulia è travestita da strega.",
+       "At Carnival Giulia is dressed up as a witch.",
+       "Au carnaval, Giulia est déguisée en sorcière."
+      ],
+      [
+       "La bambina è travestita da principessa.",
+       "The little girl is dressed up as a princess.",
+       "La petite fille est déguisée en princesse."
+      ]
+     ],
+     "sanno": [
+      [
+       "I miei amici sanno cucinare bene.",
+       "My friends know how to cook well.",
+       "Mes amis savent bien cuisiner."
+      ],
+      [
+       "Non so dove abita Marco.",
+       "I don't know where Marco lives.",
+       "Je ne sais pas où habite Marco."
+      ]
+     ],
+     "nascondere": [
+      [
+       "Dove possiamo nascondere il regalo?",
+       "Where can we hide the present?",
+       "Où peut-on cacher le cadeau ?"
+      ],
+      [
+       "Nascondo il cioccolato nel cassetto.",
+       "I hide the chocolate in the drawer.",
+       "Je cache le chocolat dans le tiroir."
+      ]
+     ],
+     "inganno": [
+      [
+       "Attenzione, quell'offerta è un inganno!",
+       "Careful, that offer is a con!",
+       "Attention, cette offre est une arnaque !"
+      ],
+      [
+       "Dietro il prezzo basso c'è un inganno.",
+       "There's a catch behind the low price.",
+       "Derrière le prix bas, il y a une arnaque."
+      ]
+     ],
+     "confonde": [
+      [
+       "Mio nonno confonde sempre i nomi.",
+       "My grandpa always mixes up names.",
+       "Mon grand-père confond toujours les prénoms."
+      ],
+      [
+       "Confondo sempre destra e sinistra.",
+       "I always mix up left and right.",
+       "Je confonds toujours la droite et la gauche."
+      ]
+     ],
+     "confessa": [
+      [
+       "Il bambino confessa di aver mangiato i biscotti.",
+       "The child admits he ate the biscuits.",
+       "L'enfant avoue avoir mangé les biscuits."
+      ],
+      [
+       "Confesso: ho mangiato l'ultima fetta.",
+       "I confess: I ate the last slice.",
+       "J'avoue : j'ai mangé la dernière part."
+      ]
+     ],
+     "coppie": [
+      [
+       "Molte coppie passeggiano sul lungomare.",
+       "Lots of couples stroll along the seafront.",
+       "Beaucoup de couples se promènent sur le front de mer."
+      ],
+      [
+       "Al ristorante ci sono solo coppie.",
+       "There are only couples at the restaurant.",
+       "Au restaurant, il n'y a que des couples."
+      ]
+     ],
+     "tournée": [
+      [
+       "La band parte in tournée a marzo.",
+       "The band goes on tour in March.",
+       "Le groupe part en tournée en mars."
+      ],
+      [
+       "La tournée passa anche da Bari.",
+       "The tour also stops in Bari.",
+       "La tournée passe aussi par Bari."
+      ]
+     ],
+     "estero": [
+      [
+       "Mio fratello lavora all'estero.",
+       "My brother works abroad.",
+       "Mon frère travaille à l'étranger."
+      ],
+      [
+       "Andiamo in vacanza all'estero?",
+       "Shall we go on holiday abroad?",
+       "On part en vacances à l'étranger ?"
+      ]
+     ],
+     "conosciuto": [
+      [
+       "Questo ristorante è conosciuto in tutta la città.",
+       "This restaurant is known all over town.",
+       "Ce restaurant est connu dans toute la ville."
+      ],
+      [
+       "Il quartiere è conosciuto per i murales.",
+       "The neighbourhood is known for its murals.",
+       "Le quartier est connu pour ses fresques."
+      ]
+     ],
+     "ruolo": [
+      [
+       "Lei ha un ruolo importante in ufficio.",
+       "She has an important role at the office.",
+       "Elle a un rôle important au bureau."
+      ],
+      [
+       "Il mio ruolo nella squadra è difendere.",
+       "My role in the team is to defend.",
+       "Mon rôle dans l'équipe, c'est de défendre."
+      ]
+     ],
+     "superato": [
+      [
+       "Finalmente ho superato l'esame di guida!",
+       "I've finally passed my driving test!",
+       "J'ai enfin réussi mon permis de conduire !"
+      ],
+      [
+       "Con la bici supero tutte le macchine.",
+       "On my bike I overtake all the cars.",
+       "À vélo, je dépasse toutes les voitures."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "nascondere",
+      "gr": "nascondere",
+      "en": "to hide",
+      "fr": "cacher"
+     },
+     {
+      "word": "confonde",
+      "gr": "confondere",
+      "en": "to mix up",
+      "fr": "confondre"
+     },
+     {
+      "word": "inganno",
+      "gr": "inganno",
+      "en": "trick, deception",
+      "fr": "tromperie"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Per quale attore Goldoni prepara la commedia?",
+      "choices": [
+       "Antonio Sacco",
+       "Marcello Moretti",
+       "Ferruccio Soleri"
+      ],
+      "quote": "Nel 1745 il veneziano Carlo Goldoni prepara una commedia per Antonio Sacco, un attore che recita improvvisando, come nella commedia dell'arte.",
+      "quote_en": "In 1745 the Venetian Carlo Goldoni prepares a comedy for Antonio Sacco, an actor who performs by improvising, as in the commedia dell'arte."
+     },
+     {
+      "q": "Che cosa confonde Truffaldino?",
+      "choices": [
+       "I bagagli dei due padroni",
+       "I nomi delle due ragazze",
+       "Le lettere d'amore"
+      ],
+      "quote": "Per nascondere l'inganno, Truffaldino inventa un servo immaginario e confonde i bagagli dei due padroni.",
+      "quote_en": "To hide the trick, Truffaldino invents an imaginary servant and mixes up the luggage of the two masters."
+     },
+     {
+      "q": "Perché Strehler cambia il titolo?",
+      "choices": [
+       "Arlecchino è più conosciuto",
+       "Goldoni lo voleva",
+       "Il teatro è nuovo"
+      ],
+      "quote": "Per la tournée all'estero, cambia il titolo in «Arlecchino servitore di due padroni», perché il nome di Arlecchino è più conosciuto.",
+      "quote_en": "For the tour abroad, he changes the title to \"Harlequin, Servant of Two Masters\", because the name Harlequin is better known."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Beatrice è vestita da principessa?",
+      "q_en": "Is Beatrice dressed as a princess?",
+      "answer": "no",
+      "quote": "Perché ha sempre fame, si mette al servizio di due padroni contemporaneamente: Beatrice, travestita da uomo, e Florindo, il suo innamorato.",
+      "quote_en": "Because he is always hungry, he goes into the service of two masters at the same time: Beatrice, disguised as a man, and Florindo, her sweetheart."
+     },
+     {
+      "q": "Alla fine Truffaldino sposa Smeraldina?",
+      "q_en": "In the end, does Truffaldino marry Smeraldina?",
+      "answer": "yes",
+      "quote": "Alla fine confessa tutto: le coppie si ritrovano e lui può sposare Smeraldina.",
+      "quote_en": "In the end he confesses everything: the couples find each other again and he can marry Smeraldina."
+     },
+     {
+      "q": "Lo spettacolo ha meno di cento repliche?",
+      "q_en": "Does the show have fewer than a hundred performances?",
+      "answer": "no",
+      "quote": "Lo spettacolo ha superato le duemila repliche.",
+      "quote_en": "The show has passed two thousand performances."
+     }
+    ]
+   }
+  }
  }
 ]

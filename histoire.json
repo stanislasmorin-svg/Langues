@@ -33,6 +33,11 @@
      "n": 2,
      "titre": "Alexandre : l'élève d'Aristote à Mieza",
      "date": "2026-12-28"
+    },
+    {
+     "n": 3,
+     "titre": "Alexandre : Chéronée et la mort de Philippe, roi à 20 ans",
+     "date": "2027-01-01"
     }
    ]
   },
@@ -1421,7 +1426,7 @@
   {
    "sujet": "Arlequin et la commedia dell'arte",
    "type": "artiste",
-   "fait": null,
+   "fait": "2027-01-01",
    "sources": [
     "it.wikipedia.org",
     "treccani.it (dont « Enciclopedia dei ragazzi »)"
@@ -1436,6 +1441,11 @@
      "n": 1,
      "titre": "Arlequin : le serviteur de Bergame, son masque et son costume",
      "date": "2026-12-28"
+    },
+    {
+     "n": 2,
+     "titre": "Arlequin : Goldoni et « Le Serviteur de deux maîtres »",
+     "date": "2027-01-01"
     }
    ]
   },
