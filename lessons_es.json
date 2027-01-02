@@ -4867,5 +4867,310 @@
    "quote": "La ropa interior amarilla da suerte.",
    "quote_en": "Yellow underwear brings luck."
   }
+ },
+ {
+  "date": "2027-01-02",
+  "title": "«Tormentos», la canción de diciembre",
+  "title_en": "\"Tormentos,\" the December song",
+  "source": {
+   "name": "Infobae (Colombia)",
+   "url": "https://www.infobae.com/colombia/2026/12/31/esta-es-la-historia-detras-de-tormentos-de-rodolfo-aicardi-el-fenomeno-de-diciembre-que-es-n-2-en-billboard/"
+  },
+  "paragraphs": [
+   "En Colombia, diciembre **tiene** (has) su **propia** (own) **música** (music). Este año, la **canción** (song) **favorita** (favorite) es «Tormentos». La **canta** (sings) Rodolfo Aicardi. Él **murió** (died) en 2007, pero su **voz** (voice) **sigue** (is still) en todas las **fiestas** (parties).",
+   "La canción **salió** (came out) en 2002. **Viene** (comes) de otra canción, «Tormento», sin «s». La **escribió** (wrote) Miguel Arana, un **músico** (musician) de Perú. Aicardi la **convirtió** (turned) en una cumbia **colombiana** (Colombian). La canción es **lenta** (slow) y tiene **saxofón** (saxophone) y **trompeta** (trumpet).",
+   "**Ahora** (now), «Tormentos» **está** (is) en el **número** (number) dos de Billboard Colombia. En Spotify, **fue** (was) la número uno en la **semana** (week) antes de Navidad. Mucha **gente** (people) la **escucha** (listens to) en **familia** (family).",
+   "El 28 de diciembre, la **empresa** (company) Discos Fuentes **hizo** (played) una **broma** (joke). En un mensaje, **dijo** (it said) que **iba a quitar** (was going to remove) la canción de las **plataformas** (platforms) de música. Pero era una broma. En Colombia, el 28 de diciembre es el Día de los **Inocentes** (Holy Innocents). Ese día, la gente hace bromas, como el 1 de abril en otros **países** (countries).",
+   "Y tú, ¿qué canción **pones** (do you play) en diciembre?"
+  ],
+  "paragraphs_en": [
+   "In Colombia, December has its own music. This year, the favorite song is \"Tormentos.\" It's sung by Rodolfo Aicardi. He died in 2007, but his voice is still at every party.",
+   "The song came out in 2002. It comes from another song, \"Tormento,\" without an \"s.\" It was written by Miguel Arana, a musician from Peru. Aicardi turned it into a Colombian cumbia. The song is slow and has saxophone and trumpet.",
+   "Now, \"Tormentos\" is number two on Billboard Colombia. On Spotify, it was number one in the week before Christmas. Lots of people listen to it with their family.",
+   "On December 28, the company Discos Fuentes played a joke. In a message, it said it was going to remove the song from music platforms. But it was a joke. In Colombia, December 28 is the Day of the Holy Innocents. On that day, people play jokes, like on April 1 in other countries.",
+   "And you, what song do you play in December?"
+  ],
+  "lemma": {
+   "tiene": "tener",
+   "canta": "cantar",
+   "murió": "morir",
+   "salió": "salir",
+   "escribió": "escribir",
+   "escucha": "escuchar",
+   "dijo": "decir"
+  },
+  "examples": {
+   "canción": [
+    [
+     "Esta canción es muy bonita.",
+     "This song is really pretty."
+    ],
+    [
+     "Me gusta la canción nueva.",
+     "I like the new song."
+    ]
+   ],
+   "música": [
+    [
+     "Pongo música en el carro.",
+     "I put on music in the car."
+    ],
+    [
+     "La música está muy fuerte.",
+     "The music is really loud."
+    ]
+   ],
+   "voz": [
+    [
+     "Tu voz suena muy bien.",
+     "Your voice sounds really good."
+    ],
+    [
+     "Mi abuela tiene una voz dulce.",
+     "My grandma has a sweet voice."
+    ]
+   ],
+   "fiestas": [
+    [
+     "Me encantan las fiestas de enero.",
+     "I love the January parties."
+    ],
+    [
+     "Las fiestas del pueblo son en julio.",
+     "The town festivities are in July."
+    ]
+   ],
+   "músico": [
+    [
+     "Mi primo es músico.",
+     "My cousin is a musician."
+    ],
+    [
+     "El músico toca la guitarra.",
+     "The musician plays the guitar."
+    ]
+   ],
+   "lenta": [
+    [
+     "Hoy la fila va muy lenta.",
+     "The line is moving really slowly today."
+    ],
+    [
+     "Esta computadora es muy lenta.",
+     "This computer is really slow."
+    ]
+   ],
+   "semana": [
+    [
+     "Trabajo cinco días a la semana.",
+     "I work five days a week."
+    ],
+    [
+     "La próxima semana voy a viajar.",
+     "Next week I'm going to travel."
+    ]
+   ],
+   "gente": [
+    [
+     "Hay mucha gente en el parque.",
+     "There are lots of people in the park."
+    ],
+    [
+     "La gente de aquí es amable.",
+     "The people here are friendly."
+    ]
+   ],
+   "familia": [
+    [
+     "Como con mi familia los domingos.",
+     "I eat with my family on Sundays."
+    ],
+    [
+     "Mi familia vive en Bogotá.",
+     "My family lives in Bogotá."
+    ]
+   ],
+   "empresa": [
+    [
+     "Mi papá trabaja en una empresa.",
+     "My dad works at a company."
+    ],
+    [
+     "La empresa abre una tienda nueva.",
+     "The company is opening a new store."
+    ]
+   ],
+   "broma": [
+    [
+     "Fue solo una broma.",
+     "It was just a joke."
+    ],
+    [
+     "Siempre hace una broma en la cena.",
+     "He always makes a joke at dinner."
+    ]
+   ],
+   "países": [
+    [
+     "Quiero conocer muchos países.",
+     "I want to visit lots of countries."
+    ],
+    [
+     "Estos países hablan español.",
+     "These countries speak Spanish."
+    ]
+   ],
+   "favorita": [
+    [
+     "Mi fruta favorita es el mango.",
+     "My favorite fruit is mango."
+    ],
+    [
+     "¿Cuál es tu comida favorita?",
+     "What's your favorite food?"
+    ]
+   ],
+   "tiene": [
+    [
+     "Mi casa tiene un jardín.",
+     "My house has a garden."
+    ],
+    [
+     "Ana tiene dos gatos.",
+     "Ana has two cats."
+    ]
+   ],
+   "canta": [
+    [
+     "Mi mamá canta en la cocina.",
+     "My mom sings in the kitchen."
+    ],
+    [
+     "Él canta muy bien.",
+     "He sings really well."
+    ]
+   ],
+   "murió": [
+    [
+     "Mi perro murió el año pasado.",
+     "My dog died last year."
+    ],
+    [
+     "La planta muere sin agua.",
+     "The plant dies without water."
+    ]
+   ],
+   "salió": [
+    [
+     "El bus salió a las ocho.",
+     "The bus left at eight."
+    ],
+    [
+     "Salgo del trabajo a las cinco.",
+     "I leave work at five."
+    ]
+   ],
+   "escribió": [
+    [
+     "Ella escribió una carta larga.",
+     "She wrote a long letter."
+    ],
+    [
+     "Escribo en mi cuaderno cada día.",
+     "I write in my notebook every day."
+    ]
+   ],
+   "escucha": [
+    [
+     "Mi hijo escucha la radio.",
+     "My son listens to the radio."
+    ],
+    [
+     "Ella escucha música en el bus.",
+     "She listens to music on the bus."
+    ]
+   ],
+   "dijo": [
+    [
+     "Mi amigo dijo que sí.",
+     "My friend said yes."
+    ],
+    [
+     "Él siempre dice la verdad.",
+     "He always tells the truth."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "canción",
+    "gr": "canción",
+    "en": "song",
+    "fr": ""
+   },
+   {
+    "word": "broma",
+    "gr": "broma",
+    "en": "joke",
+    "fr": ""
+   },
+   {
+    "word": "canta",
+    "gr": "cantar",
+    "en": "to sing",
+    "fr": ""
+   },
+   {
+    "word": "escribió",
+    "gr": "escribir",
+    "en": "to write",
+    "fr": ""
+   },
+   {
+    "word": "escucha",
+    "gr": "escuchar",
+    "en": "to listen to",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Quién canta «Tormentos»?",
+    "choices": [
+     "Rodolfo Aicardi",
+     "Un loro de la selva",
+     "Un robot de cocina"
+    ],
+    "quote": "La canta Rodolfo Aicardi.",
+    "quote_en": "It's sung by Rodolfo Aicardi."
+   },
+   {
+    "q": "¿De dónde es el músico Miguel Arana?",
+    "choices": [
+     "De Perú",
+     "De la Luna",
+     "Del Polo Norte"
+    ],
+    "quote": "La escribió Miguel Arana, un músico de Perú.",
+    "quote_en": "It was written by Miguel Arana, a musician from Peru."
+   },
+   {
+    "q": "¿Qué hizo Discos Fuentes el 28 de diciembre?",
+    "choices": [
+     "Una broma",
+     "Un pastel de diez metros",
+     "Un viaje a Marte"
+    ],
+    "quote": "El 28 de diciembre, la empresa Discos Fuentes hizo una broma.",
+    "quote_en": "On December 28, the company Discos Fuentes played a joke."
+   }
+  ],
+  "bonus": {
+   "q": "¿La canción es muy rápida?",
+   "q_en": "Is the song very fast?",
+   "answer": "no",
+   "quote": "La canción es lenta y tiene saxofón y trompeta.",
+   "quote_en": "The song is slow and has saxophone and trumpet."
+  }
  }
 ]
