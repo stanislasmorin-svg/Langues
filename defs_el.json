@@ -49,6 +49,11 @@
   "def": "Χαρτί ή φόρμα όπου ζητάμε κάτι επίσημα.",
   "en": "A paper or form where we officially ask for something."
  },
+ "αγαπημένος": {
+  "t": "a",
+  "def": "Αυτός που μας αρέσει πιο πολύ από όλους.",
+  "en": "The one we like most of all."
+ },
  "αγορά": {
   "t": "n",
   "def": "Μέρος με πάγκους όπου πουλάνε φρούτα, ψάρια και άλλα.",
@@ -109,10 +114,20 @@
   "def": "Άρρωστος άνθρωπος που τον φροντίζει γιατρός.",
   "en": "A sick person who is looked after by a doctor."
  },
+ "αστείος": {
+  "t": "a",
+  "def": "Αυτός που μας κάνει να γελάμε.",
+  "en": "Someone who makes us laugh."
+ },
  "αυστηρός": {
   "t": "a",
   "def": "Αυτός που δεν αφήνει τους άλλους να κάνουν ό,τι θέλουν.",
   "en": "Someone who doesn't let others do whatever they want."
+ },
+ "αφήνω": {
+  "t": "v",
+  "def": "Δεν παίρνω κάτι μαζί μου, το βάζω κάπου και φεύγω.",
+  "en": "I don't take something with me; I put it somewhere and go."
  },
  "βάζω": {
   "t": "v",
@@ -173,6 +188,11 @@
   "t": "n",
   "def": "Αυτός που μας βοηθάει όταν είμαστε άρρωστοι.",
   "en": "The person who helps us when we are ill."
+ },
+ "γιορτάζω": {
+  "t": "v",
+  "def": "Κάνω πάρτι ή τραπέζι για μια χαρούμενη μέρα.",
+  "en": "I have a party or a meal for a happy day."
  },
  "γιορτή": {
   "t": "n",
@@ -399,6 +419,11 @@
   "def": "Έχω την επιθυμία να κάνω ή να έχω κάτι.",
   "en": "I have the wish to do or have something."
  },
+ "θείος": {
+  "t": "n",
+  "def": "Ο αδελφός του πατέρα ή της μητέρας μου.",
+  "en": "The brother of my father or my mother."
+ },
  "κάρτα": {
   "t": "n",
   "def": "Μικρό κομμάτι πλαστικό που χρησιμοποιούμε για να πληρώνουμε.",
@@ -493,6 +518,11 @@
   "t": "v",
   "def": "Εκφράζω κάτι με λόγια.",
   "en": "I express something in words."
+ },
+ "λεφτά": {
+  "t": "n",
+  "def": "Τα χαρτιά και τα κέρματα που δίνουμε για να αγοράσουμε κάτι.",
+  "en": "The notes and coins we give to buy something."
  },
  "λιμάνι": {
   "t": "n",
@@ -829,6 +859,11 @@
   "def": "Εδώ σταματάνε τα τρένα ή το μετρό.",
   "en": "Trains or the metro stop here."
  },
+ "σταματάω": {
+  "t": "v",
+  "def": "Δεν συνεχίζω πια αυτό που έκανα.",
+  "en": "I no longer go on with what I was doing."
+ },
  "στρατιώτης": {
   "t": "n",
   "def": "Άντρας ή γυναίκα που φοράει στολή και κρατάει όπλο για τη χώρα.",
@@ -988,6 +1023,11 @@
   "t": "v",
   "def": "Κάνω κάτι καινούργιο με τα χέρια μου.",
   "en": "I create something new with my hands."
+ },
+ "φτωχός": {
+  "t": "a",
+  "def": "Αυτός που δεν έχει αρκετά χρήματα για να ζήσει.",
+  "en": "Someone who does not have enough money to live."
  },
  "φωνή": {
   "t": "n",

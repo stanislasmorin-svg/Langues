@@ -79,6 +79,10 @@
   "fr": "danser",
   "en": "to dance"
  },
+ "battezzare": {
+  "fr": "baptiser",
+  "en": "to baptise"
+ },
  "bloccare": {
   "fr": "bloquer",
   "en": "to block"
@@ -219,6 +223,10 @@
   "fr": "dépendre",
   "en": "to depend"
  },
+ "dipingere": {
+  "fr": "peindre",
+  "en": "to paint"
+ },
  "dire": {
   "fr": "dire",
   "en": "to say"
@@ -226,6 +234,10 @@
  "dirigere": {
   "fr": "diriger",
   "en": "to run, to direct"
+ },
+ "distinguersi": {
+  "fr": "se distinguer",
+  "en": "to stand out"
  },
  "diventare": {
   "fr": "devenir",
@@ -411,6 +423,10 @@
   "fr": "accueillir, héberger",
   "en": "to host"
  },
+ "osservare": {
+  "fr": "observer",
+  "en": "to observe"
+ },
  "ostacolare": {
   "fr": "contrecarrer, gêner",
   "en": "to thwart, to hinder"
@@ -518,6 +534,10 @@
  "raccontare": {
   "fr": "raconter",
   "en": "to tell"
+ },
+ "rappresentare": {
+  "fr": "représenter",
+  "en": "to represent"
  },
  "recitare": {
   "fr": "jouer (un rôle), réciter",
@@ -694,6 +714,10 @@
  "soffrire": {
   "fr": "souffrir",
   "en": "to suffer"
+ },
+ "sorprendere": {
+  "fr": "surprendre",
+  "en": "to surprise"
  },
  "sospendere": {
   "fr": "suspendre",

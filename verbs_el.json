@@ -55,6 +55,10 @@
   "fr": "appartenir",
   "en": "to belong"
  },
+ "αναγκάζομαι": {
+  "fr": "être obligé de",
+  "en": "to be forced to"
+ },
  "αναγνωρίζω": {
   "fr": "reconnaître",
   "en": "to recognise, to acknowledge"
@@ -110,6 +114,10 @@
  "αποκαλύπτω": {
   "fr": "révéler, mettre au jour",
   "en": "to reveal, to uncover"
+ },
+ "αποσύρομαι": {
+  "fr": "se retirer, prendre sa retraite",
+  "en": "to retire, to withdraw"
  },
  "αποτυγχάνω": {
   "fr": "échouer",
@@ -263,6 +271,10 @@
   "fr": "abandonner, quitter",
   "en": "to abandon, to give up"
  },
+ "εγκρίνω": {
+  "fr": "approuver",
+  "en": "to approve"
+ },
  "ελέγχω": {
   "fr": "contrôler, vérifier",
   "en": "to check"
@@ -354,6 +366,10 @@
  "θέλω": {
   "fr": "vouloir",
   "en": "to want"
+ },
+ "θεωρώ": {
+  "fr": "considérer",
+  "en": "to consider"
  },
  "θυμίζω": {
   "fr": "rappeler",

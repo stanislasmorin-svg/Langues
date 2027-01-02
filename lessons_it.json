@@ -27310,5 +27310,1163 @@
     ]
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "title": "Artemisia, una bambina tra i pennelli (1/3)",
+  "title_fr": "Artemisia, une petite fille parmi les pinceaux (1/3)",
+  "title_en": "Artemisia, a little girl among the paintbrushes (1/3)",
+  "source": {
+   "name": "Treccani, Dizionario Biografico degli Italiani « LOMI, Artemisia »",
+   "url": "https://www.treccani.it/enciclopedia/artemisia-lomi_(Dizionario-Biografico)/"
+  },
+  "paragraphs": [
+   "Artemisia Gentileschi **nasce** (is born) a Roma l'8 luglio 1593. Il suo **papà** (dad), Orazio, è un **pittore** (painter). La **famiglia** (family) **abita** (lives) in via della Croce.",
+   "Nel 1605 la **mamma** (mum) di Artemisia **muore** (dies). La **bambina** (little girl) ha solo dodici **anni** (years). Da quel **momento** (moment) passa le sue **giornate** (days) nella **bottega** (workshop) del papà. Lì **guarda** (she watches), **ascolta** (she listens) e **impara** (she learns).",
+   "Orazio le **insegna** (teaches) il suo **lavoro** (work). Verso i quindici anni Artemisia **diventa** (becomes) molto **brava** (good). I suoi quadri **ricordano** (recall) quelli di Caravaggio, un pittore **famoso** (famous) di Roma.",
+   "Nel 1610, a diciassette anni, Artemisia **firma** (signs) il suo **primo** (first) **quadro** (painting) **conosciuto** (known). Si **chiama** (is called) «Susanna e i vecchioni». **Mostra** (It shows) una **donna** (woman) e due **uomini** (men) **anziani** (old). Orazio fa vedere il quadro a molte persone: sua **figlia** (daughter) ha **talento** (talent)!",
+   "Nel 1612 Orazio **scrive** (writes) una lettera: a Roma nessun **maestro** (master) è più bravo di lei. **Oggi** (Today) il quadro di Susanna si **trova** (is) in Germania."
+  ],
+  "paragraphs_en": [
+   "Artemisia Gentileschi is born in Rome on 8 July 1593. Her dad, Orazio, is a painter. The family lives in Via della Croce.",
+   "In 1605 Artemisia's mum dies. The little girl is only twelve. From that moment she spends her days in her dad's workshop. There she watches, listens and learns.",
+   "Orazio teaches her his work. At around fifteen, Artemisia becomes very good. Her paintings recall those of Caravaggio, a famous painter in Rome.",
+   "In 1610, at seventeen, Artemisia signs her first known painting. It is called “Susanna and the Elders”. It shows a woman and two old men. Orazio shows the painting to many people: his daughter has talent!",
+   "In 1612 Orazio writes a letter: in Rome no master is better than her. Today the Susanna painting is in Germany."
+  ],
+  "fr": {
+   "nasce": "naît",
+   "papà": "papa",
+   "pittore": "peintre",
+   "famiglia": "famille",
+   "abita": "habite",
+   "mamma": "maman",
+   "muore": "meurt",
+   "bambina": "petite fille",
+   "anni": "ans",
+   "momento": "moment",
+   "giornate": "journées",
+   "bottega": "atelier",
+   "guarda": "elle regarde",
+   "ascolta": "elle écoute",
+   "impara": "elle apprend",
+   "insegna": "enseigne",
+   "lavoro": "travail, métier",
+   "diventa": "devient",
+   "brava": "douée",
+   "ricordano": "rappellent",
+   "famoso": "célèbre",
+   "firma": "signe",
+   "primo": "premier",
+   "quadro": "tableau",
+   "conosciuto": "connu",
+   "chiama": "s'appelle",
+   "Mostra": "il montre",
+   "donna": "femme",
+   "uomini": "hommes",
+   "anziani": "âgés",
+   "figlia": "fille",
+   "talento": "talent",
+   "scrive": "écrit",
+   "maestro": "maître",
+   "Oggi": "aujourd'hui",
+   "trova": "se trouve"
+  },
+  "lemma": {
+   "nasce": "nascere",
+   "abita": "abitare",
+   "guarda": "guardare",
+   "ascolta": "ascoltare",
+   "impara": "imparare",
+   "insegna": "insegnare",
+   "diventa": "diventare",
+   "firma": "firmare",
+   "scrive": "scrivere"
+  },
+  "examples": {
+   "nasce": [
+    [
+     "Il mio bambino nasce a giugno.",
+     "My baby is due in June.",
+     "Mon bébé doit naître en juin."
+    ],
+    [
+     "Molti bambini nascono in estate.",
+     "Many babies are born in summer.",
+     "Beaucoup de bébés naissent en été."
+    ]
+   ],
+   "papà": [
+    [
+     "Il papà prepara la colazione.",
+     "Dad makes breakfast.",
+     "Papa prépare le petit-déjeuner."
+    ],
+    [
+     "Mio papà lavora in banca.",
+     "My dad works in a bank.",
+     "Mon papa travaille dans une banque."
+    ]
+   ],
+   "famiglia": [
+    [
+     "La mia famiglia vive a Milano.",
+     "My family lives in Milan.",
+     "Ma famille habite à Milan."
+    ],
+    [
+     "La domenica pranziamo in famiglia.",
+     "On Sundays we have lunch as a family.",
+     "Le dimanche, nous déjeunons en famille."
+    ]
+   ],
+   "abita": [
+    [
+     "Mia sorella abita vicino al mare.",
+     "My sister lives near the sea.",
+     "Ma sœur habite près de la mer."
+    ],
+    [
+     "Io abito al terzo piano.",
+     "I live on the third floor.",
+     "J'habite au troisième étage."
+    ]
+   ],
+   "bambina": [
+    [
+     "La bambina dorme nel passeggino.",
+     "The little girl is sleeping in the pushchair.",
+     "La petite fille dort dans la poussette."
+    ],
+    [
+     "Quella bambina ha un gelato.",
+     "That little girl has an ice cream.",
+     "Cette petite fille a une glace."
+    ]
+   ],
+   "giornate": [
+    [
+     "Le giornate sono più lunghe d'estate.",
+     "The days are longer in summer.",
+     "Les journées sont plus longues en été."
+    ],
+    [
+     "Passo le giornate in ufficio.",
+     "I spend my days at the office.",
+     "Je passe mes journées au bureau."
+    ]
+   ],
+   "bottega": [
+    [
+     "Il falegname lavora nella sua bottega.",
+     "The carpenter works in his workshop.",
+     "Le menuisier travaille dans son atelier."
+    ],
+    [
+     "In questa bottega fanno scarpe a mano.",
+     "In this workshop they make shoes by hand.",
+     "Dans cet atelier, on fait des chaussures à la main."
+    ]
+   ],
+   "guarda": [
+    [
+     "Mio figlio guarda i cartoni animati.",
+     "My son watches cartoons.",
+     "Mon fils regarde des dessins animés."
+    ],
+    [
+     "Io guardo il telegiornale la sera.",
+     "I watch the news in the evening.",
+     "Je regarde le journal télévisé le soir."
+    ]
+   ],
+   "ascolta": [
+    [
+     "Marco ascolta la radio in macchina.",
+     "Marco listens to the radio in the car.",
+     "Marco écoute la radio en voiture."
+    ],
+    [
+     "Ascolto musica quando cucino.",
+     "I listen to music when I cook.",
+     "J'écoute de la musique quand je cuisine."
+    ]
+   ],
+   "impara": [
+    [
+     "Giulia impara a nuotare in piscina.",
+     "Giulia is learning to swim at the pool.",
+     "Giulia apprend à nager à la piscine."
+    ],
+    [
+     "Imparo il greco con un'app.",
+     "I'm learning Greek with an app.",
+     "J'apprends le grec avec une appli."
+    ]
+   ],
+   "insegna": [
+    [
+     "La nonna mi insegna a cucinare.",
+     "Grandma teaches me to cook.",
+     "Mamie m'apprend à cuisiner."
+    ],
+    [
+     "Insegno inglese in una scuola.",
+     "I teach English at a school.",
+     "J'enseigne l'anglais dans une école."
+    ]
+   ],
+   "lavoro": [
+    [
+     "Vado al lavoro in bicicletta.",
+     "I go to work by bike.",
+     "Je vais au travail à vélo."
+    ],
+    [
+     "Il mio lavoro finisce alle sei.",
+     "I finish work at six.",
+     "Je finis le travail à six heures."
+    ]
+   ],
+   "diventa": [
+    [
+     "Il cielo diventa rosso al tramonto.",
+     "The sky turns red at sunset.",
+     "Le ciel devient rouge au coucher du soleil."
+    ],
+    [
+     "Quando ho fame, divento nervoso.",
+     "When I'm hungry, I get grumpy.",
+     "Quand j'ai faim, je deviens grognon."
+    ]
+   ],
+   "brava": [
+    [
+     "Mia figlia è brava in matematica.",
+     "My daughter is good at maths.",
+     "Ma fille est bonne en maths."
+    ],
+    [
+     "Sei proprio brava a cucinare!",
+     "You're really good at cooking!",
+     "Tu es vraiment douée en cuisine !"
+    ]
+   ],
+   "firma": [
+    [
+     "Il cliente firma il contratto.",
+     "The customer signs the contract.",
+     "Le client signe le contrat."
+    ],
+    [
+     "Firmo qui, in basso?",
+     "Shall I sign here, at the bottom?",
+     "Je signe ici, en bas ?"
+    ]
+   ],
+   "quadro": [
+    [
+     "Il quadro è sopra il divano.",
+     "The painting is above the sofa.",
+     "Le tableau est au-dessus du canapé."
+    ],
+    [
+     "Questo quadro è di mio nonno.",
+     "This painting is my grandfather's.",
+     "Ce tableau est à mon grand-père."
+    ]
+   ],
+   "anziani": [
+    [
+     "I miei nonni sono anziani ma attivi.",
+     "My grandparents are old but active.",
+     "Mes grands-parents sont âgés mais actifs."
+    ],
+    [
+     "Due signori anziani bevono il caffè.",
+     "Two elderly gentlemen are drinking coffee.",
+     "Deux messieurs âgés boivent un café."
+    ]
+   ],
+   "figlia": [
+    [
+     "Mia figlia va all'asilo.",
+     "My daughter goes to nursery.",
+     "Ma fille va à la maternelle."
+    ],
+    [
+     "La figlia dei vicini suona il pianoforte.",
+     "The neighbours' daughter plays the piano.",
+     "La fille des voisins joue du piano."
+    ]
+   ],
+   "scrive": [
+    [
+     "Luca scrive un messaggio alla mamma.",
+     "Luca is texting his mum.",
+     "Luca écrit un message à sa maman."
+    ],
+    [
+     "Scrivo la lista della spesa.",
+     "I'm writing the shopping list.",
+     "J'écris la liste de courses."
+    ]
+   ],
+   "donna": [
+    [
+     "Quella donna è la mia vicina.",
+     "That woman is my neighbour.",
+     "Cette femme est ma voisine."
+    ],
+    [
+     "Una donna vende fiori al mercato.",
+     "A woman sells flowers at the market.",
+     "Une femme vend des fleurs au marché."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "bottega",
+    "gr": "bottega",
+    "en": "workshop",
+    "fr": "atelier"
+   },
+   {
+    "word": "insegna",
+    "gr": "insegnare",
+    "en": "to teach",
+    "fr": "enseigner"
+   },
+   {
+    "word": "anziani",
+    "gr": "anziani",
+    "en": "old, elderly",
+    "fr": "âgés"
+   },
+   {
+    "word": "firma",
+    "gr": "firmare",
+    "en": "to sign",
+    "fr": "signer"
+   },
+   {
+    "word": "diventa",
+    "gr": "diventare",
+    "en": "to become",
+    "fr": "devenir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Che lavoro fa Orazio?",
+    "choices": [
+     "Il pittore",
+     "Il pilota",
+     "Il pizzaiolo"
+    ],
+    "quote": "Il suo papà, Orazio, è un pittore.",
+    "quote_en": "Her dad, Orazio, is a painter."
+   },
+   {
+    "q": "Quanti anni ha Artemisia quando muore la mamma?",
+    "choices": [
+     "Dodici",
+     "Novanta",
+     "Cento"
+    ],
+    "quote": "La bambina ha solo dodici anni.",
+    "quote_en": "The little girl is only twelve."
+   },
+   {
+    "q": "Dove si trova oggi il quadro di Susanna?",
+    "choices": [
+     "In Germania",
+     "Sulla Luna",
+     "In una pizzeria"
+    ],
+    "quote": "Oggi il quadro di Susanna si trova in Germania.",
+    "quote_en": "Today the Susanna painting is in Germany."
+   }
+  ],
+  "audio_q": [
+   {
+    "q": "Artemisia passa le giornate nella bottega del papà?",
+    "q_en": "Does Artemisia spend her days in her dad's workshop?",
+    "answer": "yes",
+    "quote": "Da quel momento passa le sue giornate nella bottega del papà.",
+    "quote_en": "From that moment she spends her days in her dad's workshop."
+   },
+   {
+    "q": "Il quadro mostra tre bambini?",
+    "q_en": "Does the painting show three children?",
+    "answer": "no",
+    "quote": "Mostra una donna e due uomini anziani.",
+    "quote_en": "It shows a woman and two old men."
+   }
+  ],
+  "levels": {
+   "1": {
+    "title": "Artemisia, figlia di un pittore (1/3)",
+    "title_fr": "Artemisia, fille d'un peintre (1/3)",
+    "title_en": "Artemisia, a painter's daughter (1/3)",
+    "paragraphs": [
+     "Artemisia **nasce** (is born) a Roma nel 1593. Roma è una **città** (city) molto **grande** (big). Suo **padre** (father) Orazio è un **pittore** (painter). La **casa** (house) della **famiglia** (family) è in via della Croce.",
+     "Quando Artemisia ha dodici **anni** (years), la sua **mamma** (mum) **muore** (dies). La **bambina** (little girl) **resta** (stays) con il papà. **Ogni** (Every) **giorno** (day) **va** (she goes) nella sua **bottega** (workshop).",
+     "Lì **guarda** (she watches) il papà e **impara** (she learns) a **dipingere** (to paint). **Presto** (Soon) Artemisia è molto **brava** (good). Il papà **dice** (says): «A Roma **nessuno** (nobody) è più bravo di lei!»",
+     "Nel 1610 Artemisia ha diciassette anni ed è una **ragazza** (young woman). **Finisce** (She finishes) un **quadro** (painting) e **scrive** (writes) il suo **nome** (name) **sopra** (on it). È il suo **primo** (first) quadro **famoso** (famous). Nel quadro c'è una **donna** (woman) con due **uomini** (men) **vecchi** (old).",
+     "**Oggi** (Today) questo quadro è in Germania, **lontano** (far) da Roma."
+    ],
+    "paragraphs_en": [
+     "Artemisia is born in Rome in 1593. Rome is a very big city. Her father Orazio is a painter. The family's house is in Via della Croce.",
+     "When Artemisia is twelve, her mum dies. The little girl stays with her dad. Every day she goes to his workshop.",
+     "There she watches her dad and learns to paint. Soon Artemisia is very good. Her dad says: “In Rome nobody is better than her!”",
+     "In 1610 Artemisia is seventeen and a young woman. She finishes a painting and writes her name on it. It is her first famous painting. In the painting there is a woman with two old men.",
+     "Today this painting is in Germany, far from Rome."
+    ],
+    "fr": {
+     "nasce": "naît",
+     "città": "ville",
+     "grande": "grande",
+     "padre": "père",
+     "pittore": "peintre",
+     "casa": "maison",
+     "famiglia": "famille",
+     "anni": "ans",
+     "mamma": "maman",
+     "muore": "meurt",
+     "bambina": "petite fille",
+     "resta": "reste",
+     "Ogni": "chaque",
+     "giorno": "jour",
+     "va": "elle va",
+     "bottega": "atelier",
+     "guarda": "elle regarde",
+     "impara": "elle apprend",
+     "dipingere": "peindre",
+     "Presto": "bientôt",
+     "brava": "douée",
+     "dice": "dit",
+     "nessuno": "personne",
+     "ragazza": "jeune fille",
+     "Finisce": "elle termine",
+     "quadro": "tableau",
+     "scrive": "écrit",
+     "nome": "nom",
+     "sopra": "dessus",
+     "primo": "premier",
+     "famoso": "célèbre",
+     "donna": "femme",
+     "uomini": "hommes",
+     "vecchi": "vieux",
+     "Oggi": "aujourd'hui",
+     "lontano": "loin"
+    },
+    "lemma": {
+     "nasce": "nascere",
+     "resta": "restare",
+     "va": "andare",
+     "guarda": "guardare",
+     "impara": "imparare",
+     "dipingere": "dipingere",
+     "dice": "dire",
+     "Finisce": "finire",
+     "scrive": "scrivere"
+    },
+    "examples": {
+     "nasce": [
+      [
+       "Il mio bambino nasce a giugno.",
+       "My baby is due in June.",
+       "Mon bébé doit naître en juin."
+      ],
+      [
+       "Molti bambini nascono in estate.",
+       "Many babies are born in summer.",
+       "Beaucoup de bébés naissent en été."
+      ]
+     ],
+     "città": [
+      [
+       "Milano è una città molto vivace.",
+       "Milan is a very lively city.",
+       "Milan est une ville très animée."
+      ],
+      [
+       "Di sera la città è tranquilla.",
+       "In the evening the city is quiet.",
+       "Le soir, la ville est calme."
+      ]
+     ],
+     "padre": [
+      [
+       "Mio padre fa il medico.",
+       "My father is a doctor.",
+       "Mon père est médecin."
+      ],
+      [
+       "Il padre di Sara è simpatico.",
+       "Sara's father is nice.",
+       "Le père de Sara est sympa."
+      ]
+     ],
+     "casa": [
+      [
+       "La casa dei nonni ha un giardino.",
+       "My grandparents' house has a garden.",
+       "La maison des grands-parents a un jardin."
+      ],
+      [
+       "Torno a casa in autobus.",
+       "I go home by bus.",
+       "Je rentre à la maison en bus."
+      ]
+     ],
+     "famiglia": [
+      [
+       "La mia famiglia vive a Milano.",
+       "My family lives in Milan.",
+       "Ma famille habite à Milan."
+      ],
+      [
+       "La domenica pranziamo in famiglia.",
+       "On Sundays we have lunch as a family.",
+       "Le dimanche, nous déjeunons en famille."
+      ]
+     ],
+     "mamma": [
+      [
+       "La mamma fa la spesa al mercato.",
+       "Mum does the shopping at the market.",
+       "Maman fait les courses au marché."
+      ],
+      [
+       "Mia mamma cucina benissimo.",
+       "My mum is a great cook.",
+       "Ma maman cuisine super bien."
+      ]
+     ],
+     "bambina": [
+      [
+       "La bambina dorme nel passeggino.",
+       "The little girl is sleeping in the pushchair.",
+       "La petite fille dort dans la poussette."
+      ],
+      [
+       "Quella bambina ha un gelato.",
+       "That little girl has an ice cream.",
+       "Cette petite fille a une glace."
+      ]
+     ],
+     "resta": [
+      [
+       "Stasera Paolo resta a casa.",
+       "Tonight Paolo is staying home.",
+       "Ce soir, Paolo reste à la maison."
+      ],
+      [
+       "Oggi resto in ufficio fino a tardi.",
+       "Today I'm staying at the office until late.",
+       "Aujourd'hui, je reste au bureau jusqu'à tard."
+      ]
+     ],
+     "giorno": [
+      [
+       "Ogni giorno prendo la metro.",
+       "Every day I take the metro.",
+       "Chaque jour, je prends le métro."
+      ],
+      [
+       "Che giorno è oggi?",
+       "What day is it today?",
+       "Quel jour sommes-nous ?"
+      ]
+     ],
+     "va": [
+      [
+       "Anna va al lavoro a piedi.",
+       "Anna walks to work.",
+       "Anna va au travail à pied."
+      ],
+      [
+       "Vado al bar a fare colazione.",
+       "I'm going to the café for breakfast.",
+       "Je vais au café prendre le petit-déjeuner."
+      ]
+     ],
+     "bottega": [
+      [
+       "Il falegname lavora nella sua bottega.",
+       "The carpenter works in his workshop.",
+       "Le menuisier travaille dans son atelier."
+      ],
+      [
+       "In questa bottega fanno scarpe a mano.",
+       "In this workshop they make shoes by hand.",
+       "Dans cet atelier, on fait des chaussures à la main."
+      ]
+     ],
+     "guarda": [
+      [
+       "Mio figlio guarda i cartoni animati.",
+       "My son watches cartoons.",
+       "Mon fils regarde des dessins animés."
+      ],
+      [
+       "Io guardo il telegiornale la sera.",
+       "I watch the news in the evening.",
+       "Je regarde le journal télévisé le soir."
+      ]
+     ],
+     "impara": [
+      [
+       "Giulia impara a nuotare in piscina.",
+       "Giulia is learning to swim at the pool.",
+       "Giulia apprend à nager à la piscine."
+      ],
+      [
+       "Imparo il greco con un'app.",
+       "I'm learning Greek with an app.",
+       "J'apprends le grec avec une appli."
+      ]
+     ],
+     "dipingere": [
+      [
+       "Mi piace dipingere la domenica.",
+       "I like painting on Sundays.",
+       "J'aime peindre le dimanche."
+      ],
+      [
+       "Dipingo paesaggi con gli acquerelli.",
+       "I paint landscapes in watercolour.",
+       "Je peins des paysages à l'aquarelle."
+      ]
+     ],
+     "brava": [
+      [
+       "Mia figlia è brava in matematica.",
+       "My daughter is good at maths.",
+       "Ma fille est bonne en maths."
+      ],
+      [
+       "Sei proprio brava a cucinare!",
+       "You're really good at cooking!",
+       "Tu es vraiment douée en cuisine !"
+      ]
+     ],
+     "dice": [
+      [
+       "Il medico dice di bere acqua.",
+       "The doctor says to drink water.",
+       "Le médecin dit de boire de l'eau."
+      ],
+      [
+       "Dico sempre grazie al barista.",
+       "I always say thank you to the barista.",
+       "Je dis toujours merci au barman."
+      ]
+     ],
+     "ragazza": [
+      [
+       "Quella ragazza studia medicina.",
+       "That girl is studying medicine.",
+       "Cette jeune fille étudie la médecine."
+      ],
+      [
+       "La ragazza del bar è gentile.",
+       "The girl at the café is kind.",
+       "La jeune fille du café est gentille."
+      ]
+     ],
+     "Finisce": [
+      [
+       "Finisce il lavoro alle cinque.",
+       "She finishes work at five.",
+       "Elle finit le travail à cinq heures."
+      ],
+      [
+       "Finisco i compiti e poi esco.",
+       "I finish my homework and then go out.",
+       "Je finis mes devoirs, puis je sors."
+      ]
+     ],
+     "scrive": [
+      [
+       "Luca scrive un messaggio alla mamma.",
+       "Luca is texting his mum.",
+       "Luca écrit un message à sa maman."
+      ],
+      [
+       "Scrivo la lista della spesa.",
+       "I'm writing the shopping list.",
+       "J'écris la liste de courses."
+      ]
+     ],
+     "nome": [
+      [
+       "Il mio nome è sul campanello.",
+       "My name is on the doorbell.",
+       "Mon nom est sur la sonnette."
+      ],
+      [
+       "Scrivi il tuo nome sul foglio.",
+       "Write your name on the sheet.",
+       "Écris ton nom sur la feuille."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "bottega",
+      "gr": "bottega",
+      "en": "workshop",
+      "fr": "atelier"
+     },
+     {
+      "word": "ragazza",
+      "gr": "ragazza",
+      "en": "girl, young woman",
+      "fr": "jeune fille"
+     },
+     {
+      "word": "resta",
+      "gr": "restare",
+      "en": "to stay",
+      "fr": "rester"
+     },
+     {
+      "word": "Finisce",
+      "gr": "finire",
+      "en": "to finish",
+      "fr": "finir"
+     },
+     {
+      "word": "dipingere",
+      "gr": "dipingere",
+      "en": "to paint",
+      "fr": "peindre"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dove nasce Artemisia?",
+      "choices": [
+       "A Roma",
+       "Sulla Luna",
+       "In un sottomarino"
+      ],
+      "quote": "Artemisia nasce a Roma nel 1593.",
+      "quote_en": "Artemisia is born in Rome in 1593."
+     },
+     {
+      "q": "Che lavoro fa suo padre?",
+      "choices": [
+       "Il pittore",
+       "L'astronauta",
+       "Il re dei pirati"
+      ],
+      "quote": "Suo padre Orazio è un pittore.",
+      "quote_en": "Her father Orazio is a painter."
+     },
+     {
+      "q": "Quanti anni ha Artemisia nel 1610?",
+      "choices": [
+       "Diciassette",
+       "Cento",
+       "Due"
+      ],
+      "quote": "Nel 1610 Artemisia ha diciassette anni ed è una ragazza.",
+      "quote_en": "In 1610 Artemisia is seventeen and a young woman."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "Oggi il quadro è a Roma?",
+      "q_en": "Is the painting in Rome today?",
+      "answer": "no",
+      "quote": "Oggi questo quadro è in Germania, lontano da Roma.",
+      "quote_en": "Today this painting is in Germany, far from Rome."
+     }
+    ]
+   },
+   "3": {
+    "title": "Artemisia Gentileschi, un talento precoce (1/3)",
+    "title_fr": "Artemisia Gentileschi, un talent précoce (1/3)",
+    "title_en": "Artemisia Gentileschi, an early talent (1/3)",
+    "paragraphs": [
+     "Artemisia Gentileschi **nacque** (was born) a Roma l'8 luglio 1593 e fu **battezzata** (baptised) due giorni dopo nella chiesa di San Lorenzo in Lucina. Suo padre, Orazio, era un pittore **affermato** (established); la **madre** (mother) si chiamava Prudenzia. A lungo gli **studiosi** (scholars) hanno creduto che fosse nata nel 1597, ma i **documenti** (documents) dicono un'altra cosa.",
+     "Quando la madre **morì** (died), nel 1605, Artemisia aveva dodici anni. Poi **cominciò** (began) il suo **apprendistato** (apprenticeship) nella **bottega** (workshop) del padre, dove **osservava** (she observed) il suo lavoro. La famiglia **viveva** (lived) in via della Croce.",
+     "Verso il 1608 la ragazza cominciò a **distinguersi** (to stand out). In una **lettera** (letter) del 1612, Orazio **scrisse** (wrote) che nessun maestro a Roma la **superava** (surpassed). Le sue opere **risentono** (show the influence) della pittura di Caravaggio, che **rappresentava** (portrayed) le persone in modo **realistico** (realistic).",
+     "Nel 1610, a diciassette anni, Artemisia **firmò** (signed) «Susanna e i vecchioni», la sua prima opera **conosciuta** (known). Il quadro racconta una storia della **Bibbia** (Bible): due uomini anziani **sorprendono** (surprise) una **giovane** (young) donna. Alcuni **critici** (critics) hanno **pensato** (thought) che fosse opera del padre, ma oggi quasi tutti la **attribuiscono** (attribute) ad Artemisia. Forse Orazio l'ha **aiutata** (helped) un po'. Oggi il **dipinto** (painting) si trova in Germania."
+    ],
+    "paragraphs_en": [
+     "Artemisia Gentileschi was born in Rome on 8 July 1593 and was baptised two days later in the church of San Lorenzo in Lucina. Her father, Orazio, was an established painter, and her mother was called Prudenzia. For a long time scholars believed she was born in 1597, but the documents say otherwise.",
+     "When her mother died, in 1605, Artemisia was twelve. Then she began her apprenticeship in her father's workshop, where she watched his work. The family lived in Via della Croce.",
+     "Around 1608 the girl began to stand out. In a letter of 1612, Orazio wrote that no master in Rome surpassed her. Her works show the influence of Caravaggio's painting, which portrayed people in a realistic way.",
+     "In 1610, at seventeen, Artemisia signed “Susanna and the Elders”, her first known work. The painting tells a story from the Bible: two old men surprise a young woman. Some critics thought it was her father's work, but today almost everyone attributes it to Artemisia. Perhaps Orazio helped her a little. Today the painting is in Germany."
+    ],
+    "fr": {
+     "nacque": "naquit",
+     "battezzata": "baptisée",
+     "affermato": "reconnu",
+     "madre": "mère",
+     "studiosi": "spécialistes",
+     "documenti": "documents",
+     "morì": "mourut",
+     "cominciò": "commença",
+     "apprendistato": "apprentissage",
+     "bottega": "atelier",
+     "osservava": "elle observait",
+     "viveva": "vivait",
+     "distinguersi": "se distinguer",
+     "lettera": "lettre",
+     "scrisse": "écrivit",
+     "superava": "surpassait",
+     "risentono": "portent l'influence",
+     "rappresentava": "représentait",
+     "realistico": "réaliste",
+     "firmò": "signa",
+     "conosciuta": "connue",
+     "Bibbia": "Bible",
+     "sorprendono": "surprennent",
+     "giovane": "jeune",
+     "critici": "critiques",
+     "pensato": "pensé",
+     "attribuiscono": "attribuent",
+     "aiutata": "aidée",
+     "dipinto": "tableau"
+    },
+    "lemma": {
+     "battezzata": "battezzare",
+     "cominciò": "cominciare",
+     "osservava": "osservare",
+     "viveva": "vivere",
+     "distinguersi": "distinguersi",
+     "scrisse": "scrivere",
+     "superava": "superare",
+     "rappresentava": "rappresentare",
+     "firmò": "firmare",
+     "sorprendono": "sorprendere",
+     "aiutata": "aiutare"
+    },
+    "examples": {
+     "battezzata": [
+      [
+       "Mia nipote è stata battezzata domenica.",
+       "My niece was baptised on Sunday.",
+       "Ma nièce a été baptisée dimanche."
+      ],
+      [
+       "Il prete battezza il bambino domenica.",
+       "The priest is baptising the baby on Sunday.",
+       "Le prêtre baptise le bébé dimanche."
+      ]
+     ],
+     "affermato": [
+      [
+       "Suo zio è un avvocato affermato.",
+       "His uncle is an established lawyer.",
+       "Son oncle est un avocat reconnu."
+      ],
+      [
+       "È diventato un cuoco affermato a Milano.",
+       "He has become an established chef in Milan.",
+       "Il est devenu un chef reconnu à Milan."
+      ]
+     ],
+     "studiosi": [
+      [
+       "Gli studiosi leggono documenti antichi.",
+       "Scholars read ancient documents.",
+       "Les spécialistes lisent des documents anciens."
+      ],
+      [
+       "Molti studiosi visitano questa biblioteca.",
+       "Many scholars visit this library.",
+       "Beaucoup de chercheurs visitent cette bibliothèque."
+      ]
+     ],
+     "documenti": [
+      [
+       "Ho dimenticato i documenti a casa.",
+       "I left my ID at home.",
+       "J'ai oublié mes papiers à la maison."
+      ],
+      [
+       "Mi mostra i documenti, per favore?",
+       "Can you show me your documents, please?",
+       "Vous me montrez vos papiers, s'il vous plaît ?"
+      ]
+     ],
+     "cominciò": [
+      [
+       "Il concerto cominciò con mezz'ora di ritardo.",
+       "The concert began half an hour late.",
+       "Le concert a commencé avec une demi-heure de retard."
+      ],
+      [
+       "Comincio a lavorare alle otto.",
+       "I start work at eight.",
+       "Je commence à travailler à huit heures."
+      ]
+     ],
+     "apprendistato": [
+      [
+       "Mio cugino fa l'apprendistato da un meccanico.",
+       "My cousin is doing an apprenticeship with a mechanic.",
+       "Mon cousin fait son apprentissage chez un mécanicien."
+      ],
+      [
+       "L'apprendistato dura tre anni.",
+       "The apprenticeship lasts three years.",
+       "L'apprentissage dure trois ans."
+      ]
+     ],
+     "bottega": [
+      [
+       "Il falegname lavora nella sua bottega.",
+       "The carpenter works in his workshop.",
+       "Le menuisier travaille dans son atelier."
+      ],
+      [
+       "In questa bottega fanno scarpe a mano.",
+       "In this workshop they make shoes by hand.",
+       "Dans cet atelier, on fait des chaussures à la main."
+      ]
+     ],
+     "osservava": [
+      [
+       "Il gatto osservava gli uccelli dalla finestra.",
+       "The cat was watching the birds from the window.",
+       "Le chat observait les oiseaux par la fenêtre."
+      ],
+      [
+       "Al bar osservo la gente che passa.",
+       "At the café I watch the people walking by.",
+       "Au café, j'observe les gens qui passent."
+      ]
+     ],
+     "viveva": [
+      [
+       "Mia nonna viveva in campagna.",
+       "My grandmother lived in the countryside.",
+       "Ma grand-mère vivait à la campagne."
+      ],
+      [
+       "Vivo a Torino da due anni.",
+       "I've been living in Turin for two years.",
+       "J'habite à Turin depuis deux ans."
+      ]
+     ],
+     "distinguersi": [
+      [
+       "Vuole distinguersi con il suo stile.",
+       "She wants to stand out with her style.",
+       "Elle veut se démarquer par son style."
+      ],
+      [
+       "Con questo vestito mi distinguo da tutti.",
+       "In this outfit I stand out from everyone.",
+       "Avec cette tenue, je me distingue de tous."
+      ]
+     ],
+     "lettera": [
+      [
+       "Ho ricevuto una lettera dalla banca.",
+       "I got a letter from the bank.",
+       "J'ai reçu une lettre de la banque."
+      ],
+      [
+       "La lettera è sul tavolo.",
+       "The letter is on the table.",
+       "La lettre est sur la table."
+      ]
+     ],
+     "scrisse": [
+      [
+       "Il nonno scrisse una lettera alla nonna.",
+       "Grandpa wrote a letter to Grandma.",
+       "Papi a écrit une lettre à Mamie."
+      ],
+      [
+       "Scrivo un'email al mio capo.",
+       "I'm writing an email to my boss.",
+       "J'écris un e-mail à mon chef."
+      ]
+     ],
+     "superava": [
+      [
+       "Nessuno lo superava nella corsa.",
+       "No one could beat him at running.",
+       "Personne ne le battait à la course."
+      ],
+      [
+       "In cucina supero anche mia madre.",
+       "In the kitchen I even outdo my mother.",
+       "En cuisine, je dépasse même ma mère."
+      ]
+     ],
+     "rappresentava": [
+      [
+       "Il quadro rappresentava una festa in piazza.",
+       "The painting showed a party in the square.",
+       "Le tableau représentait une fête sur la place."
+      ],
+      [
+       "Questa foto rappresenta la mia infanzia.",
+       "This photo represents my childhood.",
+       "Cette photo représente mon enfance."
+      ]
+     ],
+     "realistico": [
+      [
+       "Il film è molto realistico.",
+       "The film is very realistic.",
+       "Le film est très réaliste."
+      ],
+      [
+       "Questo disegno è davvero realistico.",
+       "This drawing is really realistic.",
+       "Ce dessin est vraiment réaliste."
+      ]
+     ],
+     "firmò": [
+      [
+       "Nel 1990 mio padre firmò il contratto.",
+       "In 1990 my father signed the contract.",
+       "En 1990, mon père a signé le contrat."
+      ],
+      [
+       "Firmo qui, in basso?",
+       "Shall I sign here, at the bottom?",
+       "Je signe ici, en bas ?"
+      ]
+     ],
+     "sorprendono": [
+      [
+       "I bambini sorprendono la mamma con una torta.",
+       "The children surprise their mum with a cake.",
+       "Les enfants font une surprise à leur maman avec un gâteau."
+      ],
+      [
+       "Stasera sorprendo mia moglie con una cena.",
+       "Tonight I'm surprising my wife with dinner.",
+       "Ce soir, je fais une surprise à ma femme avec un dîner."
+      ]
+     ],
+     "giovane": [
+      [
+       "Il nuovo medico è molto giovane.",
+       "The new doctor is very young.",
+       "Le nouveau médecin est très jeune."
+      ],
+      [
+       "Una giovane coppia abita al piano di sopra.",
+       "A young couple lives upstairs.",
+       "Un jeune couple habite à l'étage du dessus."
+      ]
+     ],
+     "aiutata": [
+      [
+       "Mia sorella mi ha aiutata a traslocare.",
+       "My sister helped me move.",
+       "Ma sœur m'a aidée à déménager."
+      ],
+      [
+       "Aiuto la vicina con la spesa.",
+       "I help my neighbour with the shopping.",
+       "J'aide ma voisine à faire les courses."
+      ]
+     ],
+     "dipinto": [
+      [
+       "Questo dipinto è del Seicento.",
+       "This painting is from the 17th century.",
+       "Ce tableau date du XVIIe siècle."
+      ],
+      [
+       "Il dipinto è appeso in salotto.",
+       "The painting hangs in the living room.",
+       "Le tableau est accroché au salon."
+      ]
+     ]
+    },
+    "quiz": [
+     {
+      "word": "osservava",
+      "gr": "osservare",
+      "en": "to observe, to watch",
+      "fr": "observer"
+     },
+     {
+      "word": "superava",
+      "gr": "superare",
+      "en": "to surpass",
+      "fr": "surpasser, dépasser"
+     },
+     {
+      "word": "apprendistato",
+      "gr": "apprendistato",
+      "en": "apprenticeship",
+      "fr": "apprentissage"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dove fu battezzata Artemisia?",
+      "choices": [
+       "A San Lorenzo in Lucina",
+       "In via della Croce",
+       "Nella bottega del padre"
+      ],
+      "quote": "Artemisia Gentileschi nacque a Roma l'8 luglio 1593 e fu battezzata due giorni dopo nella chiesa di San Lorenzo in Lucina.",
+      "quote_en": "Artemisia Gentileschi was born in Rome on 8 July 1593 and was baptised two days later in the church of San Lorenzo in Lucina."
+     },
+     {
+      "q": "Che cosa scrisse Orazio nella lettera del 1612?",
+      "choices": [
+       "Che nessun maestro la superava",
+       "Che la figlia doveva sposarsi",
+       "Che voleva lasciare Roma"
+      ],
+      "quote": "In una lettera del 1612, Orazio scrisse che nessun maestro a Roma la superava.",
+      "quote_en": "In a letter of 1612, Orazio wrote that no master in Rome surpassed her."
+     },
+     {
+      "q": "Che cosa hanno pensato alcuni critici del quadro?",
+      "choices": [
+       "Che era opera del padre",
+       "Che era di Caravaggio",
+       "Che era un falso moderno"
+      ],
+      "quote": "Alcuni critici hanno pensato che fosse opera del padre, ma oggi quasi tutti la attribuiscono ad Artemisia.",
+      "quote_en": "Some critics thought it was her father's work, but today almost everyone attributes it to Artemisia."
+     }
+    ],
+    "audio_q": [
+     {
+      "q": "La famiglia viveva in via della Croce?",
+      "q_en": "Did the family live in Via della Croce?",
+      "answer": "yes",
+      "quote": "La famiglia viveva in via della Croce.",
+      "quote_en": "The family lived in Via della Croce."
+     },
+     {
+      "q": "Artemisia aveva venti anni quando morì la madre?",
+      "q_en": "Was Artemisia twenty when her mother died?",
+      "answer": "no",
+      "quote": "Quando la madre morì, nel 1605, Artemisia aveva dodici anni.",
+      "quote_en": "When her mother died, in 1605, Artemisia was twelve."
+     },
+     {
+      "q": "Il quadro racconta una storia della Bibbia?",
+      "q_en": "Does the painting tell a story from the Bible?",
+      "answer": "yes",
+      "quote": "Il quadro racconta una storia della Bibbia: due uomini anziani sorprendono una giovane donna.",
+      "quote_en": "The painting tells a story from the Bible: two old men surprise a young woman."
+     }
+    ]
+   }
+  }
  }
 ]

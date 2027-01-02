@@ -1458,8 +1458,18 @@
     "treccani.it (dont « Enciclopedia dei ragazzi »)"
    ],
    "episodes": 3,
-   "plan": [],
-   "faits": []
+   "plan": [
+    "Artemisia : l'enfance à Rome dans l'atelier de son père (1593-1610)",
+    "Artemisia : Florence, première femme à l'Académie du dessin (1613-1620)",
+    "Artemisia : Naples, Londres et la gloire (1630-1654)"
+   ],
+   "faits": [
+    {
+     "n": 1,
+     "titre": "Artemisia : l'enfance à Rome dans l'atelier de son père (1593-1610)",
+     "date": "2027-01-02"
+    }
+   ]
   },
   {
    "sujet": "Auguste, premier empereur",
