@@ -159,6 +159,10 @@
   "base": "amende",
   "level": "B2"
  },
+ "amis": {
+  "base": "ami",
+  "level": "A1"
+ },
  "an": {
   "base": "an",
   "level": "A1"
@@ -275,6 +279,10 @@
   "base": "bruit",
   "level": "A1"
  },
+ "brûle": {
+  "base": "brûler",
+  "level": "A2"
+ },
  "bureau": {
   "base": "bureau",
   "level": "A1"
@@ -310,6 +318,10 @@
  "chaque": {
   "base": "chaque",
   "level": "A1"
+ },
+ "chasse": {
+  "base": "chasser",
+  "level": "B1"
  },
  "chaîne": {
   "base": "chaîne",
@@ -559,6 +571,10 @@
   "base": "falloir",
   "level": "A1"
  },
+ "fermes": {
+  "base": "ferme",
+  "level": "B1"
+ },
  "fils": {
   "base": "fil",
   "level": "B1"
@@ -763,6 +779,10 @@
   "base": "manger",
   "level": "A1"
  },
+ "manger": {
+  "base": "manger",
+  "level": "A1"
+ },
  "mari": {
   "base": "mari",
   "level": "A1"
@@ -793,6 +813,10 @@
  },
  "monde": {
   "base": "monde",
+  "level": "A1"
+ },
+ "montagnes": {
+  "base": "montagne",
   "level": "A1"
  },
  "montaient": {
@@ -857,6 +881,10 @@
  },
  "oiseau": {
   "base": "oiseau",
+  "level": "A1"
+ },
+ "oncle": {
+  "base": "oncle",
   "level": "A1"
  },
  "ont acheté": {
@@ -1175,6 +1203,10 @@
   "base": "répondre",
   "level": "A1"
  },
+ "réunit": {
+  "base": "réunir",
+  "level": "A1"
+ },
  "rêve": {
   "base": "rêver",
   "level": "A1"
@@ -1209,6 +1241,10 @@
  },
  "santé": {
   "base": "santé",
+  "level": "A1"
+ },
+ "se battre": {
+  "base": "battre",
   "level": "A1"
  },
  "se disputent": {
@@ -1278,6 +1314,14 @@
  "souvent": {
   "base": "souvent",
   "level": "A1"
+ },
+ "suivent": {
+  "base": "suivre",
+  "level": "A1"
+ },
+ "surpris": {
+  "base": "surpris",
+  "level": "B2"
  },
  "surveillent": {
   "base": "surveiller",
@@ -1358,6 +1402,10 @@
  "très vite": {
   "base": "très vite",
   "level": "C2+"
+ },
+ "tuent": {
+  "base": "tuer",
+  "level": "A2"
  },
  "tête": {
   "base": "tête",
