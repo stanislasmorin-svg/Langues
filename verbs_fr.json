@@ -51,6 +51,10 @@
   "fr": "bouger",
   "en": "to move"
  },
+ "brûler": {
+  "fr": "brûler",
+  "en": "to burn"
+ },
  "changer": {
   "fr": "changer",
   "en": "to change"
@@ -58,6 +62,10 @@
  "chanter": {
   "fr": "chanter",
   "en": "to sing"
+ },
+ "chasser": {
+  "fr": "chasser",
+  "en": "to drive out, to hunt"
  },
  "chercher": {
   "fr": "chercher",
@@ -363,6 +371,10 @@
   "fr": "répéter",
   "en": "to rehearse, to repeat"
  },
+ "réunir": {
+  "fr": "réunir",
+  "en": "to gather, to bring together"
+ },
  "rêver": {
   "fr": "rêver",
   "en": "to dream"
@@ -386,6 +398,10 @@
  "savoir": {
   "fr": "savoir",
   "en": "to know"
+ },
+ "se battre": {
+  "fr": "se battre",
+  "en": "to fight"
  },
  "se disputer": {
   "fr": "se disputer",
@@ -419,6 +435,10 @@
   "fr": "sourire",
   "en": "to smile"
  },
+ "suivre": {
+  "fr": "suivre",
+  "en": "to follow"
+ },
  "surveiller": {
   "fr": "surveiller",
   "en": "to watch over"
@@ -438,6 +458,10 @@
  "trouver": {
   "fr": "trouver",
   "en": "to find"
+ },
+ "tuer": {
+  "fr": "tuer",
+  "en": "to kill"
  },
  "utiliser": {
   "fr": "utiliser",

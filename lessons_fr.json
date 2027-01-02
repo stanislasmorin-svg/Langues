@@ -6669,5 +6669,312 @@
    "quote": "Cette année, il y a une nouvelle galette au chocolat et à la noisette.",
    "quote_en": "This year, there is a new king cake with chocolate and hazelnut."
   }
+ },
+ {
+  "date": "2027-01-02",
+  "title": "Vercingétorix soulève la Gaule (2/4)",
+  "title_en": "Vercingetorix raises Gaul in revolt (2/4)",
+  "source": {
+   "name": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+  },
+  "paragraphs": [
+   "Nous sommes en **hiver** (winter), en 52 avant Jésus-Christ. À Orléans, des Gaulois **tuent** (kill) des **marchands** (merchants) romains. La **nouvelle** (news) **court** (spreads) **vite** (fast) dans toute la Gaule.",
+   "Vercingétorix est un **jeune** (young) **noble** (nobleman) d'Auvergne. Son **père** (father) était un chef. Vercingétorix **réunit** (gathers) ses **amis** (friends) pour **se battre** (to fight) contre Rome. Mais son **oncle** (uncle) n'est pas d'accord. Il le **chasse** (drives out) de la **ville** (town) de Gergovie !",
+   "Vercingétorix n'**abandonne** (gives up) pas. Il **part** (goes) dans les **campagnes** (countryside). Il **trouve** (finds) des **paysans** (peasants) **prêts** (ready) à l'**aider** (to help). Quelques **jours** (days) **plus tard** (later), il **revient** (comes back) avec une armée. Son peuple le **nomme** (names) **roi** (king).",
+   "Puis beaucoup d'autres peuples le **suivent** (follow). César **traverse** (crosses) les **montagnes** (mountains) sous la **neige** (snow). Les Gaulois sont **surpris** (surprised) ! Alors Vercingétorix a une idée. Il **brûle** (burns) plus de vingt villes et beaucoup de **fermes** (farms). Comme ça, les Romains n'ont plus rien à **manger** (to eat). Seule la ville de Bourges **reste** (remains) debout."
+  ],
+  "paragraphs_en": [
+   "It is winter, in 52 BC. In Orléans, some Gauls kill Roman merchants. The news spreads fast across all of Gaul.",
+   "Vercingetorix is a young nobleman from Auvergne. His father was a chief. Vercingetorix gathers his friends to fight against Rome. But his uncle does not agree. He drives him out of the town of Gergovia!",
+   "Vercingetorix does not give up. He goes into the countryside. He finds peasants ready to help him. A few days later, he comes back with an army. His people name him king.",
+   "Then many other peoples follow him. Caesar crosses the mountains in the snow. The Gauls are surprised! So Vercingetorix has an idea. He burns more than twenty towns and many farms. That way, the Romans have nothing left to eat. Only the town of Bourges is left standing."
+  ],
+  "lemma": {
+   "tuent": "tuer",
+   "réunit": "réunir",
+   "se battre": "se battre",
+   "chasse": "chasser",
+   "part": "partir",
+   "trouve": "trouver",
+   "revient": "revenir",
+   "suivent": "suivre",
+   "brûle": "brûler",
+   "manger": "manger",
+   "reste": "rester"
+  },
+  "examples": {
+   "tuent": [
+    [
+     "Les chats tuent parfois des oiseaux.",
+     "Cats sometimes kill birds."
+    ],
+    [
+     "Ces produits tuent les moustiques.",
+     "These products kill mosquitoes."
+    ]
+   ],
+   "nouvelle": [
+    [
+     "Tu connais la nouvelle ?",
+     "Have you heard the news?"
+    ],
+    [
+     "C'est une bonne nouvelle !",
+     "That's good news!"
+    ]
+   ],
+   "vite": [
+    [
+     "Le métro va très vite.",
+     "The metro goes very fast."
+    ],
+    [
+     "Mange vite, on part !",
+     "Eat quickly, we're leaving!"
+    ]
+   ],
+   "réunit": [
+    [
+     "Ma mère réunit toute la famille.",
+     "My mother gets the whole family together."
+    ],
+    [
+     "Le prof réunit les parents ce soir.",
+     "The teacher is meeting the parents tonight."
+    ]
+   ],
+   "amis": [
+    [
+     "Je dîne avec mes amis.",
+     "I'm having dinner with my friends."
+    ],
+    [
+     "Mes amis habitent à Lyon.",
+     "My friends live in Lyon."
+    ]
+   ],
+   "se battre": [
+    [
+     "Il ne faut pas se battre.",
+     "You mustn't fight."
+    ],
+    [
+     "Mes deux chats se battent souvent.",
+     "My two cats often fight."
+    ]
+   ],
+   "oncle": [
+    [
+     "Mon oncle habite à la campagne.",
+     "My uncle lives in the countryside."
+    ],
+    [
+     "Mon oncle fait un bon gâteau.",
+     "My uncle makes a good cake."
+    ]
+   ],
+   "chasse": [
+    [
+     "Elle chasse le chat de la cuisine.",
+     "She chases the cat out of the kitchen."
+    ],
+    [
+     "Le vent chasse les nuages.",
+     "The wind drives away the clouds."
+    ]
+   ],
+   "ville": [
+    [
+     "J'habite dans une petite ville.",
+     "I live in a small town."
+    ],
+    [
+     "La ville est belle la nuit.",
+     "The city is beautiful at night."
+    ]
+   ],
+   "part": [
+    [
+     "Le train part à huit heures.",
+     "The train leaves at eight."
+    ],
+    [
+     "Il part au travail à vélo.",
+     "He goes to work by bike."
+    ]
+   ],
+   "trouve": [
+    [
+     "Je ne trouve pas mes clés.",
+     "I can't find my keys."
+    ],
+    [
+     "Elle trouve un billet par terre.",
+     "She finds a banknote on the ground."
+    ]
+   ],
+   "revient": [
+    [
+     "Mon frère revient demain soir.",
+     "My brother is coming back tomorrow evening."
+    ],
+    [
+     "Le bus revient dans dix minutes.",
+     "The bus will be back in ten minutes."
+    ]
+   ],
+   "suivent": [
+    [
+     "Les enfants suivent leur maîtresse.",
+     "The children follow their teacher."
+    ],
+    [
+     "Mes voisins suivent ce feuilleton.",
+     "My neighbours follow this TV series."
+    ]
+   ],
+   "montagnes": [
+    [
+     "J'adore les montagnes en été.",
+     "I love the mountains in summer."
+    ],
+    [
+     "Les montagnes sont blanches en hiver.",
+     "The mountains are white in winter."
+    ]
+   ],
+   "neige": [
+    [
+     "Il y a de la neige dehors.",
+     "There is snow outside."
+    ],
+    [
+     "Les enfants jouent dans la neige.",
+     "The children are playing in the snow."
+    ]
+   ],
+   "surpris": [
+    [
+     "Je suis surpris de te voir !",
+     "I'm surprised to see you!"
+    ],
+    [
+     "Il est surpris par le prix.",
+     "He is surprised by the price."
+    ]
+   ],
+   "brûle": [
+    [
+     "Attention, le plat brûle !",
+     "Careful, the dish is burning!"
+    ],
+    [
+     "Le soleil brûle la peau.",
+     "The sun burns your skin."
+    ]
+   ],
+   "fermes": [
+    [
+     "Il y a deux fermes près du village.",
+     "There are two farms near the village."
+    ],
+    [
+     "On achète des œufs dans les fermes.",
+     "We buy eggs at the farms."
+    ]
+   ],
+   "manger": [
+    [
+     "Qu'est-ce qu'on va manger ce soir ?",
+     "What are we going to eat tonight?"
+    ],
+    [
+     "On mange à midi et demi.",
+     "We eat at half past twelve."
+    ]
+   ],
+   "reste": [
+    [
+     "Il reste du pain ?",
+     "Is there any bread left?"
+    ],
+    [
+     "Je reste à la maison ce soir.",
+     "I'm staying home tonight."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "word": "oncle",
+    "gr": "oncle",
+    "en": "uncle",
+    "fr": ""
+   },
+   {
+    "word": "fermes",
+    "gr": "fermes",
+    "en": "farms",
+    "fr": ""
+   },
+   {
+    "word": "chasse",
+    "gr": "chasser",
+    "en": "to drive out, to chase",
+    "fr": ""
+   },
+   {
+    "word": "suivent",
+    "gr": "suivre",
+    "en": "to follow",
+    "fr": ""
+   },
+   {
+    "word": "brûle",
+    "gr": "brûler",
+    "en": "to burn",
+    "fr": ""
+   }
+  ],
+  "questions": [
+   {
+    "q": "Qui chasse Vercingétorix de Gergovie ?",
+    "choices": [
+     "Son oncle",
+     "Son poisson rouge",
+     "Le marchand de glaces"
+    ],
+    "quote": "Il le chasse de la ville de Gergovie !",
+    "quote_en": "He drives him out of the town of Gergovia!"
+   },
+   {
+    "q": "Avec qui Vercingétorix revient-il ?",
+    "choices": [
+     "Avec une armée",
+     "Avec un éléphant",
+     "Avec un orchestre"
+    ],
+    "quote": "Quelques jours plus tard, il revient avec une armée.",
+    "quote_en": "A few days later, he comes back with an army."
+   },
+   {
+    "q": "Quelle ville reste debout ?",
+    "choices": [
+     "Bourges",
+     "New York",
+     "Tokyo"
+    ],
+    "quote": "Seule la ville de Bourges reste debout.",
+    "quote_en": "Only the town of Bourges is left standing."
+   }
+  ],
+  "bonus": {
+   "q": "César traverse-t-il la mer ?",
+   "q_en": "Does Caesar cross the sea?",
+   "answer": "no",
+   "quote": "César traverse les montagnes sous la neige.",
+   "quote_en": "Caesar crosses the mountains in the snow."
+  }
  }
 ]
