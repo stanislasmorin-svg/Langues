@@ -367,6 +367,10 @@
   "base": "antico",
   "level": "A1"
  },
+ "anziani": {
+  "base": "anziano",
+  "level": "B1"
+ },
  "aperta": {
   "base": "aperto",
   "level": "A1"
@@ -439,6 +443,10 @@
   "base": "asciutto",
   "level": "C2"
  },
+ "ascolta": {
+  "base": "ascoltare",
+  "level": "A1"
+ },
  "asino": {
   "base": "asino",
   "level": "C2+"
@@ -494,6 +502,10 @@
  "balletto": {
   "base": "balletto",
   "level": "C2+"
+ },
+ "bambina": {
+  "base": "bambina",
+  "level": "B2"
  },
  "bambini": {
   "base": "bambino",
@@ -570,6 +582,14 @@
  "bosco": {
   "base": "bosco",
   "level": "B1"
+ },
+ "bottega": {
+  "base": "bottega",
+  "level": "C1"
+ },
+ "brava": {
+  "base": "bravo",
+  "level": "A2"
  },
  "brevetto": {
   "base": "brevetto",
@@ -1151,6 +1171,10 @@
   "base": "domenica",
   "level": "A1"
  },
+ "donna": {
+  "base": "donna",
+  "level": "A1"
+ },
  "donne": {
   "base": "donna",
   "level": "A1"
@@ -1291,6 +1315,10 @@
   "base": "figlio",
   "level": "A1"
  },
+ "figlia": {
+  "base": "figlia",
+  "level": "A2"
+ },
  "fila": {
   "base": "fila",
   "level": "A2"
@@ -1326,6 +1354,10 @@
  "fino": {
   "base": "fino",
   "level": "A1"
+ },
+ "firma": {
+  "base": "firmare",
+  "level": "A2"
  },
  "firmato": {
   "base": "firmare",
@@ -1619,6 +1651,10 @@
   "base": "illuminare",
   "level": "B2"
  },
+ "impara": {
+  "base": "imparare",
+  "level": "A2"
+ },
  "imparavano": {
   "base": "imparare",
   "level": "A2"
@@ -1658,6 +1694,10 @@
  "innamorato": {
   "base": "innamorato",
   "level": "B1"
+ },
+ "insegna": {
+  "base": "insegnare",
+  "level": "A2"
  },
  "insegnò": {
   "base": "insegnare",
@@ -2211,6 +2251,10 @@
   "base": "pantaloni",
   "level": "C1"
  },
+ "papà": {
+  "base": "papà",
+  "level": "B2"
+ },
  "para": {
   "base": "parare",
   "level": "C2+"
@@ -2580,6 +2624,10 @@
   "level": "A1"
  },
  "quadri": {
+  "base": "quadro",
+  "level": "A1"
+ },
+ "quadro": {
   "base": "quadro",
   "level": "A1"
  },
